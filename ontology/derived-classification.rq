@@ -1,0 +1,53 @@
+# Reference query for the derived classifications of WAO (SPARQL 1.1).
+#
+# To be run on the union of the WAO vocabulary, the extension vocabularies and the data, after the inheritance
+# of versions and executions (version-inheritance.rq). It produces, for each subject described by a facet of a
+# derived scheme, the derived property and the most specific type, according to the rule written under
+# wao:definingValue:
+#   1. the subject carries each of the values that define the type, or a kind of that value (never one of its
+#      parts; an extension value attached by skos:broader, iso-thes:broaderGeneric or skos:broadMatch is a kind
+#      of it), through the facet declared by the derived scheme whose value scheme contains the value;
+#   2. a type is not kept when one of its narrower types fits as well;
+#   3. a subject that fits several types with no broader link between them receives them all;
+#   4. a subject whose facts are not enough for any type receives none.
+# The derived property is the one whose wao:valueScheme is the derived scheme (wao:movementType for
+# wav:movement-types). The result is not entered: it is recomputed.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX wao: <https://w3id.org/wao/ont#>
+
+CONSTRUCT { ?subject ?derivedProperty ?type }
+WHERE {
+  ?derivedProperty wao:valueScheme ?scheme .
+  ?type skos:inScheme ?scheme ; wao:definingValue ?anyValue .
+  ?scheme wao:definingFacet ?anyFacet .
+  ?subject ?anyFacet ?anyStated .
+
+  # Rule 1: no value that defines the type is missing from the subject.
+  FILTER NOT EXISTS {
+    ?type wao:definingValue ?value .
+    FILTER NOT EXISTS {
+      ?scheme wao:definingFacet ?facet .
+      ?facet wao:valueScheme ?valueScheme .
+      ?value skos:inScheme ?valueScheme .
+      ?subject ?facet ?stated .
+      ?stated (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?value .
+    }
+  }
+
+  # Rule 2: no more specific type fits as well.
+  FILTER NOT EXISTS {
+    ?narrower skos:broader+ ?type ; skos:inScheme ?scheme .
+    FILTER NOT EXISTS {
+      ?narrower wao:definingValue ?value2 .
+      FILTER NOT EXISTS {
+        ?scheme wao:definingFacet ?facet2 .
+        ?facet2 wao:valueScheme ?valueScheme2 .
+        ?value2 skos:inScheme ?valueScheme2 .
+        ?subject ?facet2 ?stated2 .
+        ?stated2 (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?value2 .
+      }
+    }
+  }
+}

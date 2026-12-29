@@ -1,0 +1,49 @@
+# Check beside the reference query calibre-lineage.rq (SPARQL 1.1): the calibres on which no step of lineage is
+# stated, on them or above them, while one of their versions or executions carries one.
+#
+# To be run on the union of the WAO vocabulary, the extension vocabularies and the data. One row for each
+# calibre, state and origin of that state. A row is not an error: either the step holds for every state and
+# belongs on the calibre, whose lineage then has a single root, or the states have different origins.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?calibre ?state ?source
+WHERE {
+  # A step of lineage, from ?state to ?source…
+  {
+    {
+      SELECT ?state ?source
+      WHERE { ?state (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?source }
+      GROUP BY ?state ?source
+    }
+    FILTER (BOUND(?state))
+    FILTER NOT EXISTS {
+      ?state wao:qualifiedDerivation ?stateLink1 .
+      ?stateLink1 wao:derivationSource ?source ; wao:derivationType ?type1 .
+      ?type1 (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?stateType1 .
+      FILTER (?stateType1 IN (wav:calibre-version, wav:calibre-execution))
+    }
+  }
+  # …carried by a version or an execution of ?calibre…
+  ?state wao:qualifiedDerivation ?stateLink .
+  ?stateLink wao:derivationSource ?calibre ; wao:derivationType ?type .
+  ?type (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?stateType .
+  FILTER (?stateType IN (wav:calibre-version, wav:calibre-execution))
+  # …which leads out of the family of ?calibre…
+  FILTER NOT EXISTS { ?source (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?calibre }
+  # …while no step is stated on ?calibre or above it.
+  FILTER NOT EXISTS {
+    ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?above .
+    ?above (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?other .
+    FILTER NOT EXISTS {
+      ?above wao:qualifiedDerivation ?stateLink2 .
+      ?stateLink2 wao:derivationSource ?other ; wao:derivationType ?type2 .
+      ?type2 (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?stateType2 .
+      FILTER (?stateType2 IN (wav:calibre-version, wav:calibre-execution))
+    }
+  }
+}
+ORDER BY ?calibre ?state ?source

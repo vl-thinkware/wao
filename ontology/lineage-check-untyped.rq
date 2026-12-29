@@ -1,0 +1,14 @@
+# Check beside the reference query calibre-lineage.rq (SPARQL 1.1): the links whose type of derivation is not
+# stated. They are read as steps of lineage. The link of a version or of an execution that is written without its
+# type adds the calibre of which it is a state to the roots.
+
+PREFIX wao: <https://w3id.org/wao/ont#>
+SELECT DISTINCT ?calibre ?source
+WHERE {
+  ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?source .
+  FILTER NOT EXISTS {
+    ?calibre wao:qualifiedDerivation ?derivation .
+    ?derivation wao:derivationSource ?source ; wao:derivationType ?type .
+  }
+}
+ORDER BY ?calibre ?source

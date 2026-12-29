@@ -1,0 +1,117 @@
+# Reference query for the lineage of a calibre (SPARQL 1.1).
+#
+# To be run on the union of the WAO vocabulary, the extension vocabularies and the data, once: it adds nothing
+# to the data and needs no repetition. It gives one row for each calibre and each root of its lineage.
+#
+# Rule of lineage (wao:derivedFrom): a derivation of type "Version of a calibre" or "Execution of a calibre",
+# or of a kind of one of these two types, is not a step of lineage. It files a state under the calibre of which
+# it is a state: a version under the calibre under its base designation, an execution under the calibre or the
+# version of which it is a quality level. A derivation of any other type is a step of lineage. A link whose
+# type is not stated (a wao:derivedFrom with no qualified derivation towards the same calibre, a qualified
+# derivation with no type) is read as a step: nothing says that it is that of a version or of an execution.
+#   1. A version or an execution has the lineage of the calibre of which it is a state. The steps of a calibre
+#      are therefore those it carries and those carried by the calibres above it, by whatever link they are
+#      reached.
+#   2. The reading starts again from the source of each step.
+#   3. It ends on a calibre that has no step left, neither on it nor above it. The root is then the calibre
+#      under its base designation: the one, at or above that calibre, that carries no link at all.
+#   4. A calibre whose lineage has several beginnings receives each of its roots: the query does not choose.
+#
+# How the result is read:
+#   - A calibre that neither carries nor receives a derivation has no row.
+#   - A calibre that is in a loop of derivations, or below one, has no row, even when another of its origins is
+#     sound: its lineage is not known in full. A calibre that carries a derivation and has no row is thus always
+#     the sign of a loop.
+#   - A step carried by a version or an execution holds for that state and its own executions only. A base
+#     calibre on which no step is stated therefore remains its own root, and that of its other states, even when
+#     one of its states carries a step: such a root is where the stated lineage ends, not a calibre known to
+#     have no origin.
+#   - When a calibre has several qualified derivations towards one calibre, or one with several types, and one of
+#     the types is that of a version or of an execution, the link is read as that of a version or an execution.
+# The links are read as they are stated. The inheritance of versions and executions (version-inheritance.rq)
+# does not copy them, and the result is the same before and after it.
+#
+# Order of the patterns: what is tested is listed once, then tested, and the calibres below and the roots above
+# are looked for only then. The two GROUP BY remove repetitions, as DISTINCT would; rdflib evaluates what follows
+# a DISTINCT without its bindings, which is very slow. Where nothing is grouped, rdflib gives one empty group
+# instead of none: the two BOUND tests discard it, and change nothing for another engine.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT ?calibre ?root
+WHERE {
+  {
+    SELECT DISTINCT ?calibre ?root
+    WHERE {
+      {
+        # The calibre carries or receives a derivation, and no step of lineage is left on it or above it: the
+        # reading ends on it (rule 3).
+        {
+          {
+            SELECT ?calibre
+            WHERE {
+              { ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?other }
+              UNION
+              { ?other (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?calibre }
+            }
+            GROUP BY ?calibre
+          }
+          FILTER (BOUND(?calibre))
+          FILTER NOT EXISTS {
+            ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?above .
+            ?above (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?source .
+            FILTER NOT EXISTS {
+              ?above wao:qualifiedDerivation ?stateLink .
+              ?stateLink wao:derivationSource ?source ; wao:derivationType ?type .
+              ?type (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?stateType .
+              FILTER (?stateType IN (wav:calibre-version, wav:calibre-execution))
+            }
+          }
+        }
+        ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?root .
+      } UNION {
+        # Or a step of lineage, carried by the calibre or by a calibre above it (rules 1 and 2), leads to a
+        # calibre on which the reading ends (rule 3).
+        {
+          {
+            SELECT ?carrier ?end
+            WHERE { ?carrier (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?end }
+            GROUP BY ?carrier ?end
+          }
+          FILTER (BOUND(?end))
+          FILTER NOT EXISTS {
+            ?carrier wao:qualifiedDerivation ?stateLink .
+            ?stateLink wao:derivationSource ?end ; wao:derivationType ?type .
+            ?type (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?stateType .
+            FILTER (?stateType IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            ?end (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?above .
+            ?above (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?source .
+            FILTER NOT EXISTS {
+              ?above wao:qualifiedDerivation ?stateLink2 .
+              ?stateLink2 wao:derivationSource ?source ; wao:derivationType ?type2 .
+              ?type2 (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?stateType2 .
+              FILTER (?stateType2 IN (wav:calibre-version, wav:calibre-execution))
+            }
+          }
+        }
+        ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?carrier .
+        ?end (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?root .
+      }
+
+      # The root carries no link at all.
+      FILTER NOT EXISTS { ?root (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?higher }
+    }
+  }
+
+  # No loop on the calibre or above it: a calibre that is above itself. Tested last, once per row.
+  FILTER NOT EXISTS {
+    ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* ?inLoop .
+    ?inLoop (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)+ ?inLoop .
+  }
+}
+ORDER BY ?calibre ?root

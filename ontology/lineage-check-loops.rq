@@ -1,0 +1,7 @@
+# Check beside the reference query calibre-lineage.rq (SPARQL 1.1): the calibres that are in a loop of
+# derivations. Each row is an error in the data. The calibres of a loop, and all those below it, have no root.
+
+PREFIX wao: <https://w3id.org/wao/ont#>
+SELECT DISTINCT ?calibre
+WHERE { ?calibre (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)+ ?calibre }
+ORDER BY ?calibre

@@ -1,0 +1,41 @@
+# Reference query for the inheritance of calibre versions and executions (SPARQL 1.1).
+#
+# To be run on the union of the WAO vocabulary, the extension vocabularies and the data, and to be repeated
+# until it adds nothing more (an execution of a version inherits from the version, which inherits from the base
+# calibre).
+#
+# Rule of versions and executions (wao:Calibre): a calibre linked to its original calibre by a derivation of
+# type "Version of a calibre" or "Execution of a calibre", or of a kind of one of these two types, holds from
+# it the facets and the measurements set on it. A facet is here a property whose domain includes the calibre
+# and whose values are concepts, whether it belongs to WAO or to an extension vocabulary. A measurement is a
+# property whose domain includes the calibre and which declares its unit by wao:measurementUnit (frequency,
+# jewel count, dimensions, power reserve): on a calibre it is read like an alternative facet.
+# Not inherited: the derived properties (wao:movementType), which are recomputed after inheritance; the
+# component links (wao:hasComponent), which are read existentially; the derivation links.
+# It is a reading rule: nothing requires these facts to be written in the data. An inherited value that differs
+# from the one the child calibre carries is a contradiction, which the query does not settle: it lets it show.
+
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+CONSTRUCT { ?calibre ?property ?value }
+WHERE {
+  ?calibre wao:qualifiedDerivation ?derivation .
+  ?derivation wao:derivationSource ?source ; wao:derivationType ?type .
+  ?type (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?inheritingType .
+  FILTER (?inheritingType IN (wav:calibre-version, wav:calibre-execution))
+  FILTER (?calibre != ?source)
+  # This pattern stands before the alternative, so that an engine that reads in order knows ?property in both branches.
+  ?source ?property ?value .
+  ?property schema:domainIncludes wao:Calibre .
+  {
+    ?property rdfs:range skos:Concept .
+    FILTER NOT EXISTS { ?property wao:valueScheme ?derivedScheme . ?derivedScheme wao:definingFacet ?anyFacet . }
+  } UNION {
+    ?property wao:measurementUnit ?unit .
+  }
+}

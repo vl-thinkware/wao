@@ -1,0 +1,23 @@
+# 17. Which watches have a repainted dial or a relumed part, and what luminous material did it carry at first?
+# What the new material is cannot be said part by part: see the limits in README.md.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name ?part ?work ?firstMaterial WHERE {
+  ?watch schema:name ?name ;
+         wao:hasFittedPart ?fitted .
+  ?fitted wao:intervention ?intervention ;
+          wao:fittedComponent ?component .
+  ?intervention (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind .
+  FILTER (?kind IN (wav:redial, wav:relumed))
+  ?intervention skos:prefLabel ?work .
+  ?component wao:partType/skos:prefLabel ?part .
+  OPTIONAL { ?component wao:luminescentMaterial/skos:prefLabel ?firstMaterial . FILTER (lang(?firstMaterial) = "en") }
+  FILTER (lang(?part) = "en" && lang(?work) = "en")
+}
+ORDER BY ?name ?part

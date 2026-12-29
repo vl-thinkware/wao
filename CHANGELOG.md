@@ -3,6 +3,14 @@
 What each part of a version number means is said in `docs/scope.md`, section 7. The files of a published version never change:
 `https://w3id.org/wao/0.1.0/core` always gives the core of version 0.1.0.
 
+## 0.2.0 (2026-12-29)
+
+- **Examples** (`examples/`): twenty-one questions that people ask about watches, each with its answer, on a small dataset of invented watches; the questions that
+  WAO cannot answer; and the main reading rules, with cases that follow them and cases that do not.
+- **Barrel**: the definition no longer leaves out the plain barrel, without teeth, of a watch with a fusee.
+- **The rule of version numbers holds from 0.1.0 on.** An incompatible change raises `MAJOR`, a compatible addition `MINOR`, a correction `PATCH`. This replaces the
+  sentence of the notes of 0.1.0 according to which nothing was promised below `1.0.0`.
+
 ## 0.1.0 (2026-12-29)
 
 First public version. Everything in it is new.

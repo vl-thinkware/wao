@@ -247,7 +247,7 @@ word that makes it readable alone (`colour-black`). It takes words of the defini
 The test is a stranger who reads the name without the label: it must not be taken for another thing, nor be false of a thing that the
 definition covers. A name that passes the test stays, even if the label has changed. The names of a family have one form.
 
-A name given up is never given to another thing: data already written would change meaning, and nothing would report it. From `1.0.0` on,
+A name given up is never given to another thing: data already written would change meaning, and nothing would report it. Since `0.1.0`,
 no local name changes: another name is another term (§ 7).
 
 ## 5. The generic classes and the reading rule
@@ -479,6 +479,7 @@ not yet on a dataset, hence the word 'experimental'.
 **One version for the whole.** The classes and properties, the three vocabularies and the shapes are published together, under one number. Each file declares
 it at its head (`owl:Ontology`, `owl:versionInfo`), and each term points to its file (`rdfs:isDefinedBy`). The JSON-LD context and the reference queries follow
 the same number; the queries have no address, they come with the release.
+The examples come with the release too: a new one raises `MINOR`, a correction to one raises `PATCH`. No data depend on them.
 
 | File | Address | Imports |
 |---|---|---|
@@ -493,23 +494,23 @@ written from the files above at each publication, with their number, licence and
 
 `wao.ttl` cites concepts of the vocabulary without importing it: they are values of annotations, which need no declaration, and an import would make a circle.
 
-**The number** has three parts, and says what becomes of data already written:
+**The number** has three parts, `MAJOR.MINOR.PATCH`, and says what becomes of data already written. One part is raised by one, and those after it go back to `0`:
 
 | Part | Raised when | Examples |
 |---|---|---|
-| First | data that followed the rules may have to be corrected, or no longer mean the same | a term withdrawn; a meaning narrowed; a value taken out of a facet; a broader value removed; a reading rule added or made stricter (a new exclusion, a cumulative facet that becomes mixed or alternative) |
-| Second | data that followed the rules still do, but more can be said, found or reported | a new term; a value added to a facet; a broader value added, if no new exclusion follows; a rule relaxed; a label that passes to another concept; a term deprecated; a shape that reports what a rule already forbade; a new warning |
-| Third | nothing changes in what the data say, nor in what a query or a shape finds | a spelling, a note, a source, a clearer wording |
+| `MAJOR` | incompatible change: data that followed the rules may have to be corrected, or no longer mean the same | a term withdrawn; a meaning narrowed; a value taken out of a facet; a broader value removed; a reading rule added or made stricter (a new exclusion, a cumulative facet that becomes mixed or alternative) |
+| `MINOR` | something new, compatible: data that followed the rules still do, but more can be said, found or reported | a new term; a value added to a facet; a broader value added, if no new exclusion follows; a rule relaxed; a label that passes to another concept; a term deprecated; a shape that reports what a rule already forbade; a new warning |
+| `PATCH` | correction: nothing changes in what the data say, nor in what a query or a shape finds | a spelling, a note, a source, a clearer wording |
 
-A definition is narrowed when something it covered is no longer covered. Below `1.0.0` nothing is promised, except that an address given up is never used again.
-The individual watch module is experimental: until § 2 says otherwise, a change in it raises the second part at most, and is announced.
+A definition is narrowed when something it covered is no longer covered. The rule admits no exception: it holds below `1.0.0`, and for the
+experimental module. An address given up is never used again.
 
 **A draft and a published version.** A number that ends in `-draft` is a working state: the content still changes, and there is no version address. What is
 published has a number without it, `0.1.0` included, and never changes: it has a date (`dcterms:issued`) and an address of its own for each file
 (`owl:versionIRI`), such as `https://w3id.org/wao/1.0.0/core`. A published version imports the files of its own number; a draft imports the current ones.
 
-**Withdrawal.** From `1.0.0` on, a term is first deprecated: it keeps its entry and its labels, with `owl:deprecated` and the term that replaces it when there is
-one (`dcterms:isReplacedBy`). It is withdrawn at the earliest when the first part of the number is next raised: it then leaves its schemes and its facets, and
+**Withdrawal.** A term is first deprecated, which raises `MINOR`: it keeps its entry and its labels, with `owl:deprecated` and the term that replaces it when there is
+one (`dcterms:isReplacedBy`). It is withdrawn at the earliest when `MAJOR` is next raised: it then leaves its schemes and its facets, and
 its address still says what replaces it, for its entry keeps its type and its labels. It is never used again for another thing.
 
 **Release notes** come with each version. They name the terms created, deprecated and withdrawn, the values added to a facet or taken out of it, the broader values

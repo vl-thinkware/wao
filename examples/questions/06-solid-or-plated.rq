@@ -1,0 +1,25 @@
+# 6. Which cases are of a precious metal, and which are only plated?
+# The fineness comes with the material when the material states it. The case is read on the watch, or on the component that describes it.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name ?material ?family WHERE {
+  ?watch schema:name ?name .
+  { ?watch wao:caseMaterial ?m }
+  UNION
+  {
+    ?watch wao:alwaysHasComponent|(wao:hasFittedPart/wao:fittedComponent) ?case .
+    ?case wao:partType wav:case ; wao:material ?m .
+  }
+  ?m (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?f ;
+     skos:prefLabel ?material .
+  ?f skos:prefLabel ?family .
+  FILTER (?f IN (wav:precious-metals, wav:plated-metals))
+  FILTER (lang(?material) = "en" && lang(?family) = "en")
+}
+ORDER BY ?name

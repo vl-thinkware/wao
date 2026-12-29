@@ -1,0 +1,509 @@
+# Example dataset of WAO: eleven calibres, nine models, one reference and six individual watches.
+#
+# Everything here is invented: no maker, model, calibre or watch is a real one. The figures are of the usual order for such
+# movements and watches: a real one may well share some of them.
+# The data follow every reading rule of docs/scope.md, section 5: the shapes find nothing to report.
+# Only what a source would state is written. What the reference queries add is in inferred.ttl.
+
+@prefix ex: <https://example.org/watches/> .
+@prefix schema: <https://schema.org/> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+# ---------------------------------------------------------------- Calibres
+
+# A supplier's automatic calibre, made in two grades. It carries what holds for both; each grade carries its own.
+ex:calibre-s20 a wao:Calibre ;
+    schema:name "Calibre S20" ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:automatic-winding ;
+    wao:rotorType wav:central-rotor ;
+    wao:escapementType wav:swiss-lever-escapement ;
+    wao:hairspringType wav:flat-hairspring ;
+    wao:regulatorType wav:etachron ;
+    wao:hasComplication wav:date ;
+    wao:movementCasingDiameterMm 25.6 ;
+    wao:movementHeightMm 4.8 ;
+    wao:frequencyVph 28800 ;
+    wao:frequencyHz 4.0 ;
+    wao:jewelCount 23 ;
+    wao:powerReserveHours 40 ;
+    wao:hasComponent ex:winding-stem-1 .
+
+ex:calibre-s20-standard a wao:Calibre ;
+    schema:name "Calibre S20, standard grade" ;
+    wao:derivedFrom ex:calibre-s20 ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ;
+        wao:derivationSource ex:calibre-s20 ; wao:derivationType wav:calibre-execution ] ;
+    wao:shockProtection wav:novodiac ;
+    wao:balanceMaterial wav:german-silver .
+
+ex:calibre-s20-top a wao:Calibre ;
+    schema:name "Calibre S20, top grade" ;
+    wao:derivedFrom ex:calibre-s20 ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ;
+        wao:derivationSource ex:calibre-s20 ; wao:derivationType wav:calibre-execution ] ;
+    wao:shockProtection wav:incabloc ;
+    wao:balanceMaterial wav:glucydur .
+
+# A brand's own number on that supplier's top grade, with no technical change. This is a step of lineage, not a grade:
+# nothing is inherited, and the calibre states its own facts.
+ex:calibre-b200 a wao:Calibre ;
+    schema:name "Calibre B200" ;
+    wao:derivedFrom ex:calibre-s20-top ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ;
+        wao:derivationSource ex:calibre-s20-top ; wao:derivationType wav:supplied-movement ] ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:automatic-winding ;
+    wao:rotorType wav:central-rotor ;
+    wao:escapementType wav:swiss-lever-escapement ;
+    wao:hairspringType wav:flat-hairspring ;
+    wao:regulatorType wav:etachron ;
+    wao:shockProtection wav:incabloc ;
+    wao:balanceMaterial wav:glucydur ;
+    wao:hasComplication wav:date ;
+    wao:movementCasingDiameterMm 25.6 ;
+    wao:movementHeightMm 4.8 ;
+    wao:frequencyVph 28800 ;
+    wao:frequencyHz 4.0 ;
+    wao:jewelCount 23 ;
+    wao:powerReserveHours 40 ;
+    wao:hasComponent ex:winding-stem-1 .
+
+# The same brand adds a second time zone: a function is added, so it is a modification.
+ex:calibre-b210 a wao:Calibre ;
+    schema:name "Calibre B210" ;
+    wao:derivedFrom ex:calibre-b200 ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ;
+        wao:derivationSource ex:calibre-b200 ; wao:derivationType wav:calibre-modification ] ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:automatic-winding ;
+    wao:rotorType wav:central-rotor ;
+    wao:hasComplication wav:date , wav:gmt ;
+    wao:movementCasingDiameterMm 25.6 ;
+    wao:movementHeightMm 5.4 ;
+    wao:frequencyVph 28800 ;
+    wao:jewelCount 23 ;
+    wao:hasComponent ex:winding-stem-1 .
+
+# A hand-wound chronograph, then the calibre that its maker drew from it, under another number.
+ex:calibre-c10 a wao:Calibre ;
+    schema:name "Calibre C10" ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:manual-winding ;
+    wao:hasComplication wav:chronograph ;
+    wao:chronographArchitecture wav:integrated-chronograph ;
+    wao:chronographControl wav:column-wheel ;
+    wao:chronographCoupling wav:horizontal-clutch ;
+    wao:movementCasingDiameterMm 28.5 ;
+    wao:frequencyVph 18000 ;
+    wao:jewelCount 17 ;
+    wao:powerReserveHours 42 ;
+    wao:hasComponent ex:winding-stem-2 .
+
+ex:calibre-c12 a wao:Calibre ;
+    schema:name "Calibre C12" ;
+    wao:derivedFrom ex:calibre-c10 ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ;
+        wao:derivationSource ex:calibre-c10 ; wao:derivationType wav:calibre-evolution ] ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:manual-winding ;
+    wao:hasComplication wav:chronograph ;
+    wao:chronographArchitecture wav:integrated-chronograph ;
+    wao:chronographControl wav:cam-lever ;
+    wao:chronographCoupling wav:horizontal-clutch ;
+    wao:movementCasingDiameterMm 28.5 ;
+    wao:frequencyVph 21600 ;
+    wao:jewelCount 17 ;
+    wao:powerReserveHours 50 ;
+    wao:hasComponent ex:winding-stem-2 .
+
+ex:calibre-c50 a wao:Calibre ;
+    schema:name "Calibre C50" ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:automatic-winding ;
+    wao:hasComplication wav:flyback-chronograph ;
+    wao:chronographArchitecture wav:integrated-chronograph ;
+    wao:chronographControl wav:column-wheel ;
+    wao:chronographCoupling wav:vertical-clutch ;
+    wao:movementCasingDiameterMm 30.0 ;
+    wao:frequencyVph 28800 .
+
+# A small hand-wound calibre, a quartz calibre and an old pocket-watch movement.
+ex:calibre-h30 a wao:Calibre ;
+    schema:name "Calibre H30" ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:manual-winding ;
+    wao:subdialLayout wav:small-seconds-at-6 ;
+    wao:movementCasingDiameterMm 21.0 ;
+    wao:frequencyVph 21600 ;
+    wao:jewelCount 17 .
+
+ex:calibre-q40 a wao:Calibre ;
+    schema:name "Calibre Q40" ;
+    wao:timeBase wav:quartz-resonator ;
+    wao:energySource wav:primary-cell ;
+    wao:hasComplication wav:date ;
+    wao:movementCasingDiameterMm 23.3 ;
+    wao:frequencyHz 32768 .
+
+ex:calibre-p1 a wao:Calibre ;
+    schema:name "Pocket-watch movement P1" ;
+    wao:timeBase wav:balance-spring-oscillator ;
+    wao:energySource wav:barrel ;
+    wao:windingSystem wav:key-winding ;
+    wao:escapementType wav:verge-escapement ;
+    wao:hairspringType wav:flat-hairspring ;
+    wao:balanceType wav:monometallic-balance ;
+    wao:balanceSupport wav:balance-cock ;
+    wao:movementArchitecture wav:full-plate ;
+    wao:hasPartOfType wav:fusee .
+
+# ---------------------------------------------------------------- Components shared by several calibres or models
+
+ex:winding-stem-1 a wao:ComponentDesign ;
+    schema:name "Winding stem 1" ;
+    wao:partType wav:winding-stem .
+
+ex:winding-stem-2 a wao:ComponentDesign ;
+    schema:name "Winding stem 2" ;
+    wao:partType wav:winding-stem .
+
+ex:steel-caseback a wao:ComponentDesign ;
+    schema:name "Steel caseback of the plated dress watch" ;
+    wao:partType wav:caseback ;
+    wao:material wav:stainless-steel ;
+    wao:casebackFixing wav:snap-on-caseback .
+
+ex:pocket-watch-case a wao:ComponentDesign ;
+    schema:name "Case of the pocket watch" ;
+    wao:partType wav:case ;
+    wao:material wav:sterling-silver ;
+    wao:caseMarking wav:official-hallmark , wav:responsibility-mark ;
+    wao:caseDiameterMm 52.0 .
+
+ex:pocket-watch-dial a wao:ComponentDesign ;
+    schema:name "Dial of the pocket watch" ;
+    wao:partType wav:dial ;
+    wao:material wav:enamel ;
+    wao:colour wav:colour-white ;
+    wao:numeralStyle wav:roman-numerals .
+
+ex:dress-strap a wao:ComponentDesign ;
+    schema:name "Calfskin strap" ;
+    wao:partType wav:bracelet-or-strap ;
+    wao:material wav:calfskin ;
+    wao:braceletType wav:two-piece-strap ;
+    wao:claspType wav:buckle .
+
+# The parts of the chronograph.
+ex:chronograph-case a wao:ComponentDesign ;
+    schema:name "Chronograph case" ;
+    wao:partType wav:case ;
+    wao:material wav:stainless-steel .
+
+ex:chronograph-caseback a wao:ComponentDesign ;
+    schema:name "Chronograph caseback" ;
+    wao:partType wav:caseback ;
+    wao:material wav:stainless-steel ;
+    wao:casebackFixing wav:screw-down-caseback .
+
+ex:chronograph-dial-1 a wao:ComponentDesign ;
+    schema:name "Chronograph dial, first type" ;
+    wao:partType wav:dial ;
+    wao:colour wav:colour-black ;
+    wao:surfaceFinish wav:matt-finish ;
+    wao:markerType wav:baton-markers ;
+    wao:subdialLayout wav:subdials-3-6-9 ;
+    wao:luminescentMaterial wav:tritium-luminous-paint ;
+    wao:dialMarking wav:t-swiss-t-marking ;
+    wao:printedText "T SWISS T" .
+
+ex:chronograph-dial-2 a wao:ComponentDesign ;
+    schema:name "Chronograph dial, second type" ;
+    wao:partType wav:dial ;
+    wao:colour wav:colour-black ;
+    wao:surfaceFinish wav:matt-finish ;
+    wao:markerType wav:baton-markers ;
+    wao:subdialLayout wav:subdials-3-6-9 ;
+    wao:luminescentMaterial wav:tritium-luminous-paint ;
+    wao:dialMarking wav:t-swiss-made-t-marking ;
+    wao:printedText "T SWISS MADE T" .
+
+ex:chronograph-hands-1 a wao:ComponentDesign ;
+    schema:name "Baton hands with tritium" ;
+    wao:partType wav:hand ;
+    wao:handStyle wav:baton-hands ;
+    wao:luminescentMaterial wav:tritium-luminous-paint .
+
+ex:chronograph-hands-service a wao:ComponentDesign ;
+    schema:name "Service hands" ;
+    wao:partType wav:hand ;
+    wao:handStyle wav:baton-hands ;
+    wao:luminescentMaterial wav:super-luminova .
+
+ex:chronograph-crown a wao:ComponentDesign ;
+    schema:name "Signed crown" ;
+    wao:partType wav:crown ;
+    wao:crownType wav:push-pull-crown .
+
+ex:unsigned-crown a wao:ComponentDesign ;
+    schema:name "Unsigned crown" ;
+    wao:partType wav:crown ;
+    wao:crownType wav:push-pull-crown .
+
+ex:chronograph-insert a wao:ComponentDesign ;
+    schema:name "Black tachymeter insert" ;
+    wao:partType wav:bezel-insert ;
+    wao:material wav:aluminium ;
+    wao:colour wav:colour-black ;
+    wao:scale wav:tachymeter-scale .
+
+ex:chronograph-bracelet-1 a wao:ComponentDesign ;
+    schema:name "Folded-link bracelet" ;
+    wao:partType wav:bracelet-or-strap ;
+    wao:material wav:stainless-steel ;
+    wao:braceletType wav:folded-link-bracelet .
+
+ex:chronograph-bracelet-2 a wao:ComponentDesign ;
+    schema:name "Solid-link bracelet" ;
+    wao:partType wav:bracelet-or-strap ;
+    wao:material wav:stainless-steel ;
+    wao:braceletType wav:solid-link-bracelet .
+
+# ---------------------------------------------------------------- Models
+
+ex:diver a wao:WatchConfiguration ;
+    schema:name "Diver" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:watchUse wav:diving-use ;
+    wao:poweredBy ex:calibre-b200 ;
+    wao:hasComplication wav:date ;
+    wao:caseMaterial wav:316l-steel ;
+    wao:caseShape wav:round-shape ;
+    wao:caseDiameterMm 39.5 ;
+    wao:lugWidthMm 20.0 ;
+    wao:waterResistanceM 200 ;
+    wao:crownType wav:screw-down-crown ;
+    wao:casebackFixing wav:screw-down-caseback ;
+    wao:bezelType wav:unidirectional-bezel ;
+    wao:crystalMaterial wav:sapphire ;
+    wao:dialColour wav:colour-black ;
+    wao:luminescentMaterial wav:super-luminova .
+
+ex:traveller a wao:WatchConfiguration ;
+    schema:name "Traveller" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:poweredBy ex:calibre-b210 ;
+    wao:hasComplication wav:date , wav:gmt ;
+    wao:caseMaterial wav:stainless-steel ;
+    wao:caseShape wav:round-shape ;
+    wao:caseDiameterMm 41.0 ;
+    wao:lugWidthMm 20.0 ;
+    wao:waterResistanceM 100 ;
+    wao:crownType wav:push-pull-crown ;
+    wao:casebackFixing wav:screw-down-caseback ;
+    wao:crystalMaterial wav:sapphire ;
+    wao:dialColour wav:colour-blue .
+
+# Its movements are of either grade: the model gives the calibre under its base designation.
+ex:field-watch a wao:WatchConfiguration ;
+    schema:name "Field watch" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:poweredBy ex:calibre-s20 ;
+    wao:hasComplication wav:date ;
+    wao:caseMaterial wav:stainless-steel ;
+    wao:caseShape wav:round-shape ;
+    wao:caseDiameterMm 38 ;
+    wao:lugWidthMm 18.0 ;
+    wao:waterResistanceM 50 ;
+    wao:crownType wav:push-pull-crown ;
+    wao:casebackFixing wav:screw-fixed-caseback ;
+    wao:crystalMaterial wav:mineral-glass ;
+    wao:numeralStyle wav:arabic-numerals ;
+    wao:dialColour wav:colour-black .
+
+ex:quartz-watch a wao:WatchConfiguration ;
+    schema:name "Quartz watch" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:poweredBy ex:calibre-q40 ;
+    wao:hasComplication wav:date ;
+    wao:caseMaterial wav:stainless-steel ;
+    wao:caseShape wav:round-shape ;
+    wao:caseDiameterMm 37.0 ;
+    wao:lugWidthMm 18.0 ;
+    wao:waterResistanceM 50 ;
+    wao:casebackFixing wav:snap-on-caseback ;
+    wao:crystalMaterial wav:mineral-glass ;
+    wao:dialColour wav:colour-white .
+
+ex:gold-dress-watch a wao:WatchConfiguration ;
+    schema:name "Dress watch, gold" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:watchStyle wav:dress-watch ;
+    wao:poweredBy ex:calibre-h30 ;
+    wao:caseMaterial wav:18k-yellow-gold ;
+    wao:caseShape wav:round-shape ;
+    wao:caseDiameterMm 36.0 ;
+    wao:lugWidthMm 18.0 ;
+    wao:crystalMaterial wav:sapphire ;
+    wao:dialColour wav:colour-silver ;
+    wao:dialFinish wav:sunburst-finish ;
+    wao:numeralStyle wav:roman-numerals ;
+    wao:subdialLayout wav:small-seconds-at-6 ;
+    wao:alwaysHasComponent ex:dress-strap .
+
+ex:plated-dress-watch a wao:WatchConfiguration ;
+    schema:name "Dress watch, plated" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:watchStyle wav:dress-watch ;
+    wao:poweredBy ex:calibre-h30 ;
+    wao:caseMaterial wav:gold-plated ;
+    wao:caseShape wav:round-shape ;
+    wao:caseDiameterMm 36.0 ;
+    wao:lugWidthMm 18.0 ;
+    wao:crystalMaterial wav:acrylic ;
+    wao:dialColour wav:colour-champagne ;
+    wao:alwaysHasComponent ex:steel-caseback , ex:dress-strap .
+
+ex:pilot-chronograph a wao:WatchConfiguration ;
+    schema:name "Pilot's chronograph" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:watchUse wav:aviation-use ;
+    wao:poweredBy ex:calibre-c50 ;
+    wao:hasComplication wav:flyback-chronograph ;
+    wao:caseMaterial wav:grade-5-titanium ;
+    wao:caseShape wav:round-shape ;
+    wao:caseDiameterMm 42.0 ;
+    wao:lugWidthMm 22.0 ;
+    wao:dialColour wav:colour-black .
+
+# One reference number, made for thirteen years. It has covered two configurations: it is a set, and what is stated on
+# it says only that watches made that way exist. The dated fitments say which equipment, and when.
+ex:chronograph a wao:WatchConfigurationSet ;
+    schema:name "Chronograph (whole reference)" ;
+    wao:watchFormat wav:wristwatch ;
+    wao:hasComplication wav:chronograph ;
+    wao:caseMaterial wav:stainless-steel ;
+    wao:caseDiameterMm 40.0 ;
+    wao:lugWidthMm 20.0 ;
+    wao:hasDatedFitment
+        [ a wao:DatedFitment ; wao:fittedComponent ex:calibre-c10 ; schema:startDate "1965" ; schema:endDate "1971" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:calibre-c12 ; schema:startDate "1971" ; schema:endDate "1978" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-case ; schema:startDate "1965" ; schema:endDate "1978" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-caseback ; schema:startDate "1965" ; schema:endDate "1978" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-dial-1 ; schema:startDate "1965" ; schema:endDate "1971" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-dial-2 ; schema:startDate "1971" ; schema:endDate "1978" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-hands-1 ; schema:startDate "1965" ; schema:endDate "1978" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-crown ; schema:startDate "1965" ; schema:endDate "1978" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-insert ; schema:startDate "1965" ; schema:endDate "1978" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-bracelet-1 ; schema:startDate "1965" ; schema:endDate "1973" ] ,
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-bracelet-2 ; schema:startDate "1973" ; schema:endDate "1978" ] .
+
+ex:chronograph-1 a wao:WatchConfiguration ;
+    schema:name "Chronograph, first configuration" ;
+    wao:inConfigurationSet ex:chronograph ;
+    wao:watchFormat wav:wristwatch ;
+    wao:poweredBy ex:calibre-c10 ;
+    wao:hasComplication wav:chronograph ;
+    wao:caseDiameterMm 40.0 ;
+    wao:lugWidthMm 20.0 ;
+    wao:alwaysHasComponent ex:chronograph-case , ex:chronograph-caseback , ex:chronograph-dial-1 ,
+        ex:chronograph-hands-1 , ex:chronograph-crown , ex:chronograph-insert ;
+    wao:hasComponent ex:chronograph-bracelet-1 .
+
+ex:chronograph-2 a wao:WatchConfiguration ;
+    schema:name "Chronograph, second configuration" ;
+    wao:inConfigurationSet ex:chronograph ;
+    wao:watchFormat wav:wristwatch ;
+    wao:poweredBy ex:calibre-c12 ;
+    wao:hasComplication wav:chronograph ;
+    wao:caseDiameterMm 40.0 ;
+    wao:lugWidthMm 20.0 ;
+    wao:alwaysHasComponent ex:chronograph-case , ex:chronograph-caseback , ex:chronograph-dial-2 ,
+        ex:chronograph-hands-1 , ex:chronograph-crown , ex:chronograph-insert ;
+    wao:hasComponent ex:chronograph-bracelet-1 , ex:chronograph-bracelet-2 .
+
+# ---------------------------------------------------------------- Individual watches (experimental module)
+
+# A chronograph that has been serviced, relumed and polished.
+ex:watch-1 a wao:IndividualWatch ;
+    schema:name "Chronograph no. 1" ;
+    schema:serialNumber "EX-0001" ;
+    schema:model ex:chronograph-1 ;
+    wao:poweredBy ex:calibre-c10 ;
+    wao:hasFittedPart
+        [ a wao:FittedPart ; wao:fittedComponent ex:calibre-c10 ;
+          wao:originality wav:original-to-the-watch ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-case ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:reworked ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-caseback ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:reworked ;
+          wao:engravedInscription "FOR TEN YEARS OF SERVICE" ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-dial-1 ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:relumed ; wao:condition wav:tropical ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-hands-service ;
+          wao:originality wav:service-part ; wao:intervention wav:untouched ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:unsigned-crown ;
+          wao:originality wav:aftermarket-part ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-insert ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:untouched ; wao:condition wav:faded ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-bracelet-1 ;
+          wao:originality wav:period-replacement ] .
+
+# A first configuration, by its dial, that now carries the movement of the later one.
+ex:watch-2 a wao:IndividualWatch ;
+    schema:name "Chronograph no. 2" ;
+    schema:serialNumber "EX-0002" ;
+    schema:model ex:chronograph-1 ;
+    wao:poweredBy ex:calibre-c12 ;
+    wao:hasFittedPart
+        [ a wao:FittedPart ; wao:fittedComponent ex:calibre-c12 ;
+          wao:originality wav:service-part ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-dial-1 ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:untouched ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-hands-1 ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:untouched ; wao:condition wav:patinated ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-bracelet-1 ;
+          wao:originality wav:undetermined-originality ] .
+
+# A second configuration whose dial has been repainted: it is still the original one.
+ex:watch-6 a wao:IndividualWatch ;
+    schema:name "Chronograph no. 3" ;
+    schema:serialNumber "EX-0006" ;
+    schema:model ex:chronograph-2 ;
+    wao:poweredBy ex:calibre-c12 ;
+    wao:hasFittedPart
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-dial-2 ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:redial ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:chronograph-hands-1 ;
+          wao:originality wav:original-to-the-watch ; wao:intervention wav:relumed ] .
+
+ex:watch-3 a wao:IndividualWatch ;
+    schema:name "Diver no. 1" ;
+    schema:serialNumber "EX-0003" ;
+    schema:model ex:diver ;
+    wao:poweredBy ex:calibre-b200 .
+
+# The model gives the calibre, the watch gives the grade.
+ex:watch-4 a wao:IndividualWatch ;
+    schema:name "Field watch no. 1" ;
+    schema:serialNumber "EX-0004" ;
+    schema:model ex:field-watch ;
+    wao:poweredBy ex:calibre-s20-standard .
+
+# An old watch that belongs to no known model: it is described by its own parts.
+ex:watch-5 a wao:IndividualWatch ;
+    schema:name "Pocket watch no. 1" ;
+    wao:watchFormat wav:pocket-watch ;
+    wao:poweredBy ex:calibre-p1 ;
+    wao:hasFittedPart
+        [ a wao:FittedPart ; wao:fittedComponent ex:pocket-watch-case ; wao:engravedInscription "J. M. 1843" ] ,
+        [ a wao:FittedPart ; wao:fittedComponent ex:pocket-watch-dial ] .

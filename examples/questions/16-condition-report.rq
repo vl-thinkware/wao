@@ -1,0 +1,24 @@
+# 16. Part by part, what is original on Chronograph no. 1, what has been reworked, and in what state is it?
+# Three questions, three answers: an original dial may have been relumed. An empty cell means that nothing is stated.
+# A part with several interventions or several conditions takes several lines.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+PREFIX ex: <https://example.org/watches/>
+
+SELECT DISTINCT ?part ?origin ?work ?state WHERE {
+  ex:watch-1 wao:hasFittedPart ?fitted .
+  ?fitted wao:fittedComponent ?component .
+  # The movement is given by its calibre, which has no part type.
+  OPTIONAL { ?component wao:partType/skos:prefLabel ?partLabel . FILTER (lang(?partLabel) = "en") }
+  OPTIONAL { ?component a wao:Calibre . wav:movement skos:prefLabel ?movement . FILTER (lang(?movement) = "en") }
+  OPTIONAL { ?component schema:name ?componentName }
+  BIND (COALESCE(?partLabel, ?movement, ?componentName) AS ?part)
+  OPTIONAL { ?fitted wao:originality/skos:prefLabel ?origin . FILTER (lang(?origin) = "en") }
+  OPTIONAL { ?fitted wao:intervention/skos:prefLabel ?work . FILTER (lang(?work) = "en") }
+  OPTIONAL { ?fitted wao:condition/skos:prefLabel ?state . FILTER (lang(?state) = "en") }
+}
+ORDER BY ?part

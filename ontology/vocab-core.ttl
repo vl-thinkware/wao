@@ -14104,12 +14104,14 @@ wav:barrel a skos:Concept ;
     iso-thes:broaderPartitive wav:motor-organ ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
-    skos:definition "A toothed cylindrical box, usually closed by a cover, that houses the mainspring and pivots around its arbor; as it turns, its teeth drive the going train."@en,
-        "Boîte cylindrique à denture, d'ordinaire close par un couvercle, qui loge le ressort-moteur et pivote autour de son arbre ; en tournant, elle entraîne le rouage par sa denture."@fr ;
+    skos:definition "A cylindrical box, usually closed by a cover, that houses the mainspring and pivots around its arbor; it is most often toothed and, as it turns, drives the going train."@en,
+        "Boîte cylindrique, d'ordinaire close par un couvercle, qui loge le ressort-moteur et pivote autour de son arbre ; elle est le plus souvent dentée et, en tournant, entraîne le rouage."@fr ;
     skos:inScheme wav:energy-sources,
         wav:watch-parts ;
     skos:prefLabel "Barrel"@en,
         "Barillet"@fr ;
+    skos:scopeNote "The barrel of a watch with a fusee, called plain because it has no teeth, is one too: it drives the fusee through a chain or a gut line."@en,
+        "Le barillet d'une montre à fusée, dit lisse parce qu'il n'a pas de denture, en est un aussi : il entraîne la fusée par une chaîne ou une corde de boyau."@fr ;
     skos:topConceptOf wav:energy-sources .
 
 wav:complication-mechanisms a skos:Concept ;
@@ -14972,7 +14974,7 @@ wav:watch-parts a skos:ConceptScheme ;
     rdfs:comment "The 'Watch parts' thesaurus, the value schemes of its facets, the materials and the complications. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker."@en,
         "Le thésaurus « Composants de la montre », les schémas de valeurs de ses facettes, les matières et les complications. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger."@fr ;
     rdfs:seeAlso <https://watchanatomyontology.org/> ;
-    owl:imports <https://w3id.org/wao/0.1.0/ont> ;
-    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
-    owl:versionInfo "0.1.0" .
+    owl:imports <https://w3id.org/wao/0.2.0/ont> ;
+    owl:versionIRI <https://w3id.org/wao/0.2.0/core> ;
+    owl:versionInfo "0.2.0" .
 

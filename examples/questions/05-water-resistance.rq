@@ -1,0 +1,27 @@
+# 5. What water resistance is stated for each model, and are its crown and caseback screwed down?
+# Only the models whose water resistance is stated are listed. An empty cell means that nothing is stated, on the watch or on a component that all its watches
+# have: it does not mean 'no'.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name ?metres ?crown ?caseback WHERE {
+  ?watch a wao:WatchConfiguration ;
+         schema:name ?name ;
+         wao:alwaysHasComponent?/wao:waterResistanceM ?metres .
+  OPTIONAL {
+    # A crown may also be fluted: only the way it closes is asked.
+    ?watch wao:alwaysHasComponent?/wao:crownType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?closing .
+    ?closing skos:prefLabel ?crown .
+    FILTER (?closing IN (wav:screw-down-crown, wav:push-pull-crown) && lang(?crown) = "en")
+  }
+  OPTIONAL {
+    ?watch wao:alwaysHasComponent?/wao:casebackFixing/skos:prefLabel ?caseback .
+    FILTER (lang(?caseback) = "en")
+  }
+}
+ORDER BY DESC(?metres) ?name

@@ -1,0 +1,46 @@
+# 19. Does each watch have the movement that its model calls for?
+# A grade or a version of the calibre of the model is a right answer. When the model asks for one grade and the grade of the movement is not known, the answer is
+# 'not stated'. A watch without a known model, or whose movement is not stated, is not listed.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name ?carried ?expected ?verdict WHERE {
+  ?watch a wao:IndividualWatch ;
+         schema:name ?name ;
+         wao:poweredBy ?calibre ;
+         schema:model ?model .
+  ?model a wao:WatchConfiguration ;
+         wao:poweredBy ?modelCalibre .
+  ?calibre schema:name ?carried .
+  ?modelCalibre schema:name ?expected .
+  # The calibre is that of the model, or every link between the two is that of a version or of a grade.
+  BIND (EXISTS {
+    ?calibre (wao:qualifiedDerivation/wao:derivationSource)* ?modelCalibre .
+    FILTER NOT EXISTS {
+      ?calibre (wao:qualifiedDerivation/wao:derivationSource)*/wao:qualifiedDerivation ?link .
+      ?link wao:derivationSource/(wao:qualifiedDerivation/wao:derivationSource)* ?modelCalibre .
+      FILTER NOT EXISTS {
+        ?link wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?state .
+        FILTER (?state IN (wav:calibre-version, wav:calibre-execution))
+      }
+    }
+  } AS ?agrees)
+  # The other way round: the model asks for a version or a grade of the calibre that the watch is said to have.
+  BIND (EXISTS {
+    ?modelCalibre (wao:qualifiedDerivation/wao:derivationSource)+ ?calibre .
+    FILTER NOT EXISTS {
+      ?modelCalibre (wao:qualifiedDerivation/wao:derivationSource)*/wao:qualifiedDerivation ?link2 .
+      ?link2 wao:derivationSource/(wao:qualifiedDerivation/wao:derivationSource)* ?calibre .
+      FILTER NOT EXISTS {
+        ?link2 wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?state2 .
+        FILTER (?state2 IN (wav:calibre-version, wav:calibre-execution))
+      }
+    }
+  } AS ?lessPrecise)
+  BIND (IF(?agrees, "agrees", IF(?lessPrecise, "not stated", "differs")) AS ?verdict)
+}
+ORDER BY ?name

@@ -1,0 +1,16 @@
+# 1. Which parts can make up a case?
+# The * follows the part-of and kind-of links to any depth. A kind of part is listed beside the part.
+# The vocabulary says what a case may have, not what one given case has. The parts proper to one kind of case, such as the bow of a pocket watch, are not
+# listed: write isothes:broaderPartitive/isothes:broaderGeneric* wav:case to have them.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?part ?label WHERE {
+  ?part (isothes:broaderPartitive|isothes:broaderGeneric)*/isothes:broaderPartitive wav:case ;
+        skos:prefLabel ?label .
+  FILTER (lang(?label) = "en")
+}
+ORDER BY ?label

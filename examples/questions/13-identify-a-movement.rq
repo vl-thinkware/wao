@@ -1,0 +1,23 @@
+# 13. Which calibre could this be: automatic, 25.6 mm in diameter, 4.8 mm high, 23 jewels, with a date?
+# Four answers for one movement: the supplier's calibre, its two grades, and the number that a brand gives to the top one. The shock absorber and the balance
+# tell the grades apart (question 12); only the marks tell Calibre B200 from the top grade.
+# A dimension measured on a movement is compared with the nominal one within a tolerance. A calibre that does not state one of these characters is not listed,
+# which does not rule it out.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name WHERE {
+  ?calibre a wao:Calibre ;
+           schema:name ?name ;
+           wao:windingSystem/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:automatic-winding ;
+           wao:hasComplication/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:date ;
+           wao:movementCasingDiameterMm ?diameter ;
+           wao:movementHeightMm ?height ;
+           wao:jewelCount 23 .
+  FILTER (ABS(?diameter - 25.6) <= 0.1 && ABS(?height - 4.8) <= 0.1)
+}
+ORDER BY ?name

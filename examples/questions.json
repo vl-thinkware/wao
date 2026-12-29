@@ -1,0 +1,546 @@
+{
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "prefixes": {
+    "ex": "https://example.org/watches/",
+    "r": "https://example.org/rules/",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "labels": {
+    "kind": {
+      "know": {
+        "en": "Know the watch",
+        "fr": "Connaître la montre"
+      },
+      "describe": {
+        "en": "Find and describe a model",
+        "fr": "Trouver et décrire un modèle"
+      },
+      "calibre": {
+        "en": "Understand a calibre",
+        "fr": "Comprendre un calibre"
+      },
+      "examine": {
+        "en": "Examine one watch",
+        "fr": "Examiner une montre"
+      },
+      "check": {
+        "en": "Check a record",
+        "fr": "Contrôler une fiche"
+      }
+    },
+    "who": {
+      "collector": {
+        "en": "Collector",
+        "fr": "Collectionneur"
+      },
+      "dealer": {
+        "en": "Dealer or appraiser",
+        "fr": "Marchand ou expert"
+      },
+      "watchmaker": {
+        "en": "Watchmaker",
+        "fr": "Horloger"
+      },
+      "cataloguer": {
+        "en": "Cataloguer or developer",
+        "fr": "Catalogueur ou développeur"
+      }
+    },
+    "where": {
+      "not-in-this-version": {
+        "en": "Not in this version",
+        "fr": "Pas dans cette version"
+      },
+      "left-to-your-graph": {
+        "en": "Left to your own graph",
+        "fr": "Laissé à votre propre graphe"
+      }
+    }
+  },
+  "questions": [
+    {
+      "number": 1,
+      "id": "parts-of-a-case",
+      "kind": "know",
+      "who": [
+        "collector",
+        "cataloguer"
+      ],
+      "question": {
+        "en": "Which parts can make up a case?",
+        "fr": "De quelles pièces une boîte peut-elle se composer ?"
+      },
+      "query": "questions/01-parts-of-a-case.rq",
+      "answer": "questions/01-parts-of-a-case.tsv"
+    },
+    {
+      "number": 2,
+      "id": "tritium-markings",
+      "kind": "know",
+      "who": [
+        "collector",
+        "watchmaker"
+      ],
+      "question": {
+        "en": "Which dial markings announce tritium?",
+        "fr": "Quelles inscriptions du cadran annoncent du tritium ?"
+      },
+      "query": "questions/02-tritium-markings.rq",
+      "answer": "questions/02-tritium-markings.tsv"
+    },
+    {
+      "number": 3,
+      "id": "automatic-steel-under-40",
+      "kind": "describe",
+      "who": [
+        "collector",
+        "cataloguer"
+      ],
+      "question": {
+        "en": "Which steel watches under 40 mm are automatic?",
+        "fr": "Quelles montres en acier de moins de 40 mm sont automatiques ?"
+      },
+      "query": "questions/03-automatic-steel-under-40.rq",
+      "answer": "questions/03-automatic-steel-under-40.tsv"
+    },
+    {
+      "number": 4,
+      "id": "chronographs",
+      "kind": "describe",
+      "who": [
+        "collector",
+        "cataloguer"
+      ],
+      "question": {
+        "en": "Which models are chronographs, flybacks included?",
+        "fr": "Quels modèles sont des chronographes, flyback compris ?"
+      },
+      "query": "questions/04-chronographs.rq",
+      "answer": "questions/04-chronographs.tsv"
+    },
+    {
+      "number": 5,
+      "id": "water-resistance",
+      "kind": "describe",
+      "who": [
+        "collector",
+        "dealer"
+      ],
+      "question": {
+        "en": "What water resistance is stated for each model, and are its crown and caseback screwed down?",
+        "fr": "Quelle étanchéité est indiquée pour chaque modèle, et la couronne et le fond sont-ils vissés ?"
+      },
+      "query": "questions/05-water-resistance.rq",
+      "answer": "questions/05-water-resistance.tsv"
+    },
+    {
+      "number": 6,
+      "id": "solid-or-plated",
+      "kind": "describe",
+      "who": [
+        "collector",
+        "dealer"
+      ],
+      "question": {
+        "en": "Which cases are of a precious metal, and which are only plated?",
+        "fr": "Quelles boîtes sont en métal précieux, et lesquelles sont seulement plaquées ?"
+      },
+      "query": "questions/06-solid-or-plated.rq",
+      "answer": "questions/06-solid-or-plated.tsv"
+    },
+    {
+      "number": 7,
+      "id": "materials-by-part",
+      "kind": "describe",
+      "who": [
+        "collector",
+        "cataloguer"
+      ],
+      "question": {
+        "en": "What is each part of the plated dress watch made of?",
+        "fr": "En quoi est faite chaque pièce de la montre habillée plaquée ?"
+      },
+      "query": "questions/07-materials-by-part.rq",
+      "answer": "questions/07-materials-by-part.tsv"
+    },
+    {
+      "number": 8,
+      "id": "describe-a-dial",
+      "kind": "describe",
+      "who": [
+        "cataloguer",
+        "dealer"
+      ],
+      "question": {
+        "en": "What does the dial of the gold dress watch look like?",
+        "fr": "À quoi ressemble le cadran de la montre habillée en or ?"
+      },
+      "query": "questions/08-describe-a-dial.rq",
+      "answer": "questions/08-describe-a-dial.tsv"
+    },
+    {
+      "number": 9,
+      "id": "movement-types",
+      "kind": "calibre",
+      "who": [
+        "collector",
+        "cataloguer"
+      ],
+      "question": {
+        "en": "Is each calibre automatic, hand-wound or quartz?",
+        "fr": "Chaque calibre est-il automatique, à remontage manuel ou à quartz ?"
+      },
+      "query": "questions/09-movement-types.rq",
+      "answer": "questions/09-movement-types.tsv"
+    },
+    {
+      "number": 10,
+      "id": "calibre-origin",
+      "kind": "calibre",
+      "who": [
+        "collector",
+        "watchmaker"
+      ],
+      "question": {
+        "en": "Which calibres is Calibre B210 based on, and by which steps?",
+        "fr": "Sur quels calibres le Calibre B210 est-il basé, et par quelles étapes ?"
+      },
+      "query": "questions/10-calibre-origin.rq",
+      "answer": "questions/10-calibre-origin.tsv"
+    },
+    {
+      "number": 11,
+      "id": "what-changed",
+      "kind": "calibre",
+      "who": [
+        "collector",
+        "watchmaker"
+      ],
+      "question": {
+        "en": "What changed between Calibre C10 and Calibre C12, which derives from it?",
+        "fr": "Qu’est-ce qui a changé entre le Calibre C10 et le Calibre C12, qui en dérive ?"
+      },
+      "query": "questions/11-what-changed.rq",
+      "answer": "questions/11-what-changed.tsv"
+    },
+    {
+      "number": 12,
+      "id": "grades",
+      "kind": "calibre",
+      "who": [
+        "collector",
+        "watchmaker"
+      ],
+      "question": {
+        "en": "In which grades is Calibre S20 made, and what sets them apart?",
+        "fr": "En quelles exécutions le Calibre S20 est-il proposé, et qu’est-ce qui les distingue ?"
+      },
+      "query": "questions/12-grades.rq",
+      "answer": "questions/12-grades.tsv"
+    },
+    {
+      "number": 13,
+      "id": "identify-a-movement",
+      "kind": "calibre",
+      "who": [
+        "watchmaker",
+        "collector"
+      ],
+      "question": {
+        "en": "Which calibre could this be: automatic, 25.6 mm in diameter, 4.8 mm high, 23 jewels, with a date?",
+        "fr": "De quel calibre peut-il s’agir : automatique, 25,6 mm de diamètre, 4,8 mm de hauteur, 23 rubis, avec date ?"
+      },
+      "query": "questions/13-identify-a-movement.rq",
+      "answer": "questions/13-identify-a-movement.tsv"
+    },
+    {
+      "number": 14,
+      "id": "shared-part",
+      "kind": "calibre",
+      "who": [
+        "watchmaker"
+      ],
+      "question": {
+        "en": "Which calibres take the same winding stem as Calibre B210?",
+        "fr": "Quels calibres prennent la même tige de remontoir que le Calibre B210 ?"
+      },
+      "query": "questions/14-shared-part.rq",
+      "answer": "questions/14-shared-part.tsv"
+    },
+    {
+      "number": 15,
+      "id": "old-movement",
+      "kind": "calibre",
+      "who": [
+        "cataloguer",
+        "dealer"
+      ],
+      "question": {
+        "en": "How is the movement of the pocket watch built: escapement, balance, drive, plates?",
+        "fr": "Comment est construit le mouvement de la montre de poche : échappement, balancier, force motrice, platines ?"
+      },
+      "query": "questions/15-old-movement.rq",
+      "answer": "questions/15-old-movement.tsv"
+    },
+    {
+      "number": 16,
+      "id": "condition-report",
+      "kind": "examine",
+      "who": [
+        "dealer",
+        "collector"
+      ],
+      "question": {
+        "en": "Part by part, what is original on Chronograph no. 1, what has been reworked, and in what state is it?",
+        "fr": "Pièce par pièce, qu’est-ce qui est d’origine sur le Chronographe n° 1, qu’est-ce qui a été repris, et dans quel état ?"
+      },
+      "query": "questions/16-condition-report.rq",
+      "answer": "questions/16-condition-report.tsv"
+    },
+    {
+      "number": 17,
+      "id": "redone-dials-and-lume",
+      "kind": "examine",
+      "who": [
+        "collector",
+        "dealer"
+      ],
+      "question": {
+        "en": "Which watches have a repainted dial or a relumed part, and what luminous material did it carry at first?",
+        "fr": "Quelles montres ont un cadran repeint ou une pièce relumée, et quelle matière lumineuse portait-elle à l’origine ?"
+      },
+      "query": "questions/17-redone-dials-and-lume.rq",
+      "answer": "questions/17-redone-dials-and-lume.tsv"
+    },
+    {
+      "number": 18,
+      "id": "right-parts",
+      "kind": "examine",
+      "who": [
+        "collector",
+        "dealer"
+      ],
+      "question": {
+        "en": "Are the parts of these chronographs known for the reference, for which years, and for this configuration?",
+        "fr": "Les pièces de ces chronographes sont-elles connues pour la référence, pour quelles années, et pour cette configuration ?"
+      },
+      "query": "questions/18-right-parts.rq",
+      "answer": "questions/18-right-parts.tsv"
+    },
+    {
+      "number": 19,
+      "id": "right-movement",
+      "kind": "examine",
+      "who": [
+        "collector",
+        "dealer"
+      ],
+      "question": {
+        "en": "Does each watch have the movement that its model calls for?",
+        "fr": "Chaque montre a-t-elle le mouvement que son modèle prévoit ?"
+      },
+      "query": "questions/19-right-movement.rq",
+      "answer": "questions/19-right-movement.tsv"
+    },
+    {
+      "number": 20,
+      "id": "inscriptions",
+      "kind": "examine",
+      "who": [
+        "dealer",
+        "cataloguer"
+      ],
+      "question": {
+        "en": "What is marked or engraved on each watch, and on which part?",
+        "fr": "Qu’est-ce qui est inscrit ou gravé sur chaque montre, et sur quelle pièce ?"
+      },
+      "query": "questions/20-inscriptions.rq",
+      "answer": "questions/20-inscriptions.tsv"
+    },
+    {
+      "number": 21,
+      "id": "contradictions",
+      "kind": "check",
+      "who": [
+        "cataloguer",
+        "dealer"
+      ],
+      "question": {
+        "en": "Does this record contradict itself?",
+        "fr": "Cette fiche se contredit-elle ?"
+      },
+      "data": "rules.ttl",
+      "subject": "r:wrong-record",
+      "shapes": "../shapes/wao-shapes.ttl",
+      "answer": "rules-results.tsv"
+    }
+  ],
+  "limits": [
+    {
+      "question": {
+        "en": "What luminous material is now on each part, once one of them has been relumed?",
+        "fr": "Quelle matière lumineuse porte aujourd’hui chaque pièce, quand l’une a été relumée ?"
+      },
+      "reason": {
+        "en": "A relumed part is known as such, but its new material can only be stated for all the luminous parts of the watch together.",
+        "fr": "On sait qu’une pièce est relumée, mais sa nouvelle matière ne se dit que pour toutes les pièces lumineuses de la montre à la fois."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Which parts are missing?",
+        "fr": "Quelles pièces manquent ?"
+      },
+      "reason": {
+        "en": "A part that is not mentioned is not said to be absent, and nothing states an absence.",
+        "fr": "Une pièce dont on ne parle pas n’est pas dite absente, et rien ne permet d’affirmer une absence."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "How worn is each part: scratches, dents, a stretched bracelet, softened lugs, marked screw heads?",
+        "fr": "Quelle est l’usure de chaque pièce : rayures, chocs, bracelet détendu, cornes arrondies, têtes de vis marquées ?"
+      },
+      "reason": {
+        "en": "The conditions are those of colour and surface that collectors name (patinated, tropical, faded, crazed, and oxidised, which covers rust), without a degree. A polished case is only said to be reworked.",
+        "fr": "Les états sont ceux de teinte et de surface que nomment les collectionneurs (patiné, tropical, décoloré, craquelé, et oxydé, qui comprend la rouille), sans degré. Une boîte polie est seulement dite reprise."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Does the watch run, and which functions were tested?",
+        "fr": "La montre fonctionne-t-elle, et quelles fonctions ont été essayées ?"
+      },
+      "reason": {
+        "en": "Of the movement of one watch, only its origin, what was done to it, its condition and an engraving can be stated.",
+        "fr": "Du mouvement d’une montre, on ne peut dire que son origine, ce qui lui a été fait, son état et une gravure."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Do the numbers of the movement and of the case belong together?",
+        "fr": "Les numéros du mouvement et de la boîte vont-ils ensemble ?"
+      },
+      "reason": {
+        "en": "A watch has one serial number; the number of its movement and that of its case have no property.",
+        "fr": "Une montre a un seul numéro de série ; celui du mouvement et celui de la boîte n’ont pas de propriété."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Which hallmark is it, for which year, and is it still legible?",
+        "fr": "Quel est ce poinçon, de quelle année, et est-il encore lisible ?"
+      },
+      "reason": {
+        "en": "The kind of mark is stated, not its office, its date letter nor its state.",
+        "fr": "On dit la sorte de poinçon, non son bureau, sa lettre-date ni son état."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "What metal lies under the plating, and how thick is the gold?",
+        "fr": "Quel métal se trouve sous le placage, et quelle est l’épaisseur d’or ?"
+      },
+      "reason": {
+        "en": "Neither has a property.",
+        "fr": "Ni l’un ni l’autre n’a de propriété."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Which calibre is this unmarked movement, by the shape of its bridges and setting parts, or its size in lignes?",
+        "fr": "Quel est ce mouvement sans marque, d’après la forme de ses ponts et des pièces de mise à l’heure, ou sa taille en lignes ?"
+      },
+      "reason": {
+        "en": "The kind of construction and the dimensions in millimetres are there; the outline of the parts and the size in lignes are not.",
+        "fr": "Le genre de construction et les dimensions en millimètres y sont ; le contour des pièces et la taille en lignes n’y sont pas."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "In how many positions is this grade adjusted?",
+        "fr": "En combien de positions cette exécution est-elle réglée ?"
+      },
+      "reason": {
+        "en": "The adjustment of a grade has no property.",
+        "fr": "Le réglage d’une exécution n’a pas de propriété."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Will this bracelet, this crystal or this spare part fit?",
+        "fr": "Ce bracelet, cette glace ou cette pièce de rechange ira-t-elle ?"
+      },
+      "reason": {
+        "en": "The width between the lugs and the kind of attachment are there. The curve of the case, the place of the holes and the dimensions of a part are not.",
+        "fr": "L’entrecorne et le genre d’attache y sont. La courbure de la boîte, la place des trous et les cotes d’une pièce n’y sont pas."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "How many of each part are there?",
+        "fr": "Combien y a-t-il de chaque pièce ?"
+      },
+      "reason": {
+        "en": "The links do not count: two parts of one design are a single value.",
+        "fr": "Les liens ne comptent pas : deux pièces de même conception font une seule valeur."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "In which year was this watch, or this part, made?",
+        "fr": "En quelle année cette montre, ou cette pièce, a-t-elle été faite ?"
+      },
+      "reason": {
+        "en": "Only the equipment of a reference has a period.",
+        "fr": "Seul l’équipement d’une référence a une période."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Which battery does this calibre take, and with which lift angle is it tested?",
+        "fr": "Quelle pile prend ce calibre, et avec quel angle de levée le contrôle-t-on ?"
+      },
+      "reason": {
+        "en": "Neither has a property.",
+        "fr": "Ni l’une ni l’autre n’a de propriété."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "Who made each part, and under which number?",
+        "fr": "Qui a fait chaque pièce, et sous quelle référence ?"
+      },
+      "reason": {
+        "en": "Makers, their marks and part numbers belong to the graph that describes real watches.",
+        "fr": "Les fabricants, leurs marques et les références de pièces relèvent du graphe qui décrit de vraies montres."
+      },
+      "where": "left-to-your-graph"
+    },
+    {
+      "question": {
+        "en": "How sure is each statement, and on what evidence?",
+        "fr": "Quelle est la certitude de chaque affirmation, et sur quelle preuve ?"
+      },
+      "reason": {
+        "en": "Evidence is left to the graph that describes real watches.",
+        "fr": "Les preuves relèvent du graphe qui décrit de vraies montres."
+      },
+      "where": "left-to-your-graph"
+    }
+  ]
+}

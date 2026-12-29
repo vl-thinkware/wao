@@ -1,0 +1,92 @@
+# The main reading rules of docs/scope.md, section 5, with cases that follow them and cases that do not.
+#
+# Every subject is invented. Its name says what to expect: 'right-' passes, 'wrong-' gives a violation, 'doubtful-' a warning.
+# What the shapes report is in rules-results.tsv. Do not add this file to your own data: it is wrong on purpose.
+
+@prefix r: <https://example.org/rules/> .
+@prefix schema: <https://schema.org/> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# 1. Alternative facet: one value per subject. A value and its broader value do not contradict each other.
+r:right-1-one-colour a wao:WatchConfiguration ; wao:dialColour wav:colour-black .
+r:right-1-broader-value a wao:WatchConfiguration ; wao:caseMaterial wav:316l-steel , wav:stainless-steel .
+r:wrong-1-two-colours a wao:WatchConfiguration ; wao:dialColour wav:colour-black , wav:colour-blue .
+
+# 2. On a configuration set, two values stand for several configurations.
+r:right-2-set a wao:WatchConfigurationSet ; wao:dialColour wav:colour-black , wav:colour-blue .
+r:wrong-2-configuration a wao:WatchConfiguration ; wao:dialColour wav:colour-black , wav:colour-blue .
+r:right-2-dial a wao:ComponentDesign ; wao:partType wav:dial .
+r:doubtful-2-always-on-a-set a wao:WatchConfigurationSet ; wao:alwaysHasComponent r:right-2-dial .
+
+# 3. Mixed facet: some values combine, others exclude each other.
+r:right-3-crown a wao:WatchConfiguration ; wao:crownType wav:screw-down-crown , wav:fluted-crown .
+r:wrong-3-crown a wao:WatchConfiguration ; wao:crownType wav:screw-down-crown , wav:push-pull-crown .
+r:wrong-3-untouched-relumed a wao:FittedPart ; wao:intervention wav:untouched , wav:relumed .
+
+# 4. Cumulative facet: the values add up, and no pair of them is declared contrary.
+r:right-4-complications a wao:WatchConfiguration ; wao:hasComplication wav:date , wav:chronograph .
+
+# 5. A version or an execution of a calibre takes what its original calibre states, and must not contradict it.
+r:right-5-original a wao:Calibre ; wao:escapementType wav:swiss-lever-escapement .
+r:right-5-version a wao:Calibre ; wao:shockProtection wav:incabloc ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ; wao:derivationSource r:right-5-original ; wao:derivationType wav:calibre-version ] .
+r:right-5-second-original a wao:Calibre ; wao:shockProtection wav:incabloc ; wao:jewelCount 17 .
+r:wrong-5-version a wao:Calibre ; wao:shockProtection wav:kif ; wao:jewelCount 21 ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ; wao:derivationSource r:right-5-second-original ; wao:derivationType wav:calibre-version ] .
+r:right-5-restated a wao:Calibre ; wao:shockProtection wav:incabloc ; wao:jewelCount 17 ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ; wao:derivationSource r:right-5-second-original ; wao:derivationType wav:calibre-execution ] .
+# An evolution takes nothing: it may differ.
+r:right-5-evolution a wao:Calibre ; wao:shockProtection wav:kif ; wao:jewelCount 21 ;
+    wao:qualifiedDerivation [ a wao:CalibreDerivation ; wao:derivationSource r:right-5-second-original ; wao:derivationType wav:calibre-evolution ] .
+
+# 6. A calibre does not derive from itself, however long the way round.
+r:right-6-origin a wao:Calibre .
+r:right-6-evolution a wao:Calibre ; wao:derivedFrom r:right-6-origin .
+r:wrong-6-first a wao:Calibre ; wao:derivedFrom r:wrong-6-second .
+r:wrong-6-second a wao:Calibre ; wao:derivedFrom r:wrong-6-first .
+
+# 7. Measurement: one value, a decimal or an integer, above zero (a count may be zero).
+r:right-7-diameter a wao:WatchConfiguration ; wao:caseDiameterMm 39.5 .
+r:right-7-same-number a wao:WatchConfiguration ; wao:caseDiameterMm 42 , 42.0 .
+r:wrong-7-two-diameters a wao:WatchConfiguration ; wao:caseDiameterMm 39.5 , 40.0 .
+r:wrong-7-text a wao:WatchConfiguration ; wao:caseDiameterMm "39.5 mm" .
+r:right-7-no-jewel a wao:Calibre ; wao:jewelCount 0 .
+r:wrong-7-zero a wao:WatchConfiguration ; wao:caseDiameterMm 0.0 .
+r:wrong-7-double a wao:WatchConfiguration ; wao:caseDiameterMm 3.95E1 .
+r:doubtful-7-datatype a wao:Calibre ; wao:jewelCount "17"^^xsd:int .
+
+# 8. The two expressions of the frequency agree, and vibrations per hour belong to a mechanical oscillator.
+r:right-8-frequency a wao:Calibre ; wao:frequencyVph 28800 ; wao:frequencyHz 4.0 .
+r:wrong-8-frequency a wao:Calibre ; wao:frequencyVph 28800 ; wao:frequencyHz 5.0 .
+r:wrong-8-quartz a wao:Calibre ; wao:timeBase wav:quartz-resonator ; wao:frequencyVph 28800 .
+
+# 9. Period of a dated fitment: a year, a month or a day, one start and one end, in order.
+r:right-9-period a wao:DatedFitment ; schema:startDate "1962" ; schema:endDate "1968-06" .
+r:right-9-start-alone a wao:DatedFitment ; schema:startDate "1962" .
+r:wrong-9-order a wao:DatedFitment ; schema:startDate "1968" ; schema:endDate "1962" .
+r:wrong-9-approximate a wao:DatedFitment ; schema:startDate "about 1965" .
+r:wrong-9-two-starts a wao:DatedFitment ; schema:startDate "1962" , "1963" .
+r:doubtful-9-http a wao:DatedFitment ; <http://schema.org/startDate> "1962" .
+r:doubtful-9-datatype a wao:DatedFitment ; schema:startDate "1962"^^xsd:gYear .
+
+# 10. The value of a facet is a concept of its scheme, not a text nor a concept of another scheme.
+r:right-10-material a wao:WatchConfiguration ; wao:caseMaterial wav:titanium .
+r:wrong-10-text a wao:WatchConfiguration ; wao:caseMaterial "titanium" .
+r:doubtful-10-scheme a wao:WatchConfiguration ; wao:caseMaterial wav:colour-black .
+
+# 11. A property is stated on a class where it is expected: where a part comes from is a fact about one watch.
+r:right-11-part a wao:FittedPart ; wao:originality wav:service-part .
+r:doubtful-11-design a wao:ComponentDesign ; wao:partType wav:dial ; wao:originality wav:service-part .
+
+# 12. 'Powered by' holds for every watch of a configuration: two calibres say that one watch carries both.
+r:right-12-set a wao:WatchConfigurationSet ; wao:poweredBy r:right-6-origin , r:right-6-evolution .
+r:doubtful-12-configuration a wao:WatchConfiguration ; wao:poweredBy r:right-6-origin , r:right-6-evolution .
+
+# A record that contradicts itself three times, as in question 21.
+r:wrong-record a wao:WatchConfiguration ;
+    schema:name "Record to be corrected" ;
+    wao:caseMaterial wav:stainless-steel , wav:titanium ;
+    wao:crownType wav:screw-down-crown , wav:push-pull-crown ;
+    wao:caseDiameterMm 40.0 , 41.0 .

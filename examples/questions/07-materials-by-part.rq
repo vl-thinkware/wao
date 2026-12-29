@@ -1,0 +1,24 @@
+# 7. What is each part of the plated dress watch made of?
+# Some parts are described on the watch itself: each property says which part it is about. Others are components.
+# Only the parts whose material is stated are listed. The luminous material is what a part is filled with, not what it is made of.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+PREFIX ex: <https://example.org/watches/>
+
+SELECT DISTINCT ?part ?material WHERE {
+  {
+    ex:plated-dress-watch ?property ?m .
+    ?property wao:valueScheme wav:materials ; wao:aboutPart ?p .
+    FILTER (?property != wao:luminescentMaterial)
+  } UNION {
+    ex:plated-dress-watch wao:alwaysHasComponent+ ?component .
+    ?component wao:partType ?p ; wao:material ?m .
+  }
+  ?p skos:prefLabel ?part .
+  ?m skos:prefLabel ?material .
+  FILTER (lang(?part) = "en" && lang(?material) = "en")
+}
+ORDER BY ?part

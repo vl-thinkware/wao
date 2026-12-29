@@ -1,0 +1,16 @@
+# 9. Is each calibre automatic, hand-wound or quartz?
+# Nobody entered it: it follows from the time base, the energy source and the winding (ontology/derived-classification.rq).
+# A calibre that is not listed lacks one of these facts.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+
+SELECT ?name ?type WHERE {
+  ?calibre a wao:Calibre ;
+           schema:name ?name ;
+           wao:movementType/skos:prefLabel ?type .
+  FILTER (lang(?type) = "en")
+}
+ORDER BY ?name

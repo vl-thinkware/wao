@@ -1,0 +1,48 @@
+# What the reference queries add to watches.ttl, and that nobody has to enter:
+# the facts that a version or an execution takes from its calibre (ontology/version-inheritance.rq),
+# then the movement types (ontology/derived-classification.rq).
+
+@prefix ex: <https://example.org/watches/> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:calibre-b200 wao:movementType wav:automatic-movement .
+ex:calibre-b210 wao:movementType wav:automatic-movement .
+ex:calibre-c10 wao:movementType wav:hand-wound-movement .
+ex:calibre-c12 wao:movementType wav:hand-wound-movement .
+ex:calibre-c50 wao:movementType wav:automatic-movement .
+ex:calibre-h30 wao:movementType wav:hand-wound-movement .
+ex:calibre-p1 wao:movementType wav:hand-wound-movement .
+ex:calibre-q40 wao:movementType wav:quartz-movement .
+ex:calibre-s20 wao:movementType wav:automatic-movement .
+ex:calibre-s20-standard wao:energySource wav:barrel .
+ex:calibre-s20-standard wao:escapementType wav:swiss-lever-escapement .
+ex:calibre-s20-standard wao:frequencyHz "4.0"^^xsd:decimal .
+ex:calibre-s20-standard wao:frequencyVph "28800"^^xsd:integer .
+ex:calibre-s20-standard wao:hairspringType wav:flat-hairspring .
+ex:calibre-s20-standard wao:hasComplication wav:date .
+ex:calibre-s20-standard wao:jewelCount "23"^^xsd:integer .
+ex:calibre-s20-standard wao:movementCasingDiameterMm "25.6"^^xsd:decimal .
+ex:calibre-s20-standard wao:movementHeightMm "4.8"^^xsd:decimal .
+ex:calibre-s20-standard wao:movementType wav:automatic-movement .
+ex:calibre-s20-standard wao:powerReserveHours "40"^^xsd:integer .
+ex:calibre-s20-standard wao:regulatorType wav:etachron .
+ex:calibre-s20-standard wao:rotorType wav:central-rotor .
+ex:calibre-s20-standard wao:timeBase wav:balance-spring-oscillator .
+ex:calibre-s20-standard wao:windingSystem wav:automatic-winding .
+ex:calibre-s20-top wao:energySource wav:barrel .
+ex:calibre-s20-top wao:escapementType wav:swiss-lever-escapement .
+ex:calibre-s20-top wao:frequencyHz "4.0"^^xsd:decimal .
+ex:calibre-s20-top wao:frequencyVph "28800"^^xsd:integer .
+ex:calibre-s20-top wao:hairspringType wav:flat-hairspring .
+ex:calibre-s20-top wao:hasComplication wav:date .
+ex:calibre-s20-top wao:jewelCount "23"^^xsd:integer .
+ex:calibre-s20-top wao:movementCasingDiameterMm "25.6"^^xsd:decimal .
+ex:calibre-s20-top wao:movementHeightMm "4.8"^^xsd:decimal .
+ex:calibre-s20-top wao:movementType wav:automatic-movement .
+ex:calibre-s20-top wao:powerReserveHours "40"^^xsd:integer .
+ex:calibre-s20-top wao:regulatorType wav:etachron .
+ex:calibre-s20-top wao:rotorType wav:central-rotor .
+ex:calibre-s20-top wao:timeBase wav:balance-spring-oscillator .
+ex:calibre-s20-top wao:windingSystem wav:automatic-winding .

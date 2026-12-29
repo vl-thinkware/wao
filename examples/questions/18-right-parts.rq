@@ -1,0 +1,30 @@
+# 18. Are the parts of these chronographs known for the reference, for which years, and for this configuration?
+# 'Not listed' means that the description of the reference does not give this part, not that the part is wrong. The years are those of the reference.
+# The last column says whether the part belongs to the configuration of that very watch: it is empty when only the reference of the watch is known.
+
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+
+SELECT DISTINCT ?name ?partName ?listed ?from ?to ?inConfiguration WHERE {
+  ?watch a wao:IndividualWatch ;
+         schema:name ?name ;
+         schema:model ?model ;
+         wao:hasFittedPart/wao:fittedComponent ?component .
+  ?model wao:inConfigurationSet? ?reference .
+  ?reference a wao:WatchConfigurationSet .
+  ?component schema:name ?partName .
+  OPTIONAL {
+    ?reference (^wao:inConfigurationSet)?/wao:hasDatedFitment ?fitment .
+    ?fitment wao:fittedComponent ?component .
+    OPTIONAL { ?fitment schema:startDate ?from }
+    OPTIONAL { ?fitment schema:endDate ?to }
+  }
+  BIND (IF(BOUND(?fitment) || EXISTS {
+    ?reference (^wao:inConfigurationSet)?/(wao:hasComponent|wao:alwaysHasComponent|wao:poweredBy) ?component
+  }, "listed", "not listed") AS ?listed)
+  BIND (IF(EXISTS { ?model a wao:WatchConfiguration },
+           IF(EXISTS { ?model wao:hasComponent|wao:alwaysHasComponent|wao:poweredBy|(wao:hasDatedFitment/wao:fittedComponent) ?component },
+              "listed", "not listed"),
+           "") AS ?inConfiguration)
+}
+ORDER BY ?name ?partName

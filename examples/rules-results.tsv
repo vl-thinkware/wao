@@ -1,0 +1,29 @@
+severity	subject	message
+warning	r:doubtful-2-always-on-a-set	wao:alwaysHasComponent is not expected on a subject of this class: its schema:domainIncludes, or rdfs:domain, names others.
+warning	r:doubtful-7-datatype	wao:jewelCount '17': the datatype expected is xsd:integer, not xsd:int.
+warning	r:doubtful-9-datatype	schema:startDate '1962': the datatype expected is xsd:string, not xsd:gYear.
+warning	r:doubtful-9-http	http://schema.org/startDate: the property expected begins with schema:.
+warning	r:doubtful-10-scheme	wav:colour-black is not a value of the scheme of wao:caseMaterial, and no generic link attaches it to one. (A value of an extension is read with its vocabulary, given with the data.)
+warning	r:doubtful-11-design	wao:originality is not expected on a subject of this class: its schema:domainIncludes, or rdfs:domain, names others.
+warning	r:doubtful-12-configuration	wao:poweredBy: r:right-6-evolution and r:right-6-origin are both stated, which says, except on a configuration set, that one watch carries both.
+violation	r:wrong-1-two-colours	wao:dialColour takes a single value, but wav:colour-black and wav:colour-blue are both stated.
+violation	r:wrong-2-configuration	wao:dialColour takes a single value, but wav:colour-black and wav:colour-blue are both stated.
+violation	r:wrong-3-crown	wao:crownType: wav:push-pull-crown (under wav:push-pull-crown) and wav:screw-down-crown (under wav:screw-down-crown) exclude each other.
+violation	r:wrong-3-untouched-relumed	wao:intervention: wav:relumed (under wav:reworked) and wav:untouched (under wav:untouched) exclude each other.
+violation	r:wrong-5-version	wao:jewelCount takes a single value, but 17 and 21 are both stated, here or on the original calibre.
+violation	r:wrong-5-version	wao:shockProtection takes a single value, but wav:incabloc and wav:kif are both stated, here or on the original calibre.
+violation	r:wrong-6-first	The calibre derives from itself: its derivation from r:wrong-6-second leads back to it.
+violation	r:wrong-6-second	The calibre derives from itself: its derivation from r:wrong-6-first leads back to it.
+violation	r:wrong-7-double	wao:caseDiameterMm '3.95E1' (xsd:double): a well-formed xsd:decimal or xsd:integer number is expected.
+violation	r:wrong-7-text	wao:caseDiameterMm '39.5 mm' (xsd:string): a well-formed xsd:decimal or xsd:integer number is expected.
+violation	r:wrong-7-two-diameters	wao:caseDiameterMm takes a single value, but 39.5 and 40.0 are both stated.
+violation	r:wrong-7-zero	wao:caseDiameterMm '0.0' (xsd:decimal): a positive number (only a count may be zero) is expected.
+violation	r:wrong-8-frequency	wao:frequencyVph 28800 does not agree with wao:frequencyHz 5.0: 7200 x 5.0 = 36000.0.
+violation	r:wrong-8-quartz	wao:frequencyVph 28800: vibrations per hour on a calibre whose time base, wav:quartz-resonator, is not a mechanical oscillator.
+violation	r:wrong-9-approximate	schema:startDate 'about 1965': a year, a month or a day is expected, in the form 1990, 1990-06 or 1990-06-15.
+violation	r:wrong-9-order	The start of the period, 1968, is after its end, 1962.
+violation	r:wrong-9-two-starts	schema:startDate takes a single value, but '1962' and '1963' are both stated.
+violation	r:wrong-10-text	The value of wao:caseMaterial is a concept, not a text: 'titanium'.
+violation	r:wrong-record	wao:caseDiameterMm takes a single value, but 40.0 and 41.0 are both stated.
+violation	r:wrong-record	wao:caseMaterial takes a single value, but wav:stainless-steel and wav:titanium are both stated.
+violation	r:wrong-record	wao:crownType: wav:push-pull-crown (under wav:push-pull-crown) and wav:screw-down-crown (under wav:screw-down-crown) exclude each other.

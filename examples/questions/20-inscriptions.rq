@@ -1,0 +1,33 @@
+# 20. What is marked or engraved on each watch, and on which part?
+# An empty cell means that the part is not stated, as for the serial number.
+# The text of a dial is that of its design, as made: on a repainted dial, look at the intervention (question 17).
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name ?part ?inscription WHERE {
+  ?watch a wao:IndividualWatch ;
+         schema:name ?name .
+  {
+    ?watch wao:hasFittedPart ?fitted .
+    ?fitted wao:fittedComponent ?component .
+    OPTIONAL { ?component wao:partType/skos:prefLabel ?part . FILTER (lang(?part) = "en") }
+    { ?fitted wao:engravedInscription ?inscription }
+    UNION
+    { ?component wao:printedText ?inscription }
+    UNION
+    { ?component wao:caseMarking/skos:prefLabel ?inscription . FILTER (lang(?inscription) = "en") }
+  } UNION {
+    ?watch schema:serialNumber|wao:engravedInscription|wao:printedText ?inscription .
+  } UNION {
+    VALUES (?marking ?p) { (wao:caseMarking wav:case) (wao:dialMarking wav:dial) }
+    ?watch ?marking ?m .
+    ?m skos:prefLabel ?inscription .
+    ?p skos:prefLabel ?part .
+    FILTER (lang(?inscription) = "en" && lang(?part) = "en")
+  }
+}
+ORDER BY ?name ?part ?inscription

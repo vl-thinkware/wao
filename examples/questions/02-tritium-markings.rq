@@ -1,0 +1,16 @@
+# 2. Which dial markings announce tritium?
+# The marking states what the dial declares, not what it still contains. The letter T is optional on an ordinary watch: a dial without it may carry tritium.
+# The last column gives the other names of the marking.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT ?label ?otherName WHERE {
+  ?marking skos:inScheme wav:origin-and-lume-markings ;
+           skos:related wav:tritium-luminous-paint ;
+           skos:prefLabel ?label .
+  OPTIONAL { ?marking skos:altLabel ?otherName . FILTER (lang(?otherName) = "en") }
+  FILTER (lang(?label) = "en")
+}
+ORDER BY ?label ?otherName

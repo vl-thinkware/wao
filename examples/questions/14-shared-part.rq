@@ -1,0 +1,19 @@
+# 14. Which calibres take the same winding stem as Calibre B210?
+# The link says that movements of a calibre take this stem, not that all do. It is not passed on to the grades: the grades of Calibre S20 are not listed, which
+# does not mean that they take another.
+
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+PREFIX ex: <https://example.org/watches/>
+
+SELECT DISTINCT ?stemName ?name WHERE {
+  ex:calibre-b210 wao:hasComponent ?stem .
+  ?stem wao:partType wav:winding-stem ;
+        schema:name ?stemName .
+  ?calibre a wao:Calibre ;
+           wao:hasComponent ?stem ;
+           schema:name ?name .
+  FILTER (?calibre != ex:calibre-b210)
+}
+ORDER BY ?name

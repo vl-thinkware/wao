@@ -1,11 +1,14 @@
 # Watch Anatomy Ontology (WAO)
 
 > **To be tried, not yet to be relied on.** The vocabulary was compiled from the sources cited with each concept: no term has been reviewed by a
-> watchmaker. Until version `1.0.0`, the content may change from one version to the next. An address given up is never used again.
+> watchmaker. An incompatible change always raises the first part of the version number, and an address given up is never used again.
 
 WAO is an open ontology of the watch in general: what a watch is made of, which kinds of parts exist, and how each
 part can be made. It is meant as an upper ontology for graphs that describe real watches (brands, references, named
 calibres, individual watches), which import it and specialise it.
+
+To see what it can answer, start with [the examples](examples/README.md): "Part by part, what is original on this watch?", "From which calibre does this one
+come?", "Does this record contradict itself?"
 
 The vocabulary is bilingual, French and English. The documentation is in English. To browse it: <https://watchanatomyontology.org/>.
 
@@ -25,6 +28,7 @@ The vocabulary is bilingual, French and English. The documentation is in English
 | `ontology/lineage-check-*.rq` | three checks beside it: calibres whose states have another origin, loops, links without a type |
 | `docs/scope.md` | scope, sorting key, granularity rule, and how facets and measurements are read |
 | `shapes/wao-shapes.ttl` | SHACL shapes: check a dataset against the reading rules |
+| `examples/` | twenty-one questions with their answers, on invented watches; the main reading rules, right and wrong |
 | `CHANGELOG.md` | what each version brings, and its known limits |
 
 ## Namespaces
@@ -35,7 +39,7 @@ The vocabulary is bilingual, French and English. The documentation is in English
 ## Versions and imports
 
 The five Turtle files share one version number, given at the head of each (`owl:versionInfo`). `docs/scope.md`, section 7, says what each part of the number
-means, and `CHANGELOG.md` what each version brings.
+(`MAJOR.MINOR.PATCH`) means, and `CHANGELOG.md` what each version brings.
 
 > **Until the addresses answer.** Their registration at w3id.org has been asked for. In the meantime, the same files are at the same paths under
 > `https://vl-thinkware.github.io/wao/`, with the extension: `https://vl-thinkware.github.io/wao/core.ttl`, `https://vl-thinkware.github.io/wao/context.jsonld`.

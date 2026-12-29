@@ -1,0 +1,22 @@
+# 3. Which steel watches under 40 mm are automatic?
+# A model in 316L steel is found: the material is followed up to its broader values. The movement type is never entered, it is computed.
+# The case is read on the watch, or on the component that describes it. Mechanical watches only: an automatic quartz movement is another type.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name ?diameter WHERE {
+  ?watch a wao:WatchConfiguration ;
+         schema:name ?name ;
+         wao:alwaysHasComponent?/wao:caseDiameterMm ?diameter ;
+         wao:poweredBy/wao:movementType wav:automatic-movement .
+  { ?watch wao:caseMaterial ?material }
+  UNION
+  { ?watch wao:alwaysHasComponent ?case . ?case wao:partType wav:case ; wao:material ?material }
+  ?material (skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:steel .
+  FILTER (?diameter < 40)
+}
+ORDER BY ?name

@@ -1,0 +1,31 @@
+# 10. Which calibres is Calibre B210 based on, and by which steps?
+# From the calibre back to its origin. The last line is a grade of one calibre, not a change of calibre: the origin is Calibre S20, as
+# ontology/calibre-lineage.rq says. An empty step means that the type of the link is not stated.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX ex: <https://example.org/watches/>
+
+SELECT DISTINCT ?name ?step ?sourceName WHERE {
+  ex:calibre-b210 (wao:derivedFrom|(wao:qualifiedDerivation/wao:derivationSource))* ?calibre .
+  ?calibre schema:name ?name ;
+           wao:derivedFrom|(wao:qualifiedDerivation/wao:derivationSource) ?source .
+  ?source schema:name ?sourceName .
+  OPTIONAL {
+    ?calibre wao:qualifiedDerivation ?derivation .
+    ?derivation wao:derivationSource ?source ;
+                wao:derivationType/skos:prefLabel ?step .
+    FILTER (lang(?step) = "en")
+  }
+  # The more calibres stand above it, the nearer it is to the start.
+  {
+    SELECT ?calibre (COUNT(DISTINCT ?origin) AS ?above) WHERE {
+      ?calibre a wao:Calibre ;
+               (wao:derivedFrom|(wao:qualifiedDerivation/wao:derivationSource))* ?origin .
+    }
+    GROUP BY ?calibre
+  }
+}
+ORDER BY DESC(?above) ?sourceName

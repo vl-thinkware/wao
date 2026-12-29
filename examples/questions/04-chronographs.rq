@@ -1,0 +1,22 @@
+# 4. Which models are chronographs, flybacks included?
+# A flyback chronograph is a chronograph: the hierarchy of the complications says so.
+# Only what is stated on the model is read: a calibre may have a function that the watch does not show. The whole reference has a line of its own, beside
+# those of its two configurations: it says that such watches exist, not that all are so.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX isothes: <http://purl.org/iso25964/skos-thes#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX wav: <https://w3id.org/wao/vocab/>
+
+SELECT DISTINCT ?name ?kind WHERE {
+  ?watch a ?class ;
+         schema:name ?name ;
+         wao:hasComplication ?complication .
+  ?complication (skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:chronograph ;
+                skos:prefLabel ?kind .
+  FILTER (?class IN (wao:WatchConfiguration, wao:WatchConfigurationSet))
+  FILTER (lang(?kind) = "en")
+}
+ORDER BY ?name

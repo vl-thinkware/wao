@@ -1,0 +1,28 @@
+# 11. What changed between Calibre C10 and Calibre C12, which derives from it?
+# Each line is a value stated on one of the two calibres and not on the other. A character with a line for each has changed; with a line for one only, the
+# other calibre may simply not state it. Components are not compared.
+# Labels are in English: write "fr" in place of "en" to have them in French.
+
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX ex: <https://example.org/watches/>
+
+SELECT DISTINCT ?character ?calibreName ?value WHERE {
+  VALUES (?calibre ?other) {
+    (ex:calibre-c10 ex:calibre-c12)
+    (ex:calibre-c12 ex:calibre-c10)
+  }
+  ?calibre schema:name ?calibreName ;
+           ?property ?v .
+  ?property schema:domainIncludes wao:Calibre ;
+            rdfs:label ?character .
+  { ?property wao:facetReading ?reading } UNION { ?property wao:measurementUnit ?unit }
+  # Two numbers are compared as numbers: 27 is 27.0.
+  FILTER NOT EXISTS { ?other ?property ?same . FILTER (?same = ?v) }
+  OPTIONAL { ?v skos:prefLabel ?label . FILTER (lang(?label) = "en") }
+  BIND (COALESCE(?label, STR(?v)) AS ?value)
+  FILTER (lang(?character) = "en")
+}
+ORDER BY ?character ?calibreName

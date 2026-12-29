@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/supplied-movement">
+    <skos:prefLabel xml:lang="en">Supplied movement under the brand's own number</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement fourni sous numéro de la marque</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/unbranded-calibre"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/unbranded-calibre">
+    <dcterms:source rdf:resource="https://thewatchology.com/articles/seiko/seiko-nh35-nh36-movement-explained/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A derivation in which the maker of a calibre that it fits to its own watches, or a company of its group, sells to other brands a version of it that carries not its brand but a separate number, given by the seller, with minor differences at most.</skos:definition>
+    <skos:definition xml:lang="fr">Dérivation dans laquelle le fabricant d'un calibre qu'il monte dans ses propres montres, ou une société de son groupe, en vend à d'autres marques une version qui porte non sa marque mais un numéro distinct, donné par le vendeur, avec au plus des différences mineures.</skos:definition>
+    <skos:example xml:lang="en">The calibre that Seiko fits to its own watches as the 4R35 is supplied to third parties as the NH35 (Fratello).</skos:example>
+    <skos:example xml:lang="fr">Le calibre que Seiko monte dans ses montres sous le nom 4R35 est fourni aux tiers sous le nom NH35 (Fratello).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+    <skos:prefLabel xml:lang="en">Unbranded version sold to other brands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Version sans marque vendue à d'autres marques</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/supplied-movement"/>
+    <skos:scopeNote xml:lang="en">In a supplied movement under the brand's own number, the buyer gives the number. The source is the calibre that the maker fits to its own watches, the derived calibre the one sold to other brands, whichever came first.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Dans un mouvement fourni sous numéro de la marque, c'est l'acheteur qui donne le numéro. La source est le calibre que le fabricant monte dans ses propres montres, le calibre dérivé celui qui est vendu à d'autres marques, quel que soit le premier apparu.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/derivation-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/unbranded-calibre"/>
+    <skos:prefLabel xml:lang="en">Derivation types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de dérivation</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

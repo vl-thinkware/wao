@@ -1,0 +1,51 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:coil skos:prefLabel "Coil"@en,
+        "Bobine"@fr ;
+    skos:related wav:electromechanical-transducer .
+
+wav:stepping-motor iso-thes:broaderGeneric wav:electromechanical-transducer ;
+    skos:prefLabel "Stepping motor"@en,
+        "Moteur pas à pas"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:distributing-organ skos:prefLabel "Power distribution organ"@en,
+        "Organe distributeur"@fr .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:electromechanical-transducer a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2273",
+        "Berner, éd. FH, entrée 3341" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2273&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3341&lang=fr>,
+        <https://patents.google.com/patent/EP0698957B1/fr>,
+        <https://patents.google.com/patent/US4006584A/en> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "The converter of an electronic watch that turns the electrical pulses of the circuit into mechanical motion to drive the hands; most often a stepping motor."@en,
+        "Convertisseur d'une montre électronique qui transforme les impulsions électriques du circuit en mouvement mécanique pour entraîner l'affichage à aiguilles ; le plus souvent un moteur pas à pas."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Electromechanical transducer"@en,
+        "Transducteur électromécanique"@fr ;
+    skos:related wav:distributing-organ ;
+    skos:scopeNote "The Berner dictionary (entry 3341) takes « transducer » in a broad sense: any device converting a signal or energy from one physical form into another (loudspeaker or buzzer, battery, motor or generator, photovoltaic cell, piezoelectric element, thermocouple). The thesaurus restricts it to the converter that drives the display; the battery, the generator and the solar cell are filed under the motor organ."@en,
+        "Le Berner (entrée 3341) prend « transducteur » au sens large : tout dispositif qui convertit un signal ou une énergie d'une forme physique en une autre (haut-parleur ou buzzer, pile, moteur ou génératrice, cellule photovoltaïque, élément piézoélectrique, thermocouple). Le thésaurus le restreint au convertisseur qui entraîne l'affichage ; la pile, la génératrice et la cellule solaire sont rangées dans l'organe moteur."@fr .
+

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/watch"/>
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/intervention-statuses">
+    <skos:prefLabel xml:lang="en">Intervention statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Interventions subies</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/watch"/>
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-uses">
+    <skos:prefLabel xml:lang="en">Watch uses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Usages de la montre</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#intervention">
+    <rdfs:label xml:lang="en">intervention status</rdfs:label>
+    <rdfs:label xml:lang="fr">intervention subie</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/originality-statuses">
+    <skos:prefLabel xml:lang="en">Originality statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Statuts d'originalité</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/watch"/>
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#watchFormat">
+    <rdfs:label xml:lang="en">watch format</rdfs:label>
+    <rdfs:label xml:lang="fr">format de montre</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#displayType">
+    <rdfs:label xml:lang="en">display type</rdfs:label>
+    <rdfs:label xml:lang="fr">type d'affichage</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-styles">
+    <skos:prefLabel xml:lang="en">Watch styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles de montre</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/conditions">
+    <skos:prefLabel xml:lang="en">Conditions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">États</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A timekeeping instrument small enough to be worn or carried on the person (on the wrist, in a pocket, as a pendant, etc.) and built to run in any position. It combines a movement with its external parts.</skos:definition>
+    <skos:definition xml:lang="fr">Instrument de mesure du temps assez petit pour être porté sur soi (au poignet, dans une poche, en pendentif…) et construit pour marcher quelle que soit sa position. Il réunit un mouvement et son habillage.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-formats">
+    <skos:prefLabel xml:lang="en">Watch formats</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formats de montre</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#condition">
+    <rdfs:label xml:lang="en">condition</rdfs:label>
+    <rdfs:label xml:lang="fr">état</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#originality">
+    <rdfs:label xml:lang="en">originality status</rdfs:label>
+    <rdfs:label xml:lang="fr">statut d'originalité</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/display-types">
+    <skos:prefLabel xml:lang="en">Display types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'affichage</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#watchStyle">
+    <rdfs:label xml:lang="en">watch style</rdfs:label>
+    <rdfs:label xml:lang="fr">style de montre</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#watchUse">
+    <rdfs:label xml:lang="en">watch use</rdfs:label>
+    <rdfs:label xml:lang="fr">usage de la montre</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+</rdf:RDF>

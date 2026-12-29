@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:monometallic-balance-with-screws a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 298" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr>,
+        <https://horopedia.org/balance/>,
+        <https://monochrome-watches.com/technical-perspective-guide-regulating-organ/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "plain balance with screws"@en ;
+    skos:broader wav:monometallic-balance ;
+    skos:definition "A monometallic balance with screws in its rim, which serve to poise it and give an easy means of altering its moment of inertia."@en,
+        "Balancier monométallique à vis portées par la serge : elles servent à l'équilibrer et offrent un moyen facile d'en modifier le moment d'inertie."@fr ;
+    skos:hiddenLabel "screwed balance"@en ;
+    skos:inScheme wav:balance-types ;
+    skos:prefLabel "Monometallic balance with screws"@en,
+        "Balancier monométallique à vis"@fr ;
+    skos:scopeNote "The cut compensation balance ordinarily carries screws too: it is not a balance of this kind. A monometallic balance whose screws are turned in place to regulate the rate instead of an index is also a balance with adjustable masses."@en,
+        "Le balancier compensateur coupé porte d'ordinaire des vis, lui aussi : il n'est pas de cette sorte. Un balancier monométallique dont on tourne les vis sur place pour régler la marche, au lieu d'une raquette, est aussi un balancier à masselottes."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:balance-types skos:prefLabel "Balance types"@en,
+        "Types de balancier"@fr .
+
+wav:monometallic-balance skos:prefLabel "Monometallic balance"@en,
+        "Balancier monométallique"@fr .
+

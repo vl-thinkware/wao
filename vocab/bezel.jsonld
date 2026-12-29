@@ -1,0 +1,250 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bezel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2047",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2047&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "lunette de boîte de montre"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The ring of the case that frames the dial and generally holds the crystal. Pressed, snapped or screwed onto the middle, it may be fixed or rotating and may carry a scale (dive minutes, 24 hours, tachymeter)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Anneau de la boîte qui entoure le cadran et, en général, porte la glace. Chassé, encliqueté ou vissé sur la carrure, il peut être fixe ou tournant et porter une échelle (minutes de plongée, 24 heures, tachymètre)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:scales-and-graduations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales and graduations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduations et échelles"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bezel"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-screw",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel screw"
+        },
+        {
+          "@language": "fr",
+          "@value": "Vis de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wao:bezelShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "bezel shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme de la lunette"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:bezel"
+      }
+    },
+    {
+      "@id": "wav:flange",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flange"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réhaut"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bezel"
+      }
+    },
+    {
+      "@id": "wao:printColour",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "print colour"
+        },
+        {
+          "@language": "fr",
+          "@value": "couleur des impressions"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:bezel"
+      }
+    },
+    {
+      "@id": "wav:bezel-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de lunette"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:bezel"
+      }
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wao:bezelType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "bezel type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de lunette"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:bezel"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:bezel-insert",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel insert"
+        },
+        {
+          "@language": "fr",
+          "@value": "Insert de lunette"
+        }
+      ]
+    }
+  ]
+}

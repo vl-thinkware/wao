@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-wheel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 1350",
+        "Berner, éd. FH, entrée 2889",
+        "Berner, éd. FH, entrée 900" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1350&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1350&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=900&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=900&lang=fr>,
+        <https://timeandtidewatches.com/watch-movement-parts-watch-education/>,
+        <https://vintagewatchstraps.com/keylesswork.php> ;
+    iso-thes:broaderPartitive wav:winding-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "transmission wheel"@en ;
+    skos:definition "The wheel of the winding mechanism through which the turning of the crown reaches the barrel: it meshes at right angles with the winding pinion, which drives it, and in turn with the ratchet wheel that the barrel arbor carries."@en,
+        "Roue du mécanisme de remontage par laquelle la rotation de la couronne gagne le barillet : elle engrène à angle droit avec le pignon de remontoir, qui la mène, et à son tour avec le rochet que porte l'arbre du barillet."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crown wheel"@en,
+        "Roue de couronne"@fr ;
+    skos:related wav:ratchet-wheel,
+        wav:winding-pinion ;
+    skos:scopeNote "Not to be confused with the crown that is gripped to wind the watch. In English, 'crown wheel' also names, depending on the author, the winding pinion (several entries of the Berner dictionary, which then call this wheel the 'transmission wheel') and the escape wheel of the verge escapement."@en,
+        "À ne pas confondre avec la couronne que l'on saisit pour remonter la montre. En anglais, « crown wheel » désigne aussi, selon les auteurs, le pignon de remontoir (plusieurs entrées du Berner, qui nomment alors cette roue « transmission wheel ») et la roue de rencontre de l'échappement à verge."@fr .
+
+wav:ratchet-wheel skos:prefLabel "Ratchet wheel"@en,
+        "Rochet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:winding-mechanism skos:prefLabel "Winding mechanism"@en,
+        "Mécanisme de remontage"@fr .
+
+wav:winding-pinion skos:prefLabel "Winding pinion"@en,
+        "Pignon de remontoir"@fr ;
+    skos:related wav:crown-wheel .
+

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pencil-hands">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 55</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=55&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/"/>
+    <dcterms:source rdf:resource="https://oracleoftime.com/watch-hands-explained/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/breitling-presente-la-nouvelle-classic-avi-de-42-mm/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-hand-style-guide-watch-education/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/baton-hands"/>
+    <skos:definition xml:lang="en">Baton hands ending in a small point, like a sharpened pencil.</skos:definition>
+    <skos:definition xml:lang="fr">Aiguilles bâton terminées par une petite pointe, comme un crayon taillé.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Pencil hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles crayon</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The link to baton hands follows the Berner dictionary, whose figure (entry 55) shows the 'bâton' hand ending in this short point. English guides disagree: one tells pencil hands apart from baton hands by their tip, another sees them as a kind of sword hands.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le rattachement aux aiguilles bâton suit le Berner, dont la figure (entrée 55) montre l'aiguille « bâton » terminée par cette courte pointe. Les guides anglais ne s'accordent pas : l'un distingue les aiguilles crayon des aiguilles bâton par leur pointe, un autre y voit une sorte d'aiguilles glaive.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/baton-hands">
+    <skos:prefLabel xml:lang="en">Baton hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles bâton</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-styles">
+    <skos:prefLabel xml:lang="en">Hand styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles d'aiguilles</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

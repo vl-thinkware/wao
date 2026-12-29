@@ -1,0 +1,102 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:graduationMode rdfs:label "graduation mode"@en,
+        "mode de graduation"@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+
+wao:scale rdfs:label "scale"@en,
+        "échelle"@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+
+wao:scaleBase rdfs:label "scale base"@en,
+        "base de l'échelle"@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+
+wao:scaleHighestValue rdfs:label "highest value of the scale"@en,
+        "valeur la plus haute de l'échelle"@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+
+wao:scaleUnit rdfs:label "scale unit"@en,
+        "unité de l'échelle"@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+
+wav:graduation-modes skos:prefLabel "Graduation modes"@en,
+        "Modes de graduation"@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+
+wav:minute-track iso-thes:broaderGeneric wav:scales-and-graduations ;
+    skos:prefLabel "Minute track"@en,
+        "Minuterie (graduation)"@fr .
+
+wav:scales skos:prefLabel "Scales"@en,
+        "Échelles"@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bezel skos:prefLabel "Bezel"@en,
+        "Lunette"@fr .
+
+wav:bezel-insert skos:prefLabel "Bezel insert"@en,
+        "Insert de lunette"@fr .
+
+wav:case-cover skos:prefLabel "Cover"@en,
+        "Couvercle"@fr .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:disc skos:prefLabel "Disc"@en,
+        "Disque"@fr .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:flange skos:prefLabel "Flange"@en,
+        "Réhaut"@fr .
+
+wav:internal-rotating-bezel skos:prefLabel "Internal rotating bezel"@en,
+        "Lunette tournante intérieure"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:scales-and-graduations a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1250",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr> ;
+    iso-thes:broaderPartitive wav:external-parts ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "graduations"@en ;
+    skos:definition "Marks drawn on a part of the watch, against which a quantity is read from a hand or a reference mark: the time (hours, minutes, seconds) or another quantity, a speed, a distance or a pulse rate for instance; they are printed or engraved on the dial, the flange, the bezel, its insert, a disc or a cover."@en,
+        "Marques tracées sur une pièce de la montre pour y lire une grandeur en regard d'une aiguille ou d'un repère : le temps (heures, minutes, secondes) ou une autre grandeur, vitesse, distance ou pouls par exemple ; elles sont imprimées ou gravées sur le cadran, le réhaut, la lunette, son insert, un disque ou un couvercle."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr ;
+    skos:related wav:bezel,
+        wav:bezel-insert,
+        wav:case-cover,
+        wav:dial,
+        wav:disc,
+        wav:flange,
+        wav:internal-rotating-bezel ;
+    skos:scopeNote "Carried by several supports (dial, flange, bezel, bezel insert, inner rotating bezel, disc, cover): related to these supports, part of none."@en,
+        "Portées par plusieurs supports (cadran, réhaut, lunette, insert de lunette, lunette tournante intérieure, disque, couvercle) : reliées à ces supports, partie d'aucun."@fr .
+

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-wheel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <skos:prefLabel xml:lang="en">Chronograph wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/heart-cam">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <skos:prefLabel xml:lang="en">Heart cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cœur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-mechanism">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2130</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 663</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2130&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=663&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/complication-mechanisms"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">The parts that control the measuring hands of a chronograph (start, stop, return to zero) without interrupting the indication of the time.</skos:definition>
+    <skos:definition xml:lang="fr">Organes qui commandent les aiguilles de mesure d'un chronographe (départ, arrêt, remise à zéro) sans interrompre l'indication de l'heure.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Chronograph mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de chronographe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/chronograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flyback-chronograph">
+    <skos:prefLabel xml:lang="en">Flyback chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe flyback</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-control">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <skos:prefLabel xml:lang="en">Chronograph control</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Commande du chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-coupling">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <skos:prefLabel xml:lang="en">Chronograph coupling</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Embrayage du chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complication-mechanisms">
+    <skos:prefLabel xml:lang="en">Complication mechanisms</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanismes de complication</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/monopusher-chronograph">
+    <skos:prefLabel xml:lang="en">Monopusher chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe monopoussoir</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph">
+    <skos:prefLabel xml:lang="en">Chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reset-hammer">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <skos:prefLabel xml:lang="en">Reset hammer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marteau de remise à zéro</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#chronographArchitecture">
+    <rdfs:label xml:lang="en">chronograph architecture</rdfs:label>
+    <rdfs:label xml:lang="fr">architecture du chronographe</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-module">
+    <skos:prefLabel xml:lang="en">Chronograph module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module chronographe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-architectures">
+    <skos:prefLabel xml:lang="en">Chronograph architectures</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Architectures de chronographe</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/split-seconds-chronograph">
+    <skos:prefLabel xml:lang="en">Split-seconds chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à rattrapante</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-split-seconds-chronograph">
+    <skos:prefLabel xml:lang="en">Double split-seconds chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à double rattrapante</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-counter">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <skos:prefLabel xml:lang="en">Chronograph counter</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteur de chronographe</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

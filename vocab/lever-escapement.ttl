@@ -1,0 +1,71 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:co-axial-escapement iso-thes:broaderGeneric wav:lever-escapement ;
+    skos:broader wav:lever-escapement ;
+    skos:prefLabel "Co-axial escapement"@en,
+        "Échappement co-axial"@fr .
+
+wav:english-lever-escapement iso-thes:broaderGeneric wav:lever-escapement ;
+    skos:broader wav:lever-escapement ;
+    skos:prefLabel "English lever escapement"@en,
+        "Échappement à ancre anglaise"@fr .
+
+wav:pallet-fork iso-thes:broaderPartitive wav:lever-escapement ;
+    skos:prefLabel "Pallet fork"@en,
+        "Ancre"@fr .
+
+wav:pin-pallet-escapement iso-thes:broaderGeneric wav:lever-escapement ;
+    skos:broader wav:lever-escapement ;
+    skos:prefLabel "Pin-pallet escapement"@en,
+        "Échappement à chevilles"@fr .
+
+wav:roller iso-thes:broaderPartitive wav:lever-escapement ;
+    skos:prefLabel "Roller"@en,
+        "Plateau"@fr .
+
+wav:swiss-lever-escapement iso-thes:broaderGeneric wav:lever-escapement ;
+    skos:broader wav:lever-escapement ;
+    skos:prefLabel "Swiss lever escapement"@en,
+        "Échappement à ancre suisse"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapement skos:prefLabel "Escapement"@en,
+        "Échappement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:escapements skos:hasTopConcept wav:lever-escapement ;
+    skos:prefLabel "Escapements"@en,
+        "Échappements"@fr .
+
+wav:lever-escapement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 124",
+        "Berner, éd. FH, entrée 1248" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=124&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr> ;
+    iso-thes:broaderGeneric wav:escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "An escapement in which an intermediate part, the lever (pallet fork), releases the escape wheel at each swing and passes its impulse to the balance through the roller. The Swiss lever, the English lever, the co-axial and the pin-pallet escapement are kinds of it; the cylinder, detent and verge escapements are not."@en,
+        "Échappement dans lequel une pièce intermédiaire, l'ancre, libère la roue d'échappement à chaque alternance et transmet son impulsion au balancier par le plateau. Ancre suisse, ancre anglaise, co-axial et échappement à chevilles en sont des sortes ; le cylindre, la détente et la verge n'en sont pas."@fr ;
+    skos:inScheme wav:escapements,
+        wav:watch-parts ;
+    skos:prefLabel "Lever escapement"@en,
+        "Échappement à ancre"@fr ;
+    skos:scopeNote "As a value, it states a lever escapement and nothing more: what 'lever escapement' says of a calibre, without specifying the kind."@en,
+        "Comme valeur, il dit un échappement à ancre et rien de plus : ce que « échappement à ancre » dit d'un calibre, sans préciser la sorte."@fr ;
+    skos:topConceptOf wav:escapements .
+

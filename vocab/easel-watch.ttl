@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:easel-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 650" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=650&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=650&lang=fr>,
+        <https://vintagewatchstraps.com/myrolexpage.php>,
+        <https://www.fratellowatches.com/rolex-brand-history-part-one-1905-1945/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "easel watch"@en,
+        "montre-portefeuille"@fr ;
+    skos:definition "Watch with a stand, or with a case that serves as one, so that it can stand upright like a small clock."@en,
+        "Montre dotée d'un support, ou d'un étui qui en fait office, pour tenir debout comme une petite pendulette."@fr ;
+    skos:editorialNote "The English label is that of the Berner dictionary (entries 650 and 2256), whose English text is a translation. Elsewhere 'portfolio watch' was read only of a leather-cased travelling watch sold by Wilsdorf & Davis, in London (Vintage Watch Straps, Fratello); these pages do not say that it stands upright, and it may be another thing."@en,
+        "Le libellé anglais est celui du Berner (entrées 650 et 2256), dont le texte anglais est une traduction. Ailleurs, « portfolio watch » n'a été lu que d'une montre de voyage gainée de cuir vendue par Wilsdorf & Davis, à Londres (Vintage Watch Straps, Fratello) ; ces pages ne disent pas qu'elle tient debout, et il peut s'agir d'autre chose."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Portfolio watch"@en,
+        "Montre-chevalet"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:watch-formats skos:hasTopConcept wav:easel-watch ;
+    skos:prefLabel "Watch formats"@en,
+        "Formats de montre"@fr .
+

@@ -1,0 +1,83 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:displayType rdfs:label "display type"@en,
+        "type d'affichage"@fr ;
+    wao:valueScheme wav:display-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:lcd-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Liquid-crystal display"@en,
+        "Affichage à cristaux liquides"@fr .
+
+wav:led-display skos:inScheme wav:display-types ;
+    skos:prefLabel "LED display"@en,
+        "Affichage à LED"@fr .
+
+wav:linear-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Linear display"@en,
+        "Affichage linéaire"@fr .
+
+wav:mechanical-digital-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Mechanical digital display"@en,
+        "Affichage numérique mécanique"@fr .
+
+wav:oled-display skos:inScheme wav:display-types ;
+    skos:prefLabel "OLED display"@en,
+        "Affichage OLED"@fr .
+
+wav:roller-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Roller display"@en,
+        "Affichage à rouleau"@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:analogue-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Analogue display"@en,
+        "Affichage analogique"@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:digital-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Digital display"@en,
+        "Affichage numérique"@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:hybrid-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Hybrid analogue-digital display"@en,
+        "Affichage hybride"@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:tactile-display skos:inScheme wav:display-types ;
+    skos:prefLabel "Tactile display"@en,
+        "Affichage à lecture tactile"@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:display-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    skos:hasTopConcept wav:analogue-display,
+        wav:digital-display,
+        wav:hybrid-display,
+        wav:tactile-display ;
+    skos:prefLabel "Display types"@en,
+        "Types d'affichage"@fr ;
+    skos:scopeNote "Classifies watches by the way the time is read: analogue display, by a pointer moving over a scale, usually hands; digital, by figures, mechanical or electronic (liquid crystal, LED, OLED); hybrid, which combines the two; tactile. A watch made to be read by touch, even with hands like the watch for the blind, is classed under 'Tactile display', not under 'Analogue display': the value states the reading device, and the use 'Use by blind people' states for whom the watch is intended. Of the displays that the Berner dictionary lists with the complications, two have a value here: the roller display, a kind of mechanical digital display, and the linear display, a kind of analogue display; the tape and fluid displays have none. A particular way of advancing the indication (jumping hour, retrograde display) is a complication, not a display type. The 'display type' property takes its values from this scheme. Alternative value: only one per type of watch or per calibre, the most specific; a display that combines hands and figures has its own value."@en,
+        "Classe les montres selon la manière dont l'heure se lit : affichage analogique, par un repère mobile sur une échelle, en général des aiguilles ; numérique, par des chiffres, mécanique ou électronique (cristaux liquides, LED, OLED) ; hybride, qui réunit les deux ; à lecture tactile. Une montre faite pour être lue au toucher, eût-elle des aiguilles comme la montre pour aveugle, se range sous « Affichage à lecture tactile », non sous « Affichage analogique » : la valeur dit le dispositif de lecture, et l'usage « Usage par les personnes aveugles » dit à qui la montre est destinée. Parmi les affichages que le Berner cite avec les complications, deux ont une valeur ici : l'affichage à rouleau, sorte d'affichage numérique mécanique, et l'affichage linéaire, sorte d'affichage analogique ; l'affichage à ruban et l'affichage fluidique n'en ont pas. Une manière particulière de faire avancer l'indication (heure sautante, affichage rétrograde) est une complication, non un type d'affichage. La propriété « type d'affichage » y prend ses valeurs. Valeur alternative : une seule par type de montre ou par calibre, la plus précise ; l'affichage qui réunit aiguilles et chiffres a sa propre valeur."@fr ;
+    wao:aboutPart wav:watch .
+

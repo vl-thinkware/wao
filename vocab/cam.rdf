@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cam">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 535</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=535&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=535&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/a-closer-look-patek-philippe-celestial-sunrise-and-sunset-ref-6105g/"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2019/01/krayon-everywhere-explained.html"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2026/06/in-depth-patek-philippe-calibre-89.html"/>
+    <dcterms:source rdf:resource="https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/cam"/>
+    <dcterms:source rdf:resource="https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/came"/>
+    <dcterms:source rdf:resource="https://www.patek.com/en/glossary"/>
+    <dcterms:source rdf:resource="https://www.patek.com/fr/glossaire"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Rotating part, most often flat, with a calculated profile, cut on its rim or as a groove in its face, on which a lever or feeler rests: as it turns, the cam gives the lever a motion whose law the profile sets; conversely, a lever pressing on it can bring the cam back to a position fixed by the profile.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce tournante, le plus souvent plate, qui porte un profil calculé, taillé sur son pourtour ou creusé en rainure dans sa face, sur lequel s'appuie un levier ou un palpeur : en tournant, la came lui imprime un mouvement dont le profil fixe la loi ; à l'inverse, un levier qui la presse peut la ramener à une position que le profil détermine.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Came</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Generic term for the cams named after their function: heart cams of the chronograph, striking snail and perpetual calendar cam, which the Berner dictionary lists among the cams commonly found in complicated watches, and equation cam. The term also covers a cam with no name of its own: annual cams of the sunrise and sunset indication, most often cut for one latitude, stepped cam of the date of Easter. The term also holds outside complications: the Berner dictionary describes under the same headword the cam that shifts the tail of the regulator index, that of the 'Cam regulator'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Générique des cames nommées par leur fonction : cœurs du chronographe, limaçon de sonnerie et came de quantième perpétuel, que le Berner compte parmi les cames courantes des montres à complication, et came d'équation. Le terme couvre aussi une came qui n'a pas de nom propre : cames annuelles du lever et du coucher du soleil, le plus souvent taillées pour une latitude, came à crans de la date de Pâques. Le terme vaut aussi hors des complications : le Berner décrit sous la même vedette la came qui déplace la queue de la raquette, celle de la « Raquette à came ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sunrise-sunset">
+    <skos:prefLabel xml:lang="en">Sunrise and sunset</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lever et coucher du soleil</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/cam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/heart-cam">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/cam"/>
+    <skos:prefLabel xml:lang="en">Heart cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cœur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/perpetual-calendar-cam">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/cam"/>
+    <skos:prefLabel xml:lang="en">Perpetual calendar cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Came de quantième perpétuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-snail">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/cam"/>
+    <skos:prefLabel xml:lang="en">Striking snail</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Limaçon de sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/easter-date">
+    <skos:prefLabel xml:lang="en">Date of Easter</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Date de Pâques</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/cam"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/equation-cam">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/cam"/>
+    <skos:prefLabel xml:lang="en">Equation cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Came d'équation</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

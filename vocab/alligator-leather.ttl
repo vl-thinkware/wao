@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:alligator-leather a skos:Concept ;
+    dcterms:source <https://en.wikipedia.org/wiki/Alligator>,
+        <https://passion-horlogere.com/montblanc-exo-tourbillon/>,
+        <https://revolutionwatch.com/jean-rousseau-and-the-art-of-strap-making/>,
+        <https://www.fratellowatches.com/watch-strap-review-52-revisiting-finwatchstraps/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "alligator"@en,
+        "alligator"@fr ;
+    skos:broader wav:leather ;
+    skos:definition "Leather made from the skin of the alligator, a crocodilian farmed among other things for its skin; very common on the straps brands deliver with their watches."@en,
+        "Cuir tiré de la peau de l'alligator, crocodilien élevé notamment pour sa peau ; très répandu sur les bracelets que les marques livrent avec leurs montres."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Alligator leather"@en,
+        "Cuir d'alligator"@fr ;
+    skos:related wav:crocodile-leather .
+
+wav:crocodile-leather skos:prefLabel "Crocodile leather"@en,
+        "Cuir de crocodile"@fr ;
+    skos:related wav:alligator-leather .
+
+wav:leather skos:prefLabel "Leather"@en,
+        "Cuir"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+

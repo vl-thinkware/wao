@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bidirectional-winding">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1889</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3398</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3398&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/richard-mille-rm-07-01/"/>
+    <dcterms:source rdf:resource="https://portal.eta.ch/en/mecaline/2824-2-2824-2-5.html"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/a-guide-to-the-automatic-winding-system/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">bi-directional winding</skos:altLabel>
+    <skos:altLabel xml:lang="en">bidirectional self-winding</skos:altLabel>
+    <skos:altLabel xml:lang="fr">remontage automatique bidirectionnel</skos:altLabel>
+    <skos:altLabel xml:lang="fr">remontage dans les deux sens</skos:altLabel>
+    <skos:definition xml:lang="en">Automatic winding in which the oscillating weight winds the mainspring whichever way it turns: a reverser brings both directions of rotation back to the single winding direction.</skos:definition>
+    <skos:definition xml:lang="fr">Remontage automatique dans lequel la masse oscillante arme le ressort de barillet quel que soit son sens de rotation : un inverseur ramène les deux sens de rotation au seul sens de l'armage.</skos:definition>
+    <skos:example xml:lang="en">ETA 2824-2: bidirectional self-winding (ETA technical data).</skos:example>
+    <skos:example xml:lang="fr">ETA 2824-2 : remontage automatique bidirectionnel (fiche technique d'ETA).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/winding-directions"/>
+    <skos:prefLabel xml:lang="en">Bidirectional winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage bidirectionnel</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/winding-directions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-directions">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/bidirectional-winding"/>
+    <skos:prefLabel xml:lang="en">Winding directions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sens du remontage</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

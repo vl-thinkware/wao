@@ -1,0 +1,67 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:brass skos:broader wav:movement-materials ;
+    skos:prefLabel "Brass"@en,
+        "Laiton"@fr .
+
+wav:diamond skos:broader wav:movement-materials ;
+    skos:prefLabel "Diamond"@en,
+        "Diamant"@fr .
+
+wav:german-silver skos:broader wav:movement-materials ;
+    skos:prefLabel "German silver"@en,
+        "Maillechort"@fr .
+
+wav:glucydur skos:broader wav:movement-materials ;
+    skos:prefLabel "Glucydur"@en,
+        "Glucydur"@fr .
+
+wav:hairspring-alloys skos:broader wav:movement-materials ;
+    skos:prefLabel "Balance-spring alloys"@en,
+        "Alliages pour spiral"@fr .
+
+wav:mainspring-alloys skos:broader wav:movement-materials ;
+    skos:prefLabel "Mainspring alloys"@en,
+        "Alliages pour ressort-moteur"@fr .
+
+wav:silicon skos:broader wav:movement-materials ;
+    skos:prefLabel "Silicon"@en,
+        "Silicium"@fr .
+
+wav:synthetic-ruby skos:broader wav:movement-materials ;
+    skos:prefLabel "Synthetic ruby"@en,
+        "Rubis synthétique"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:hasTopConcept wav:movement-materials ;
+    skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:movement-materials a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2921",
+        "Berner, éd. FH, entrée 3102",
+        "Berner, éd. FH, entrée 3140" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2921&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3102&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr>,
+        <https://www.europastar.com/the-watch-files/those-who-innovate/1004090278-watchmaking-materials-a-historical-primer.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Materials of movement parts: brass or German silver for plates and bridges, steels for pinions and springs, special alloys for balance springs, balances and mainsprings, ruby for jewels, silicon for balance springs and escapement parts."@en,
+        "Matières des pièces du mouvement : laiton ou maillechort des platines et des ponts, aciers des pignons et des ressorts, alliages spéciaux des spiraux, des balanciers et des ressorts-moteurs, rubis des pierres, silicium de spiraux et de pièces d'échappement."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Movement alloys and materials"@en,
+        "Alliages et matériaux du mouvement"@fr ;
+    skos:topConceptOf wav:materials .
+

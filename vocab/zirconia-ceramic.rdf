@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/zirconia-ceramic">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 588</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=588&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/unusual-materials-used-for-watch-cases-beyond-steel-gold-titanium-the-abcs-of-time"/>
+    <dcterms:source rdf:resource="https://www.seikowatches.com/uk-en/special/heritage/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Zirconium oxide</skos:altLabel>
+    <skos:altLabel xml:lang="en">zirconia</skos:altLabel>
+    <skos:altLabel xml:lang="fr">oxyde de zirconium</skos:altLabel>
+    <skos:altLabel xml:lang="fr">zircone</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/ceramic"/>
+    <skos:definition xml:lang="en">A technical ceramic of zirconium oxide (zirconia), the commonest in external parts; naturally white, it is coloured by adding pigments.</skos:definition>
+    <skos:definition xml:lang="fr">Céramique technique d'oxyde de zirconium (zircone), la plus courante dans l'habillage ; naturellement blanche, elle se colore par l'ajout de pigments.</skos:definition>
+    <skos:historyNote xml:lang="en">According to Monochrome, IWC launched the first watch with a zirconium-oxide ceramic case in 1986; the Berner dictionary names an Omega Seamaster of 1982 as the first watch clad in ceramic.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon Monochrome, IWC lance en 1986 la première montre à boîte de céramique d'oxyde de zirconium ; le Berner cite comme première montre revêtue de céramique une Omega Seamaster de 1982.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Zirconia ceramic</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Céramique de zircone</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ceramic">
+    <skos:prefLabel xml:lang="en">Ceramic</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Céramique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

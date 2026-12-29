@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pocket-watch-case">
+    <skos:prefLabel xml:lang="en">Pocket-watch case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte de montre de poche</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/open-face-case">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3043</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3043&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/opinion-is-there-still-a-place-for-pocket-watches-in-the-21st-century/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/pocket-watch-case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Lépine case</skos:altLabel>
+    <skos:definition xml:lang="en">Pocket-watch case with no cover over the dial, its crown at twelve o'clock, so that the winding stem lines up with the twelve of the dial; its thickness is kept to a minimum, and its bezel leaves a wide opening.</skos:definition>
+    <skos:definition xml:lang="fr">Boîte de montre de poche sans couvercle sur le cadran, dont la couronne est à 12 h, si bien que la tige de remontoir s'aligne sur le midi du cadran ; son épaisseur est réduite au minimum, et sa lunette laisse une large ouverture.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Open-face case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte lépine</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Said of the case as a part and of the way the case opens. Not to be confused with the Lépine calibre, in which it is the small seconds that lines up with the stem.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Se dit de la boîte comme pièce et de la manière dont la boîte s'ouvre. À distinguer du calibre lépine, où c'est la petite seconde qui est alignée avec la tige.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-openings">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/open-face-case"/>
+    <skos:prefLabel xml:lang="en">Case openings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ouvertures de boîte</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

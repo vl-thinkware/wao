@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraved-graduation">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1741</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1741&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-rolex-daytona-chronograph-1963-in-depth-review/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/rolex-daytona-116500ln-steel-cerachrom-black-bezel-live-photos-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/rolex-daytona-rolesium-126502-white-enamel-ultimate-cosmograph-steel-platinum-review-price/"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US20240034691A1/en"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/rolexs-70-year-ceramic-coke-gmt-bezel/"/>
+    <dcterms:source rdf:resource="https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Scale recessed in the material of its support, whether the recess is cut, etched, made by laser or moulded: for instance in a steel bezel or in a ceramic insert.</skos:definition>
+    <skos:definition xml:lang="fr">Échelle en creux dans la matière de son support, que le creux soit taillé, attaqué à l'acide, fait au laser ou moulé : par exemple dans une lunette en acier ou dans un insert en céramique.</skos:definition>
+    <skos:example xml:lang="en">Steel bezel of the Rolex Cosmograph Daytona 6239, with an engraved tachymeter scale; steel bezel with engraved numerals of the Omega Speedmaster CK 2915, with its 'Base 1000' scale.</skos:example>
+    <skos:example xml:lang="fr">Lunette d'acier de la Rolex Cosmograph Daytona 6239, à échelle tachymétrique gravée ; lunette d'acier à chiffres gravés de l'Omega Speedmaster CK 2915, à échelle « Base 1000 ».</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/graduation-modes"/>
+    <skos:prefLabel xml:lang="en">Engraved scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduation gravée</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/engraved-marking"/>
+    <skos:scopeNote xml:lang="en">A process value, named by the word of usage, which says 'engraved' even of the moulded recesses of a ceramic bezel: it holds for a one-piece bezel as for a bezel insert, where it is added to the value that states the insert. When the recesses are filled, its kind, 'Engraved and filled scale', states it. Engraving in the broad sense can also leave a pattern in relief; a scale in relief is not an engraved scale here.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Valeur de procédé, nommée par le mot de l'usage, qui dit « gravé » même des creux moulés d'une lunette en céramique : elle vaut pour une lunette d'une seule pièce comme pour un insert de lunette, où elle s'ajoute à la valeur qui dit l'insert. Quand les creux sont remplis, c'est sa sorte, « Graduation gravée et remplie », qui le dit. La gravure au sens large peut aussi laisser un motif en relief ; une échelle en relief n'est pas ici une graduation gravée.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/graduation-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraved-marking">
+    <skos:prefLabel xml:lang="en">Engraved</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravé</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraved-filled-graduation">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/engraved-graduation"/>
+    <skos:prefLabel xml:lang="en">Engraved and filled scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduation gravée et remplie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/graduation-modes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/engraved-graduation"/>
+    <skos:prefLabel xml:lang="en">Graduation modes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Modes de graduation</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-graduation-processes">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/engraved-graduation"/>
+    <skos:prefLabel xml:lang="en">Process of the graduation: printed or engraved</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédé de la graduation : imprimée ou gravée</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

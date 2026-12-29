@@ -1,0 +1,165 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:balance-spring-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance and balance spring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier-spiral"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:balanceSupport",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "balance support"
+        },
+        {
+          "@language": "fr",
+          "@value": "support du balancier"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:balance-supports"
+      }
+    },
+    {
+      "@id": "wav:full-balance-bridge",
+      "skos:inScheme": {
+        "@id": "wav:balance-supports"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Full balance bridge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pont de balancier traversant"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:balance-supports"
+      }
+    },
+    {
+      "@id": "wav:balance-supports",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:balance-cock"
+        },
+        {
+          "@id": "wav:full-balance-bridge"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance supports"
+        },
+        {
+          "@language": "fr",
+          "@value": "Supports du balancier"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the parts that carry the upper pivot of the balance, by the way they are fixed: the cock, held on one side only, or the full bridge, fixed on both sides of the balance. Both concepts are also members of the 'Watch parts' thesaurus, where they name the part. The 'balance support' property takes its values from this scheme. Alternative value: only one per calibre."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les pièces qui portent le pivot supérieur du balancier, selon leur fixation : le coq, tenu d'un seul côté, ou le pont traversant, fixé de part et d'autre du balancier. Les deux concepts sont aussi des membres du thésaurus « Composants de la montre », où ils désignent la pièce. La propriété « support du balancier » y prend ses valeurs. Valeur alternative : une seule par calibre."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:balance-spring-oscillator"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:balance-cock",
+      "skos:inScheme": {
+        "@id": "wav:balance-supports"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance cock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coq de balancier"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:balance-supports"
+      }
+    }
+  ]
+}

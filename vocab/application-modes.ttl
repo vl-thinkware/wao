@@ -1,0 +1,75 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:applicationMode rdfs:label "application mode"@en,
+        "mode d'application"@fr ;
+    wao:valueScheme wav:application-modes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:applied-marking skos:inScheme wav:application-modes ;
+    skos:prefLabel "Applied"@en,
+        "Appliqué"@fr ;
+    skos:topConceptOf wav:application-modes .
+
+wav:applique skos:prefLabel "Applique"@en,
+        "Applique"@fr .
+
+wav:cut-out-marking skos:inScheme wav:application-modes ;
+    skos:prefLabel "Cut out"@en,
+        "Ajouré"@fr ;
+    skos:topConceptOf wav:application-modes .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:embossed-marking skos:inScheme wav:application-modes ;
+    skos:prefLabel "Embossed"@en,
+        "Étampé en relief"@fr ;
+    skos:topConceptOf wav:application-modes .
+
+wav:engraved-marking skos:inScheme wav:application-modes ;
+    skos:prefLabel "Engraved"@en,
+        "Gravé"@fr ;
+    skos:topConceptOf wav:application-modes .
+
+wav:painted-marking skos:inScheme wav:application-modes ;
+    skos:prefLabel "Painted"@en,
+        "Peint"@fr ;
+    skos:topConceptOf wav:application-modes .
+
+wav:printed-marking skos:inScheme wav:application-modes ;
+    skos:prefLabel "Printed"@en,
+        "Imprimé"@fr ;
+    skos:topConceptOf wav:application-modes .
+
+wav:application-modes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:applied-marking,
+        wav:cut-out-marking,
+        wav:embossed-marking,
+        wav:engraved-marking,
+        wav:painted-marking,
+        wav:printed-marking ;
+    skos:prefLabel "Application modes"@en,
+        "Modes d'application"@fr ;
+    skos:scopeNote "Classifies the ways in which hour markers, numerals, the logo or inscriptions are put on a dial: applied, printed, painted, engraved, embossed, cut out. The criterion is how the marking is made, not its shape: the shape of the markers belongs to the 'Hour-marker types' scheme, the precise printing process to the 'Printing processes' scheme. The 'application mode' property takes its values from this scheme. Cumulative values: one dial may combine applied markers and printed text."@en,
+        "Classe les manières dont les index, les chiffres, le logo ou les inscriptions sont portés sur un cadran : appliqués, imprimés, peints, gravés, étampés en relief, ajourés. Le critère est le mode de réalisation, non la forme : la forme des index relève du schéma « Types d'index », le procédé d'impression précis du schéma « Procédés d'impression ». La propriété « mode d'application » y prend ses valeurs. Valeurs cumulatives : un même cadran peut réunir des index appliqués et un texte imprimé."@fr ;
+    wao:aboutPart wav:applique,
+        wav:dial .
+

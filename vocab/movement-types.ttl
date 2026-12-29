@@ -1,0 +1,95 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:definingFacet rdfs:label "defining facet"@en,
+        "facette qui définit"@fr .
+
+wao:movementType rdfs:label "movement type"@en,
+        "type de mouvement"@fr ;
+    wao:valueScheme wav:movement-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:automatic-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Automatic movement"@en,
+        "Mouvement automatique"@fr .
+
+wav:automatic-quartz-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Automatic quartz movement"@en,
+        "Mouvement automatique à quartz"@fr .
+
+wav:hand-wound-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Hand-wound movement"@en,
+        "Mouvement à remontage manuel"@fr .
+
+wav:solar-quartz-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Solar quartz movement"@en,
+        "Mouvement à quartz solaire"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wao:energySource rdfs:label "energy source"@en,
+        "source d'énergie"@fr .
+
+wao:timeBase rdfs:label "time base"@en,
+        "base de temps"@fr .
+
+wao:windingSystem rdfs:label "winding system"@en,
+        "remontage"@fr .
+
+wav:electric-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Electric movement"@en,
+        "Mouvement électrique"@fr ;
+    skos:topConceptOf wav:movement-types .
+
+wav:mechanical-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Mechanical movement"@en,
+        "Mouvement mécanique"@fr ;
+    skos:topConceptOf wav:movement-types .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:quartz-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Quartz movement"@en,
+        "Mouvement à quartz"@fr ;
+    skos:topConceptOf wav:movement-types .
+
+wav:tuning-fork-movement skos:inScheme wav:movement-types ;
+    skos:prefLabel "Tuning fork movement"@en,
+        "Mouvement à diapason"@fr ;
+    skos:topConceptOf wav:movement-types .
+
+wav:movement-types a skos:ConceptScheme ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 273" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=273&lang=fr>,
+        <https://monochrome-watches.com/a-technical-perspective-defining-and-understanding-hybrid-watches/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:hasTopConcept wav:electric-movement,
+        wav:mechanical-movement,
+        wav:quartz-movement,
+        wav:tuning-fork-movement ;
+    skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr ;
+    skos:scopeNote "Classifies movements by the combination of their time base, their energy source and their winding system: mechanical movement (hand-wound, automatic), quartz movement (solar quartz, automatic quartz), tuning fork movement, electric movement. It is a derived classification: each type is defined by values of the 'Time bases', 'Energy sources' and 'Winding systems' schemes, given by the 'defining value' annotation; the type of a calibre is computed from its 'time base', 'energy source' and 'winding system' facets. The criteria are positive: a calibre whose facets are not sufficient for any type receives none, and this absence denies nothing. The display, analogue or digital, is no part of the type. The spring-driven movement regulated by a quartz crystal has no type here: apart from its house names, the press calls it a 'hybrid', a word also said of other constructions, and by the Berner dictionary of the automatic quartz movement. The 'movement type' property takes its values from this scheme. Cumulative values: a calibre may receive two kinds of one type, such as a quartz movement that has a solar cell and a generator."@en,
+        "Classe les mouvements selon la combinaison de leur base de temps, de leur source d'énergie et de leur remontage : mouvement mécanique (à remontage manuel, automatique), mouvement à quartz (à quartz solaire, automatique à quartz), mouvement à diapason, mouvement électrique. C'est une classification dérivée : chaque type est défini par des valeurs des schémas « Bases de temps », « Sources d'énergie » et « Remontages », que donne l'annotation « valeur qui définit » ; le type d'un calibre se calcule à partir de ses facettes « base de temps », « source d'énergie » et « remontage ». Les critères sont positifs : un calibre dont les facettes ne suffisent pour aucun type n'en reçoit pas, et cette absence ne nie rien. L'affichage, analogique ou numérique, n'entre pas dans le type. Le mouvement à ressort régulé par un quartz n'y a pas de type : hors ses noms de maison, la presse le dit « hybride », mot qui se dit aussi d'autres constructions, et dans le Berner du mouvement automatique à quartz. La propriété « type de mouvement » y prend ses valeurs. Valeurs cumulatives : un calibre peut recevoir deux sortes d'un même type, comme un mouvement à quartz qui a une cellule solaire et une génératrice."@fr ;
+    wao:aboutPart wav:movement ;
+    wao:definingFacet wao:energySource,
+        wao:timeBase,
+        wao:windingSystem .
+

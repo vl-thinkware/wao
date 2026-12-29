@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flat-lugs">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Flat lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anses plates</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachments">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/drilled-lugs"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/flat-lugs"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hidden-attachment"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/integrated-attachment"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/strap-bars"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/wire-lugs"/>
+    <skos:prefLabel xml:lang="en">Strap attachments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attaches du bracelet</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the ways in which the strap or bracelet is fixed to the case: bars (spring bars, quick-release spring bars, fixed bars), lugs of the wire or flat kind, integrated attachment, hidden lugs, and one feature of the lugs, drilling (drilled lugs). The bars and the wire and flat lugs are also members of the 'Watch parts' thesaurus, where they name the part. The shape of the lugs belongs to the 'Lug shapes' scheme. The 'strap attachment' property takes its values from this scheme. Cumulative values: the kind of attachment and a feature of the lugs may apply to the same case.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les manières dont le bracelet se fixe à la boîte : barrettes (à ressort, à dégagement rapide, fixes), anses (à fil, plates), attache intégrée, attache dissimulée sous la boîte, et une particularité des cornes, le perçage (cornes percées). Les barrettes et les anses sont aussi des membres du thésaurus « Composants de la montre », où elles désignent la pièce. La forme des cornes relève du schéma « Formes des cornes ». La propriété « attache du bracelet » y prend ses valeurs. Valeurs cumulatives : le genre d'attache et une particularité des cornes peuvent se dire de la même boîte.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/strap-attachment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-bars">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Strap bars</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Barrettes</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/integrated-attachment">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Integrated attachment</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attache intégrée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hidden-attachment">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Hidden lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attache dissimulée sous la boîte</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quick-release-spring-bars">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Quick-release spring bars</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Barrettes à dégagement rapide</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/wire-lugs">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Wire lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anses à fil</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/removable-spring-bars">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Spring bars</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Barrettes à ressort</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#strapAttachment">
+    <rdfs:label xml:lang="en">strap attachment</rdfs:label>
+    <rdfs:label xml:lang="fr">attache du bracelet</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/drilled-lugs">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Drilled lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cornes percées</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachment">
+    <skos:prefLabel xml:lang="en">Strap attachment</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attache du bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fixed-bars">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
+    <skos:prefLabel xml:lang="en">Fixed bars</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Barrettes fixes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

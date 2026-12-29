@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:subdials-3-9",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-with-the-titoni-heritage-bicompax-chronograph/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-bi-compax-vs-tri-compax/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "3-9 layout"
+        },
+        {
+          "@language": "fr",
+          "@value": "disposition 3-9"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:two-register"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Two-register chronograph whose two sub-dials sit at 3 and 9 o'clock, usually the small seconds at 9 and the minute counter at 3."
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à deux compteurs dont les deux cadrans auxiliaires sont à 3 et à 9 h, en général la petite seconde à 9 h et le compteur des minutes à 3 h."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Universal Genève Uni-Compax; Titoni Heritage Bicompax Chronograph."
+        },
+        {
+          "@language": "fr",
+          "@value": "Universal Genève Uni-Compax ; Titoni Heritage Bicompax Chronograph."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 3 and 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 3 et 9 h"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:two-register",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Two-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à deux compteurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-register-layouts",
+      "skos:member": {
+        "@id": "wav:subdials-3-9"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Layout of the registers: their number and their positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disposition des compteurs : leur nombre et leurs places"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-subdials-3-9-small-seconds-6",
+      "skos:member": {
+        "@id": "wav:subdials-3-9"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 3 and 9 o'clock, or small seconds at 6"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 3 et 9 h, ou petite seconde à 6 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdial-layouts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions des compteurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

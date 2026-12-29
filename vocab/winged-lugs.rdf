@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winged-lugs">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 60</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 852</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=60&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=852&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">ailettes</skos:altLabel>
+    <skos:definition xml:lang="en">Lugs that stand apart from the line of the middle, which they continue little or not at all; they are thin, and narrower than ordinary lugs.</skos:definition>
+    <skos:definition xml:lang="fr">Cornes qui se détachent de la ligne de la carrure, qu'elles ne prolongent guère ou pas du tout ; elles sont minces, et moins larges que les cornes ordinaires.</skos:definition>
+    <skos:editorialNote xml:lang="en">The English label is composed on the French one: no English term for this lug has been read other than those of the Berner dictionary, 'loop' and 'slender horns with loops'. The articles of Monochrome and Fratello on lug styles and the Horopedia page on lugs do not name it.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé anglais est composé d'après le français : aucun terme anglais autre que ceux du Berner, « loop » et « slender horns with loops », n'a été lu pour cette corne. Les articles de Monochrome et de Fratello sur les formes de cornes et la page d'Horopedia sur les cornes ne la nomment pas.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/lug-shapes"/>
+    <skos:prefLabel xml:lang="en">Winged lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cornes à ailettes</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The 'ailette' of the Berner dictionary is a narrow lug. It is not to be confused with the wire lug, formed of a bent wire, which belongs to the 'Strap attachments' scheme. The English of the Berner dictionary says 'loop' and 'slender horns with loops'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">L'ailette du Berner est une corne étroite. Elle ne se confond pas avec l'anse à fil, formée d'un fil cintré, qui relève du schéma « Attaches du bracelet ». L'anglais du Berner dit « loop » et « slender horns with loops ».</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/lug-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lug-shapes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/winged-lugs"/>
+    <skos:prefLabel xml:lang="en">Lug shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des cornes</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

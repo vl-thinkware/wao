@@ -1,0 +1,109 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:caseFinish rdfs:label "case finish"@en,
+        "finition de la boîte"@fr ;
+    wao:valueScheme wav:surface-finishes .
+
+wao:dialFinish rdfs:label "dial finish"@en,
+        "finition du cadran"@fr ;
+    wao:valueScheme wav:surface-finishes .
+
+wao:surfaceFinish rdfs:label "surface finish"@en,
+        "finition de surface"@fr ;
+    wao:valueScheme wav:surface-finishes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:bead-blasted-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Bead-blasted finish"@en,
+        "Microbillé"@fr .
+
+wav:black-polish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Black polish"@en,
+        "Poli noir"@fr .
+
+wav:circular-satin-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Circular satin finish"@en,
+        "Satiné circulaire"@fr .
+
+wav:mirror-polish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Mirror polish"@en,
+        "Poli miroir"@fr .
+
+wav:polished-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Polished finish"@en,
+        "Poli"@fr .
+
+wav:sandblasted-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Sandblasted finish"@en,
+        "Sablé"@fr .
+
+wav:straight-satin-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Straight satin finish"@en,
+        "Satiné droit"@fr .
+
+wav:sunburst-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Sunburst finish"@en,
+        "Satiné soleil"@fr .
+
+wav:zaratsu-polish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Zaratsu polishing"@en,
+        "Polissage Zaratsu"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:gloss-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Gloss finish"@en,
+        "Brillant"@fr ;
+    skos:topConceptOf wav:surface-finishes .
+
+wav:grained-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Grained finish"@en,
+        "Grené"@fr ;
+    skos:topConceptOf wav:surface-finishes .
+
+wav:matt-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Matt finish"@en,
+        "Mat"@fr ;
+    skos:topConceptOf wav:surface-finishes .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:satin-finish skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Satin finish"@en,
+        "Satiné"@fr ;
+    skos:topConceptOf wav:surface-finishes .
+
+wav:surface-finishes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:hasTopConcept wav:gloss-finish,
+        wav:grained-finish,
+        wav:matt-finish,
+        wav:satin-finish ;
+    skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr ;
+    skos:scopeNote "Classifies surface states, that is, the look given to a whole surface, whatever the part (case, bracelet, dial, hands, bridges, main plate, wheels): the satin finish and its kinds (straight, circular and sunburst), the grained finish and its kinds (sandblasted, bead-blasted), and the matt and gloss finishes, which state a look and nothing of what gives it; the polished finish, the gloss obtained by polishing, is a kind of the gloss finish and has its own kinds (mirror polish, black polish, Zaratsu polishing). The criterion is what is seen of a whole surface: a shine, a grain, or the fine, close lines of an abrasive that cover the whole surface. The three kinds of satin finish are those the Berner dictionary gives (straight, circular, sunburst); any other design made of bands, repeated circles, curved rays, cut grooves or relief (Côtes de Genève, perlage, snailing, azurage, guilloché) belongs to the 'Surface decorations' scheme. A deposited layer or a transformation of the surface (gilding, rhodium plating, PVD, lacquer, bluing) belongs to the 'Surface treatments' scheme and combines with a finish. The Berner dictionary counts several of these states among the decorations of the movement (sandblasting, straight smoothing): they are gathered here because they qualify the whole surface. The 'surface finish', 'case finish' and 'dial finish' properties take their values from this scheme. Cumulative values: one part often alternates polished and satin surfaces."@en,
+        "Classe les états de surface, c'est-à-dire l'aspect donné à toute une surface, quelle que soit la pièce (boîte, bracelet, cadran, aiguilles, ponts, platine, roues) : le satiné et ses sortes (satiné droit, satiné circulaire, satiné soleil), le grené et ses sortes (sablé, microbillé), le mat et le brillant, qui disent un aspect et rien de ce qui le donne ; le poli, brillant obtenu par polissage, est une sorte du brillant et a ses propres sortes (poli miroir, poli noir, polissage Zaratsu). Le critère est ce que l'on voit d'une surface entière : un éclat, un grain, ou les traits fins et serrés d'un abrasif, qui couvrent toute la surface. Les trois sortes de satiné sont celles que le Berner donne au satinage (droit, circulaire, soleil) ; tout autre tracé fait de bandes, de cercles répétés, de rayons arqués, de sillons taillés ou de relief (Côtes de Genève, perlage, colimaçonnage, azuré, guilloché) relève du schéma « Décors de surface ». Une couche déposée ou une transformation de la surface (dorure, rhodiage, PVD, laque, bleuissage) relève du schéma « Traitements de surface » et se combine avec une finition. Le Berner compte plusieurs de ces états parmi les décors du mouvement (sablage, adouci droit) : ils sont réunis ici parce qu'ils qualifient la surface entière. Les propriétés « finition de surface », « finition de la boîte » et « finition du cadran » y prennent leurs valeurs. Valeurs cumulatives : une même pièce alterne souvent des surfaces polies et des surfaces satinées."@fr ;
+    wao:aboutPart wav:external-parts,
+        wav:movement .
+

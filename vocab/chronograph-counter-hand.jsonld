@@ -1,0 +1,146 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-counter-hand",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 768"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-abcs-of-time-beyond-telling-time-the-important-additional-hands-on-a-mechanical-watch/"
+        },
+        {
+          "@id": "https://wornandwound.com/chronography-3-counting-registers/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "register hand"
+        },
+        {
+          "@language": "en",
+          "@value": "totaliser hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "aiguille de totalisateur"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The hand by which a chronograph counter shows its total: either the minutes, one for each turn of the chronograph seconds hand, over a range of 30, 45 or 60, or the elapsed hours. It is usually on a sub-dial, sometimes at the centre of the main dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille par laquelle un compteur de chronographe montre son total : soit les minutes, une par tour de l'aiguille de seconde de chronographe, sur une étendue de 30, 45 ou 60, soit les heures chronométrées. Elle se trouve d'ordinaire sur un cadran auxiliaire, parfois au centre du cadran principal."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph counter hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de compteur"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:chronograph-counter"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:hand",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-counter",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph counter"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteur de chronographe"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:chronograph-counter-hand"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

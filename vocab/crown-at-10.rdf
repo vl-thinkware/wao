@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-at-10">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/revisiting-an-icon-the-omega-flightmaster/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/depth-omega-seamaster-professional-300m/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/why-is-the-omega-seamaster-professional-300m-such-a-good-daily-wear/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/timex-launches-new-divers-in-the-deepwater-collection/"/>
+    <dcterms:source rdf:resource="https://www.watchreport.com/ocean-crawler-ocean-navigator-hands-on-watch-review/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/crown-on-the-left"/>
+    <skos:definition xml:lang="en">Crown at about ten o'clock, on the left-hand side of the case; it is usually an additional crown, which sets an inner bezel or a second time zone hand.</skos:definition>
+    <skos:definition xml:lang="fr">Couronne placée vers 10 h, du côté gauche de la boîte ; c'est en général une couronne de plus, qui règle une lunette intérieure ou une aiguille de second fuseau.</skos:definition>
+    <skos:example xml:lang="en">Omega Flightmaster: the crown at 10 o'clock sets the second time zone hand (Monochrome); Ocean Crawler Ocean Navigator: it turns the inner bezel (Watch Report).</skos:example>
+    <skos:example xml:lang="fr">Omega Flightmaster : la couronne à 10 h règle l'aiguille du second fuseau (Monochrome) ; Ocean Crawler Ocean Navigator : elle fait tourner la lunette intérieure (Watch Report).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-positions"/>
+    <skos:prefLabel xml:lang="en">Crown at 10 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à 10 h</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/crown-at-8"/>
+    <skos:scopeNote xml:lang="en">The press also calls 'crown' the knob of a helium escape valve placed at 10 o'clock. It is not a crown in the sense of this scheme but a valve, which has its own concept: 'Helium escape valve'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La presse appelle aussi « couronne » le bouton d'une valve à hélium placé à 10 h. Ce n'est pas une couronne au sens de ce schéma, mais une valve, qui a son concept : « Valve à hélium ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-at-8">
+    <skos:prefLabel xml:lang="en">Crown at 8 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à 8 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-on-the-left">
+    <skos:prefLabel xml:lang="en">Crown on the left</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à gauche</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-positions">
+    <skos:prefLabel xml:lang="en">Crown positions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Positions de la couronne</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

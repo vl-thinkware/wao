@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:sunken-subdials a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://passion-horlogere.com/tudor-presente-le-nouveau-modele-black-bay-chrono-carbon-25/>,
+        <https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/>,
+        <https://www.fratellowatches.com/stunning-sub-dials-longines-zenith-omega-more/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "recessed sub-dials"@en,
+        "compteurs creusés"@fr ;
+    skos:definition "Dial whose sub-dials (counters, small seconds) are set below the main plane, leaving a step around them."@en,
+        "Cadran dont les cadrans auxiliaires (compteurs, petite seconde) sont abaissés sous le plan principal, ce qui forme une marche à leur pourtour."@fr ;
+    skos:example "Omega Speedmaster."@en,
+        "Omega Speedmaster."@fr ;
+    skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Sunken sub-dials"@en,
+        "Cadrans auxiliaires creusés"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:dial-profiles skos:hasTopConcept wav:sunken-subdials ;
+    skos:prefLabel "Dial profiles"@en,
+        "Profils de cadran"@fr .
+

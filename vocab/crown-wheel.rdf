@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-wheel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1350</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2889</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 900</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1350&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1350&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=900&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=900&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-movement-parts-watch-education/"/>
+    <dcterms:source rdf:resource="https://vintagewatchstraps.com/keylesswork.php"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/winding-mechanism"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">transmission wheel</skos:altLabel>
+    <skos:definition xml:lang="en">The wheel of the winding mechanism through which the turning of the crown reaches the barrel: it meshes at right angles with the winding pinion, which drives it, and in turn with the ratchet wheel that the barrel arbor carries.</skos:definition>
+    <skos:definition xml:lang="fr">Roue du mécanisme de remontage par laquelle la rotation de la couronne gagne le barillet : elle engrène à angle droit avec le pignon de remontoir, qui la mène, et à son tour avec le rochet que porte l'arbre du barillet.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Crown wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de couronne</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/ratchet-wheel"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/winding-pinion"/>
+    <skos:scopeNote xml:lang="en">Not to be confused with the crown that is gripped to wind the watch. In English, 'crown wheel' also names, depending on the author, the winding pinion (several entries of the Berner dictionary, which then call this wheel the 'transmission wheel') and the escape wheel of the verge escapement.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">À ne pas confondre avec la couronne que l'on saisit pour remonter la montre. En anglais, « crown wheel » désigne aussi, selon les auteurs, le pignon de remontoir (plusieurs entrées du Berner, qui nomment alors cette roue « transmission wheel ») et la roue de rencontre de l'échappement à verge.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-pinion">
+    <skos:prefLabel xml:lang="en">Winding pinion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pignon de remontoir</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/crown-wheel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-mechanism">
+    <skos:prefLabel xml:lang="en">Winding mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de remontage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ratchet-wheel">
+    <skos:prefLabel xml:lang="en">Ratchet wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rochet</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

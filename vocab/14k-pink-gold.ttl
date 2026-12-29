@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:14k-pink-gold a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2405" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr>,
+        <https://magmontres.fr/histoire-quantieme-complet/>,
+        <https://www.europastar.com/the-watch-files/watch-collectors/1004093669-what-is-your-horological-golden-age.html>,
+        <https://www.fratellowatches.com/public-service-announcement-save-the-vintage-gold-watches/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "14K rose gold"@en ;
+    skos:broader wav:14k-gold,
+        wav:pink-gold ;
+    skos:definition "A 14-carat gold alloy (585 parts per thousand) of pink to red colour."@en,
+        "Alliage d'or à 14 carats (585 millièmes), d'une couleur qui va du rose au rouge."@fr ;
+    skos:editorialNote "The English label is composed on those of '14-carat gold' and 'Pink gold': the sources read say '14k rose gold'."@en,
+        "Le libellé anglais est composé sur ceux de « 14-carat gold » et de « Pink gold » : les sources lues disent « 14k rose gold »."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "14-carat pink gold"@en,
+        "Or rose 14 carats"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:14k-gold skos:prefLabel "14-carat gold"@en,
+        "Or 14 carats"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:pink-gold skos:prefLabel "Pink gold"@en,
+        "Or rose"@fr .
+

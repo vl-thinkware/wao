@@ -1,0 +1,94 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:24-hour-disc iso-thes:broaderGeneric wav:disc ;
+    skos:prefLabel "24-hour disc"@en,
+        "Disque des 24 heures"@fr .
+
+wav:city-disc iso-thes:broaderGeneric wav:disc ;
+    skos:prefLabel "City disc"@en,
+        "Disque des villes"@fr .
+
+wav:date-disc iso-thes:broaderGeneric wav:disc ;
+    skos:prefLabel "Date disc"@en,
+        "Disque des quantièmes"@fr .
+
+wav:day-disc iso-thes:broaderGeneric wav:disc ;
+    skos:prefLabel "Day disc"@en,
+        "Disque des jours"@fr .
+
+wav:day-night-indicator skos:prefLabel "Day-night indicator"@en,
+        "Indication jour/nuit"@fr ;
+    wao:aboutPart wav:disc .
+
+wav:jumping-hour skos:prefLabel "Jumping hour"@en,
+        "Heure sautante"@fr ;
+    wao:aboutPart wav:disc .
+
+wav:month-disc iso-thes:broaderGeneric wav:disc ;
+    skos:prefLabel "Month disc"@en,
+        "Disque des mois"@fr .
+
+wav:moon-phase-disc iso-thes:broaderGeneric wav:disc ;
+    skos:prefLabel "Moon-phase disc"@en,
+        "Disque de phase de lune"@fr .
+
+wav:scales-and-graduations skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr ;
+    skos:related wav:disc .
+
+wav:sky-chart skos:prefLabel "Star chart"@en,
+        "Voûte céleste"@fr ;
+    wao:aboutPart wav:disc .
+
+wav:tide-indicator skos:prefLabel "Tide indicator"@en,
+        "Indicateur de marées"@fr ;
+    wao:aboutPart wav:disc .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:aperture skos:prefLabel "Aperture"@en,
+        "Guichet"@fr ;
+    skos:related wav:disc .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:disc a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1172" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=fr>,
+        <https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/disc>,
+        <https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/disque>,
+        <https://www.patek.com/en/glossary>,
+        <https://www.patek.com/fr/glossaire> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "disk"@en ;
+    skos:definition "Round, flat, thin part, solid or ring-shaped, that turns under the dial or at its surface and carries an indication, read through an aperture or against a fixed mark or scale."@en,
+        "Pièce ronde, plate et mince, pleine ou en anneau, qui tourne sous le cadran ou à sa surface et porte une indication ; celle-ci se lit à travers un guichet, ou en regard d'un repère ou d'une graduation fixes."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Disc"@en,
+        "Disque"@fr ;
+    skos:related wav:aperture ;
+    skos:scopeNote "Generic term for the discs named after their function: date disc, day disc, month disc, moon-phase disc, 24-hour disc, city disc. The term also covers a disc with no name of its own: that of the day-night indicator, that of a tide indicator, that carrying the starry sky of a star chart. Does not cover tool discs (polishing disc, dividing plate), which the Berner dictionary places under the same headword."@en,
+        "Générique des disques nommés par leur fonction : disque des quantièmes, disque des jours, disque des mois, disque de phase de lune, disque des 24 heures, disque des villes. Le terme couvre aussi un disque qui n'a pas de nom propre : celui de l'indication jour/nuit, celui d'un indicateur de marées, celui qui porte le ciel étoilé d'une voûte céleste. Ne couvre pas les disques d'outillage (disque à polir, disque diviseur), que le Berner range sous la même vedette."@fr .
+

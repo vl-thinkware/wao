@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:carbon-composite a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2620",
+        "Berner, éd. FH, entrée 764" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2620&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=764&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/materials-complex-composites-an-in-depth-look-at-carbon-fibre-watches-27095.html>,
+        <https://fratellowatches.com/back-to-basics-watch-case-materials-explained-from-aluminum-to-zirconium-dioxide>,
+        <https://horopedia.org/fr/composites-de-carbone/>,
+        <https://monochrome-watches.com/unusual-materials-used-for-watch-cases-beyond-steel-gold-titanium-the-abcs-of-time>,
+        <https://timeandtidewatches.com/watch-materials-watch-education/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Carbon fibre"@en,
+        "Forged carbon"@en,
+        "carbone forgé"@fr,
+        "fibre de carbone"@fr ;
+    skos:broader wav:ceramics-and-composites,
+        wav:plastics ;
+    skos:definition "A composite of carbon fibres bound in a resin, either woven and impregnated or chopped and moulded under pressure (forged carbon); used for light, hard, corrosion-resistant cases."@en,
+        "Matériau composite fait de fibres de carbone liées par une résine, tissées puis imprégnées, ou coupées et moulées sous pression (carbone forgé) ; on en fait des boîtes légères, dures et résistantes à la corrosion."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Carbon composite"@en,
+        "Composite de carbone"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:ceramics-and-composites skos:prefLabel "Ceramics and composites"@en,
+        "Céramiques et composites"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:plastics skos:prefLabel "Plastics"@en,
+        "Matières plastiques"@fr .
+

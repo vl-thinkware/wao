@@ -1,0 +1,51 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:tact-strike a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 3211",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3211&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3211&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:sound-complications ;
+    skos:definition "Device for counting the blows of a striking watch by touch, discreetly: the finger holds down a pin set in the rim of the case, and the hammers strike on that pin."@en,
+        "Dispositif qui permet de compter au toucher, discrètement, les coups d'une montre à sonnerie : le doigt tient enfoncée une goupille logée dans le pourtour de la boîte, et c'est sur elle que frappent les marteaux."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Tact"@en,
+        "Tact"@fr ;
+    skos:scopeNote "Distinct from the tact watch, in which an arrow outside the case lets the time be read by touch: it does not strike, and is a matter of display, not a sound complication."@en,
+        "À distinguer de la montre à tact, dont une flèche extérieure à la boîte permet de lire l'heure au toucher : celle-ci ne sonne pas, et relève de l'affichage, non des complications sonores."@fr ;
+    wao:aboutPart wav:striking-hammer,
+        wav:striking-mechanism .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:sound-complications skos:prefLabel "Sound complications"@en,
+        "Complications sonores"@fr .
+
+wav:striking-hammer skos:prefLabel "Striking hammer"@en,
+        "Marteau de sonnerie"@fr .
+
+wav:striking-mechanism skos:prefLabel "Striking mechanism"@en,
+        "Mécanisme de sonnerie"@fr .
+

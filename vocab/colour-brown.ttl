@@ -1,0 +1,35 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:colour-brown a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time>,
+        <https://oracleoftime.com/best-brown-dial-luxury-watches/>,
+        <https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "chocolate"@en,
+        "chocolat"@fr ;
+    skos:definition "Brown, from light tobacco to chocolate."@en,
+        "Couleur brune, du tabac clair au chocolat."@fr ;
+    skos:inScheme wav:colours ;
+    skos:prefLabel "Brown"@en,
+        "Brun"@fr ;
+    skos:scopeNote "Meant as the colour of the part as it is produced. A black dial turned brown with age, called 'tropical', keeps black as the colour of the type: its acquired shade is a fact about an individual watch. A dial produced brown to recall that look is brown."@en,
+        "S'entend de la couleur de la pièce telle qu'elle est produite. Un cadran noir devenu brun avec l'âge, dit « tropical », garde le noir pour couleur du type : sa teinte acquise est un fait sur un exemplaire. Un cadran produit brun pour rappeler cet aspect est brun."@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colours skos:hasTopConcept wav:colour-brown ;
+    skos:prefLabel "Colours"@en,
+        "Couleurs"@fr .
+

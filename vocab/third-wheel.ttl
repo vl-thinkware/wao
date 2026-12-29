@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:third-wheel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2284",
+        "Berner, éd. FH, entrée 2991" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2284&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2991&lang=fr> ;
+    iso-thes:broaderPartitive wav:going-train ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "petite moyenne"@fr,
+        "roue de moyenne"@fr ;
+    skos:definition "The intermediate wheel of the going train, driven by the centre wheel and driving the fourth wheel."@en,
+        "Roue intermédiaire du rouage de finissage, menée par la roue de centre et menant la roue de seconde."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Third wheel"@en,
+        "Roue moyenne"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:going-train skos:prefLabel "Going train"@en,
+        "Rouage de finissage"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

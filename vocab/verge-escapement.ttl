@@ -1,0 +1,62 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:verge iso-thes:broaderPartitive wav:verge-escapement ;
+    skos:prefLabel "Verge"@en,
+        "Verge"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapement skos:prefLabel "Escapement"@en,
+        "Échappement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:escapements skos:hasTopConcept wav:verge-escapement ;
+    skos:prefLabel "Escapements"@en,
+        "Échappements"@fr .
+
+wav:verge-escapement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 3427",
+        "Britten, Old Clocks and Watches and their Makers, 1899, p. 344",
+        "Encyclopédie, t. V, 1755, art. ÉCHAPPEMENT, p. 232 à 239",
+        "Glasgow, Watch and Clock Making, 1885, § 84, p. 124",
+        "Reid, Treatise on Clock and Watch Making, Philadelphie, 1832, p. 172 et 173",
+        "Saunier, A Treatise on Modern Horology, trad. Tripplin et Rigg, 1887, § 141, p. 54",
+        "Saunier, Traité d'horlogerie moderne, 3e éd., 1887, § 141, p. 54" ;
+    dcterms:source <https://archive.org/details/frick-31072003413285>,
+        <https://archive.org/details/in.ernet.dli.2015.220719>,
+        <https://archive.org/details/traitdhorlogeri00saungoog>,
+        <https://archive.org/details/treatiseonclock02reidgoog>,
+        <https://archive.org/details/watchandclockma00glasgoog>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3427&lang=fr>,
+        <https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ECHAPPEMENT>,
+        <https://horopedia.org/fr/sonnerie-detente/> ;
+    iso-thes:broaderGeneric wav:escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "crown-wheel escapement"@en,
+        "échappement à roue de rencontre"@fr ;
+    skos:definition "The oldest mechanical escapement: a crown-shaped escape wheel pushes in turn on two pallets carried by an arbor, the verge, which makes the balance or foliot oscillate."@en,
+        "Le plus ancien échappement mécanique : une roue de rencontre, dentée comme une couronne, pousse tour à tour deux palettes portées par un axe, la verge, qui fait osciller le balancier ou le foliot."@fr ;
+    skos:historyNote "Its inventor is not known (Glasgow, 1885). It was the only escapement of clocks until the time of Huygens, in the seventeenth century (Saunier), and in 1755 it was still the most common one in watches (Encyclopédie). The Berner dictionary, which notes its limited accuracy, has it used in watches until about 1830. Other authors have it made for longer: in the canton of Berne, according to the English translation of Saunier, and in London, in Clerkenwell, until 1882, according to Britten (1899)."@en,
+        "Son inventeur n'est pas connu (Glasgow, 1885). Il fut le seul échappement des horloges jusqu'au temps de Huygens, au XVIIe siècle (Saunier), et il était encore en 1755 le plus commun dans les montres (Encyclopédie). Le Berner, qui le dit peu précis, le fait employer dans les montres jusque vers 1830. D'autres auteurs le font fabriquer plus longtemps : dans le canton de Berne, selon la traduction anglaise de Saunier, et à Londres, à Clerkenwell, jusqu'en 1882, selon Britten (1899)."@fr ;
+    skos:inScheme wav:escapements,
+        wav:watch-parts ;
+    skos:prefLabel "Verge escapement"@en,
+        "Échappement à verge"@fr ;
+    skos:topConceptOf wav:escapements .
+

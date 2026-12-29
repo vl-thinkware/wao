@@ -1,0 +1,33 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:beads-of-rice-bracelet a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/septmontres-serpents-saintvalentin-elvispresley-gregorypons-businessmontres-jacquespons-charriol-hamilton-hublot-nivadagrenchen-perrelet-trump-unionglashutte>,
+        <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/>,
+        <https://www.lesrhabilleurs.com/2025/12/kuoe-royal-smith-90-012-navy/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:link-bracelet ;
+    skos:definition "Supple bracelet made of rows of small domed links shaped like grains of rice; created by Gay Frères in the early 1940s."@en,
+        "Bracelet souple fait de rangées de petits maillons bombés en forme de grains de riz ; créé par Gay Frères au début des années 1940."@fr ;
+    skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Beads-of-rice bracelet"@en,
+        "Bracelet grains de riz"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-types skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr .
+
+wav:link-bracelet skos:prefLabel "Link bracelet"@en,
+        "Bracelet à maillons"@fr .
+

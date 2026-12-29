@@ -1,0 +1,49 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-band-makes skos:member wav:bangle-bracelet ;
+    skos:prefLabel "Make of the band: links, mesh or bangle"@en,
+        "Façon de la bande : à maillons, à maille ou jonc"@fr .
+
+wav:exclusive-links-bangle-strap-pieces skos:member wav:bangle-bracelet ;
+    skos:prefLabel "Links, bangle, two-piece strap or one-piece strap: each excludes the others"@en,
+        "À maillons, jonc, en deux pièces ou d'une seule pièce : chacun exclut les autres"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-types skos:hasTopConcept wav:bangle-bracelet ;
+    skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr .
+
+wav:bangle-bracelet a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1922",
+        "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1922&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr>,
+        <https://en.worldtempus.com/article/new-watches/baignoire-cartier-82251.html>,
+        <https://numero.com/joaillerie/horlogerie/tendance-horlogerie-la-montre-a-bracelet-rigide/>,
+        <https://revolutionwatch.com/cartier-baignoire-2023/>,
+        <https://www.cnrtl.fr/definition/jonc>,
+        <https://www.sothebys.com/en/articles/bangle-cuff-bracelet-or-secret-watch-a-collectors-guide-to-jewelry-watch-styles> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "bracelet esclave"@fr,
+        "bracelet marquise"@fr ;
+    skos:definition "Rigid bracelet whose hoop has a gap: the hoop is springy enough for the gap to widen when the bracelet is put on the wrist."@en,
+        "Bracelet rigide dont l'anneau n'est pas fermé : son élasticité permet d'en agrandir l'ouverture au moment de le passer au poignet."@fr ;
+    skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Bangle"@en,
+        "Bracelet jonc"@fr ;
+    skos:scopeNote "The Berner dictionary says 'bracelet marquise ou esclave' (marquise or bangle wristlet); 'bracelet jonc' is the term of today's French press."@en,
+        "Le Berner dit « bracelet marquise ou esclave » ; « bracelet jonc » est le terme de la presse d'aujourd'hui."@fr ;
+    skos:topConceptOf wav:bracelet-types .
+

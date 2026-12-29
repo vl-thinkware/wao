@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diving-use">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://cdn.standards.iteh.ai/samples/12772/6347d5e3b2234df7b44d4f03cd5581b8/ISO-6425-1982.pdf"/>
+    <dcterms:source rdf:resource="https://committee.iso.org/standard/12774.html"/>
+    <dcterms:source rdf:resource="https://committee.iso.org/standard/66517.html"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/rolex-submariner-date-126610lv-in-depth-review-specs-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">dive watch</skos:altLabel>
+    <skos:altLabel xml:lang="fr">montre de plongée</skos:altLabel>
+    <skos:definition xml:lang="en">Watch designed and presented for underwater diving: water-resistant for that use, with a means of measuring or presetting a dive time, and legible in the dark.</skos:definition>
+    <skos:definition xml:lang="fr">Montre conçue et présentée pour la plongée sous-marine : étanche pour cet usage, munie d'un moyen de mesurer ou de présélectionner un temps de plongée, et lisible dans l'obscurité.</skos:definition>
+    <skos:example xml:lang="en">Rolex Submariner Date: according to the specialist press, it has no longer been certified to ISO 6425 since the 2018 revision, for lack of a luminous element next to the date window; it remains a divers' watch all the same.</skos:example>
+    <skos:example xml:lang="fr">Rolex Submariner Date : selon la presse spécialisée, elle n'est plus certifiée ISO 6425 depuis la révision de 2018, faute d'élément luminescent près du guichet de date ; elle n'en reste pas moins une montre de plongée.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Diving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Plongée</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/depth-gauge"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dive-60-minute-scale"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/helium-escape-valve"/>
+    <skos:scopeNote xml:lang="en">The use does not depend on conformity to a standard: it applies to divers' watches older than ISO 6425 (first edition in 1982) and to those that are not, or no longer, certified to it. Conformity to the standard is a separate fact. A watch that is merely water-resistant, in the sense of ISO 22810, does not have this use.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">L'usage ne dépend pas de la conformité à une norme : il vaut pour les montres de plongée antérieures à la norme ISO 6425 (première édition en 1982) et pour celles qui n'y sont pas, ou plus, certifiées. La conformité à la norme est un fait distinct. Une montre seulement étanche, au sens de la norme ISO 22810, n'a pas cet usage.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/helium-escape-valve">
+    <skos:prefLabel xml:lang="en">Helium escape valve</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Valve à hélium</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-uses">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/diving-use"/>
+    <skos:prefLabel xml:lang="en">Watch uses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Usages de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dive-60-minute-scale">
+    <skos:prefLabel xml:lang="en">60-minute dive scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de plongée 60 minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/depth-gauge">
+    <skos:prefLabel xml:lang="en">Depth gauge</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profondimètre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

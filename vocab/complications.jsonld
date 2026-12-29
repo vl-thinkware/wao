@@ -1,0 +1,1381 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:automaton",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automaton"
+        },
+        {
+          "@language": "fr",
+          "@value": "Automate"
+        }
+      ]
+    },
+    {
+      "@id": "wav:multi-axis-tourbillon",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Multi-axis tourbillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon multiaxial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:date",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième"
+        }
+      ]
+    },
+    {
+      "@id": "wav:thermometer",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Thermometer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Thermomètre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-night-indicator",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day-night indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication jour/nuit"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sound-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sound complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications sonores"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:24-hour-indicator",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:full-calendar",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Triple calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Triple quantième"
+        }
+      ]
+    },
+    {
+      "@id": "wav:equation-of-time",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Equation of time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Équation du temps"
+        }
+      ]
+    },
+    {
+      "@id": "wav:westminster-chime",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Westminster chime"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carillon Westminster"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tact-strike",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tact"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tact"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-power-reserve-indicator",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche de la sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-management-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch management complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications de gestion de la montre"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:true-solar-time",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "True solar time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Temps solaire vrai"
+        }
+      ]
+    },
+    {
+      "@id": "wav:big-date",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Big date"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grande date"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alarm",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alarm"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réveil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tourbillon",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tourbillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:depth-gauge",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Depth gauge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profondimètre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:carrousel",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carrousel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carrousel"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:compass",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Compass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boussole"
+        }
+      ]
+    },
+    {
+      "@id": "wav:secular-perpetual-calendar",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Secular perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième séculaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dumb-repeater",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dumb repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition à toc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sunrise-sunset",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sunrise and sunset"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lever et coucher du soleil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:jumping-hour",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jumping hour"
+        },
+        {
+          "@language": "fr",
+          "@value": "Heure sautante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:non-horological-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Non-horological complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications non horlogères associées"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:chronograph",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tide-indicator",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tide indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de marées"
+        }
+      ]
+    },
+    {
+      "@id": "wav:month-indication",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication du mois"
+        }
+      ]
+    },
+    {
+      "@id": "wav:leap-year-indicator",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Leap-year indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de l'année bissextile"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dead-beat-seconds",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dead-beat seconds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Seconde morte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:function-indicator",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Function indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de fonction"
+        }
+      ]
+    },
+    {
+      "@id": "wav:grande-sonnerie",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Grande sonnerie"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grande sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:easter-date",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date of Easter"
+        },
+        {
+          "@language": "fr",
+          "@value": "Date de Pâques"
+        }
+      ]
+    },
+    {
+      "@id": "wav:remontoire",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Remontoire"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontoir d'égalité"
+        }
+      ]
+    },
+    {
+      "@id": "wav:carillon",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:repeater",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition"
+        }
+      ]
+    },
+    {
+      "@id": "wav:week-number",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Week number"
+        },
+        {
+          "@language": "fr",
+          "@value": "Numéro de la semaine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:annual-calendar",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Annual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième annuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:monopusher-chronograph",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Monopusher chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe monopoussoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:moon-phase",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moon phase"
+        },
+        {
+          "@language": "fr",
+          "@value": "Phase de lune"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flying-tourbillon",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flying tourbillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon volant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:triple-axis-tourbillon",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Triple-axis tourbillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon à trois axes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:petite-sonnerie",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Petite sonnerie"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:resonance",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Resonance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Résonance"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calendar-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications calendaires"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:technical-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Technical complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications techniques"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:independent-dead-beat-seconds",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Independent dead-beat seconds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Seconde morte indépendante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:equinoxes-and-solstices",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Equinoxes and solstices"
+        },
+        {
+          "@language": "fr",
+          "@value": "Équinoxes et solstices"
+        }
+      ]
+    },
+    {
+      "@id": "wao:hasComplication",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "has complication"
+        },
+        {
+          "@language": "fr",
+          "@value": "a pour complication"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:perpetual-calendar",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième perpétuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-repeater",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition à minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:time-measurement-and-display-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications measuring and displaying time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications de mesure et d'affichage du temps"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:year-indication",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Year indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de l'année"
+        }
+      ]
+    },
+    {
+      "@id": "wav:barometer",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barometer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Baromètre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sidereal-time",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sidereal time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Temps sidéral"
+        }
+      ]
+    },
+    {
+      "@id": "wav:countdown-timer",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Countdown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compte à rebours"
+        }
+      ]
+    },
+    {
+      "@id": "wav:world-time",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "World time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Heure universelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-axis-tourbillon",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-axis tourbillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon à deux axes"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:gmt",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "GMT function"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fonction GMT"
+        }
+      ]
+    },
+    {
+      "@id": "wav:altimeter",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Altimeter"
+        },
+        {
+          "@language": "fr",
+          "@value": "Altimètre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sky-chart",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Star chart"
+        },
+        {
+          "@language": "fr",
+          "@value": "Voûte céleste"
+        }
+      ]
+    },
+    {
+      "@id": "wav:foudroyante",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Foudroyante"
+        },
+        {
+          "@language": "fr",
+          "@value": "Seconde foudroyante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:semi-perpetual-calendar",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Semi-perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième semi-perpétuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:split-seconds-chronograph",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Split-seconds chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à rattrapante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flyback-chronograph",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flyback chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe flyback"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "@type": "skos:ConceptScheme",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 762",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Complication_(horology)"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/complication/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Scheme of watch complications: the functions and devices that a watch adds to the indication of the hour, the minute and the second."
+        },
+        {
+          "@language": "fr",
+          "@value": "Schéma des complications horlogères : les fonctions et les dispositifs qu'une montre ajoute à l'indication de l'heure, de la minute et de la seconde."
+        }
+      ],
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:astronomical-complications"
+        },
+        {
+          "@id": "wav:calendar-complications"
+        },
+        {
+          "@id": "wav:geographic-complications"
+        },
+        {
+          "@id": "wav:non-horological-complications"
+        },
+        {
+          "@id": "wav:sound-complications"
+        },
+        {
+          "@id": "wav:technical-complications"
+        },
+        {
+          "@id": "wav:time-measurement-and-display-complications"
+        },
+        {
+          "@id": "wav:watch-management-complications"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The scheme follows the eight categories of the Berner dictionary (entry 'complication'): calendar complications, complications measuring and displaying time, astronomical, geographic, sound, watch management, technical and non-horological complications. For the Berner dictionary, it is the additional indication that makes a complication, not the difficulty of manufacture, and the way the watch is wound, by hand or automatically, makes no difference; it admits as exceptions the tourbillon and the carrousel, which indicate nothing, and also counts the remontoire and the automaton among the technical complications. The scheme adds resonance to them, by analogy. Left outside the scheme: the display modes that the Berner dictionary places with the measurement of time (digital, disc, roller, tape, linear and fluid displays): they state the way the time is read, not an additional indication, and none is a complication of this scheme; the hour, minute and seconds counters, which are parts of the chronograph; the slide rule and, more broadly, any function that rests on a scale carried by the external parts (a graduated rotating bezel), which is stated by the 'Scales' and 'Bezel types' schemes; the small seconds, which is a dial layout. The 'has complication' property takes its values from this scheme. Cumulative values: a calibre may combine several complications, each stated by the most specific concept. The 'about part' annotation ties a complication to the mechanism or the part of the 'Watch parts' thesaurus that performs it or carries it. A complication with no part is not an oversight; it falls under one of the following rules. The head of a family, a mere category, has no part: its specific complications carry the links, even where a single mechanism serves the whole family, as the calendar mechanism does for the calendar complications. A built-in non-horological instrument (altimeter, barometer, compass, depth gauge, thermometer) is a complete instrument housed in the watch: its components are not watch parts and have no place in the thesaurus. An indication for which the sources name no part of its own has none: depending on the watch, it is read by a hand, through an aperture or on a disc. This is the case of the signs of the zodiac, the equinoxes and solstices, sidereal time, moonrise and moonset, the countdown and the function indicator. The remontoire is itself the mechanism, and its components change from one construction to another: it has no part of its own, unlike the tourbillon and the carrousel, which have their carriage."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le schéma suit les huit catégories du Berner (entrée « complication ») : complications calendaires, de mesure et d'affichage du temps, astronomiques, géographiques, sonores, de gestion de la montre, techniques, et non horlogères associées. Pour le Berner, c'est l'indication supplémentaire qui fait la complication, non la difficulté de fabrication, et le mode de remontage, manuel ou automatique, n'y change rien ; il admet par exception le tourbillon et le carrousel, qui n'indiquent rien, et range aussi le remontoir d'égalité et l'automate parmi les complications techniques. Le schéma y joint la résonance, par analogie. Restent hors du schéma : les modes d'affichage que le Berner range avec la mesure du temps (affichage numérique, à disque, à rouleau, à ruban, linéaire, fluidique) : ils disent la manière dont l'heure se lit, non une indication de plus, et aucun n'est une complication de ce schéma ; les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe ; la règle à calcul et, plus largement, toute fonction qui tient à une échelle portée par l'habillage (une lunette tournante graduée), qui se dit par les schémas « Échelles » et « Types de lunette » ; la petite seconde, qui est une disposition du cadran. La propriété « a pour complication » prend ses valeurs dans ce schéma. Valeurs cumulatives : un calibre peut réunir plusieurs complications, chacune dite par le concept le plus précis. L'annotation « porte sur la pièce » relie une complication au mécanisme ou à la pièce du thésaurus « Composants de la montre » qui la réalise ou qui la porte. Une complication sans pièce n'est pas un oubli ; elle relève de l'une des règles suivantes. Une tête de famille, simple catégorie, n'a pas de pièce : ses spécifiques portent les liens, même quand un seul mécanisme sert toute la famille, comme le mécanisme de quantième pour les complications calendaires. Un instrument non horloger incorporé (altimètre, baromètre, boussole, profondimètre, thermomètre) est un instrument entier logé dans la montre : ses organes ne sont pas des pièces de montre et n'ont pas de place au thésaurus. Une indication pour laquelle les sources ne nomment pas de pièce qui lui soit propre n'en a pas : elle se lit, selon la montre, par une aiguille, dans un guichet ou sur un disque. C'est le cas des signes du zodiaque, des équinoxes et solstices, du temps sidéral, du lever et du coucher de la lune, du compte à rebours et de l'indication de fonction. Le remontoir d'égalité est lui-même le mécanisme, et ses organes changent d'une construction à l'autre : il n'a pas de pièce propre, à la différence du tourbillon et du carrousel, qui ont leur cage."
+        }
+      ]
+    },
+    {
+      "@id": "wav:half-quarter-repeater",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Half-quarter repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition à demi-quarts"
+        }
+      ]
+    },
+    {
+      "@id": "wav:geographic-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Geographic complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications géographiques"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    },
+    {
+      "@id": "wav:moonrise-moonset",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moonrise and moonset"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lever et coucher de la lune"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-split-seconds-chronograph",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double split-seconds chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à double rattrapante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:passing-strike",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Passing strike"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sonnerie en passant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:retrograde-display",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Retrograde display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage rétrograde"
+        }
+      ]
+    },
+    {
+      "@id": "wav:zodiac-sign",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Zodiac sign"
+        },
+        {
+          "@language": "fr",
+          "@value": "Signe du zodiaque"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-of-week",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day of the week"
+        },
+        {
+          "@language": "fr",
+          "@value": "Jour de la semaine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:power-reserve-indicator",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:five-minute-repeater",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Five-minute repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition à cinq minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quarter-repeater",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quarter repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition à quarts"
+        }
+      ]
+    },
+    {
+      "@id": "wav:astronomical-complications",
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Astronomical complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications astronomiques"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      }
+    }
+  ]
+}

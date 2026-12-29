@@ -1,0 +1,64 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:westminster-chime skos:broader wav:carillon ;
+    skos:prefLabel "Westminster chime"@en,
+        "Carillon Westminster"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:carillon a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2902",
+        "Berner, éd. FH, entrée 3122",
+        "Berner, éd. FH, entrée 553",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2902&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3122&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=553&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Chime"@en,
+        "Chime repeater"@en,
+        "Répétition à carillon"@fr,
+        "Sonnerie carillon"@fr ;
+    skos:broader wav:sound-complications ;
+    skos:definition "Strike or repeater that plays a melodic pattern for the quarters, on at least three gongs whose tones differ."@en,
+        "Sonnerie ou répétition qui fait entendre pour les quarts un motif mélodique, sur au moins trois timbres dont les tons diffèrent."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Carillon"@en,
+        "Carillon"@fr ;
+    skos:scopeNote "Combines with the complication that carries it: minute repeater, grande sonnerie. In its first sense, the carillon is the set of bells or gongs itself."@en,
+        "Se cumule avec la complication qui le porte : répétition à minutes, grande sonnerie. Au sens premier, le carillon est le jeu de cloches ou de timbres lui-même."@fr ;
+    wao:aboutPart wav:gong,
+        wav:striking-hammer,
+        wav:striking-mechanism .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:gong skos:prefLabel "Gong"@en,
+        "Timbre"@fr .
+
+wav:sound-complications skos:prefLabel "Sound complications"@en,
+        "Complications sonores"@fr .
+
+wav:striking-hammer skos:prefLabel "Striking hammer"@en,
+        "Marteau de sonnerie"@fr .
+
+wav:striking-mechanism skos:prefLabel "Striking mechanism"@en,
+        "Mécanisme de sonnerie"@fr .
+

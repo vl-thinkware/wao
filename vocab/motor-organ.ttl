@@ -1,0 +1,75 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:energySource rdfs:label "energy source"@en,
+        "source d'énergie"@fr ;
+    wao:aboutPart wav:motor-organ .
+
+wao:powerReserveHours rdfs:label "power reserve (h)"@en,
+        "réserve de marche (h)"@fr ;
+    wao:aboutPart wav:motor-organ .
+
+wav:barrel iso-thes:broaderPartitive wav:motor-organ ;
+    skos:prefLabel "Barrel"@en,
+        "Barillet"@fr .
+
+wav:battery iso-thes:broaderPartitive wav:motor-organ ;
+    skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr .
+
+wav:energy-sources skos:prefLabel "Energy sources"@en,
+        "Sources d'énergie"@fr ;
+    wao:aboutPart wav:motor-organ .
+
+wav:fusee iso-thes:broaderPartitive wav:motor-organ ;
+    skos:prefLabel "Fusee"@en,
+        "Fusée"@fr .
+
+wav:generator iso-thes:broaderPartitive wav:motor-organ ;
+    skos:prefLabel "Generator"@en,
+        "Génératrice"@fr .
+
+wav:solar-cell iso-thes:broaderPartitive wav:motor-organ ;
+    skos:prefLabel "Solar cell"@en,
+        "Cellule solaire"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:motor-organ a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2414" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr>,
+        <https://horopedia.org/fr/organe-moteur/>,
+        <https://horopedia.org/watch-movement/> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "power source"@en ;
+    skos:definition "The part of the movement that supplies its energy. In a given watch it brings together the organs that produce, store or even out that energy, which are its parts: the barrel with its mainspring, and the fusee where there is one, in a mechanical watch; the battery or accumulator, with the solar cell or generator that charges it, in an electronic watch (the weight in a clock)."@en,
+        "Partie du mouvement qui lui fournit son énergie. Dans une montre donnée, elle réunit les organes qui produisent, emmagasinent ou régularisent cette énergie, et qui en sont des parties : le barillet avec son ressort, et la fusée s'il y en a une, dans une montre mécanique ; la pile ou l'accumulateur, avec la cellule solaire ou la génératrice qui le charge, dans une montre électronique (le poids dans une horloge)."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Motor organ"@en,
+        "Organe moteur"@fr ;
+    skos:scopeNote "The Berner dictionary (entry 2414) lists the weight, the barrel, the cell and the battery as so many motor organs. The thesaurus files them as parts, not as kinds, because the motor organ of one watch may bring several together: a solar cell and an accumulator, a generator and an accumulator."@en,
+        "Le Berner (entrée 2414) énumère le poids, le barillet, la pile et la batterie comme autant d'organes moteurs. Le thésaurus les range en parties, et non en sortes, parce que l'organe moteur d'une montre peut en réunir plusieurs : une cellule solaire et un accumulateur, une génératrice et un accumulateur."@fr .
+

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shapes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cushion-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dodecagonal-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/figural-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/octagonal-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/oval-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/rectangular-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/round-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/square-shape"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tonneau-shape"/>
+    <skos:prefLabel xml:lang="en">Shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the shapes of an external part, or of a movement, seen from the front, by its outline: round, oval, square, rectangular (including baguette), cushion, tonneau, octagonal, dodecagonal. One value applies to the case only: the figural shape. Three properties take their values from this scheme: 'case shape', 'bezel shape' and 'movement shape'. No value says only that a shape is not round: of a calibre called 'shaped', with nothing more, the outline cannot be stated. Alternative value for each: only one per part, the most specific.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les formes d'une pièce d'habillage, ou d'un mouvement, vus de face, par leur contour : ronde, ovale, carrée, rectangulaire (dont baguette), coussin, tonneau, octogonale, dodécagonale. Une valeur ne se dit que de la boîte : la forme figurative. Trois propriétés y prennent leurs valeurs : « forme de la boîte », « forme de la lunette » et « forme du mouvement ». Aucune valeur ne dit seulement qu'une forme n'est pas ronde : d'un calibre dit « de forme », sans plus, le contour ne peut pas se dire. Valeur alternative pour chacune : une seule par pièce, la plus précise.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/octagonal-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Octagonal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Octogonale</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/oval-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Oval</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ovale</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rectangular-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Rectangular</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rectangulaire</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cushion-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Cushion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Coussin</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/figural-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Figural shape</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Forme figurative</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tonneau-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Tonneau</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tonneau</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseShape">
+    <rdfs:label xml:lang="en">case shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme de la boîte</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/round-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Round</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ronde</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#bezelShape">
+    <rdfs:label xml:lang="en">bezel shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme de la lunette</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dodecagonal-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Dodecagonal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dodécagonale</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementShape">
+    <rdfs:label xml:lang="en">movement shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme du mouvement</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/square-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Square</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carrée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/baguette-shape">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Baguette</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Baguette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

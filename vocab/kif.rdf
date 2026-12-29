@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/kif">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 107</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="http://www.bobinchak.com/watchmaking/2018/3/30/shock-protection-kif-vs-incabloc"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=107&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://kif-parechoc.ch/en/produits/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/march-lab-am2-titanium-millesime-march-2024-sports-watch-hands-on-review-specs-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/hands-on-with-the-impressive-venezianico-redentore-utopia-ii/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Kif Parechoc</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Kif Parechoc</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:definition xml:lang="en">A shock absorber with a free bearing held back by a spring, whose setting, lower than that of the Incabloc, leaves the back of the jewel visible; its spring was clover-shaped on older models.</skos:definition>
+    <skos:definition xml:lang="fr">Amortisseur à palier libre rappelé par un ressort, dont le chaton, plus bas que celui de l'Incabloc, laisse voir le dos de la pierre ; son ressort avait la forme d'un trèfle sur les modèles anciens.</skos:definition>
+    <skos:example xml:lang="en">La Joux-Perret calibre G100 in the March LAB AM2 Titanium 'Millésime March 2024', according to Monochrome; calibre V5001 of the Venezianico Redentore Utopia II, fitted with the Elastor type, according to Fratello.</skos:example>
+    <skos:example xml:lang="fr">Calibre G100 de La Joux-Perret dans la March LAB AM2 Titanium « Millésime March 2024 », selon Monochrome ; calibre V5001 de la Venezianico Redentore Utopia II, doté du type Elastor, selon Fratello.</skos:example>
+    <skos:historyNote xml:lang="en">According to Monochrome, Kif Parechoc SA was founded in 1944 at Le Sentier, in the Vallée de Joux; its first models had blade springs, replaced in the 1950s by a free bearing held back by a spring.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon Monochrome, Kif Parechoc SA a été fondée en 1944 au Sentier, dans la vallée de Joux ; ses premiers modèles avaient des ressorts à lame, remplacés dans les années 1950 par un palier libre rappelé par un ressort.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">KIF</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">KIF</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The maker sells several types of shock absorber under separate names (Elastor, Ultraflex and Trior are in its catalogue): these are different products, not synonyms of KIF. All are KIF shock absorbers in the sense of this concept.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le fabricant vend plusieurs types d'amortisseur sous des noms distincts (Elastor, Ultraflex et Trior figurent à son catalogue) : ce sont des produits différents, non des synonymes de KIF. Tous sont des amortisseurs KIF au sens de ce concept.</skos:scopeNote>
+    <wao:tradeName>KIF</wao:tradeName>
+    <wao:tradeNameHolder>KIF Parechoc SA</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
+    <rdfs:label xml:lang="en">trade name holder</rdfs:label>
+    <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-absorber">
+    <skos:prefLabel xml:lang="en">Shock absorber</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Amortisseur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-protection-systems">
+    <skos:prefLabel xml:lang="en">Shock absorber systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes d'amortisseur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

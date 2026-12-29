@@ -1,0 +1,61 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:etachoc skos:prefLabel "Etachoc"@en,
+        "Etachoc"@fr ;
+    skos:related wav:novodiac .
+
+wav:incabloc skos:prefLabel "Incabloc"@en,
+        "Incabloc"@fr .
+
+wav:novodiac a skos:Concept ;
+    dcterms:source <https://circulawatches.com/en/blog/Sellita-SW200-1-A-top-class-Swiss-movement>,
+        <https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/>,
+        <https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/>,
+        <https://wornandwound.com/farer-introduces-the-aquamatic-collection-four-new-divers-in-fun-summer-colors/>,
+        <https://www.incabloc.ch/amortisseurs-de-choc/> ;
+    iso-thes:broaderGeneric wav:shock-absorber ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:shock-absorber ;
+    skos:definition "A simplified version of the Incabloc, intended for low-cost calibres: the lyre-shaped spring is replaced by a three-pronged wire spring, held by friction alone and easy to remove."@en,
+        "Version simplifiée de l'Incabloc, destinée aux calibres économiques : le ressort en lyre y est remplacé par un ressort en fil à trois branches, tenu par simple friction et facile à retirer."@fr ;
+    skos:example "ETA 2824-2 in its Standard and Elaborated executions, which usually receive the Novodiac or the Etachoc according to Monochrome; Sellita SW200-1 in its Standard execution, according to Circula; Sellita SW220-1 of the Farer AquaMatic, according to Worn & Wound."@en,
+        "ETA 2824-2 dans ses exécutions Standard et Élaborée, qui reçoivent d'ordinaire le Novodiac ou l'Etachoc selon Monochrome ; Sellita SW200-1 d'exécution Standard, selon Circula ; Sellita SW220-1 de la Farer AquaMatic, selon Worn & Wound."@fr ;
+    skos:inScheme wav:shock-protection-systems,
+        wav:watch-parts ;
+    skos:prefLabel "Novodiac"@en,
+        "Novodiac"@fr ;
+    skos:related wav:etachoc,
+        wav:incabloc ;
+    wao:tradeName "Novodiac" ;
+    wao:tradeNameHolder "Incabloc SA" .
+
+wav:shock-protection-systems skos:prefLabel "Shock absorber systems"@en,
+        "Systèmes d'amortisseur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:shock-absorber skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+

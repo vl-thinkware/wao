@@ -1,0 +1,122 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:alarm-mechanism skos:prefLabel "Alarm mechanism"@en,
+        "Mécanisme de réveil"@fr ;
+    skos:related wav:striking-mechanism .
+
+wav:all-or-nothing-piece iso-thes:broaderPartitive wav:striking-mechanism ;
+    skos:prefLabel "All-or-nothing piece"@en,
+        "Tout-ou-rien"@fr .
+
+wav:carillon skos:prefLabel "Carillon"@en,
+        "Carillon"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:dumb-repeater skos:prefLabel "Dumb repeater"@en,
+        "Répétition à toc"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:five-minute-repeater skos:prefLabel "Five-minute repeater"@en,
+        "Répétition à cinq minutes"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:gong iso-thes:broaderPartitive wav:striking-mechanism ;
+    skos:prefLabel "Gong"@en,
+        "Timbre"@fr .
+
+wav:grande-sonnerie skos:prefLabel "Grande sonnerie"@en,
+        "Grande sonnerie"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:half-quarter-repeater skos:prefLabel "Half-quarter repeater"@en,
+        "Répétition à demi-quarts"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:minute-repeater skos:prefLabel "Minute repeater"@en,
+        "Répétition à minutes"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:passing-strike skos:prefLabel "Passing strike"@en,
+        "Sonnerie en passant"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:petite-sonnerie skos:prefLabel "Petite sonnerie"@en,
+        "Petite sonnerie"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:quarter-repeater skos:prefLabel "Quarter repeater"@en,
+        "Répétition à quarts"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:repeater skos:prefLabel "Repeater"@en,
+        "Répétition"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:striking-hammer iso-thes:broaderPartitive wav:striking-mechanism ;
+    skos:prefLabel "Striking hammer"@en,
+        "Marteau de sonnerie"@fr .
+
+wav:striking-power-reserve-indicator skos:prefLabel "Striking power reserve indicator"@en,
+        "Indicateur de réserve de marche de la sonnerie"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:striking-rack iso-thes:broaderPartitive wav:striking-mechanism ;
+    skos:prefLabel "Striking rack"@en,
+        "Râteau de sonnerie"@fr .
+
+wav:striking-snail iso-thes:broaderPartitive wav:striking-mechanism ;
+    skos:prefLabel "Striking snail"@en,
+        "Limaçon de sonnerie"@fr .
+
+wav:surprise-piece iso-thes:broaderPartitive wav:striking-mechanism ;
+    skos:prefLabel "Surprise piece"@en,
+        "Surprise"@fr .
+
+wav:tact-strike skos:prefLabel "Tact"@en,
+        "Tact"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+wav:westminster-chime skos:prefLabel "Westminster chime"@en,
+        "Carillon Westminster"@fr ;
+    wao:aboutPart wav:striking-mechanism .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complication-mechanisms skos:prefLabel "Complication mechanisms"@en,
+        "Mécanismes de complication"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:striking-mechanism a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2130",
+        "Berner, éd. FH, entrée 3122" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3122&lang=fr>,
+        <https://patents.google.com/patent/CH714380A2/fr> ;
+    iso-thes:broaderPartitive wav:complication-mechanisms ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "striking work"@en,
+        "sonnerie"@fr ;
+    skos:definition "The mechanism that sounds the time, on demand (repeater) or automatically in passing (grande and petite sonnerie), with hammers striking gongs."@en,
+        "Mécanisme qui fait sonner l'heure, à la demande (répétition) ou automatiquement en passant (grande et petite sonnerie), par des marteaux qui frappent des timbres."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Striking mechanism"@en,
+        "Mécanisme de sonnerie"@fr .
+

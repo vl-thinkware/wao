@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wao:windingSystem rdfs:label "winding system"@en,
+        "remontage"@fr ;
+    wao:valueScheme wav:winding-systems .
+
+wav:key-winding skos:inScheme wav:winding-systems ;
+    skos:prefLabel "Key winding"@en,
+        "Remontage à clé"@fr .
+
+wav:pendant-winding skos:inScheme wav:winding-systems ;
+    skos:prefLabel "Pendant winding"@en,
+        "Remontoir au pendant"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:keyless-works skos:prefLabel "Keyless works"@en,
+        "Mécanisme de remontoir et de mise à l'heure"@fr .
+
+wav:manual-winding skos:inScheme wav:winding-systems ;
+    skos:prefLabel "Manual winding"@en,
+        "Remontage manuel"@fr ;
+    skos:topConceptOf wav:winding-systems .
+
+wav:automatic-winding skos:inScheme wav:winding-systems ;
+    skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr ;
+    skos:topConceptOf wav:winding-systems .
+
+wav:winding-systems a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:automatic-winding,
+        wav:manual-winding ;
+    skos:prefLabel "Winding systems"@en,
+        "Remontages"@fr ;
+    skos:scopeNote "Classifies the ways of winding the mainspring of a movement: manual winding (by key, or by the crown, known as pendant winding) and automatic winding. Automatic winding is also a member of the 'Watch parts' thesaurus, where it names the mechanism. The 'winding system' property takes its values from this scheme. Alternative value: only one per calibre. A kind of manual winding states manual winding too; an automatic calibre that can also be wound by hand is classed under 'Automatic winding' alone. This second rule separates, in the 'Movement types' scheme, the automatic movement from the hand-wound movement."@en,
+        "Classe les manières d'armer le ressort de barillet d'un mouvement : remontage manuel (à clé, ou par la couronne, dit remontoir au pendant) et remontage automatique. Le remontage automatique est aussi un membre du thésaurus « Composants de la montre », où il désigne le mécanisme. La propriété « remontage » y prend ses valeurs. Valeur alternative : une seule par calibre. Une sorte du remontage manuel dit aussi le remontage manuel ; un calibre automatique que l'on peut aussi remonter à la main se range sous « Remontage automatique » seul. Cette seconde règle sépare, dans le schéma « Types de mouvement », le mouvement automatique du mouvement à remontage manuel."@fr ;
+    wao:aboutPart wav:automatic-winding,
+        wav:keyless-works .
+

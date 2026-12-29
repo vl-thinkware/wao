@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/world-time">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3402</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3402&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/world-timer/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-complications-watch-education/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">World timer</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Heures du monde</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Heures universelles</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/geographic-complications"/>
+    <skos:definition xml:lang="en">Indication of the time all round the world at once, zone by zone: it is read against a ring that bears the names of cities, usually twenty-four.</skos:definition>
+    <skos:definition xml:lang="fr">Indication de l'heure qu'il est au même moment dans les différents fuseaux du monde : elle se lit en regard d'une couronne qui porte des noms de villes, d'ordinaire vingt-quatre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">World time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Heure universelle</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/world-time-city-ring"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/24-hour-disc"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/city-disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/geographic-complications">
+    <skos:prefLabel xml:lang="en">Geographic complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications géographiques</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-disc">
+    <skos:prefLabel xml:lang="en">24-hour disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des 24 heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/city-disc">
+    <skos:prefLabel xml:lang="en">City disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des villes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/world-time-city-ring">
+    <skos:prefLabel xml:lang="en">City ring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anneau des villes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/world-time"/>
+  </rdf:Description>
+</rdf:RDF>

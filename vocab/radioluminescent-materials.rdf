@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/radioluminescent-materials">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2042</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2750</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2808</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3369</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>ISO 17514:2024, Instruments de mesure du temps — Dépôts photoluminescents — Méthodes d'essais et exigences, aperçu public, introduction</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, aperçu public, § 2 (définitions) et 3.3</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://cdn.standards.iteh.ai/samples/78645/d3c47672ed764832a22e9dd6774e943e/ISO-17514-2024.pdf"/>
+    <dcterms:source rdf:resource="https://cdn.standards.iteh.ai/samples/8330/b6c9072311874d95b22af387b827ce4c/ISO-3157-1991.pdf"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2042&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2750&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2808&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3369&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/luminescent-materials"/>
+    <skos:definition xml:lang="en">Luminescent materials in which the radiation of a radionuclide keeps a crystalline powder, zinc sulphide for example, glowing continuously, with no need of light.</skos:definition>
+    <skos:definition xml:lang="fr">Matières luminescentes dans lesquelles le rayonnement d'un radioélément fait luire en permanence une poudre cristalline, de sulfure de zinc par exemple, sans apport de lumière.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Radioluminescent materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matières radioluminescentes</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The generic term for radium, tritium and promethium luminous paints and for tritium gas tubes; photoluminescent pigments, which are not radioactive, are not covered. ISO 3157:1991 calls 'radioluminescent deposit' the substance in powder form mixed with a binder and fixed on a support, and allowed only tritium and promethium-147 as radionuclides. According to the introduction of ISO 17514:2024, these deposits, once common, are now used only for certain products, and ISO 3157 has been withdrawn.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Générique des peintures lumineuses au radium, au tritium et au prométhium et des tubes de tritium gazeux ; les pigments photoluminescents, non radioactifs, n'en relèvent pas. L'ISO 3157:1991 appelle « dépôt radioluminescent » la substance en poudre mêlée à un liant et fixée sur un support, et n'admettait comme radioéléments que le tritium et le prométhium 147. Selon l'introduction de l'ISO 17514:2024, ces dépôts, courants autrefois, ne servent plus que pour certains produits, et l'ISO 3157 a été retirée.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tritium-gas-tubes">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/radioluminescent-materials"/>
+    <skos:prefLabel xml:lang="en">Tritium gas tubes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tubes de tritium gazeux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/radium-luminous-paint">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/radioluminescent-materials"/>
+    <skos:prefLabel xml:lang="en">Radium luminous paint</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Peinture lumineuse au radium</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tritium-luminous-paint">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/radioluminescent-materials"/>
+    <skos:prefLabel xml:lang="en">Tritium luminous paint</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Peinture lumineuse au tritium</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/luminescent-materials">
+    <skos:prefLabel xml:lang="en">Luminescent materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matières luminescentes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/promethium-luminous-paint">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/radioluminescent-materials"/>
+    <skos:prefLabel xml:lang="en">Promethium luminous paint</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Peinture lumineuse au prométhium</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

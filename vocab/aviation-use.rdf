@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aviation-use">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">pilot's watch</skos:altLabel>
+    <skos:altLabel xml:lang="fr">montre d'aviateur</skos:altLabel>
+    <skos:altLabel xml:lang="fr">montre de pilote</skos:altLabel>
+    <skos:definition xml:lang="en">Watch made for flying and air navigation: highly legible, with a crown that can be worked with gloves, sometimes with hacking seconds or calculating scales; the German observation watches (B-Uhren) are one type.</skos:definition>
+    <skos:definition xml:lang="fr">Montre faite pour le pilotage et la navigation aérienne : très lisible, à couronne maniable avec des gants, parfois à stop-seconde ou à échelles de calcul ; les montres d'observation allemandes (B-Uhren) en sont un type.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Aviation</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aviation</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-uses">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/aviation-use"/>
+    <skos:prefLabel xml:lang="en">Watch uses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Usages de la montre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

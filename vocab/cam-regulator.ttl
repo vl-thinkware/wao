@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:cam-regulator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2826",
+        "Berner, éd. FH, entrée 2875" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2826&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr>,
+        <https://horopedia.org/regulator/>,
+        <https://patents.google.com/patent/US129197A/en>,
+        <https://patents.google.com/patent/US3745763A/en>,
+        <https://vintagewatchstraps.com/regulators.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "cam index regulator"@en,
+        "cam-based micro regulator"@en,
+        "eccentric regulator"@en,
+        "snail cam adjuster"@en,
+        "snail index adjuster"@en,
+        "régulateur de raquette à came"@fr ;
+    skos:broader wav:index-regulation ;
+    skos:definition "A fine-adjustment device in which the index is moved slightly by turning a cam against its tail; the cam, spiral or eccentric in shape, pivots on the bridge."@en,
+        "Dispositif de réglage fin où l'on déplace un peu la raquette en tournant une came contre sa queue ; la came, en spirale ou excentrique, pivote sur le pont."@fr ;
+    skos:editorialNote "The English label is composed, on the pattern of 'Swan-neck regulator'. Vintage Watch Straps, in passing, speaks of a 'cam based micro regulator', whatever the cam; its 'snail cam adjuster' and the 'snail index adjuster' of the Berner dictionary (entry 2875, whose English is a translation) fit the spiral cam only. Patent US3745763 and Horopedia speak of an 'eccentric' that acts on the index, patent US129197 of an 'adjusting-cam'."@en,
+        "Le libellé anglais est composé, sur le modèle de « Swan-neck regulator ». Vintage Watch Straps parle en passant d'un « cam based micro regulator », quelle que soit la came ; son « snail cam adjuster » et le « snail index adjuster » du Berner (entrée 2875, dont l'anglais est une traduction) ne conviennent qu'à la came en spirale. Le brevet US3745763 et Horopedia parlent d'un « eccentric » qui agit sur la raquette, le brevet US129197 d'une « adjusting-cam »."@fr ;
+    skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Cam regulator"@en,
+        "Raquette à came"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:index-regulation skos:prefLabel "Index regulation"@en,
+        "Réglage par raquette"@fr .
+
+wav:regulator-types skos:prefLabel "Regulating systems"@en,
+        "Systèmes de réglage"@fr .
+

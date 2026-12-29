@@ -1,0 +1,81 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:windingSystem rdfs:label "winding system"@en,
+        "remontage"@fr ;
+    wao:aboutPart wav:keyless-works .
+
+wav:setting-lever iso-thes:broaderPartitive wav:keyless-works ;
+    skos:prefLabel "Setting lever"@en,
+        "Tirette"@fr .
+
+wav:setting-mechanism iso-thes:broaderPartitive wav:keyless-works ;
+    skos:prefLabel "Hand-setting mechanism"@en,
+        "Mécanisme de mise à l'heure"@fr .
+
+wav:sliding-pinion iso-thes:broaderPartitive wav:keyless-works ;
+    skos:prefLabel "Sliding pinion"@en,
+        "Pignon coulant"@fr .
+
+wav:winding-mechanism iso-thes:broaderPartitive wav:keyless-works ;
+    skos:prefLabel "Winding mechanism"@en,
+        "Mécanisme de remontage"@fr .
+
+wav:winding-stem iso-thes:broaderPartitive wav:keyless-works ;
+    skos:prefLabel "Winding stem"@en,
+        "Tige de remontoir"@fr .
+
+wav:winding-systems skos:prefLabel "Winding systems"@en,
+        "Remontages"@fr ;
+    wao:aboutPart wav:keyless-works .
+
+wav:yoke iso-thes:broaderPartitive wav:keyless-works ;
+    skos:prefLabel "Yoke"@en,
+        "Bascule"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:keyless-works a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2130",
+        "Berner, éd. FH, entrée 316",
+        "Berner, éd. FH, entrée 3288" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=316&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3288&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3294&lang=en>,
+        <https://timeandtidewatches.com/watch-movement-parts-watch-education/>,
+        <https://vintagewatchstraps.com/keylesswork.php>,
+        <https://watchesbysjx.com/2026/08/keyless-works-explained.html> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "keyless work"@en,
+        "winding and setting mechanism"@en,
+        "remontoir et mise à l'heure"@fr ;
+    skos:definition "The parts worked by the crown and its stem that wind the mainspring and set the hands (and, on some calibres, correct the date)."@en,
+        "Ensemble des pièces actionnées par la couronne et sa tige, qui servent à remonter le ressort et à mettre les aiguilles à l'heure (et, selon les calibres, à corriger la date)."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Keyless works"@en,
+        "Mécanisme de remontoir et de mise à l'heure"@fr .
+

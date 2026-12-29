@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:secular-perpetual-calendar a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2789" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2789&lang=fr>,
+        <https://monochrome-watches.com/glossary/secular-perpetual-calendar/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Secular calendar"@en,
+        "Calendrier séculaire"@fr,
+        "Quantième perpétuel séculaire"@fr ;
+    skos:broader wav:perpetual-calendar ;
+    skos:definition "Perpetual calendar that also omits by itself 29 February in century years that are not leap years (2100, 2200, 2300), following the rule of the Gregorian calendar."@en,
+        "Quantième perpétuel qui supprime aussi de lui-même le 29 février des années séculaires non bissextiles (2100, 2200, 2300), selon la règle du calendrier grégorien."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Secular perpetual calendar"@en,
+        "Quantième séculaire"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:calendar-mechanism skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:perpetual-calendar skos:prefLabel "Perpetual calendar"@en,
+        "Quantième perpétuel"@fr .
+

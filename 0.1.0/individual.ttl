@@ -1,0 +1,341 @@
+# Watch Anatomy Ontology, 'individual' module.
+
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+wav:exclusive-interventions a skos:Collection ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:member wav:reworked,
+        wav:undetermined-intervention,
+        wav:untouched ;
+    skos:prefLabel "'Untouched', 'Intervention undetermined' or 'Refinished, restored or modified': each excludes the others"@en,
+        "« Non retravaillé », « Intervention non déterminée » ou « Refait, restauré ou modifié » : chacun exclut les autres"@fr .
+
+wav:faded a skos:Concept ;
+    dcterms:source <https://italianwatchspotter.com/ghost-bezel-and-ghost-dial-when-a-flaw-becomes-a-pride/?lang=en>,
+        <https://www.fratellowatches.com/speedmaster-tropical-dial-parade/>,
+        <https://www.fratellowatches.com/watch-restoration-seiko-7002-dive-watch/>,
+        <https://www.lesrhabilleurs.com/2018/06/montres-anciennes-nostalgie/>,
+        <https://www.sothebys.com/en/buy/watches/rolex/_rolex-reference-65361-submariner-small-crown-james-bond-a-stainless-steel-automatic-wristwatch-circa-1959-b4c8> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "ghost bezel"@en,
+        "ghost dial"@en,
+        "passé"@fr ;
+    skos:broader wav:patinated ;
+    skos:definition "Condition of a part fitted to an individual watch whose colour has lightened or washed out with time, light and wear, without turning brown: typically an aluminium bezel insert, black or coloured, turned grey, bluish or pastel."@en,
+        "État d'une pièce montée sur un exemplaire dont la couleur s'est éclaircie ou affadie avec le temps, la lumière et l'usage, sans virer au brun : typiquement un insert de lunette en aluminium, noir ou de couleur, devenu gris, bleuté ou pastel."@fr ;
+    skos:inScheme wav:conditions ;
+    skos:prefLabel "Faded"@en,
+        "Délavé"@fr ;
+    skos:scopeNote "A black that has turned brown is called tropical."@en,
+        "Un noir qui a viré au brun se dit tropical."@fr .
+
+wav:redial a skos:Concept ;
+    dcterms:source <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://verygoodlord.com/comment-bien-acheter-une-montre-vintage-occasion/>,
+        <https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/>,
+        <https://wornandwound.com/opinion-fake-watches-arent-the-problem-you-think-they-are/>,
+        <https://www.fratellowatches.com/vintage-watches-the-iwc-309-brings-calatrava-looks-at-a-fraction-of-the-price/>,
+        <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/>,
+        <https://www.vintagewatchstraps.com/dialsandhands.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "repainted dial"@en,
+        "cadran refait"@fr ;
+    skos:broader wav:reworked ;
+    skos:definition "Status of a dial fitted to an individual watch: its original finish has been stripped, then it has been repainted and its markings reprinted."@en,
+        "Statut d'un cadran monté sur un exemplaire : sa finition d'origine a été retirée, puis il a été repeint et ses inscriptions réimprimées."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Redial"@en,
+        "Cadran repeint"@fr .
+
+wav:relumed a skos:Concept ;
+    dcterms:source <https://passion-horlogere.com/vulcain-diver-vintage/>,
+        <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://timeandtidewatches.com/vintage-watch-terms-glossary/>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
+        <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:broader wav:reworked ;
+    skos:definition "Status of a part fitted to an individual watch (dial, hands): the luminous compound it carried has been removed and replaced with new compound."@en,
+        "Statut d'une pièce montée sur un exemplaire (cadran, aiguilles) : la matière luminescente qu'elle portait a été retirée et remplacée par une nouvelle."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Relumed"@en,
+        "Relumé"@fr .
+
+wav:tropical a skos:Concept ;
+    dcterms:source <https://catalog.antiquorum.swiss/en/lots/tudor-ref-7924-oyster-prince-submariner-lot-377-134>,
+        <https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/>,
+        <https://www.fratellowatches.com/speedmaster-tropical-dial-parade/>,
+        <https://www.lesrhabilleurs.com/2017/07/montre-cadran-tropical/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "tropical dial"@en,
+        "cadran tropical"@fr ;
+    skos:broader wav:patinated ;
+    skos:definition "Condition of a part fitted to an individual watch, most often a dial, whose original black has turned brown, chiefly under ultraviolet light, sometimes with humidity as well."@en,
+        "État d'une pièce montée sur un exemplaire, le plus souvent un cadran, dont le noir d'origine a viré au brun, surtout sous l'effet des rayons ultraviolets, parfois aussi de l'humidité."@fr ;
+    skos:inScheme wav:conditions ;
+    skos:prefLabel "Tropical"@en,
+        "Tropical"@fr .
+
+wav:aftermarket-part a skos:Concept ;
+    dcterms:source <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://www.chronotempus.com/investir-dans-des-montres-de-collections-est-ce-vraiment-rentable/>,
+        <https://www.fratellowatches.com/watch-restoration-seiko-7002-dive-watch/>,
+        <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/>,
+        <https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "aftermarket"@en,
+        "pièce d'un tiers"@fr ;
+    skos:definition "Status of a part fitted to an individual watch: it was not on the watch when it left the factory and does not come from the manufacturer of the watch, but from a third party (aftermarket dial, hands, bezel insert or bracelet)."@en,
+        "Statut d'une pièce montée sur un exemplaire : elle ne l'équipait pas à sa sortie de fabrique et ne vient pas du fabricant de la montre, mais d'un tiers (cadran, aiguilles, insert de lunette ou bracelet d'un autre fournisseur)."@fr ;
+    skos:editorialNote "The French label joins an ordinary noun to a word read on two French sites: Chronotempus says « aftermarket » of a leather strap that is not the original one, and the discussion below an article of Les Rhabilleurs says it of a bezel insert (« insert aftermarket »). The alternative label « pièce d'un tiers » is composed."@en,
+        "Le libellé français joint un nom ordinaire à un mot lu sur deux sites français : Chronotempus dit « aftermarket » d'un bracelet en cuir qui n'est pas d'origine, et la discussion qui suit un article des Rhabilleurs le dit d'un insert de lunette (« insert aftermarket »). Le libellé alternatif « pièce d'un tiers » est composé."@fr ;
+    skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Aftermarket part"@en,
+        "Pièce aftermarket"@fr ;
+    skos:scopeNote "It is the part that comes from a third party, not the work, although the trade also calls 'aftermarket' the stones set on a watch after it left the factory. A part of the manufacturer on which a third party has set stones or applied a coating keeps its own originality status: the work is an intervention ('Refinished, restored or modified')."@en,
+        "C'est la pièce qui vient d'un tiers, non le travail, bien que le commerce anglophone dise aussi « aftermarket » des pierres serties sur une montre après sa sortie de fabrique. Une pièce du fabricant sur laquelle un tiers a serti des pierres ou appliqué un revêtement garde son propre statut d'originalité : ce travail est une intervention (« Refait, restauré ou modifié »)."@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:original-to-the-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2417" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2417&lang=fr>,
+        <https://monochrome-watches.com/vintage-corner-case-study-on-original-condition-for-vintage-watches-omega-seamaster-300>,
+        <https://montrevintage.fr/cadran-refait-montre-vintage/>,
+        <https://wristreview.com/golden-era-important-originality/>,
+        <https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "original"@en,
+        "d'origine"@fr ;
+    skos:definition "Status of a part fitted to an individual watch: it is the one the watch had when it left the factory, whether or not it has been reworked since."@en,
+        "Statut d'une pièce montée sur un exemplaire : elle est celle qui l'équipait à sa sortie de fabrique, qu'elle ait été retravaillée depuis ou non."@fr ;
+    skos:editorialNote "The preferred labels name the watch, or the fitting, because 'original' alone is often heard as 'not reworked'. 'Original to the watch' was read on one page of the press and on a dealer's page; the French label only on a site that also sells watches."@en,
+        "Les libellés préférés disent la montre, ou le montage, parce que « d'origine » seul s'entend souvent comme « non retravaillé ». « Original to the watch » a été lu sur une page de presse et sur celle d'un marchand ; le libellé français, seulement sur un site qui vend aussi des montres."@fr ;
+    skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Original to the watch"@en,
+        "Monté d'origine"@fr ;
+    skos:scopeNote "Collectors often mean more by 'original': the part the watch left the factory with, and not reworked since. That sense takes two statements, this status and 'Untouched'. In the parts trade, on the other hand, a « pièce d'origine » (genuine part) is one that comes from the manufacturer; the Berner dictionary gives « d'origine » only this sense of guaranteed provenance. A service part is genuine in that sense, without having this status."@en,
+        "Les collectionneurs entendent souvent davantage par « d'origine » : la pièce que la montre avait à sa sortie de fabrique, et qui n'a pas été retravaillée depuis. Ce sens demande deux énoncés, ce statut et « Non retravaillé ». Dans le commerce des fournitures, en revanche, « pièce d'origine » désigne une pièce qui vient du fabricant ; le Berner ne donne à « d'origine » que ce sens de provenance garantie. Une pièce de service est d'origine en ce sens-là, sans avoir ce statut."@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:oxidised a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2442" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2442&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Condition of a metal part fitted to an individual watch that has been attacked by oxidation, usually through moisture: rust on hands or other steel parts, stains."@en,
+        "État d'une pièce métallique montée sur un exemplaire qu'a attaquée l'oxydation, en général sous l'effet de l'humidité : rouille des aiguilles ou d'autres pièces en acier, taches."@fr ;
+    skos:inScheme wav:conditions ;
+    skos:prefLabel "Oxidised"@en,
+        "Oxydé"@fr ;
+    skos:scopeNote "An oxidation produced on purpose by a treatment (blueing, anodising) is a surface treatment, not a condition."@en,
+        "Une oxydation obtenue à dessein par un traitement (bleuissage, anodisation) est un traitement de surface, pas un état."@fr ;
+    skos:topConceptOf wav:conditions .
+
+wav:period-replacement a skos:Concept ;
+    dcterms:source <https://www.bobswatches.com/rolex-blog/editorial/rolex-replacement-parts-and-value.html>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Status of a part fitted to an individual watch: a genuine part from the manufacturer, correct for the model and period of the watch, but fitted later in place of the original one."@en,
+        "Statut d'une pièce montée sur un exemplaire : pièce authentique du fabricant, conforme au modèle et à l'époque de l'exemplaire, mais montée plus tard à la place de celle d'origine."@fr ;
+    skos:editorialNote "The French label is composed. Two pages of Verygoodlord on buying vintage or second-hand watches speak of parts « d'époque » and « de service », without a name for a genuine part of the period fitted later."@en,
+        "Le libellé français est composé. Deux pages de Verygoodlord sur l'achat de montres anciennes ou d'occasion parlent de pièces « d'époque » et « de service », sans nom pour une pièce authentique d'époque montée plus tard."@fr ;
+    skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Period-correct replacement"@en,
+        "Remplacement d'époque"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:service-part a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/vintage-corner-case-study-on-original-condition-for-vintage-watches-omega-seamaster-300>,
+        <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://speedmaster101.com/blog/why-dont-we-want-service-parts-a-quick-guide-for-a-newcomer/>,
+        <https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "service dial"@en,
+        "service hands"@en,
+        "aiguilles de service"@fr,
+        "cadran de service"@fr ;
+    skos:definition "Status of a part fitted to an individual watch: a replacement part supplied by the manufacturer, made later than the watch and fitted during a service; being of a later execution, it may differ from the original one."@en,
+        "Statut d'une pièce montée sur un exemplaire : pièce de rechange fournie par le fabricant, de fabrication postérieure à l'exemplaire, montée lors d'une révision ; d'une exécution plus tardive, elle peut différer de celle d'origine."@fr ;
+    skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Service part"@en,
+        "Pièce de service"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:spider-cracked a skos:Concept ;
+    dcterms:source <https://fratellowatches.com/spider-dial-watches-pencils-17> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "spider dial"@en ;
+    skos:definition "Condition of a dial fitted to an individual watch whose lacquer has crazed into a fine web of cracks, like a spider's web."@en,
+        "État d'un cadran monté sur un exemplaire dont la laque s'est fendillée en un fin réseau de craquelures, comme une toile d'araignée."@fr ;
+    skos:editorialNote "The French label is composed on the definition. No French source that names this condition was read: neither the lexicon of Verygoodlord nor the article of Les Rhabilleurs on tropical dials has a name for it."@en,
+        "Le libellé français est composé sur la définition. Aucune source française qui nomme cet état n'a été lue : ni le lexique de Verygoodlord ni l'article des Rhabilleurs sur les cadrans tropicaux n'ont de nom pour lui."@fr ;
+    skos:example "Glossy lacquered dials of the 1980s, for example on Rolex Submariner and GMT-Master watches."@en,
+        "Cadrans laqués brillants des années 1980, par exemple sur des Rolex Submariner et GMT-Master."@fr ;
+    skos:inScheme wav:conditions ;
+    skos:prefLabel "Spider"@en,
+        "Craquelé"@fr ;
+    skos:topConceptOf wav:conditions .
+
+wav:undetermined-originality a skos:Concept ;
+    dcterms:source <https://speedmaster101.com/blog/aq-auction-november-2021/>,
+        <https://www.getty.edu/publications/categories-description-works-art/general-guidelines/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "originality undetermined"@en,
+        "originalité non déterminée"@fr ;
+    skos:definition "Status of a part fitted to an individual watch: examination and the available sources do not allow one to say where it comes from, that is, whether it is original, a period-correct replacement, a service part or an aftermarket part."@en,
+        "Statut d'une pièce montée sur un exemplaire : l'examen et les sources disponibles ne permettent pas de dire d'où elle vient, c'est-à-dire si elle est d'origine, un remplacement d'époque, une pièce de service ou une pièce d'un tiers."@fr ;
+    skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Undetermined"@en,
+        "Non déterminé"@fr ;
+    skos:scopeNote "A state-of-knowledge value, in the manner of the 'unknown' and 'undetermined' values allowed by the Getty's Categories for the Description of Works of Art: it says that the question has been asked and remains open, which the absence of a status does not say. An established status replaces it. It speaks only of where the part comes from: an intervention on a part of undetermined origin is stated beside it, and a doubt about an intervention is 'Intervention undetermined'."@en,
+        "Valeur d'état des connaissances, à la manière des valeurs « unknown » et « undetermined » qu'admettent les Categories for the Description of Works of Art du Getty : elle dit que la question a été posée et reste ouverte, ce que l'absence de statut ne dit pas. Un statut établi la remplace. Elle ne parle que de la provenance de la pièce : une intervention sur une pièce de provenance non déterminée se dit à côté d'elle, et un doute sur une intervention est « Intervention non déterminée »."@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:undetermined-intervention a skos:Concept ;
+    dcterms:source <https://speedmaster101.com/blog/aq-auction-november-2021/>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
+        <https://www.getty.edu/publications/categories-description-works-art/general-guidelines/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Status of a part fitted to an individual watch: examination and the available sources do not allow one to say whether it has been reworked since it was made."@en,
+        "Statut d'une pièce montée sur un exemplaire : l'examen et les sources disponibles ne permettent pas de dire si elle a été retravaillée depuis sa fabrication."@fr ;
+    skos:editorialNote "The label is composed in both languages, on that of 'Undetermined' among the originality statuses."@en,
+        "Le libellé est composé dans les deux langues, sur celui de « Non déterminé » parmi les statuts d'originalité."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Intervention undetermined"@en,
+        "Intervention non déterminée"@fr ;
+    skos:scopeNote "A state-of-knowledge value, like 'Undetermined' among the originality statuses: it says that the question has been asked and remains open, which the absence of a status does not say. An established status replaces it. The specialist press notes that some restorations have become hard, sometimes impossible, to detect."@en,
+        "Valeur d'état des connaissances, comme « Non déterminé » parmi les statuts d'originalité : elle dit que la question a été posée et reste ouverte, ce que l'absence de statut ne dit pas. Un statut établi la remplace. La presse spécialisée relève que certaines restaurations sont devenues difficiles, parfois impossibles, à déceler."@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+
+wav:untouched a skos:Concept ;
+    dcterms:source <https://quillandpad.com/2018/09/22/why-i-pimped-my-rolex-archive/>,
+        <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://wornandwound.com/opinion-fake-watches-arent-the-problem-you-think-they-are/>,
+        <https://wornandwound.com/talking-vintage-watch-restoration-ethics-with-james-lamdin-eric-ku-and-eric-wind/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Status of a part fitted to an individual watch: a part that has not been reworked since it was made, neither refinished, nor relumed, nor restored, nor modified."@en,
+        "Statut d'une pièce montée sur un exemplaire : pièce qui n'a pas été retravaillée depuis sa fabrication, ni refaite, ni relumée, ni restaurée, ni modifiée."@fr ;
+    skos:editorialNote "The French label is composed on the definition. One French page was read, that of a dealer: it says « jamais touché » (never touched) of a dial that it calls original."@en,
+        "Le libellé français est composé sur la définition. Une page française a été lue, celle d'un marchand : elle dit « jamais touché » d'un cadran qu'elle appelle original."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Untouched"@en,
+        "Non retravaillé"@fr ;
+    skos:scopeNote "It says nothing of wear: an untouched part may be worn, patinated or damaged. Nor does it say where the part comes from: a service dial may be untouched. 'Unpolished', said of a case, says less: it rules out the polishing only. The specialist press reports a dealer's objection to the word: whoever has not owned the watch since new cannot be certain of it."@en,
+        "Ce statut ne dit rien de l'usure : une pièce non retravaillée peut être usée, patinée ou abîmée. Il ne dit pas non plus d'où elle vient : un cadran de service peut être non retravaillé. « Unpolished » (non poli), dit d'une boîte, dit moins : il n'exclut que le polissage. La presse spécialisée rapporte l'objection d'un marchand à ce mot : qui n'a pas possédé la montre depuis qu'elle est neuve ne peut en être certain."@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+
+wav:patinated a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2488" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2488&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/>,
+        <https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
+        <https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-ref-105-002-62-sc-a-stainless> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Condition of a part fitted to an individual watch whose tint or surface has changed slowly and naturally over time: yellowed or browned luminous compound, darkened dial or metal."@en,
+        "État d'une pièce montée sur un exemplaire dont la teinte ou la surface s'est modifiée lentement et naturellement avec le temps : matière luminescente jaunie ou brunie, cadran ou métal assombri."@fr ;
+    skos:inScheme wav:conditions ;
+    skos:prefLabel "Patinated"@en,
+        "Patiné"@fr ;
+    skos:scopeNote "General term: faded and tropical name particular forms of it. A patina produced on purpose is not a condition: given to the part when it was made, it is a surface treatment; given to it afterwards, it is an intervention."@en,
+        "Terme général : délavé et tropical en nomment des formes particulières. Une patine obtenue à dessein n'est pas un état : donnée à la pièce lors de sa fabrication, c'est un traitement de surface ; donnée après coup, c'est une intervention."@fr ;
+    skos:topConceptOf wav:conditions .
+
+wav:reworked a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2923" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2923&lang=fr>,
+        <https://quillandpad.com/2018/09/22/why-i-pimped-my-rolex-archive/>,
+        <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://www.fratellowatches.com/rolex-daytona-116520-52mondayz-week-11-2020/>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
+        <https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "refinished or restored"@en,
+        "reworked"@en,
+        "refait ou restauré"@fr,
+        "retravaillé"@fr ;
+    skos:definition "Status of a part fitted to an individual watch: a part reworked after it was made and no longer as made (repainted dial, renewed luminous compound, repolished or laser-welded case, coating applied or stones set afterwards), wherever the part comes from and whoever did the work."@en,
+        "Statut d'une pièce montée sur un exemplaire : pièce retravaillée après sa fabrication, qui n'est plus dans l'état où elle a été faite (cadran repeint, matière luminescente refaite, boîte repolie ou rechargée au laser, revêtement appliqué ou pierres serties après coup), d'où qu'elle vienne et quel que soit l'auteur du travail."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Refinished, restored or modified"@en,
+        "Refait, restauré ou modifié"@fr ;
+    skos:scopeNote "The Berner dictionary keeps « restauration » (restoration) for returning a piece to its initial state, preferably with the techniques and materials of its period; the status also covers rework that departs from this, and changes that were never meant to restore anything. It says nothing of where the part comes from, which 'originality status' states."@en,
+        "Le Berner réserve « restauration » à la remise d'une pièce dans son état initial, de préférence avec les techniques et les matériaux de son époque ; le statut couvre aussi les reprises qui s'en écartent, et les changements qui ne visaient pas à restaurer. Il ne dit rien de la provenance de la pièce, que donne « statut d'originalité »."@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+
+wav:conditions a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    skos:hasTopConcept wav:oxidised,
+        wav:patinated,
+        wav:spider-cracked ;
+    skos:prefLabel "Conditions"@en,
+        "États"@fr ;
+    skos:scopeNote "Physical condition of a part fitted to an individual watch, due to age or use. It is observed on an individual, never on a type (configuration, component). A human intervention (repainted dial, renewed luminous compound) is a matter of intervention status, not of condition. The 'condition' property takes its values from this scheme. Cumulative values: one part may be both patinated and crazed."@en,
+        "État physique d'une pièce montée sur un exemplaire, dû au temps ou à l'usage. Il se constate sur un individu, jamais sur un type (configuration, composant). Une intervention humaine (cadran repeint, matière luminescente refaite) relève de l'intervention subie, pas de l'état. La propriété « état » y prend ses valeurs. Valeurs cumulatives : une même pièce peut être patinée et craquelée."@fr ;
+    wao:aboutPart wav:watch .
+
+wav:intervention-statuses a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:hasTopConcept wav:reworked,
+        wav:undetermined-intervention,
+        wav:untouched ;
+    skos:prefLabel "Intervention statuses"@en,
+        "Interventions subies"@fr ;
+    skos:scopeNote "What was done to a part fitted to an individual watch after the part was made: refinished, restored or modified, untouched, or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component). The 'intervention status' property takes its values from this scheme. Mixed reading: several interventions on one part combine; 'Untouched', 'Intervention undetermined' and 'Refinished, restored or modified', with the kinds of the latter, exclude one another. No value says where the part comes from, which belongs to the 'Originality statuses' scheme, nor who carried out the work, the maker or a third party. Replacing a part is not an intervention on it: the part fitted in its place has its own originality status, and its own intervention status. Stated gaps: that one kind of intervention only is ruled out or in doubt (a case said to be unpolished, a luminous compound said to be the original one) has no value; whether a cleaning is an intervention is not settled. The effects of age and use belong to the 'Conditions' scheme."@en,
+        "Ce qu'a subi une pièce montée sur un exemplaire depuis qu'elle a été fabriquée : refaite, restaurée ou modifiée, non retravaillée, ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant). La propriété « intervention subie » y prend ses valeurs. Lecture mixte : plusieurs interventions sur une même pièce se combinent ; « Non retravaillé », « Intervention non déterminée » et « Refait, restauré ou modifié », avec les sortes de ce dernier, s'excluent. Aucune valeur ne dit d'où vient la pièce, ce qui relève du schéma « Statuts d'originalité », ni qui a fait le travail, le fabricant ou un tiers. Remplacer une pièce n'est pas une intervention sur elle : celle qui est montée à sa place a son propre statut d'originalité et ses propres interventions. Manques reconnus : qu'une seule sorte d'intervention soit exclue ou mise en doute (une boîte dite non polie, une matière luminescente dite d'origine) n'a pas de valeur ; savoir si un nettoyage est une intervention n'est pas tranché. Les effets du temps et de l'usage relèvent du schéma « États »."@fr ;
+    wao:aboutPart wav:watch .
+
+wav:originality-statuses a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    skos:hasTopConcept wav:aftermarket-part,
+        wav:original-to-the-watch,
+        wav:period-replacement,
+        wav:service-part,
+        wav:undetermined-originality ;
+    skos:prefLabel "Originality statuses"@en,
+        "Statuts d'originalité"@fr ;
+    skos:scopeNote "Where a part fitted to an individual watch comes from, with regard to what the watch was when it left the factory: the part it had then, a part fitted since (period-correct replacement, service part, aftermarket part), or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component), which is common to all the watches of that type. The 'originality status' property takes its values from this scheme. Alternative values: a part comes from one place only. An intervention on the part (repainted dial, renewed luminous compound, repolished case) belongs to the 'Intervention statuses' scheme. Stated gap: that a part is not the original one, without its being known which kind of replacement it is, has no value; nor has a genuine part of the right period that is not correct for the model."@en,
+        "D'où vient une pièce montée sur un exemplaire, au regard de ce qu'il était à sa sortie de fabrique : la pièce qu'il avait alors, une pièce montée depuis (remplacement d'époque, pièce de service, pièce aftermarket), ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant), commun à tous les exemplaires de ce type. La propriété « statut d'originalité » y prend ses valeurs. Valeurs alternatives : une pièce n'a qu'une provenance. Une intervention sur la pièce (cadran repeint, matière luminescente refaite, boîte repolie) relève du schéma « Interventions subies ». Manque reconnu : qu'une pièce n'est pas celle d'origine, sans que l'on sache de quelle sorte de remplacement il s'agit, n'a pas de valeur ; une pièce authentique, de la bonne époque mais non conforme au modèle, n'en a pas non plus."@fr ;
+    wao:aboutPart wav:watch .
+
+<https://w3id.org/wao/individual> a owl:Ontology ;
+    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Watch Anatomy Ontology: individual watch vocabulary"@en,
+        "Watch Anatomy Ontology : vocabulaire de l'exemplaire"@fr ;
+    vann:preferredNamespacePrefix "wav" ;
+    vann:preferredNamespaceUri "https://w3id.org/wao/vocab/" ;
+    rdfs:comment "The originality statuses, the intervention statuses and the conditions of the parts of an individual watch. Experimental module. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker."@en,
+        "Les statuts d'originalité, les statuts d'intervention et les états des pièces d'un exemplaire. Module expérimental. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger."@fr ;
+    rdfs:seeAlso <https://watchanatomyontology.org/> ;
+    owl:imports <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+

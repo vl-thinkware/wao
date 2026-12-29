@@ -1,0 +1,203 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pawl-winding",
+      "skos:inScheme": {
+        "@id": "wav:reverser-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pawl winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage à cliquets"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:reverser-types"
+      }
+    },
+    {
+      "@id": "wav:reverser-wheels",
+      "skos:inScheme": {
+        "@id": "wav:reverser-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser wheels"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roues d'inversion"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:reverser-types"
+      }
+    },
+    {
+      "@id": "wav:sliding-pinion-reverser",
+      "skos:inScheme": {
+        "@id": "wav:reverser-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sliding-pinion reverser"
+        },
+        {
+          "@language": "fr",
+          "@value": "Inverseur à translation"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:reverser-types"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:reverser",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser"
+        },
+        {
+          "@language": "fr",
+          "@value": "Inverseur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:magic-lever",
+      "skos:inScheme": {
+        "@id": "wav:reverser-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Magic Lever"
+        },
+        {
+          "@language": "fr",
+          "@value": "Magic Lever"
+        }
+      ]
+    },
+    {
+      "@id": "wav:reverser-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:pawl-winding"
+        },
+        {
+          "@id": "wav:reverser-wheels"
+        },
+        {
+          "@id": "wav:sliding-pinion-reverser"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'inverseur"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the devices which, in automatic winding, transmit the rotation of the oscillating weight to the barrel while bringing it to a single direction: reverser wheels, sliding-pinion reverser, pawl winding (including the Magic Lever). The winding direction belongs to the 'Winding directions' scheme. The 'reverser type' property takes its values from this scheme. Alternative value: only one per calibre, the most specific."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les dispositifs qui, dans un remontage automatique, transmettent au barillet la rotation de la masse oscillante en la ramenant à un seul sens : roues d'inversion, inverseur à translation, remontage à cliquets (dont le Magic Lever). Le sens du remontage relève du schéma « Sens du remontage ». La propriété « type d'inverseur » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:reverser"
+      }
+    },
+    {
+      "@id": "wao:reverserType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "reverser type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type d'inverseur"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:reverser-types"
+      }
+    }
+  ]
+}

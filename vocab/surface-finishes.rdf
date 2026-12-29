@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-finishes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gloss-finish"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/grained-finish"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/matt-finish"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/satin-finish"/>
+    <skos:prefLabel xml:lang="en">Surface finishes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Finitions de surface</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies surface states, that is, the look given to a whole surface, whatever the part (case, bracelet, dial, hands, bridges, main plate, wheels): the satin finish and its kinds (straight, circular and sunburst), the grained finish and its kinds (sandblasted, bead-blasted), and the matt and gloss finishes, which state a look and nothing of what gives it; the polished finish, the gloss obtained by polishing, is a kind of the gloss finish and has its own kinds (mirror polish, black polish, Zaratsu polishing). The criterion is what is seen of a whole surface: a shine, a grain, or the fine, close lines of an abrasive that cover the whole surface. The three kinds of satin finish are those the Berner dictionary gives (straight, circular, sunburst); any other design made of bands, repeated circles, curved rays, cut grooves or relief (Côtes de Genève, perlage, snailing, azurage, guilloché) belongs to the 'Surface decorations' scheme. A deposited layer or a transformation of the surface (gilding, rhodium plating, PVD, lacquer, bluing) belongs to the 'Surface treatments' scheme and combines with a finish. The Berner dictionary counts several of these states among the decorations of the movement (sandblasting, straight smoothing): they are gathered here because they qualify the whole surface. The 'surface finish', 'case finish' and 'dial finish' properties take their values from this scheme. Cumulative values: one part often alternates polished and satin surfaces.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les états de surface, c'est-à-dire l'aspect donné à toute une surface, quelle que soit la pièce (boîte, bracelet, cadran, aiguilles, ponts, platine, roues) : le satiné et ses sortes (satiné droit, satiné circulaire, satiné soleil), le grené et ses sortes (sablé, microbillé), le mat et le brillant, qui disent un aspect et rien de ce qui le donne ; le poli, brillant obtenu par polissage, est une sorte du brillant et a ses propres sortes (poli miroir, poli noir, polissage Zaratsu). Le critère est ce que l'on voit d'une surface entière : un éclat, un grain, ou les traits fins et serrés d'un abrasif, qui couvrent toute la surface. Les trois sortes de satiné sont celles que le Berner donne au satinage (droit, circulaire, soleil) ; tout autre tracé fait de bandes, de cercles répétés, de rayons arqués, de sillons taillés ou de relief (Côtes de Genève, perlage, colimaçonnage, azuré, guilloché) relève du schéma « Décors de surface ». Une couche déposée ou une transformation de la surface (dorure, rhodiage, PVD, laque, bleuissage) relève du schéma « Traitements de surface » et se combine avec une finition. Le Berner compte plusieurs de ces états parmi les décors du mouvement (sablage, adouci droit) : ils sont réunis ici parce qu'ils qualifient la surface entière. Les propriétés « finition de surface », « finition de la boîte » et « finition du cadran » y prennent leurs valeurs. Valeurs cumulatives : une même pièce alterne souvent des surfaces polies et des surfaces satinées.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/polished-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Polished finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poli</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/zaratsu-polish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Zaratsu polishing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Polissage Zaratsu</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/grained-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Grained finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Grené</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/satin-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Satin finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Satiné</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceFinish">
+    <rdfs:label xml:lang="en">surface finish</rdfs:label>
+    <rdfs:label xml:lang="fr">finition de surface</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseFinish">
+    <rdfs:label xml:lang="en">case finish</rdfs:label>
+    <rdfs:label xml:lang="fr">finition de la boîte</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/matt-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Matt finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mat</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gloss-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Gloss finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Brillant</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sunburst-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Sunburst finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Satiné soleil</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#dialFinish">
+    <rdfs:label xml:lang="en">dial finish</rdfs:label>
+    <rdfs:label xml:lang="fr">finition du cadran</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/black-polish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Black polish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poli noir</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bead-blasted-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Bead-blasted finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Microbillé</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/straight-satin-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Straight satin finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Satiné droit</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sandblasted-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Sandblasted finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sablé</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/circular-satin-finish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Circular satin finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Satiné circulaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mirror-polish">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Mirror polish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poli miroir</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

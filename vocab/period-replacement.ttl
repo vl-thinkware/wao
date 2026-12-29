@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:period-replacement a skos:Concept ;
+    dcterms:source <https://www.bobswatches.com/rolex-blog/editorial/rolex-replacement-parts-and-value.html>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Status of a part fitted to an individual watch: a genuine part from the manufacturer, correct for the model and period of the watch, but fitted later in place of the original one."@en,
+        "Statut d'une pièce montée sur un exemplaire : pièce authentique du fabricant, conforme au modèle et à l'époque de l'exemplaire, mais montée plus tard à la place de celle d'origine."@fr ;
+    skos:editorialNote "The French label is composed. Two pages of Verygoodlord on buying vintage or second-hand watches speak of parts « d'époque » and « de service », without a name for a genuine part of the period fitted later."@en,
+        "Le libellé français est composé. Deux pages de Verygoodlord sur l'achat de montres anciennes ou d'occasion parlent de pièces « d'époque » et « de service », sans nom pour une pièce authentique d'époque montée plus tard."@fr ;
+    skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Period-correct replacement"@en,
+        "Remplacement d'époque"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:originality-statuses skos:hasTopConcept wav:period-replacement ;
+    skos:prefLabel "Originality statuses"@en,
+        "Statuts d'originalité"@fr .
+

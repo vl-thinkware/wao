@@ -1,0 +1,225 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:watchStyle",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "watch style"
+        },
+        {
+          "@language": "fr",
+          "@value": "style de montre"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:watch-styles"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:luxury-sports-watch",
+      "skos:inScheme": {
+        "@id": "wav:watch-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Luxury sports watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre sportive de luxe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-styles",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:dress-watch"
+        },
+        {
+          "@id": "wav:jewellery-watch"
+        },
+        {
+          "@id": "wav:sports-watch"
+        },
+        {
+          "@id": "wav:tool-watch"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de montre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Style of the watch (dress, sports, tool, jewellery), independent of its use. The 'watch style' property takes its values from this scheme. Cumulative values: styles do not all exclude one another (a dress watch may also be a jewellery watch)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Style de la montre (habillée, sport, outil, bijou), indépendant de son usage. La propriété « style de montre » y prend ses valeurs. Valeurs cumulatives : les styles ne s'excluent pas tous (une montre habillée peut être aussi une montre-bijou)."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:watch"
+      }
+    },
+    {
+      "@id": "wav:watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sports-watch",
+      "skos:inScheme": {
+        "@id": "wav:watch-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sports watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre sport"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-styles"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dress-watch",
+      "skos:inScheme": {
+        "@id": "wav:watch-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dress watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre habillée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-styles"
+      }
+    },
+    {
+      "@id": "wav:jewellery-watch",
+      "skos:inScheme": {
+        "@id": "wav:watch-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jewellery watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre-bijou"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-styles"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:tool-watch",
+      "skos:inScheme": {
+        "@id": "wav:watch-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tool watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre outil"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-styles"
+      }
+    }
+  ]
+}

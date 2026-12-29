@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-crown-lockings skos:member wav:screw-down-crown ;
+    skos:prefLabel "Locking of the crown: screw-down or push-pull"@en,
+        "Verrouillage de la couronne : vissée ou non vissée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-tube skos:prefLabel "Crown tube"@en,
+        "Tube de couronne"@fr .
+
+wav:crown-types skos:hasTopConcept wav:screw-down-crown ;
+    skos:prefLabel "Crown types"@en,
+        "Types de couronne"@fr .
+
+wav:screw-down-crown a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 900" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=900&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Crown that is locked by screwing: its thread engages the crown tube, a gasket is compressed between the two, and the crown has to be unscrewed to wind or set the watch. Almost all dive watches have one."@en,
+        "Couronne qui se bloque par vissage : son filetage prend sur le tube de couronne, un joint est comprimé entre les deux, et il faut la dévisser pour remonter la montre ou la mettre à l'heure. Presque toutes les montres de plongée en ont une."@fr ;
+    skos:inScheme wav:crown-types ;
+    skos:prefLabel "Screw-down crown"@en,
+        "Couronne vissée"@fr ;
+    skos:related wav:crown-tube ;
+    skos:topConceptOf wav:crown-types .
+

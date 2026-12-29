@@ -1,0 +1,179 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bead-blasted-finish",
+      "skos:broader": {
+        "@id": "wav:grained-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bead-blasted finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Microbillé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sandblasted-finish",
+      "skos:broader": {
+        "@id": "wav:grained-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sandblasted finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sablé"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:grained-finish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1745",
+        "Berner, éd. FH, entrée 1748",
+        "Berner, éd. FH, entrée 468"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1745&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1748&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=468&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/innovation-and-technology/graining-and-shot-peening-endless-tiny-holes-18807.html"
+        },
+        {
+          "@id": "https://horopedia.org/fr/grenage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/behind-the-craft-parmigiani-fleuriers-toric-collection/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-the-new-pink-gold-jaeger-lecoultre-reverso-tribute-monoface-small-seconds/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "frosted finish"
+        },
+        {
+          "@language": "en",
+          "@value": "frosting"
+        },
+        {
+          "@language": "en",
+          "@value": "grained"
+        },
+        {
+          "@language": "en",
+          "@value": "graining"
+        },
+        {
+          "@language": "fr",
+          "@value": "grenage"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "State of a surface on which minute grains or dots, set close together, scatter the light; it usually looks matt."
+        },
+        {
+          "@language": "fr",
+          "@value": "État d'une surface où des grains ou des points minuscules, serrés les uns contre les autres, diffusent la lumière ; elle paraît d'ordinaire mate."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Grained finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grené"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Found on dials, bridges, main plates and external parts. The grain is obtained with a wire brush, by sandblasting, by bead blasting, by shot blasting or chemically; sandblasted and bead-blasted finishes are kinds of it named after the process. The 'bright grained' finish of the Berner dictionary keeps the grain with more sparkle. The English-language press calls 'frosting' a fine grained finish obtained by the same means, a name some makers prefer to 'graining'. Distinct from the satin finish, made of fine lines, and from perlage, made of small circles."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se rencontre sur des cadrans, des ponts, des platines et des pièces d'habillage. Le grain s'obtient à la brosse métallique, par sablage, par microbillage, par grenaillage ou par voie chimique ; le sablé et le microbillé en sont des sortes nommées d'après le procédé. Le « grené brillant » du Berner garde le grain avec plus d'éclat. La presse de langue anglaise appelle « frosting » un grené fin obtenu par les mêmes moyens, nom que des fabricants préfèrent à « graining ». À distinguer du satiné, fait de fines raies, et du perlage, fait de petits cercles."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-finishes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:hasTopConcept": {
+        "@id": "wav:grained-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    }
+  ]
+}

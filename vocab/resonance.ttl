@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:resonance a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2918" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2918&lang=fr>,
+        <https://monochrome-watches.com/glossary/resonance/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Coupled balances"@en,
+        "Balanciers couplés"@fr ;
+    skos:broader wav:technical-complications ;
+    skos:definition "Construction with two balances coupled through the vibrations they pass to each other: they beat in unison, in opposite directions, which tends to even out their errors."@en,
+        "Construction à deux balanciers couplés par les vibrations qu'ils se transmettent : ils battent à l'unisson, en sens opposés, ce qui tend à compenser leurs écarts."@fr ;
+    skos:historyNote "The Berner dictionary gives two dates: 1780 for the invention by Antide Janvier of a resonance regulator, with two pendulums, and 1999 for the earliest resonance wristwatch, by François-Paul Journe."@en,
+        "Le Berner donne deux dates : 1780 pour l'invention par Antide Janvier d'un régulateur à résonance, à deux pendules, et 1999 pour la plus ancienne montre-bracelet à résonance, celle de François-Paul Journe."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Resonance"@en,
+        "Résonance"@fr ;
+    skos:scopeNote "The Berner dictionary does not list it among the complications. It is placed with the technical complications by analogy with the tourbillon: it acts on the rate and gives no indication."@en,
+        "Le Berner ne la cite pas parmi les complications. Elle est rangée avec les complications techniques par analogie avec le tourbillon : elle agit sur la marche et ne donne aucune indication."@fr ;
+    wao:aboutPart wav:balance-spring-oscillator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:balance-spring-oscillator skos:prefLabel "Balance and balance spring"@en,
+        "Balancier-spiral"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:technical-complications skos:prefLabel "Technical complications"@en,
+        "Complications techniques"@fr .
+

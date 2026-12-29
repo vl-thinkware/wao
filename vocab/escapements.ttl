@@ -1,0 +1,99 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:escapementType rdfs:label "escapement type"@en,
+        "type d'échappement"@fr ;
+    wao:valueScheme wav:escapements .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:co-axial-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Co-axial escapement"@en,
+        "Échappement co-axial"@fr .
+
+wav:english-lever-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "English lever escapement"@en,
+        "Échappement à ancre anglaise"@fr .
+
+wav:pin-pallet-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Pin-pallet escapement"@en,
+        "Échappement à chevilles"@fr .
+
+wav:swiss-lever-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Swiss lever escapement"@en,
+        "Échappement à ancre suisse"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:constant-force-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Constant-force escapement"@en,
+        "Échappement à force constante"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:cylinder-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Cylinder escapement"@en,
+        "Échappement à cylindre"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:detent-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Detent escapement"@en,
+        "Échappement à détente"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:double-virgule-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Double virgule escapement"@en,
+        "Échappement à double virgule"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:duplex-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Duplex escapement"@en,
+        "Échappement duplex"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:escapement skos:prefLabel "Escapement"@en,
+        "Échappement"@fr .
+
+wav:lever-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Lever escapement"@en,
+        "Échappement à ancre"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:verge-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Verge escapement"@en,
+        "Échappement à verge"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:virgule-escapement skos:inScheme wav:escapements ;
+    skos:prefLabel "Virgule escapement"@en,
+        "Échappement à virgule"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:escapements a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:constant-force-escapement,
+        wav:cylinder-escapement,
+        wav:detent-escapement,
+        wav:double-virgule-escapement,
+        wav:duplex-escapement,
+        wav:lever-escapement,
+        wav:verge-escapement,
+        wav:virgule-escapement ;
+    skos:prefLabel "Escapements"@en,
+        "Échappements"@fr ;
+    skos:scopeNote "Classifies escapements by their principle: lever (Swiss, English, pin-pallet, co-axial), cylinder, detent, duplex, verge, virgule, double virgule, constant-force. In a frictional-rest escapement (cylinder, virgule, double virgule, duplex), a tooth of the stopped wheel rubs, between two impulses, on a part that turns with the balance; in a detached escapement (detent, Swiss lever, English lever), the balance then swings free. The verge is neither: the balance drives its wheel back at every swing. All the concepts are also members of the 'Watch parts' thesaurus, where they name the organ. The 'escapement type' property takes its values from this scheme. Alternative value: only one per calibre, the most specific."@en,
+        "Classe les échappements selon leur principe : à ancre (suisse, anglaise, à chevilles, co-axial), à cylindre, à détente, duplex, à verge, à virgule, à double virgule, à force constante. Dans un échappement à repos frottant (cylindre, virgule, double virgule, duplex), une dent de la roue arrêtée frotte, entre deux impulsions, sur une pièce solidaire du balancier ; dans un échappement libre (détente, ancre suisse, ancre anglaise), le balancier oscille alors sans contact. La verge n'est ni l'un ni l'autre : le balancier y fait reculer la roue à chaque alternance. Tous les concepts sont aussi des membres du thésaurus « Composants de la montre », où ils désignent l'organe. La propriété « type d'échappement » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise."@fr ;
+    wao:aboutPart wav:escapement .
+

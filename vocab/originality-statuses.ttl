@@ -1,0 +1,65 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:originality rdfs:label "originality status"@en,
+        "statut d'originalité"@fr ;
+    wao:valueScheme wav:originality-statuses .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:aftermarket-part skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Aftermarket part"@en,
+        "Pièce aftermarket"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:original-to-the-watch skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Original to the watch"@en,
+        "Monté d'origine"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:period-replacement skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Period-correct replacement"@en,
+        "Remplacement d'époque"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:service-part skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Service part"@en,
+        "Pièce de service"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:undetermined-originality skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Undetermined"@en,
+        "Non déterminé"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:originality-statuses a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    skos:hasTopConcept wav:aftermarket-part,
+        wav:original-to-the-watch,
+        wav:period-replacement,
+        wav:service-part,
+        wav:undetermined-originality ;
+    skos:prefLabel "Originality statuses"@en,
+        "Statuts d'originalité"@fr ;
+    skos:scopeNote "Where a part fitted to an individual watch comes from, with regard to what the watch was when it left the factory: the part it had then, a part fitted since (period-correct replacement, service part, aftermarket part), or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component), which is common to all the watches of that type. The 'originality status' property takes its values from this scheme. Alternative values: a part comes from one place only. An intervention on the part (repainted dial, renewed luminous compound, repolished case) belongs to the 'Intervention statuses' scheme. Stated gap: that a part is not the original one, without its being known which kind of replacement it is, has no value; nor has a genuine part of the right period that is not correct for the model."@en,
+        "D'où vient une pièce montée sur un exemplaire, au regard de ce qu'il était à sa sortie de fabrique : la pièce qu'il avait alors, une pièce montée depuis (remplacement d'époque, pièce de service, pièce aftermarket), ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant), commun à tous les exemplaires de ce type. La propriété « statut d'originalité » y prend ses valeurs. Valeurs alternatives : une pièce n'a qu'une provenance. Une intervention sur la pièce (cadran repeint, matière luminescente refaite, boîte repolie) relève du schéma « Interventions subies ». Manque reconnu : qu'une pièce n'est pas celle d'origine, sans que l'on sache de quelle sorte de remplacement il s'agit, n'a pas de valeur ; une pièce authentique, de la bonne époque mais non conforme au modèle, n'en a pas non plus."@fr ;
+    wao:aboutPart wav:watch .
+

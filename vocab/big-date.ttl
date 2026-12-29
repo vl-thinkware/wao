@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:big-date a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2789" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2789&lang=fr>,
+        <https://monochrome-watches.com/glossary/large-date/>,
+        <https://www.fratellowatches.com/big-date-complication-watches/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Large date"@en,
+        "Outsize date"@en,
+        "Quantième grand guichet"@fr ;
+    skos:broader wav:date ;
+    skos:definition "Date in large numerals that are not carried by a single disc of 31 numbers: usually one disc bears the tens and another the units, set one over the other or side by side, behind a large aperture."@en,
+        "Quantième en grands chiffres qui ne sont pas portés par un disque unique à 31 nombres : le plus souvent, un disque donne les dizaines et un autre les unités, l'un sur l'autre ou côte à côte, derrière un grand guichet."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Big date"@en,
+        "Grande date"@fr ;
+    wao:aboutPart wav:date-disc .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:date skos:prefLabel "Date"@en,
+        "Quantième"@fr .
+
+wav:date-disc skos:prefLabel "Date disc"@en,
+        "Disque des quantièmes"@fr .
+

@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bracelet-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bracelet and strap constructions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Constructions de bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nato-strap",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://nato.int/en/about-us/nato-history/history-by-theme/symbols-of-nato/nato-strap"
+        },
+        {
+          "@id": "https://passion-horlogere.com/doxa-reinvente-le-sub-600t-equipee-de-bracelets-nato/"
+        },
+        {
+          "@id": "https://www.gearpatrol.com/watches/a85507/nato-strap-history/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2016/08/bracelets-nato/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "G10 strap"
+        },
+        {
+          "@language": "fr",
+          "@value": "bracelet G10"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:one-piece-strap"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Nylon one-piece strap, after the pattern specified by the British Ministry of Defence in 1973: a second, shorter piece fixed to the buckle passes under the case and keeps it in place on the strap."
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet d'une seule pièce en nylon, d'après le modèle défini en 1973 par le ministère britannique de la Défense : une seconde patte, plus courte et fixée à la boucle, passe sous la boîte et la maintient en place sur le bracelet."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The original pattern, grey and 20 mm wide, was obtained with form G1098, hence 'G10'; 'NATO' is short for the NATO Stock Number under which it was listed."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le modèle d'origine, gris et large de 20 mm, s'obtenait par le formulaire G1098, d'où « G10 » ; « NATO » abrège le numéro de nomenclature de l'OTAN (NATO Stock Number) sous lequel il était référencé."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:bracelet-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "NATO strap"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet NATO"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:one-piece-strap",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "One-piece strap"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet d'une seule pièce"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

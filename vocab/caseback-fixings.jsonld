@@ -1,0 +1,231 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:screw-fixed-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback secured by screws"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond tenu par des vis"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hinged-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hinged caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à charnière"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      }
+    },
+    {
+      "@id": "wav:snap-on-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Snap-on caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à pression"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      }
+    },
+    {
+      "@id": "wao:casebackFixing",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "caseback fixing"
+        },
+        {
+          "@language": "fr",
+          "@value": "fixation du fond"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:caseback-fixings"
+      }
+    },
+    {
+      "@id": "wav:screw-down-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Screw-down caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond vissé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:caseback-fixings",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:bayonet-caseback"
+        },
+        {
+          "@id": "wav:hinged-caseback"
+        },
+        {
+          "@id": "wav:screw-down-caseback"
+        },
+        {
+          "@id": "wav:screw-fixed-caseback"
+        },
+        {
+          "@id": "wav:snap-on-caseback"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback fixings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fixations du fond"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies casebacks by the way they are held on the middle: screw-down, secured by screws, snap-on, bayonet, hinged. A back made in one piece with the middle has no fixing: it is stated by the construction of the case (monocoque case, 'Case constructions' scheme). The Super Compressor caseback, which states how the back seals the case and not how it is fixed, is not a value of this scheme: it is a kind of caseback in the 'Watch parts' thesaurus. The 'caseback fixing' property takes its values from this scheme. Alternative value: only one per caseback."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les fonds selon la manière dont ils tiennent sur la carrure : vissé, tenu par des vis, à pression, à baïonnette, à charnière. Un fond venu d'une pièce avec la carrure n'a pas de fixation : il se dit par la construction de la boîte (boîte monocoque, schéma « Constructions de boîte »). Le fond Super Compressor, qui dit comment le fond assure l'étanchéité et non comment il est fixé, n'est pas une valeur de ce schéma : c'est une sorte de fond du thésaurus « Composants de la montre ». La propriété « fixation du fond » y prend ses valeurs. Valeur alternative : une seule par fond."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wav:bayonet-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bayonet caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à baïonnette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      }
+    }
+  ]
+}

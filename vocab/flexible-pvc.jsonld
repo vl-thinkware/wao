@@ -1,0 +1,172 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:plastics",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plastics"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières plastiques"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flexible-pvc",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2669",
+        "Eta SA Fabriques d'Ebauches, brevet US 5060834, « Wristlet of plastic material », 29 octobre 1991",
+        "Lumorex Luescher, Moret & Co, brevet CH 453777, « Procédé de fabrication d'un bracelet de montre et bracelet de montre obtenu par ce procédé », 31 mars 1968"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2669&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2669&lang=fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/CH453777A/fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US5060834A/en"
+        },
+        {
+          "@id": "https://soci.org/chemistry-and-industry/cni-data/2019/8/rethinking-pvc"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": [
+        {
+          "@id": "wav:plastics"
+        },
+        {
+          "@id": "wav:soft-materials"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Polyvinyl chloride (PVC), a plastic rigid by itself, made flexible by the addition of plasticisers; watch straps have been injection-moulded from it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Polychlorure de vinyle (PVC), matière plastique rigide par elle-même, rendu souple par l'ajout de plastifiants ; on en a fait des bracelets de montre injectés."
+        }
+      ],
+      "skos:hiddenLabel": [
+        {
+          "@language": "en",
+          "@value": "PVC"
+        },
+        {
+          "@language": "en",
+          "@value": "polyvinyl chloride"
+        },
+        {
+          "@language": "fr",
+          "@value": "PVC"
+        },
+        {
+          "@language": "fr",
+          "@value": "polychlorure de vinyle"
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary, the poor image that its phthalate plasticisers gave it led watchmaking to abandon it; phthalate-free grades have since been developed."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner, la mauvaise image que lui donnaient ses plastifiants, des phtalates, l'a fait abandonner par l'horlogerie ; des qualités sans phtalate ont été mises au point depuis."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flexible PVC"
+        },
+        {
+          "@language": "fr",
+          "@value": "PVC souple"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The plasticised material, that of straps. Rigid PVC, which is not a soft material, is not covered: it is a plastic, with nothing more specified."
+        },
+        {
+          "@language": "fr",
+          "@value": "La matière plastifiée, celle des bracelets. Le PVC rigide, qui n'est pas une matière souple, n'est pas visé : c'est une matière plastique, sans autre précision."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:soft-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Soft materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières souples"
+        }
+      ]
+    }
+  ]
+}

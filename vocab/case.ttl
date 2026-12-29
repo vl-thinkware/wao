@@ -1,0 +1,164 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:caseConstruction rdfs:label "case construction"@en,
+        "construction de la boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseDiameterMm rdfs:label "case diameter (mm)"@en,
+        "diamètre de boîte (mm)"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseFinish rdfs:label "case finish"@en,
+        "finition de la boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseLengthMm rdfs:label "case length (mm)"@en,
+        "longueur de boîte (mm)"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseMarking rdfs:label "case marking"@en,
+        "marquage de la boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseMaterial rdfs:label "case material"@en,
+        "matériau de boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseOpening rdfs:label "case opening"@en,
+        "ouverture de la boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseShape rdfs:label "case shape"@en,
+        "forme de la boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseThicknessMm rdfs:label "case thickness (mm)"@en,
+        "épaisseur de boîte (mm)"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseTreatment rdfs:label "case treatment"@en,
+        "traitement de la boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wao:caseWidthMm rdfs:label "case width (mm)"@en,
+        "largeur de boîte (mm)"@fr ;
+    wao:aboutPart wav:case .
+
+wao:lugToLugLengthMm rdfs:label "lug-to-lug length (mm)"@en,
+        "longueur de corne à corne (mm)"@fr ;
+    wao:aboutPart wav:case .
+
+wao:waterResistanceM rdfs:label "water resistance (m)"@en,
+        "étanchéité (m)"@fr ;
+    wao:aboutPart wav:case .
+
+wav:bezel iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Bezel"@en,
+        "Lunette"@fr .
+
+wav:case-constructions skos:prefLabel "Case constructions"@en,
+        "Constructions de boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wav:case-markings skos:prefLabel "Case markings"@en,
+        "Marquages de la boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wav:case-openings skos:prefLabel "Case openings"@en,
+        "Ouvertures de boîte"@fr ;
+    wao:aboutPart wav:case .
+
+wav:caseback iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:casing-ring iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Casing ring"@en,
+        "Cercle d'emboîtage"@fr .
+
+wav:control-device iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Control device"@en,
+        "Organe de commande"@fr .
+
+wav:crystal iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Crystal"@en,
+        "Glace"@fr .
+
+wav:cuvette iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Cuvette"@en,
+        "Cuvette"@fr .
+
+wav:flange iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Flange"@en,
+        "Réhaut"@fr .
+
+wav:gasket iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Gasket"@en,
+        "Joint"@fr .
+
+wav:helium-escape-valve iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Helium escape valve"@en,
+        "Valve à hélium"@fr .
+
+wav:hinge iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Hinge"@en,
+        "Charnière"@fr .
+
+wav:internal-rotating-bezel iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Internal rotating bezel"@en,
+        "Lunette tournante intérieure"@fr .
+
+wav:middle-case iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Middle case"@en,
+        "Carrure"@fr .
+
+wav:pocket-watch-case iso-thes:broaderGeneric wav:case ;
+    skos:prefLabel "Pocket-watch case"@en,
+        "Boîte de montre de poche"@fr .
+
+wav:soft-iron-cage iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Soft-iron inner case"@en,
+        "Calotte antimagnétique"@fr .
+
+wav:strap-attachment iso-thes:broaderPartitive wav:case ;
+    skos:prefLabel "Strap attachment"@en,
+        "Attache du bracelet"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:case a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 397" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr> ;
+    iso-thes:broaderPartitive wav:external-parts ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "watchcase"@en,
+        "boîte de montre"@fr,
+        "boîtier"@fr ;
+    skos:definition "The outer shell of the watch, which houses the movement and guards it against shocks, moisture and dust. A middle, a bezel and a back make it up, sometimes combined into one or two pieces, and its shape and material largely determine the look of the watch."@en,
+        "Enveloppe de la montre, qui loge le mouvement et le met à l'abri des chocs, de l'humidité et de la poussière. Une carrure, une lunette et un fond la composent, parfois réunis en une ou deux pièces, et sa forme comme sa matière font une grande part de l'aspect de la montre."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+

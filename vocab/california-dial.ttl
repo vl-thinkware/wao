@@ -1,0 +1,35 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:california-dial a skos:Concept ;
+    dcterms:source <https://en.wikipedia.org/wiki/California_dial>,
+        <https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time>,
+        <https://passion-horlogere.com/ralf-tech-presente-la-nouvelle-wrv-automatique-1977-california/>,
+        <https://thewatchobserver.ouest-france.fr/essais-montres/radiomir-california-pam-249-4895/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "error-proof dial"@en ;
+    skos:definition "Layout of the hour numerals: Roman numerals on the upper half of the dial (10 to 2), Arabic numerals on the lower half (4 to 8), usually with a triangle at 12 and bars at 3, 6 and 9."@en,
+        "Disposition des chiffres des heures : romains sur la moitié haute du cadran (de 10 à 2 h), arabes sur la moitié basse (de 4 à 8 h), en général avec un triangle à 12 h et des traits à 3, 6 et 9 h."@fr ;
+    skos:historyNote "It appeared in the 1930s at Rolex, which patented it in 1942 and called it 'error-proof'; it is also seen on Panerai Radiomir watches with Rolex movements of the Second World War. The name 'California' was given to it only much later."@en,
+        "Apparue dans les années 1930 chez Rolex, qui l'a brevetée en 1942 et la disait « error-proof » ; elle se voit aussi sur des Panerai Radiomir à mouvement Rolex de la Seconde Guerre mondiale. Le nom « California » ne lui a été donné que bien plus tard."@fr ;
+    skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "California dial"@en,
+        "Cadran California"@fr ;
+    skos:topConceptOf wav:numeral-styles .
+
+wav:numeral-styles skos:hasTopConcept wav:california-dial ;
+    skos:prefLabel "Numeral styles"@en,
+        "Styles de chiffres"@fr .
+

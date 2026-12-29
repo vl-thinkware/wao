@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-seconds-hand",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3059",
+        "Berner, éd. FH, entrée 3374"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3374&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "fr",
+          "@value": "seconde chronographe"
+        },
+        {
+          "@language": "fr",
+          "@value": "trotteuse de chronographe"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The chronograph hand, usually at the centre, that rests at zero until the chronograph is started, counts the seconds of the timed interval and returns to zero on reset."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille du chronographe, généralement au centre, qui reste à zéro tant que le chronographe n'est pas mis en marche, compte les secondes de la durée mesurée et revient à zéro à la remise à zéro."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de seconde de chronographe"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hand",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:chronograph-seconds-hand"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/t-25-marking">
+    <dcterms:bibliographicCitation>ISO 3157:1975, Radioluminescence for time measurement instruments — Specifications, avant-propos, § 4.3 et 4.6 (aperçu public d'un distributeur de normes)</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, § 2.3, 3.4 (tableau 3) et 3.7 (aperçu public d'un distributeur de normes)</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>OCDE, Decision of the Council on the Adoption of Radiation Protection Standards for Radioluminous Timepieces, 19 juillet 1966, Acts of the Organisation, vol. 6, § 4.2.2 et 4.5.2 (p. 235 et 237)</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://cdn.standards.iteh.ai/samples/8329/7ad0a63c7b2846ceb38923816ed52674/ISO-3157-1975.pdf"/>
+    <dcterms:source rdf:resource="https://cdn.standards.iteh.ai/samples/8330/e85f61bb153d4b2681b102a1eec88dbd/ISO-3157-1991.pdf"/>
+    <dcterms:source rdf:resource="https://legalinstruments.oecd.org/public/doc/423/dbdae53d-a353-4536-82ea-8ad5ae845a12.pdf"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">T &lt; 25</skos:altLabel>
+    <skos:altLabel xml:lang="fr">T &lt; 25</skos:altLabel>
+    <skos:definition xml:lang="en">Dial marking 'T 25', which states that the luminous deposits are activated by tritium and gives, in millicuries, the highest activity authorised: 25 mCi (925 MBq). ISO 3157:1991 makes it obligatory on special time measurement instruments, those designed for uses that require considerable luminosity.</skos:definition>
+    <skos:definition xml:lang="fr">Marquage « T 25 » du cadran, qui dit que les dépôts luminescents sont activés au tritium et donne, en millicuries, l'activité maximale autorisée : 25 mCi (925 MBq). L'ISO 3157:1991 le rend obligatoire sur les instruments horaires spéciaux, ceux qui sont conçus pour des emplois exigeant une forte luminosité.</skos:definition>
+    <skos:historyNote xml:lang="en">The marking 'T 25' and the limit of 25 mCi go back to the Radiation Protection Standards for Radioluminous Timepieces adopted by the OECD Council on 19 July 1966, which required the marking on the dial of special timepieces and none on ordinary ones. ISO 3157:1975 states that this text, circulated by the IAEA in 1968 as No. 23 of its Safety Series, was used as its basis.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le marquage « T 25 » et la limite de 25 mCi remontent aux normes de radioprotection pour les instruments horaires radioluminescents adoptées par le Conseil de l'OCDE le 19 juillet 1966, qui exigeaient ce marquage sur le cadran des instruments spéciaux et n'en imposaient aucun aux instruments ordinaires. L'ISO 3157:1975 dit avoir pris pour base ce texte, diffusé par l'AIEA en 1968 sous le n° 23 de sa collection « Sécurité ».</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/origin-and-lume-markings"/>
+    <skos:prefLabel xml:lang="en">'T 25' marking</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquage « T 25 »</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/tritium-luminous-paint"/>
+    <skos:scopeNote xml:lang="en">The standard writes 'T 25'. On dials the specialist press reads the indication as 'T &lt; 25', often after the word 'SWISS'; the ways of writing it are not told apart here. The parallel marking for promethium, 'Pm 0,5', has no value of its own.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La norme écrit « T 25 ». Sur les cadrans, la presse spécialisée relève la mention sous la forme « T &lt; 25 », souvent après le mot « SWISS » ; les graphies ne sont pas distinguées ici. Le marquage parallèle du prométhium, « Pm 0,5 », n'a pas de valeur propre.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/origin-and-lume-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/origin-and-lume-markings">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/t-25-marking"/>
+    <skos:prefLabel xml:lang="en">Origin and luminous-material markings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquages d'origine et de luminescence</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tritium-luminous-paint">
+    <skos:prefLabel xml:lang="en">Tritium luminous paint</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Peinture lumineuse au tritium</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,174 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:super-luminova",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 3182",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3182&lang=fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-watch-face-lume/"
+        },
+        {
+          "@id": "https://www.nemoto.co.jp/wp-content/uploads/2021/09/pamphlet_en.pdf"
+        },
+        {
+          "@id": "https://www.rctritec.com/superluminova"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Super Luminova"
+        },
+        {
+          "@language": "en",
+          "@value": "Swiss Super-LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "Swiss Super-LumiNova"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:photoluminescent-pigments"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A named kind of non-radioactive photoluminescent pigment based on strontium aluminate, derived from LumiNova and produced in Switzerland for watchmaking."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sorte nommée de pigment photoluminescent à base d'aluminate de strontium, non radioactif, dérivée du LumiNova et produite en Suisse pour l'horlogerie."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Derived from LumiNova, developed by Nemoto & Co. in 1993; the Berner dictionary puts its commercial launch in 1997."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dérive du LumiNova, mis au point par Nemoto & Co. en 1993 ; le Berner situe le début de sa commercialisation en 1997."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super-LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "Super-LumiNova"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary describes it as a further development of LumiNova, with increased brightness, which RC Tritec AG produces and distributes under licence; Nemoto names as its producer LumiNova AG Switzerland, its joint venture in Teufen. Distinct from LumiNova, Nemoto's own pigment."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner le décrit comme un développement du LumiNova, de luminosité accrue, que RC Tritec AG produit et distribue sous licence ; Nemoto nomme pour producteur LumiNova AG Switzerland, sa coentreprise de Teufen. Distinct du LumiNova, pigment de Nemoto lui-même."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Super-LumiNova"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:luminova",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "LumiNova"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:super-luminova"
+      }
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:photoluminescent-pigments",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Photoluminescent pigments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pigments photoluminescents"
+        }
+      ]
+    }
+  ]
+}

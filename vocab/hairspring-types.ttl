@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:hairspringType rdfs:label "balance spring type"@en,
+        "type de spiral"@fr ;
+    wao:valueScheme wav:hairspring-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:breguet-overcoil skos:inScheme wav:hairspring-types ;
+    skos:prefLabel "Breguet overcoil"@en,
+        "Spiral Breguet"@fr ;
+    skos:topConceptOf wav:hairspring-types .
+
+wav:flat-hairspring skos:inScheme wav:hairspring-types ;
+    skos:prefLabel "Flat balance spring"@en,
+        "Spiral plat"@fr ;
+    skos:topConceptOf wav:hairspring-types .
+
+wav:hairspring skos:prefLabel "Balance spring"@en,
+        "Spiral"@fr .
+
+wav:helical-hairspring skos:inScheme wav:hairspring-types ;
+    skos:prefLabel "Helical balance spring"@en,
+        "Spiral cylindrique"@fr ;
+    skos:topConceptOf wav:hairspring-types .
+
+wav:spherical-hairspring skos:inScheme wav:hairspring-types ;
+    skos:prefLabel "Spherical balance spring"@en,
+        "Spiral sphérique"@fr ;
+    skos:topConceptOf wav:hairspring-types .
+
+wav:hairspring-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:breguet-overcoil,
+        wav:flat-hairspring,
+        wav:helical-hairspring,
+        wav:spherical-hairspring ;
+    skos:prefLabel "Balance spring types"@en,
+        "Types de spiral"@fr ;
+    skos:scopeNote "Classifies balance springs by the form of their coiling: flat, Breguet (with a raised terminal curve), helical, spherical. 'Flat balance spring' is meant in the sense of the trade, with no terminal curve: it is set against the Breguet overcoil and is not its broader value. The material of the balance spring is not the criterion: it is given by the 'balance spring material' property. The 'balance spring type' property takes its values from this scheme. Alternative value: only one per calibre."@en,
+        "Classe les spiraux selon la forme de leur enroulement : plat, Breguet (à courbe terminale relevée), cylindrique, sphérique. « Spiral plat » s'entend au sens du métier, sans courbe terminale : il s'oppose au spiral Breguet et n'en est pas le générique. La matière du spiral n'est pas le critère : elle se dit par la propriété « matière du spiral ». La propriété « type de spiral » y prend ses valeurs. Valeur alternative : une seule par calibre."@fr ;
+    wao:aboutPart wav:hairspring .
+

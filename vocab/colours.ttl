@@ -1,0 +1,129 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:colour rdfs:label "colour"@en,
+        "couleur"@fr ;
+    wao:valueScheme wav:colours .
+
+wao:dialColour rdfs:label "dial colour"@en,
+        "couleur du cadran"@fr ;
+    wao:valueScheme wav:colours .
+
+wao:printColour rdfs:label "print colour"@en,
+        "couleur des impressions"@fr ;
+    wao:valueScheme wav:colours .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:colour-champagne skos:inScheme wav:colours ;
+    skos:prefLabel "Champagne"@en,
+        "Champagne"@fr .
+
+wav:colour-slate skos:inScheme wav:colours ;
+    skos:prefLabel "Slate grey"@en,
+        "Gris ardoise"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:colour-black skos:inScheme wav:colours ;
+    skos:prefLabel "Black"@en,
+        "Noir"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-blue skos:inScheme wav:colours ;
+    skos:prefLabel "Blue"@en,
+        "Bleu"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-brown skos:inScheme wav:colours ;
+    skos:prefLabel "Brown"@en,
+        "Brun"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-cream skos:inScheme wav:colours ;
+    skos:prefLabel "Cream"@en,
+        "Crème"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-gold skos:inScheme wav:colours ;
+    skos:prefLabel "Gold (colour)"@en,
+        "Or (couleur)"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-green skos:inScheme wav:colours ;
+    skos:prefLabel "Green"@en,
+        "Vert"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-grey skos:inScheme wav:colours ;
+    skos:prefLabel "Grey"@en,
+        "Gris"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-orange skos:inScheme wav:colours ;
+    skos:prefLabel "Orange"@en,
+        "Orange"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-red skos:inScheme wav:colours ;
+    skos:prefLabel "Red"@en,
+        "Rouge"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-salmon skos:inScheme wav:colours ;
+    skos:prefLabel "Salmon"@en,
+        "Saumon"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-silver skos:inScheme wav:colours ;
+    skos:prefLabel "Silver (colour)"@en,
+        "Argent (couleur)"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-white skos:inScheme wav:colours ;
+    skos:prefLabel "White"@en,
+        "Blanc"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colour-yellow skos:inScheme wav:colours ;
+    skos:prefLabel "Yellow"@en,
+        "Jaune"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:colours a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:colour-black,
+        wav:colour-blue,
+        wav:colour-brown,
+        wav:colour-cream,
+        wav:colour-gold,
+        wav:colour-green,
+        wav:colour-grey,
+        wav:colour-orange,
+        wav:colour-red,
+        wav:colour-salmon,
+        wav:colour-silver,
+        wav:colour-white,
+        wav:colour-yellow ;
+    skos:prefLabel "Colours"@en,
+        "Couleurs"@fr ;
+    skos:scopeNote "Classifies single colours by their usual name in watchmaking: black, white, blue, silver, champagne, salmon… Three properties take their values from this scheme: 'colour', for the main or background colour of a part (alternative value: only one per part), its shortcut 'dial colour', for the dial of a watch, and 'print colour', for that of printed markers, text and scales (cumulative values). A named combination (panda, black and gold) belongs to the 'Colour schemes' scheme. The scheme names the colour of a part as it is produced; a shade acquired with age (tropical brown, yellowed white) is a fact about an individual watch, not a colour of the type."@en,
+        "Classe les couleurs simples par leur nom usuel en horlogerie : noir, blanc, bleu, argent, champagne, saumon… Trois propriétés y prennent leurs valeurs : « couleur », pour la couleur principale ou la couleur de fond d'une pièce (valeur alternative : une seule par pièce), son raccourci « couleur du cadran », pour le cadran d'une montre, et « couleur des impressions », pour celle des index, des textes et des échelles imprimés (valeurs cumulatives). Une combinaison nommée (panda, noir et or) relève du schéma « Combinaisons de couleurs ». Le schéma nomme la couleur d'une pièce telle qu'elle est produite ; une teinte acquise avec l'âge (brun tropical, blanc jauni) est un fait sur un exemplaire, non une couleur du type."@fr ;
+    wao:aboutPart wav:external-parts .
+

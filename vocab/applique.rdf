@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/applique">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 175</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=175&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/dial"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Marker, numeral, logo or other sign added onto the dial: made separately in metal, it is riveted or glued in place and stands in relief, instead of being printed.</skos:definition>
+    <skos:definition xml:lang="fr">Index, chiffre, logo ou autre signe rapporté sur le cadran : façonné à part dans du métal, il y est fixé par rivets ou par collage et forme un relief, au lieu d'être imprimé.</skos:definition>
+    <skos:hiddenLabel xml:lang="en">applied index</skos:hiddenLabel>
+    <skos:hiddenLabel xml:lang="en">applied marker</skos:hiddenLabel>
+    <skos:hiddenLabel xml:lang="fr">index appliqué</skos:hiddenLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Applique</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Applique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/applied-marking"/>
+    <skos:scopeNote xml:lang="en">The word says how the sign is made and put on, not what it is. An applied marker or numeral is also one of the 'Hour markers and numerals', an applied logo is also a 'Logo', and the part type of these components is the one that says what the sign is. 'Applique' is the part type of any other applied sign, and of an applique with nothing more specified.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le mot dit comment le signe est fait et posé, non ce qu'il est. Un index ou un chiffre appliqué relève aussi d'« Index et chiffres », un logo appliqué est aussi un « Logo », et le type de ces composants est celui qui dit ce qu'est le signe. « Applique » est le type de tout autre signe appliqué, et d'une applique sans autre précision.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#applicationMode">
+    <rdfs:label xml:lang="en">application mode</rdfs:label>
+    <rdfs:label xml:lang="fr">mode d'application</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/applique"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/application-modes">
+    <skos:prefLabel xml:lang="en">Application modes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Modes d'application</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/applique"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/applied-marking">
+    <skos:prefLabel xml:lang="en">Applied</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Appliqué</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/applique"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-markers">
+    <skos:prefLabel xml:lang="en">Hour markers and numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index et chiffres</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/applique"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-logo">
+    <skos:prefLabel xml:lang="en">Logo</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Logo</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/applique"/>
+  </rdf:Description>
+</rdf:RDF>

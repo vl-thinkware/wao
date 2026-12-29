@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:distributing-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:distributing-organ",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2414",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "distributing organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "organe distributeur de l'énergie"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The organ that delivers energy to the regulating organ at the rhythm of its oscillations: the escapement in a mechanical watch, the integrated circuit in an electronic one."
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe qui délivre l'énergie à l'organe réglant au rythme de ses oscillations : l'échappement dans une montre mécanique, le circuit intégré dans une montre électronique."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power distribution organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe distributeur"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:integrated-circuit",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:distributing-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Integrated circuit"
+        },
+        {
+          "@language": "fr",
+          "@value": "Circuit intégré"
+        }
+      ]
+    },
+    {
+      "@id": "wav:electromechanical-transducer",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electromechanical transducer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Transducteur électromécanique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:distributing-organ"
+      }
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ]
+    }
+  ]
+}

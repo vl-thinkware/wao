@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:acrylic a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1679",
+        "Berner, éd. FH, entrée 2627",
+        "Berner, éd. FH, entrée 2676",
+        "Berner, éd. FH, entrée 3436" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2627&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2676&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3436&lang=fr>,
+        <https://horopedia.org/fr/glaces/>,
+        <https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "PMMA"@en,
+        "Plexiglas"@en,
+        "plexiglass"@en,
+        "polymethyl methacrylate"@en,
+        "PMMA"@fr,
+        "plexiglas"@fr,
+        "polyméthacrylate de méthyle"@fr ;
+    skos:broader wav:crystal-materials,
+        wav:plastics ;
+    skos:definition "Polymethyl methacrylate (PMMA), a transparent plastic moulded into light, flexible crystals that do not shatter; it scratches easily but can be polished again."@en,
+        "Polyméthacrylate de méthyle (PMMA), matière plastique transparente dont on moule des glaces légères et souples, qui ne volent pas en éclats ; elle se raie facilement mais se repolit."@fr ;
+    skos:historyNote "According to the Berner dictionary, Plexiglas (1933) followed celluloid and Rhodoid as a synthetic glass; according to Monochrome, the acrylic crystal became the norm after the Second World War."@en,
+        "Selon le Berner, le plexiglas (1933) succède au celluloïd et au rhodoïd comme verre synthétique ; selon Monochrome, la glace acrylique devient la norme après la Seconde Guerre mondiale."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Acrylic"@en,
+        "Acrylique"@fr ;
+    skos:scopeNote "'Plexiglas' is a trade name of this material that has passed into common use, and a headword of the Berner dictionary; 'Hesalite' is another name for it, which the Berner dictionary lists among crystal materials."@en,
+        "« Plexiglas » est un nom commercial de cette matière passé dans l'usage, que le Berner donne en vedette ; « hésalite » en est un autre nom, que le Berner cite parmi les matières de glace."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crystal-materials skos:prefLabel "Crystal materials"@en,
+        "Matériaux de glace"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:plastics skos:prefLabel "Plastics"@en,
+        "Matières plastiques"@fr .
+

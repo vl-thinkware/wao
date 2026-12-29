@@ -1,0 +1,112 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:concave-crystal",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1679",
+        "Berner, éd. FH, entrée 773"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=773&lang=fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US8009521B2/en"
+        },
+        {
+          "@id": "https://www.watchreport.com/watch-review-sablier-grand-cru/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crystal one face of which is hollow, the outer face not being domed."
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace dont une des faces est creuse, la face extérieure n'étant pas bombée."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Concave crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace concave"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The hollow may be on either face. The Berner dictionary counts the concave crystal among the shapes of crystals, round or shaped, without saying which face is hollow; its figure shows the underside hollowed, under a flat top and upright sides. The name is also given to a crystal whose outer face is hollow, that of the Sablier Grand Cru. A domed crystal may be hollow underneath too: its convex outer face tells the two apart. The box crystal is defined by an upright side, which the crystals of the Berner figure also have; how far the two overlap is not settled."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le creux peut être sur l'une ou l'autre face. Le Berner compte la glace concave parmi les formes de glaces, rondes ou de forme, sans dire laquelle de ses faces est creuse ; sa figure montre un dessous creusé, sous un dessus plat et des flancs dressés. Le nom est donné aussi à une glace dont la face extérieure est creuse, celle de la Sablier Grand Cru. Une glace bombée peut aussi être creuse en dessous : sa face extérieure convexe distingue les deux. La glace « glassbox » se définit par un flanc dressé, que les glaces de la figure du Berner ont aussi ; jusqu'où les deux se recouvrent n'est pas établi."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crystal-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:concave-crystal"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes de glace"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:alarm a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2935",
+        "Berner, éd. FH, entrée 3122" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2935&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3122&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://monochrome-watches.com/glossary/alarm/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Alarme"@fr,
+        "Sonnerie de réveil"@fr ;
+    skos:broader wav:sound-complications ;
+    skos:definition "Striking mechanism that the wearer sets in advance to a chosen time and that sounds, when that time comes, without further action. The alarm time is usually set with a dedicated hand, and the mechanism often has its own mainspring."@en,
+        "Sonnerie que le porteur règle d'avance sur une heure de son choix et qui, l'heure venue, retentit sans autre intervention. L'heure de réveil se règle le plus souvent par une aiguille propre, et le mécanisme a souvent son propre ressort moteur."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Alarm"@en,
+        "Réveil"@fr ;
+    wao:aboutPart wav:alarm-hand,
+        wav:alarm-mechanism .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:alarm-hand skos:prefLabel "Alarm hand"@en,
+        "Aiguille de sonnerie"@fr .
+
+wav:alarm-mechanism skos:prefLabel "Alarm mechanism"@en,
+        "Mécanisme de réveil"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:sound-complications skos:prefLabel "Sound complications"@en,
+        "Complications sonores"@fr .
+

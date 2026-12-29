@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-bases">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tuning-fork"/>
+    <skos:prefLabel xml:lang="en">Time bases</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bases de temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tuning-fork">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1157</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1157&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/regulating-organ"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A two-pronged metal resonator whose vibrations are sustained electrically and serve as the time base of tuning fork watches; not to be confused with the quartz resonator cut as a tuning fork.</skos:definition>
+    <skos:definition xml:lang="fr">Résonateur métallique à deux branches, dont les vibrations sont entretenues électriquement et servent de base de temps aux montres à diapason ; à ne pas confondre avec le résonateur à quartz taillé en diapason.</skos:definition>
+    <skos:example xml:lang="en">Bulova Accutron (1960), with a 360 Hz tuning fork.</skos:example>
+    <skos:example xml:lang="fr">Bulova Accutron (1960), à diapason de 360 Hz.</skos:example>
+    <skos:historyNote xml:lang="en">The Berner dictionary credits the Swiss engineer Max Hetzel with the first tuning fork for a wristwatch, in 1953; it adds that Hetzel fitted this fork, which vibrated at 360 Hz, to the Accutron, brought out by Bulova in 1960.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le Berner attribue à l'ingénieur suisse Max Hetzel l'invention, en 1953, du premier diapason pour montre-bracelet ; il ajoute que Hetzel monta ce diapason, qui vibrait à 360 Hz, dans l'Accutron, que Bulova lança en 1960.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Tuning fork</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Diapason</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulating-organ">
+    <skos:prefLabel xml:lang="en">Regulating organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe réglant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tuning-fork-movement">
+    <skos:prefLabel xml:lang="en">Tuning fork movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à diapason</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/tuning-fork"/>
+  </rdf:Description>
+</rdf:RDF>

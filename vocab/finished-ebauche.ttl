@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:supplied-movement skos:prefLabel "Supplied movement under the brand's own number"@en,
+        "Mouvement fourni sous numéro de la marque"@fr ;
+    skos:related wav:finished-ebauche .
+
+wav:derivation-types skos:hasTopConcept wav:finished-ebauche ;
+    skos:prefLabel "Derivation types"@en,
+        "Types de dérivation"@fr .
+
+wav:finished-ebauche a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1231",
+        "Berner, éd. FH, entrée 1415" ;
+    dcterms:source <https://ablogtowatch.com/truth-watch-movement-advertising-defining-watch-caliber-origins>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1231&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1415&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A derivation in which the source calibre is delivered as an ébauche, that is an incomplete movement, which the brand finishes itself: it adds the missing parts, adjusts and decorates it, and gives it its own calibre number."@en,
+        "Dérivation dans laquelle le calibre source est livré à l'état d'ébauche, c'est-à-dire de mouvement incomplet, que la marque termine elle-même : elle y ajoute les parties manquantes, le règle et le décore, et lui donne son propre numéro de calibre."@fr ;
+    skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Ébauche finished by the brand"@en,
+        "Ébauche finie par la marque"@fr ;
+    skos:related wav:supplied-movement ;
+    skos:scopeNote "By an ébauche in the modern sense the Berner dictionary means a movement that lacks its mainspring and its regulating organs, whether or not it has its jewels."@en,
+        "Par ébauche, au sens moderne, le Berner entend un mouvement auquel manquent le ressort moteur et les parties réglantes, qu'il ait ou non ses pierres."@fr ;
+    skos:topConceptOf wav:derivation-types .
+

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/glass-fibre-reinforced-plastic">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2620</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2667</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 764</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Rado Uhren AG, brevet EP 0168009 B1, 18 mai 1988</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://agrovoc.fao.org/skosmosAsfa/asfa/fr/page/c_5863b3db"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2620&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2667&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=764&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/alpina-seastrong-diver-gyre-automatic-protecting-the-oceans/"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/EP0168009B1/fr"/>
+    <dcterms:source rdf:resource="https://static.mammut.com/file/2810-00530_SuuntoTechnicalFeatures_EN.pdf"/>
+    <dcterms:source rdf:resource="https://www.chronotempus.com/la-tissot-sideral-quand-le-passe-rencontre-le-futur/"/>
+    <dcterms:source rdf:resource="https://www.schunk-group.com/en/glossary/glass-fibre-reinforced-plastic"/>
+    <dcterms:source rdf:resource="https://www.swatchgroup.com/en/services/archive/2023/tissot-sideral-watch-dares-be-different"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">GRP</skos:altLabel>
+    <skos:altLabel xml:lang="en">fibreglass</skos:altLabel>
+    <skos:altLabel xml:lang="fr">fibre de verre</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/ceramics-and-composites"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/plastics"/>
+    <skos:definition xml:lang="en">A composite in which a plastic, a polyamide for instance, binds glass fibres that reinforce it; watch cases are moulded from it.</skos:definition>
+    <skos:definition xml:lang="fr">Composite dans lequel une matière plastique, un polyamide par exemple, lie des fibres de verre qui la renforcent ; on en moule des boîtes de montre.</skos:definition>
+    <skos:example xml:lang="en">Alpina Seastrong Diver Gyre Automatic: case of recycled polyamide 6 (70%) and glass fibre (30%) (Monochrome). Tissot Sideral of 1969: the world's first fibreglass watch, according to the Swatch Group.</skos:example>
+    <skos:example xml:lang="fr">Alpina Seastrong Diver Gyre Automatic : boîte en polyamide 6 recyclé (70 %) et fibre de verre (30 %) (Monochrome). Tissot Sideral de 1969 : première montre au monde en fibre de verre, selon le Swatch Group.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Glass-fibre-reinforced plastic</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Plastique renforcé de fibres de verre</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The value does not say which plastic it is. Not covered: a plastic filled with glass beads or powder alone, which is a composite with nothing more specified; the material whose reinforcement is of carbon fibres, which is 'Carbon composite'. The words 'fibreglass' and « fibre de verre » also name the fibre alone.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La valeur ne dit pas de quelle matière plastique il s'agit. Ne sont pas visés : une matière plastique chargée seulement de billes ou de poudre de verre, qui est un composite sans autre précision ; la matière dont le renfort est de fibres de carbone, qui est « Composite de carbone ». Les mots « fibre de verre » et « fibreglass » nomment aussi la fibre seule.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ceramics-and-composites">
+    <skos:prefLabel xml:lang="en">Ceramics and composites</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Céramiques et composites</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/plastics">
+    <skos:prefLabel xml:lang="en">Plastics</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matières plastiques</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

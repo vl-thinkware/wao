@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:gilt-dial-process",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1649",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1649&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-watch-face-gilt-dials/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/dial-finishing-techniques/"
+        },
+        {
+          "@id": "https://verygoodlord.com/lexique-horlogerie/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "gilt dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "cadran gilt"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Process in which the inscriptions are not printed but left in reserve: on a polished brass plate, the text and minute track are protected by a mask or a soluble lacquer and the rest receives a dark galvanic deposit; once the resist is removed, the metal shows gold against the black ground, and the whole is then lacquered."
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédé où les inscriptions ne sont pas imprimées mais réservées : sur une plaque de laiton polie, le texte et la minuterie sont protégés par un masque ou un vernis soluble et le reste reçoit un dépôt galvanique sombre ; la réserve ôtée, le métal apparaît en doré sur le fond noir, puis le tout est verni."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "So-called 'gilt' dials appeared in the 1930s and spread in the 1940s; in the late 1960s and the 1970s conventional printing methods replaced them."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les cadrans dits « gilt » apparaissent dans les années 1930 et se répandent dans les années 1940 ; à la fin des années 1960 et dans les années 1970, des méthodes d'impression classiques les remplacent."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:printing-processes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gilt (dial process)"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gilt (procédé de cadran)"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Gold-coloured text printed in ink by pad printing does not belong to this process: it is printing in a gold colour. 'Gilt' is here the collectors' word; in the Berner dictionary, English 'gilt' translates 'doré' and means gilded."
+        },
+        {
+          "@language": "fr",
+          "@value": "Une inscription dorée imprimée à l'encre, en tampographie, ne relève pas de ce procédé : c'est une impression de couleur or. « Gilt » est ici le mot des collectionneurs ; dans le Berner, l'anglais « gilt » traduit « doré » et désigne la dorure."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:printing-processes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:printing-processes",
+      "skos:hasTopConcept": {
+        "@id": "wav:gilt-dial-process"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Printing processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés d'impression"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-screw">
+    <dcterms:source rdf:resource="https://apchronicles.audemarspiguet.com/en/article/the-first-royal-oak-cases"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/lunette/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2019/10/16/bell-ross-br-05-for-a-week-on-the-wrist-how-it-measures-up/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/?p=2621"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Fastener visible on the bezel which, with its fellows, holds it to the case: a screw, or a through-bolt secured by a nut on the caseback side. By clamping the bezel, these fasteners can also compress the gasket that seals the case.</skos:definition>
+    <skos:definition xml:lang="fr">Fixation apparente sur la lunette qui, avec ses semblables, la tient à la boîte : une vis, ou une tige traversante tenue par un écrou côté fond. En serrant la lunette, ces fixations peuvent aussi comprimer le joint qui rend la boîte étanche.</skos:definition>
+    <skos:example xml:lang="en">Audemars Piguet Royal Oak (1972): eight hexagonal pieces held in the bezel pass through the gasket and the case and are tightened from the caseback side. Hublot and Bell &amp; Ross use ordinary screws.</skos:example>
+    <skos:example xml:lang="fr">Audemars Piguet Royal Oak (1972) : huit pièces hexagonales tenues dans la lunette traversent le joint et la boîte et se serrent côté fond. Hublot et Bell &amp; Ross emploient des vis ordinaires.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Bezel screw</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Vis de lunette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exposed-screw-bezel">
+    <skos:prefLabel xml:lang="en">Bezel with exposed screws</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette à vis apparentes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/bezel-screw"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
+    <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel">
+    <skos:prefLabel xml:lang="en">Bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

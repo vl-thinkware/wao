@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-panda-black-and-gold skos:member wav:panda-dial ;
+    skos:prefLabel "Panda (light background) or black and gold (black background)"@en,
+        "Panda (fond clair) ou noir et or (fond noir)"@fr .
+
+wav:exclusive-panda-contrasts skos:member wav:panda-dial ;
+    skos:prefLabel "Panda or reverse panda"@en,
+        "Panda ou panda inversé"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:colour-schemes skos:hasTopConcept wav:panda-dial ;
+    skos:prefLabel "Colour schemes"@en,
+        "Combinaisons de couleurs"@fr .
+
+wav:panda-dial a skos:Concept ;
+    dcterms:source <https://theslenderwrist.com/the-black-and-white-facts-about-the-panda-dial-watch/>,
+        <https://wornandwound.com/chronography-6-panda-dials-pt-1/>,
+        <https://www.chronotempus.com/chronographe-panda-les-secrets-dun-design-legendaire/>,
+        <https://www.fratellowatches.com/panda-dial-omega-zenith-rolex-seiko/>,
+        <https://www.phillips.com/detail/rolex/NY080124/123> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Light dial, most often white, with dark sub-dials, usually black, recalling a panda's face; mostly on chronographs."@en,
+        "Cadran clair, le plus souvent blanc, à cadrans auxiliaires sombres, le plus souvent noirs, qui rappellent la face d'un panda ; surtout sur les chronographes."@fr ;
+    skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Panda"@en,
+        "Panda"@fr ;
+    skos:scopeNote "The name rests on the contrast between the ground and the sub-dials, not on the exact shade of the ground: sources call it white, sometimes off-white, cream or silver."@en,
+        "Le nom tient au contraste entre le fond et les cadrans auxiliaires, non à la nuance exacte du fond : les sources le disent blanc, parfois blanc cassé, crème ou argenté."@fr ;
+    skos:topConceptOf wav:colour-schemes .
+

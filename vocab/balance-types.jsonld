@@ -1,0 +1,227 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance-types",
+      "@type": "skos:ConceptScheme",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/pressreleases/en/2011_PatekPhilippe_Ref_Oscillomax.pdf"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:adjustable-mass-balance"
+        },
+        {
+          "@id": "wav:bimetallic-balance"
+        },
+        {
+          "@id": "wav:monometallic-balance"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de balancier"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies balances by two characters that combine: their construction (monometallic, with its screwed kind, or bimetallic compensation balance, including the Guillaume balance) and the presence of adjustable masses that regulate the rate. A balance of two materials without a bimetallic rim, such as Patek Philippe's GyromaxSi in silicon and gold, has no value here for its construction. The material of the balance is not the criterion: it is given by the 'balance material' property. The 'balance type' property takes its values from this scheme. Mixed values: monometallic and bimetallic, with their kinds, exclude each other; adjustable masses combine with either."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les balanciers selon deux caractères qui se combinent : leur construction (monométallique, avec sa sorte à vis, ou bimétallique, dont le balancier Guillaume) et la présence de masselottes qui règlent la marche. Un balancier de deux matières sans serge bimétallique, comme le GyromaxSi de Patek Philippe en silicium et en or, n'a pas ici de valeur pour sa construction. La matière du balancier n'est pas le critère : elle se dit par la propriété « matière du balancier ». La propriété « type de balancier » y prend ses valeurs. Valeurs mixtes : monométallique et bimétallique, avec leurs sortes, s'excluent ; les masselottes se combinent avec l'un comme avec l'autre."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:balance"
+      }
+    },
+    {
+      "@id": "wav:monometallic-balance-with-screws",
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Monometallic balance with screws"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier monométallique à vis"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:adjustable-mass-balance",
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Adjustable-mass balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier à masselottes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:balance-types"
+      }
+    },
+    {
+      "@id": "wav:monometallic-balance",
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Monometallic balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier monométallique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:balance-types"
+      }
+    },
+    {
+      "@id": "wao:balanceType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "balance type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de balancier"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:balance-types"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:guillaume-balance",
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guillaume balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier Guillaume"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:bimetallic-balance",
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bimetallic compensation balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier bimétallique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:balance-types"
+      }
+    }
+  ]
+}

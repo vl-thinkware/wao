@@ -1,0 +1,353 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:date-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de quantième"
+        }
+      ]
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hand-styles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles d'aiguilles"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hand"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de petite seconde"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hour-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alarm-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alarm hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:retrograde-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Retrograde display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage rétrograde"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hand"
+      }
+    },
+    {
+      "@id": "wav:second-time-zone-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Second time zone hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de second fuseau"
+        }
+      ]
+    },
+    {
+      "@id": "wao:handStyle",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "hand style"
+        },
+        {
+          "@language": "fr",
+          "@value": "style d'aiguilles"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hand"
+      }
+    },
+    {
+      "@id": "wav:centre-seconds-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Centre seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de seconde au centre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-seconds-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de seconde de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-counter-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph counter hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de compteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hand",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 55",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=55&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:external-parts"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Thin metal pointer turning above the dial, whose tip points on a scale to the hour, minutes, seconds or another indication; hands come in a wide variety of shapes and colours."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fine pièce de métal qui tourne au-dessus du cadran et dont la pointe désigne sur une graduation l'heure, les minutes, les secondes ou une autre indication ; les aiguilles ont des formes et des couleurs très variées."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:split-seconds-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Split-seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de rattrapante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:power-reserve-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de réserve de marche"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:24-hour-hand",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des 24 heures"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:automatic-quartz-movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2181",
+        "Berner, éd. FH, entrée 273",
+        "Berner, éd. FH, entrée 52" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=273&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=273&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=fr>,
+        <https://mensflair.com/best-kinetic-watches/>,
+        <https://www.seikowatches.com/us-en/customerservice/faq/general-information-5> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:quartz-movement ;
+    skos:definition "A quartz movement whose accumulator is recharged by a generator, driven by an oscillating weight that the wearer's movements set in motion."@en,
+        "Mouvement à quartz dont l'accumulateur est rechargé par une génératrice, qu'entraîne une masse oscillante mue par les gestes du porteur."@fr ;
+    skos:example "According to the Berner dictionary: Seiko AGS (1988), later Kinetic; ETA Autoquartz (1996)."@en,
+        "Selon le Berner : Seiko AGS (1988), devenu Kinetic ; ETA Autoquartz (1996)."@fr ;
+    skos:inScheme wav:movement-types ;
+    skos:prefLabel "Automatic quartz movement"@en,
+        "Mouvement automatique à quartz"@fr ;
+    skos:scopeNote "The criterion lies in the generator combined with the accumulator; the Berner dictionary calls such a calibre a hybrid. It is not an 'Automatic movement', which names the mechanical movement only."@en,
+        "Le critère tient à la génératrice jointe à l'accumulateur ; le Berner qualifie un tel calibre d'hybride. Ce n'est pas un « Mouvement automatique », nom du seul mouvement mécanique."@fr ;
+    wao:definingValue wav:battery,
+        wav:generator,
+        wav:quartz-resonator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:battery skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr .
+
+wav:generator skos:prefLabel "Generator"@en,
+        "Génératrice"@fr .
+
+wav:movement-types skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr .
+
+wav:quartz-movement skos:prefLabel "Quartz movement"@en,
+        "Mouvement à quartz"@fr .
+
+wav:quartz-resonator skos:prefLabel "Quartz resonator"@en,
+        "Résonateur à quartz"@fr .
+

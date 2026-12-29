@@ -1,0 +1,138 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crosshair-dial",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/the-abcs-of-time-guide-and-history-of-sector-dials/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/why-i-bought-this-1952-omega-constellation/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2017/05/omega-constellation/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2026/10/montres-dessinees-par-gerald-genta/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "fr",
+          "@value": "cadran crosshair"
+        },
+        {
+          "@language": "fr",
+          "@value": "cadran à croix de visée"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Dial design in which two perpendicular lines, from 12 to 6 o'clock and from 9 to 3 o'clock, cross at the centre."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dessin de cadran où deux lignes perpendiculaires, de 12 à 6 h et de 9 à 3 h, se croisent au centre."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The French label rests on a single page of Les Rhabilleurs, which writes « à réticule (crosshair) »; other pages of the same site use the English word alone. The alternative label « cadran à croix de visée » is composed."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé français repose sur une seule page des Rhabilleurs, qui écrit « à réticule (crosshair) » ; d'autres pages du même site n'emploient que le mot anglais. Le libellé alternatif « cadran à croix de visée » est composé."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "It appeared in the 1930s and became widespread in the 1950s."
+        },
+        {
+          "@language": "fr",
+          "@value": "Apparu dans les années 1930, répandu dans les années 1950."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crosshair dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran à réticule"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Not every sector dial has a crosshair, and not every crosshair dial is a sector dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Tous les cadrans secteur n'ont pas de croix, et tous les cadrans à croix ne sont pas des cadrans secteur."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:dial-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:crosshair-dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

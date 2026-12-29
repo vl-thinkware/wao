@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:pendant-winding a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2505",
+        "Berner, éd. FH, entrée 2889" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2505&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "crown winding"@en,
+        "keyless winding"@en,
+        "stem winding"@en,
+        "remontoir par la couronne"@fr ;
+    skos:broader wav:manual-winding ;
+    skos:definition "Manual winding through the crown: turning it drives the ratchet wheel on the barrel arbor through the stem and the winding pinion; it stands in contrast to key winding."@en,
+        "Remontage manuel par la couronne : en la tournant, on entraîne par la tige et le pignon de remontoir le rochet de l'arbre de barillet ; il s'oppose au remontage à clé."@fr ;
+    skos:historyNote "The Berner dictionary has it begin with Louis Audemars, about 1837, at least as far as Switzerland is concerned."@en,
+        "Le Berner le fait commencer chez Louis Audemars, vers 1837, du moins pour la Suisse."@fr ;
+    skos:inScheme wav:winding-systems ;
+    skos:prefLabel "Pendant winding"@en,
+        "Remontoir au pendant"@fr ;
+    skos:scopeNote "Tells a keyless pocket watch from a key-wound one. The value also holds for a hand-wound wristwatch wound through its crown, as does its broader value, 'Manual winding'."@en,
+        "Distingue une montre de poche à remontoir d'une montre à clé. La valeur vaut aussi pour une montre-bracelet à remontage manuel par la couronne, de même que sa valeur générique, « Remontage manuel »."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:manual-winding skos:prefLabel "Manual winding"@en,
+        "Remontage manuel"@fr .
+
+wav:winding-systems skos:prefLabel "Winding systems"@en,
+        "Remontages"@fr .
+

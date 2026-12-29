@@ -1,0 +1,58 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:world-time skos:prefLabel "World time"@en,
+        "Heure universelle"@fr ;
+    wao:aboutPart wav:24-hour-disc .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:24-hour-scale skos:prefLabel "24-hour scale"@en,
+        "Échelle de 24 heures"@fr ;
+    skos:related wav:24-hour-disc .
+
+wav:complication-mechanisms skos:prefLabel "Complication mechanisms"@en,
+        "Mécanismes de complication"@fr .
+
+wav:disc skos:prefLabel "Disc"@en,
+        "Disque"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:24-hour-disc a skos:Concept ;
+    dcterms:source <https://static.patek.com/pdf/pressreleases/en/2024_PatekPhilippe_World_Time_Date_5330G_001.pdf>,
+        <https://static.patek.com/pdf/pressreleases/fr/2024_PatekPhilippe_World_Time_Date_5330G_001.pdf>,
+        <https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/worldtime-complications>,
+        <https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/heure-universelle-complications> ;
+    iso-thes:broaderGeneric wav:disc ;
+    iso-thes:broaderPartitive wav:complication-mechanisms ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "24-hour disk"@en,
+        "disque 24 heures"@fr ;
+    skos:definition "Disc or ring graduated in twenty-four hours, that turns once a day, driven together with the hour hand; in a world time watch it turns against the names of the cities and shows, opposite each, the time in its zone."@en,
+        "Disque ou anneau gradué en vingt-quatre heures, qui fait un tour par jour, entraîné avec l'aiguille des heures ; dans une montre à heures universelles, il tourne en regard des noms de villes et donne, face à chacun, l'heure de son fuseau."@fr ;
+    skos:example "Patek Philippe World Time ref. 5330G: 24-hour disc with day and night zones, which a push-piece adjusts in one-hour steps together with the city disc and the hour hand."@en,
+        "Patek Philippe World Time réf. 5330G : disque des 24 heures à zones de jour et de nuit, qu'un poussoir règle par crans d'une heure avec le disque des villes et l'aiguille des heures."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "24-hour disc"@en,
+        "Disque des 24 heures"@fr ;
+    skos:related wav:24-hour-scale ;
+    skos:scopeNote "Often divided into a light half and a dark half, it also shows whether it is day or night in each zone. The names of the cities are described by the 'City ring' scale, and the mobile disc that bears them, where there is one, by the 'City disc'; the graduation itself is described by the '24-hour scale'."@en,
+        "Souvent partagé en une moitié claire et une moitié sombre, il montre aussi s'il fait jour ou nuit dans chaque fuseau. Les noms de villes se décrivent par l'échelle « Anneau des villes », et le disque mobile qui les porte, quand il y en a un, par le « Disque des villes » ; la graduation elle-même se décrit par l'« Échelle de 24 heures »."@fr .
+

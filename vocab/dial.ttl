@@ -1,0 +1,145 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:applicationMode rdfs:label "application mode"@en,
+        "mode d'application"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:colourScheme rdfs:label "colour scheme"@en,
+        "combinaison de couleurs"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:dialColour rdfs:label "dial colour"@en,
+        "couleur du cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:dialDecoration rdfs:label "dial decoration"@en,
+        "décor du cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:dialFinish rdfs:label "dial finish"@en,
+        "finition du cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:dialMarking rdfs:label "dial marking"@en,
+        "marquage du cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:dialProfile rdfs:label "dial profile"@en,
+        "profil du cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:dialStyle rdfs:label "dial style"@en,
+        "style de cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:dialTreatment rdfs:label "dial treatment"@en,
+        "traitement du cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:printColour rdfs:label "print colour"@en,
+        "couleur des impressions"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:printedText rdfs:label "printed text"@en,
+        "texte imprimé"@fr ;
+    wao:aboutPart wav:dial .
+
+wao:printingProcess rdfs:label "printing process"@en,
+        "procédé d'impression"@fr ;
+    wao:aboutPart wav:dial .
+
+wav:aperture skos:prefLabel "Aperture"@en,
+        "Guichet"@fr ;
+    skos:related wav:dial .
+
+wav:application-modes skos:prefLabel "Application modes"@en,
+        "Modes d'application"@fr ;
+    wao:aboutPart wav:dial .
+
+wav:applique iso-thes:broaderPartitive wav:dial ;
+    skos:prefLabel "Applique"@en,
+        "Applique"@fr .
+
+wav:colour-schemes skos:prefLabel "Colour schemes"@en,
+        "Combinaisons de couleurs"@fr ;
+    wao:aboutPart wav:dial .
+
+wav:dial-logo iso-thes:broaderPartitive wav:dial ;
+    skos:prefLabel "Logo"@en,
+        "Logo"@fr .
+
+wav:dial-plate iso-thes:broaderPartitive wav:dial ;
+    skos:prefLabel "Dial plate"@en,
+        "Plaque de cadran"@fr .
+
+wav:dial-profiles skos:prefLabel "Dial profiles"@en,
+        "Profils de cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wav:dial-styles skos:prefLabel "Dial styles"@en,
+        "Styles de cadran"@fr ;
+    wao:aboutPart wav:dial .
+
+wav:hour-markers iso-thes:broaderPartitive wav:dial ;
+    skos:prefLabel "Hour markers and numerals"@en,
+        "Index et chiffres"@fr .
+
+wav:lume-plot iso-thes:broaderPartitive wav:dial ;
+    skos:prefLabel "Lume plot"@en,
+        "Pastille luminescente"@fr .
+
+wav:origin-and-lume-markings skos:prefLabel "Origin and luminous-material markings"@en,
+        "Marquages d'origine et de luminescence"@fr ;
+    wao:aboutPart wav:dial .
+
+wav:printing-processes skos:prefLabel "Printing processes"@en,
+        "Procédés d'impression"@fr ;
+    wao:aboutPart wav:dial .
+
+wav:scales-and-graduations skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr ;
+    skos:related wav:dial .
+
+wav:solar-cell skos:prefLabel "Solar cell"@en,
+        "Cellule solaire"@fr ;
+    skos:related wav:dial .
+
+wav:subdial iso-thes:broaderPartitive wav:dial ;
+    skos:prefLabel "Sub-dial"@en,
+        "Cadran auxiliaire"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:dial a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 511" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr> ;
+    iso-thes:broaderPartitive wav:external-parts ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Plate between the movement and the hands, bearing what serves to read the time (numerals, markers, scales) and, often, the indications of additional functions. Its shape, material and finish vary widely."@en,
+        "Plaque située entre le mouvement et les aiguilles, qui porte ce qui sert à lire l'heure (chiffres, index, graduations) et, souvent, les indications de fonctions additionnelles. Sa forme, sa matière et son décor varient beaucoup."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nato-strap">
+    <dcterms:source rdf:resource="https://nato.int/en/about-us/nato-history/history-by-theme/symbols-of-nato/nato-strap"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/doxa-reinvente-le-sub-600t-equipee-de-bracelets-nato/"/>
+    <dcterms:source rdf:resource="https://www.gearpatrol.com/watches/a85507/nato-strap-history/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2016/08/bracelets-nato/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">G10 strap</skos:altLabel>
+    <skos:altLabel xml:lang="fr">bracelet G10</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/one-piece-strap"/>
+    <skos:definition xml:lang="en">Nylon one-piece strap, after the pattern specified by the British Ministry of Defence in 1973: a second, shorter piece fixed to the buckle passes under the case and keeps it in place on the strap.</skos:definition>
+    <skos:definition xml:lang="fr">Bracelet d'une seule pièce en nylon, d'après le modèle défini en 1973 par le ministère britannique de la Défense : une seconde patte, plus courte et fixée à la boucle, passe sous la boîte et la maintient en place sur le bracelet.</skos:definition>
+    <skos:historyNote xml:lang="en">The original pattern, grey and 20 mm wide, was obtained with form G1098, hence 'G10'; 'NATO' is short for the NATO Stock Number under which it was listed.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le modèle d'origine, gris et large de 20 mm, s'obtenait par le formulaire G1098, d'où « G10 » ; « NATO » abrège le numéro de nomenclature de l'OTAN (NATO Stock Number) sous lequel il était référencé.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">NATO strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet NATO</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-types">
+    <skos:prefLabel xml:lang="en">Bracelet and strap constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/one-piece-strap">
+    <skos:prefLabel xml:lang="en">One-piece strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet d'une seule pièce</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

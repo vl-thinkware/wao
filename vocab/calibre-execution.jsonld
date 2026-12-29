@@ -1,0 +1,130 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:derivation-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:calibre-execution"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Derivation types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de dérivation"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calibre-execution",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "execution"
+        },
+        {
+          "@language": "en",
+          "@value": "grade"
+        },
+        {
+          "@language": "fr",
+          "@value": "exécution"
+        },
+        {
+          "@language": "fr",
+          "@value": "grade"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A derivation in which the derived calibre is a variant of the source calibre usually made at the same time as others, under the same number: it differs from them in its adjustment, the quality or material of the components, the shock absorber or the finish, or in that it is openworked, not in its construction."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dérivation dans laquelle le calibre dérivé est une variante du calibre source produite d'ordinaire en même temps que d'autres, sous le même numéro : elle s'en distingue par le réglage, la qualité ou la matière des composants, l'amortisseur ou la finition, ou en ce qu'elle est ajourée, non par la construction."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "ETA 2824-2 in Standard, Elaborated, Top and Chronometer executions (Monochrome)."
+        },
+        {
+          "@language": "fr",
+          "@value": "ETA 2824-2 en exécutions Standard, Élaborée, Top et Chronomètre (Monochrome)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:derivation-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Execution of a calibre"
+        },
+        {
+          "@language": "fr",
+          "@value": "Exécution d'un calibre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The source of an execution is the calibre, or the version, of which it is a quality level or an openworked variant: an execution of a version derives from that version. The source calibre carries only what holds for all its executions; each execution carries what is specific to it. Under another number, a difference of finish or of surface treatment alone makes an evolution when the number is the same maker's, a supplied movement when it is a client brand's. An openworked or skeleton movement that keeps the number of the source calibre, with or without a suffix, and its functions, is an execution of it and not a version, even when it was introduced later: it stands beside the movement that is not cut away and is not a state that follows it."
+        },
+        {
+          "@language": "fr",
+          "@value": "La source d'une exécution est le calibre, ou la version, dont elle est un niveau de qualité ou une variante ajourée : une exécution d'une version dérive de cette version. Le calibre source ne porte que ce qui vaut pour toutes ses exécutions ; chaque exécution porte ce qui lui est propre. Sous un autre numéro, une différence de finition ou de traitement de surface seule fait une évolution quand le numéro est celui du même fabricant, un mouvement fourni quand c'est celui d'une marque cliente. Un mouvement ajouré ou squelette qui garde le numéro du calibre source, avec ou sans suffixe, et ses fonctions, en est une exécution et non une version, même quand il est lancé plus tard : il se tient à côté du mouvement non ajouré et n'est pas un état qui lui succède."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:derivation-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

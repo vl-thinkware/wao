@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-on-the-left",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown on the left"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à gauche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-positions",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Positions de la couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-at-10",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 10 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 10 h"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crown-at-8"
+      }
+    },
+    {
+      "@id": "wav:crown-at-8",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://deployant.com/review-the-return-of-the-fugu-citizen-promaster-ny008-aka-fugu/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/seiko-skx007-vs-citizen-ny0040/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:crown-on-the-left"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crown at about eight o'clock, on the left-hand side of the case, where it is sheltered from knocks and does not dig into the wrist."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne placée vers 8 h, du côté gauche de la boîte, où elle est à l'abri des chocs et n'appuie pas sur le poignet."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Citizen Promaster NY0040, known as the 'Fugu'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Citizen Promaster NY0040, dite « Fugu »."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 8 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 8 h"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crown-at-9"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:crown-at-9",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 9 h"
+        }
+      ]
+    }
+  ]
+}

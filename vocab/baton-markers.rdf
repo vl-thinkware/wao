@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/baton-markers">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1799</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 325</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1799&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=325&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/review/affordable-vintage-citizen-52-0110/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">bar markers</skos:altLabel>
+    <skos:altLabel xml:lang="en">rectangular indices</skos:altLabel>
+    <skos:altLabel xml:lang="en">stick markers</skos:altLabel>
+    <skos:altLabel xml:lang="fr">chiffres bâtons</skos:altLabel>
+    <skos:altLabel xml:lang="fr">index rectangulaires</skos:altLabel>
+    <skos:definition xml:lang="en">Markers shaped as a thick straight bar pointing to the centre of the dial.</skos:definition>
+    <skos:definition xml:lang="fr">Index en forme de trait épais et droit, dirigé vers le centre du cadran.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Baton markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index bâtons</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Markers described as rectangular are baton markers when the marker is an elongated bar pointing to the centre; a square marker is not one.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Les index dits rectangulaires sont des index bâtons quand l'index est un trait allongé dirigé vers le centre ; un index carré n'en est pas un.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/marker-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/baton-markers"/>
+    <skos:prefLabel xml:lang="en">Hour-marker types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'index</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

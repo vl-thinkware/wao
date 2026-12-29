@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pie-pan-dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pie-pan dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran pie-pan"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bevelled-edge-dial"
+      }
+    },
+    {
+      "@id": "wav:dial-profiles",
+      "skos:hasTopConcept": {
+        "@id": "wav:bevelled-edge-dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bevelled-edge-dial",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 511",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Dial whose rim slopes down in a straight line from the central part, which is flat, domed or cylindrical, with a sharp angle between the two."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran dont le pourtour descend en pente droite depuis la partie centrale, plane, bombée ou cylindrique, avec une arête vive entre les deux."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial with bevelled edges"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran à bords biseautés"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:pie-pan-dial"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In the figure of the Berner dictionary (entry 511), the dial keeps the same thickness throughout: the whole rim slopes, its edge is not cut away. On the cylindrical dial, only two opposite edges slope. The same entry sets apart the dial with arched edges, flat at the centre, whose rim comes down in a curve, without an angle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans la figure du Berner (entrée 511), le cadran garde partout la même épaisseur : c'est tout le pourtour qui est en pente, son bord n'est pas taillé dans la matière. Sur le cadran cylindrique, seuls deux bords opposés sont en pente. La même entrée distingue le cadran à bords arqués, plat au centre, dont le pourtour descend en courbe, sans arête."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

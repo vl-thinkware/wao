@@ -1,0 +1,109 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:case-constructions",
+      "skos:hasTopConcept": {
+        "@id": "wav:two-piece-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case constructions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Constructions de boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:two-piece-case",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 397",
+      "dcterms:source": [
+        {
+          "@id": "https://apchronicles.audemarspiguet.com/en/article/the-first-royal-oak-cases"
+        },
+        {
+          "@id": "https://apchronicles.audemarspiguet.com/fr/article/the-first-royal-oak-cases"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-history-of-the-patek-philippe-nautilus"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Case in two parts: a back, which is snapped on, hinged or screwed down, and a middle in one piece with the bezel."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte en deux parties : un fond, qui s'emboîte, se visse ou pivote sur une charnière, et une carrure d'un seul tenant avec la lunette."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:case-constructions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Two-piece case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte deux pièces"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Here the middle and bezel are one piece and the back comes off. The 'two-part case' of English-language writing often means the reverse, a bezel set on a middle-and-back block: that is then a monocoque case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ici, la carrure et la lunette font corps et le fond se démonte. Le « two-part case » de la presse de langue anglaise désigne souvent l'inverse, une lunette posée sur un bloc carrure-fond : c'est alors une boîte monocoque."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-constructions"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

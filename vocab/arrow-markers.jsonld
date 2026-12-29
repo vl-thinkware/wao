@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:marker-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:arrow-markers"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour-marker types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'index"
+        }
+      ]
+    },
+    {
+      "@id": "wav:arrow-markers",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://teddybaldassarre.com/en-int/blogs/watches/longines-conquest-38-review"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/trematic-ref-502-blue-hands-on/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2013/07/hands-on-with-omega-constellation-sedna-the-connie-pie-pan-dial-returns-live-photos-and-price.html"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/introducing-the-omega-constellation-observatory/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/why-i-bought-this-1952-omega-constellation/"
+        },
+        {
+          "@id": "https://www.swisswatchexpo.com/thewatchclub/2020/10/08/watch-hour-marker-types/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Markers shaped as an arrowhead pointing to the centre of the dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Index en pointe de flèche dirigée vers le centre du cadran."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "No source read says what separates an arrowhead marker from a triangular one; whether they are two shapes is not settled."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aucune source lue ne dit ce qui sépare un index flèche d'un index triangulaire ; qu'il s'agisse de deux formes n'est pas établi."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Arrowhead markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index flèches"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:triangle-markers"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The name is given to markers of several outlines: short faceted triangles (first Omega Constellation watches, whose markers the same article also calls triangular), long narrow points, blunt notched markers. One source calls arrow the single marker at 12 of Rolex and Tudor watches."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le nom est donné à des index de plusieurs contours : triangles courts à facettes (premières Omega Constellation, dont le même article dit aussi les index triangulaires), pointes longues et étroites, index entaillés à bout tronqué. Une source appelle flèche l'index unique à 12 h de montres Rolex et Tudor."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:triangle-markers",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Triangle markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index triangulaires"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:arrow-markers"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

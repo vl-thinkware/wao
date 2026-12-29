@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:crown-at-10 a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/revisiting-an-icon-the-omega-flightmaster/>,
+        <https://timeandtidewatches.com/depth-omega-seamaster-professional-300m/>,
+        <https://timeandtidewatches.com/why-is-the-omega-seamaster-professional-300m-such-a-good-daily-wear/>,
+        <https://wornandwound.com/timex-launches-new-divers-in-the-deepwater-collection/>,
+        <https://www.watchreport.com/ocean-crawler-ocean-navigator-hands-on-watch-review/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:crown-on-the-left ;
+    skos:definition "Crown at about ten o'clock, on the left-hand side of the case; it is usually an additional crown, which sets an inner bezel or a second time zone hand."@en,
+        "Couronne placée vers 10 h, du côté gauche de la boîte ; c'est en général une couronne de plus, qui règle une lunette intérieure ou une aiguille de second fuseau."@fr ;
+    skos:example "Omega Flightmaster: the crown at 10 o'clock sets the second time zone hand (Monochrome); Ocean Crawler Ocean Navigator: it turns the inner bezel (Watch Report)."@en,
+        "Omega Flightmaster : la couronne à 10 h règle l'aiguille du second fuseau (Monochrome) ; Ocean Crawler Ocean Navigator : elle fait tourner la lunette intérieure (Watch Report)."@fr ;
+    skos:inScheme wav:crown-positions ;
+    skos:prefLabel "Crown at 10 o'clock"@en,
+        "Couronne à 10 h"@fr ;
+    skos:related wav:crown-at-8 ;
+    skos:scopeNote "The press also calls 'crown' the knob of a helium escape valve placed at 10 o'clock. It is not a crown in the sense of this scheme but a valve, which has its own concept: 'Helium escape valve'."@en,
+        "La presse appelle aussi « couronne » le bouton d'une valve à hélium placé à 10 h. Ce n'est pas une couronne au sens de ce schéma, mais une valve, qui a son concept : « Valve à hélium »."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-at-8 skos:prefLabel "Crown at 8 o'clock"@en,
+        "Couronne à 8 h"@fr .
+
+wav:crown-on-the-left skos:prefLabel "Crown on the left"@en,
+        "Couronne à gauche"@fr .
+
+wav:crown-positions skos:prefLabel "Crown positions"@en,
+        "Positions de la couronne"@fr .
+

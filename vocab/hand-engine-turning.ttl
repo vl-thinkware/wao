@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:guilloche skos:prefLabel "Guilloché"@en,
+        "Guilloché"@fr ;
+    skos:related wav:hand-engine-turning .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:mechanical-engine-turning skos:prefLabel "Mechanical engine turning"@en,
+        "Guillochage mécanique"@fr ;
+    skos:related wav:hand-engine-turning .
+
+wav:decoration-processes skos:hasTopConcept wav:hand-engine-turning ;
+    skos:prefLabel "Decoration processes"@en,
+        "Procédés de décoration"@fr .
+
+wav:hand-engine-turning a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1767",
+        "Berner, éd. FH, entrée 1768",
+        "Berner, éd. FH, entrée 1770" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1768&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1770&lang=fr>,
+        <https://en.worldtempus.com/article/patek-philippe-reference-5230-world-time-24988.html>,
+        <https://horopedia.org/fr/guillochage/>,
+        <https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "engine turning"@en,
+        "hand guilloché"@en,
+        "guillochage à la main"@fr,
+        "guilloché main"@fr ;
+    skos:definition "Process in which the decoration is cut groove by groove by a fixed graver, on a rose engine or a straight-line machine that the operator works by hand."@en,
+        "Procédé où le décor est taillé sillon par sillon par un burin fixe, sur un tour à guillocher ou une ligne droite que l'opérateur actionne lui-même à la main."@fr ;
+    skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Hand engine turning"@en,
+        "Guillochage main"@fr ;
+    skos:related wav:mechanical-engine-turning ;
+    skos:scopeNote "Tells a guilloché cut in this way from a decoration of the same design machined on a numerically controlled machine or stamped. The rose engine traces circular decorations, the straight-line machine linear ones."@en,
+        "Distingue un guilloché taillé de la sorte d'un décor de même dessin usiné sur une machine à commande numérique ou frappé. Le tour à guillocher trace des décors circulaires, la ligne droite des décors linéaires."@fr ;
+    skos:topConceptOf wav:decoration-processes .
+

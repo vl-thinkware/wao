@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/magic-lever">
+    <dcterms:source rdf:resource="https://museum.seiko.co.jp/en/knowledge/trivia04/"/>
+    <dcterms:source rdf:resource="https://museum.seiko.co.jp/en/seiko_history/milestone/milestone_05/"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html"/>
+    <dcterms:source rdf:resource="https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9r20th/chapter7/index"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">levier magique</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/pawl-winding"/>
+    <skos:definition xml:lang="en">A pawl winding whose one-piece, slightly elastic lever ends in two prongs, one that pulls and one that pushes, engaged with a ratchet-toothed wheel; carried by an eccentric pin driven by the weight, it turns the wheel in the same direction whichever way the weight rotates.</skos:definition>
+    <skos:definition xml:lang="fr">Remontage à cliquets dont le levier, d'une seule pièce et légèrement élastique, se termine par deux becs, l'un qui tire, l'autre qui pousse, en prise avec une roue à denture de rochet ; porté par un tourillon excentré qu'entraîne la masse, il fait tourner la roue dans le même sens quel que soit le sens de rotation de la masse.</skos:definition>
+    <skos:historyNote xml:lang="en">Developed by Seiko in 1959 and first fitted to the Gyro Marvel, then to the Sportsmatic 5 of 1963 (Seiko Museum).</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Mis au point par Seiko en 1959 et monté d'abord sur la Gyro Marvel, puis sur la Sportsmatic 5 de 1963 (Seiko Museum).</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/reverser-types"/>
+    <skos:prefLabel xml:lang="en">Magic Lever</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Magic Lever</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The name belongs to a single maker; according to Watches by SJX, other houses use a lever of the same kind. The maker gives 'pallet lever mechanism' as the generic name.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le nom appartient à un seul fabricant ; selon Watches by SJX, d'autres maisons emploient un levier du même genre. Le fabricant donne « pallet lever mechanism » pour nom générique.</skos:scopeNote>
+    <wao:tradeName>Magic Lever</wao:tradeName>
+    <wao:tradeNameHolder>Seiko</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pawl-winding">
+    <skos:prefLabel xml:lang="en">Pawl winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage à cliquets</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
+    <rdfs:label xml:lang="en">trade name holder</rdfs:label>
+    <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reverser-types">
+    <skos:prefLabel xml:lang="en">Reverser types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'inverseur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

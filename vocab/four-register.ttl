@@ -1,0 +1,48 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-register-layouts skos:member wav:four-register ;
+    skos:prefLabel "Layout of the registers: their number and their positions"@en,
+        "Disposition des compteurs : leur nombre et leurs places"@fr .
+
+wav:subdials-3-6-9-12 skos:broader wav:four-register ;
+    skos:prefLabel "Sub-dials at 3, 6, 9 and 12 o'clock"@en,
+        "Compteurs à 3, 6, 9 et 12 h"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:subdial-layouts skos:hasTopConcept wav:four-register ;
+    skos:prefLabel "Sub-dial layouts"@en,
+        "Dispositions des compteurs"@fr .
+
+wav:four-register a skos:Concept ;
+    dcterms:source <https://reference.grail-watch.com/movement/universal-281-tri-compax>,
+        <https://timeandtidewatches.com/best-bicompax-chronographs/>,
+        <https://wornandwound.com/chronography-3-counting-registers/>,
+        <https://www.eberhard-co-watches.ch/fr/product/chrono-4-130-31129-03/>,
+        <https://www.eberhard-co-watches.ch/wp-content/uploads/2024/10/Chrono4-Geant.pdf>,
+        <https://www.europastar.com/swisstime/1004097086-eberhard-co-chrono-4-130.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Chronograph with four sub-dials: often a minute counter, an hour counter, the small seconds and a fourth sub-dial for another indication, such as the date, with or without the moon phases, or the time on a 24-hour basis."@en,
+        "Chronographe à quatre cadrans auxiliaires : souvent un compteur des minutes, un compteur des heures, la petite seconde et un quatrième cadran pour une autre indication, comme la date, avec ou sans les phases de Lune, ou l'heure sur 24 heures."@fr ;
+    skos:editorialNote "The labels follow those of the two-register and three-register chronographs. The sources read say 'chronographs with four registers' (Worn & Wound), 'four counters' (Europa Star) and, in French, « quatre compteurs alignés » of a chronograph (Eberhard & Co.)."@en,
+        "Les libellés suivent ceux des chronographes à deux et à trois compteurs. Les sources lues disent « chronographs with four registers » (Worn & Wound), « four counters » (Europa Star) et, en français, « quatre compteurs alignés » d'un chronographe (Eberhard & Co.)."@fr ;
+    skos:example "Universal Genève Tri-Compax, calibre 281 (Grail Watch Reference); Eberhard & Co. Chrono 4, whose four counters, minutes, hours, 24 hours and small seconds, are aligned across the dial (Europa Star)."@en,
+        "Universal Genève Tri-Compax, calibre 281 (Grail Watch Reference) ; Eberhard & Co. Chrono 4, dont les quatre compteurs, minutes, heures, 24 heures et petite seconde, sont alignés en travers du cadran (Europa Star)."@fr ;
+    skos:inScheme wav:subdial-layouts ;
+    skos:prefLabel "Four-register chronograph"@en,
+        "Chronographe à quatre compteurs"@fr ;
+    skos:scopeNote "The name counts the sub-dials, whatever each of them shows, as in 'Two-register chronograph' and 'Three-register chronograph'. A text of the press that counts only the registers of the chronograph says that there are not really any with four, and calls the fourth sub-dial an added complication."@en,
+        "Le nom compte les cadrans auxiliaires, quoi que montre chacun d'eux, comme dans « Chronographe à deux compteurs » et « Chronographe à trois compteurs ». Un texte de la presse, qui ne compte que les compteurs du chronographe, dit qu'il n'en existe pas vraiment à quatre et voit dans le quatrième cadran une complication ajoutée."@fr ;
+    skos:topConceptOf wav:subdial-layouts .
+

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lacquering">
+    <skos:prefLabel xml:lang="en">Lacquered</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Laqué</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/gloss-finish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gloss-finish">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 453</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=453&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=453&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">brilliant</skos:altLabel>
+    <skos:altLabel xml:lang="en">gloss</skos:altLabel>
+    <skos:altLabel xml:lang="en">glossy</skos:altLabel>
+    <skos:definition xml:lang="en">State of a surface that shines and returns light brightly, whatever gives it that look: polishing, a varnish, a lacquer or a deposit.</skos:definition>
+    <skos:definition xml:lang="fr">État d'une surface qui brille et renvoie la lumière avec éclat, quel que soit le moyen qui le lui donne : un polissage, un vernis, une laque ou un dépôt.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Gloss finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Brillant</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/lacquering"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/matt-finish"/>
+    <skos:scopeNote xml:lang="en">States the glossy look and nothing more, of a dial above all: not what gives it. 'Polished finish' is a kind of it, the gloss obtained by polishing; the shine of a varnish or a lacquer that has not been polished is a gloss without being a polish. On vintage dials, gloss is the opposite of matt.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Dit l'aspect brillant et rien de plus, d'un cadran surtout : non ce qui le donne. « Poli » en est une sorte, le brillant obtenu par polissage ; l'éclat d'un vernis ou d'une laque qui n'ont pas été polis est un brillant sans être un poli. Sur les cadrans d'époque, le brillant s'oppose au mat.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/matt-finish">
+    <skos:prefLabel xml:lang="en">Matt finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mat</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/gloss-finish"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-finishes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gloss-finish"/>
+    <skos:prefLabel xml:lang="en">Surface finishes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Finitions de surface</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/polished-finish">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gloss-finish"/>
+    <skos:prefLabel xml:lang="en">Polished finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poli</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

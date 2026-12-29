@@ -1,0 +1,67 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:double-axis-tourbillon skos:prefLabel "Double-axis tourbillon"@en,
+        "Tourbillon à deux axes"@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+
+wav:flying-tourbillon skos:prefLabel "Flying tourbillon"@en,
+        "Tourbillon volant"@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+
+wav:multi-axis-tourbillon skos:prefLabel "Multi-axis tourbillon"@en,
+        "Tourbillon multiaxial"@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+
+wav:triple-axis-tourbillon skos:prefLabel "Triple-axis tourbillon"@en,
+        "Tourbillon à trois axes"@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapement-oscillator skos:prefLabel "Escapement and oscillator assembly"@en,
+        "Ensemble échappement-oscillateur"@fr .
+
+wav:fourth-wheel skos:prefLabel "Fourth wheel"@en,
+        "Roue de seconde"@fr .
+
+wav:tourbillon skos:prefLabel "Tourbillon"@en,
+        "Tourbillon"@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:tourbillon-carriage a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3317",
+        "Berner, éd. FH, entrée 517" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=517&lang=fr>,
+        <https://revolutionwatch.com/the-complete-story-of-the-multi-axis-tourbillon/>,
+        <https://swisswatches-magazine.com/blancpain-villeret-carrousel-incline/> ;
+    iso-thes:broaderPartitive wav:escapement-oscillator ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "tourbillon cage"@en ;
+    skos:definition "The turning frame of a tourbillon, in which the escapement and the balance with its spring are mounted: it goes round on itself, usually in one minute, to cancel the errors of rate that the vertical positions cause. As a rule it is fixed on the arbor of the fourth pinion, while the fourth wheel is fixed to the plate: as the carriage turns, the escape pinion rolls around that wheel."@en,
+        "Bâti tournant du tourbillon, où sont montés l'échappement et le balancier-spiral : il fait un tour sur lui-même, le plus souvent en une minute, pour effacer les écarts de marche dus aux positions verticales. En général, il est fixé sur l'arbre du pignon de seconde, tandis que la roue de seconde l'est à la platine : quand il tourne, le pignon d'échappement roule autour de cette roue."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Tourbillon carriage"@en,
+        "Cage de tourbillon"@fr ;
+    skos:related wav:fourth-wheel,
+        wav:tourbillon .
+

@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:teardrop-lugs a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/septcritiques-ciblees-septnouvellesmontres-jacquespons-businessmontres-gregorypons-andersengeneve-doxa-eska-festina-luminox-parmigiani-ulyssenardin>,
+        <https://fr.worldtempus.com/article/top-5/top-5-des-montres-vintage-jaeger-lecoultre-jaeger-lecoultre-82835.html>,
+        <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "cornes en goutte"@fr ;
+    skos:definition "Rounded lugs that taper towards their tips like a drop of water, common on Art Deco and mid-century dress watches."@en,
+        "Cornes arrondies qui s'effilent vers leur extrémité comme une goutte d'eau, fréquentes sur les montres habillées Art déco et du milieu du XXe siècle."@fr ;
+    skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Teardrop lugs"@en,
+        "Cornes en goutte d'eau"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug-shapes skos:hasTopConcept wav:teardrop-lugs ;
+    skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr .
+

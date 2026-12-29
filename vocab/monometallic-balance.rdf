@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/monometallic-balance"/>
+    <skos:prefLabel xml:lang="en">Balance types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de balancier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/monometallic-balance">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 264</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 298</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 37</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 759</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Britten, The Watch &amp; Clock Makers' Handbook, 1896, p. 91</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://archive.org/details/watchclockmaker01britgoog"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=264&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=298&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=37&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=759&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.worldtempus.com/article/breguet-tradition-fusee-tourbillon-silicon-balance-spring-7435.html"/>
+    <dcterms:source rdf:resource="https://www.vintagewatchstraps.com/temperatureeffects.php"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">An uncut balance whose rim and arms are of a single metal or alloy (brass, German silver, a beryllium alloy, titanium).</skos:definition>
+    <skos:definition xml:lang="fr">Balancier non coupé, dont la serge et les bras sont d'un seul métal ou alliage (laiton, maillechort, alliage au béryllium, titane).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/balance-types"/>
+    <skos:prefLabel xml:lang="en">Monometallic balance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier monométallique</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The screws, masses or small bimetallic blades (affixes) fitted to it may be of other metals. The Berner dictionary (entry 298) pairs it with a self-compensating balance spring, which makes compensation by the balance unnecessary. That is the usual pairing, but a plain brass balance with a steel balance spring, without compensation, is a monometallic balance too. The material of the balance is stated separately.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Les vis, les masses ou les petites lames bimétalliques (affixes) qu'il porte peuvent être d'autres métaux. Le Berner (entrée 298) l'associe à un spiral autocompensateur, qui rend inutile la compensation par le balancier. C'est l'association ordinaire, mais un simple balancier de laiton à spiral d'acier, sans compensation, est aussi un balancier monométallique. La matière du balancier se dit à part.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/balance-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/monometallic-balance-with-screws">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/monometallic-balance"/>
+    <skos:prefLabel xml:lang="en">Monometallic balance with screws</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier monométallique à vis</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-balance-constructions">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/monometallic-balance"/>
+    <skos:prefLabel xml:lang="en">Construction of the balance: monometallic or bimetallic</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Construction du balancier : monométallique ou bimétallique</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

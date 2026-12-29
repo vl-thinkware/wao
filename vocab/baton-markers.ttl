@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:baton-markers a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1799",
+        "Berner, éd. FH, entrée 325" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=325&lang=fr>,
+        <https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/>,
+        <https://wornandwound.com/review/affordable-vintage-citizen-52-0110/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "bar markers"@en,
+        "rectangular indices"@en,
+        "stick markers"@en,
+        "chiffres bâtons"@fr,
+        "index rectangulaires"@fr ;
+    skos:definition "Markers shaped as a thick straight bar pointing to the centre of the dial."@en,
+        "Index en forme de trait épais et droit, dirigé vers le centre du cadran."@fr ;
+    skos:inScheme wav:marker-types ;
+    skos:prefLabel "Baton markers"@en,
+        "Index bâtons"@fr ;
+    skos:scopeNote "Markers described as rectangular are baton markers when the marker is an elongated bar pointing to the centre; a square marker is not one."@en,
+        "Les index dits rectangulaires sont des index bâtons quand l'index est un trait allongé dirigé vers le centre ; un index carré n'en est pas un."@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:marker-types skos:hasTopConcept wav:baton-markers ;
+    skos:prefLabel "Hour-marker types"@en,
+        "Types d'index"@fr .
+

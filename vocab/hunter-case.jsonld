@@ -1,0 +1,177 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pocket-watch-case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pocket-watch case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:half-hunter-case",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hunter-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Half-hunter case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte demi-savonnette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-openings",
+      "skos:hasTopConcept": {
+        "@id": "wav:hunter-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case openings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ouvertures de boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-cover",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:hunter-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cover"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couvercle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hunter-case",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3043",
+        "Berner, éd. FH, entrée 397"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:pocket-watch-case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "full hunter case"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A pocket-watch case with a hinged cover that protects the dial; a push-piece in the crown releases it. The crown is usually at 3 o'clock, whereas an open-face (Lépine) case has it at 12."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche munie d'un couvercle à charnière qui protège le cadran et qu'un poussoir, dans la couronne, libère. La couronne est d'ordinaire à 3 h, alors qu'une lépine la porte à 12 h."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:case-openings"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hunter case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte savonnette"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Said of the case as a part, because it adds a cover, and of the way the case opens."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se dit de la boîte comme pièce, parce qu'elle ajoute un couvercle, et de la manière dont la boîte s'ouvre."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-openings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

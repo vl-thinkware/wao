@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:timeBase rdfs:label "time base"@en,
+        "base de temps"@fr ;
+    wao:valueScheme wav:time-bases .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:balance-spring-oscillator skos:inScheme wav:time-bases ;
+    skos:prefLabel "Balance and balance spring"@en,
+        "Balancier-spiral"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:mechanical-oscillator skos:inScheme wav:time-bases ;
+    skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr ;
+    skos:topConceptOf wav:time-bases .
+
+wav:quartz-resonator skos:inScheme wav:time-bases ;
+    skos:prefLabel "Quartz resonator"@en,
+        "Résonateur à quartz"@fr ;
+    skos:topConceptOf wav:time-bases .
+
+wav:regulating-organ skos:prefLabel "Regulating organ"@en,
+        "Organe réglant"@fr .
+
+wav:tuning-fork skos:inScheme wav:time-bases ;
+    skos:prefLabel "Tuning fork"@en,
+        "Diapason"@fr ;
+    skos:topConceptOf wav:time-bases .
+
+wav:time-bases a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:mechanical-oscillator,
+        wav:quartz-resonator,
+        wav:tuning-fork ;
+    skos:prefLabel "Time bases"@en,
+        "Bases de temps"@fr ;
+    skos:scopeNote "Classifies the organs that give a movement its time base, by their principle: balance and balance spring, quartz resonator, tuning fork, and a generic value, the mechanical oscillator. The balance and balance spring is a mechanical oscillator, and has its own value, 'Balance and balance spring', which is more specific; the generic value states only that the oscillator is mechanical, without saying which, and it is the only value for a mechanical oscillator of another kind, such as the flexible one-piece silicon oscillator that takes the place of balance and balance spring. That oscillator has no value of its own: it has no generic name established in both languages, only circumlocutions and house names. All four concepts are also members of the 'Watch parts' thesaurus. The time base does not state the energy source, which belongs to the 'Energy sources' scheme: a spring-driven movement may have a quartz crystal as its time base, and a balance and balance spring may be kept oscillating by a battery. The usual name of a movement (mechanical, automatic, quartz) is therefore not read from the time base alone: it is computed by crossing it with the energy source and the winding system, and belongs to the 'Movement types' scheme. The 'time base' property takes its values from this scheme. Alternative value: only one per calibre."@en,
+        "Classe les organes qui donnent à un mouvement sa base de temps, selon leur principe : balancier-spiral, résonateur à quartz, diapason, et une valeur générique, l'oscillateur mécanique. Le balancier-spiral est un oscillateur mécanique, et a sa propre valeur, « Balancier-spiral », plus précise ; la valeur générique dit seulement que l'oscillateur est mécanique, sans dire lequel, et elle est la seule valeur pour un oscillateur mécanique d'un autre genre, tel l'oscillateur flexible en silicium, d'une seule pièce, qui tient lieu de balancier et de spiral. Cet oscillateur n'a pas de valeur propre : il n'a pas de nom générique établi dans les deux langues, seulement des périphrases et des noms de maison. Les quatre concepts sont aussi des membres du thésaurus « Composants de la montre ». La base de temps ne dit pas la source d'énergie, qui relève du schéma « Sources d'énergie » : un mouvement à ressort peut avoir un quartz pour base de temps, et un balancier-spiral peut être entretenu par une pile. Le nom courant d'un mouvement (mécanique, automatique, à quartz) ne se lit donc pas dans la base de temps seule : il se calcule en la croisant avec la source d'énergie et le remontage, et relève du schéma « Types de mouvement ». La propriété « base de temps » y prend ses valeurs. Valeur alternative : une seule par calibre."@fr ;
+    wao:aboutPart wav:regulating-organ .
+

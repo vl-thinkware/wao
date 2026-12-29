@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-at-3">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3059</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3059&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/farer-automatic-chronograph-series-cobb-eldridge-and-segrave-price/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/small-seconds"/>
+    <skos:definition xml:lang="en">Small seconds shown in a sub-dial at 3 o'clock.</skos:definition>
+    <skos:definition xml:lang="fr">Petite seconde indiquée dans un cadran auxiliaire à 3 h.</skos:definition>
+    <skos:example xml:lang="en">Chronographs built on the ETA 2894-2, with the small seconds at 3 o'clock and the 30-minute counter at 9 o'clock.</skos:example>
+    <skos:example xml:lang="fr">Chronographes à calibre ETA 2894-2, à petite seconde à 3 h et compteur de 30 minutes à 9 h.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Small seconds at 3 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde à 3 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial-layouts">
+    <skos:prefLabel xml:lang="en">Sub-dial layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions des compteurs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-small-seconds-positions">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/small-seconds-at-3"/>
+    <skos:prefLabel xml:lang="en">Position of the small seconds: at 3, at 6 or at 9 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Place de la petite seconde : à 3 h, à 6 h ou à 9 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-subdials-6-9-12-small-seconds-3">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/small-seconds-at-3"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 6, 9 and 12 o'clock, or small seconds at 3</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 6, 9 et 12 h, ou petite seconde à 3 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds">
+    <skos:prefLabel xml:lang="en">Small seconds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

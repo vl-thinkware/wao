@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/figural-shape">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.antique-pocket-watch.com/form-watches.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">novelty shape</skos:altLabel>
+    <skos:altLabel xml:lang="fr">forme fantaisie</skos:altLabel>
+    <skos:definition xml:lang="en">Case shaped as an object or a creature (skull, animal, flower, fruit, musical instrument) or as a free form (star, cross), mostly in the sixteenth, seventeenth and nineteenth centuries.</skos:definition>
+    <skos:definition xml:lang="fr">Boîte qui figure un objet ou un être (crâne, animal, fleur, fruit, instrument de musique) ou une forme libre (étoile, croix), surtout aux XVIe, XVIIe et XIXe siècles.</skos:definition>
+    <skos:editorialNote xml:lang="en">Both preferred labels are composed. A collectors' site calls 'form watches' the watches whose case has the form of something else (skull, cross, book, animal, flower); the name is that of the watch, not of the shape, and was read there only. The Berner dictionary (entry 397) says « montres fantaisie » in French and 'fancy watches' in English. The French « boîte de forme » is another notion: any case that is not round.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Les deux libellés préférés sont composés. Un site de collectionneurs appelle « form watches » les montres dont la boîte a la forme d'autre chose (crâne, croix, livre, animal, fleur) ; ce nom est celui de la montre, non de la forme, et n'a été lu que là. Le Berner (entrée 397) dit « montres fantaisie » en français et « fancy watches » en anglais. La « boîte de forme » est une autre notion : toute boîte qui n'est pas ronde.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+    <skos:prefLabel xml:lang="en">Figural shape</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Forme figurative</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary speaks of the fancifully shaped cases of the sixteenth and seventeenth centuries and of the fancy watches of the nineteenth ('montres fantaisie' in French). The value covers the case shaped as an object or a creature as well as the free-form case.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner parle de la fantaisie apportée à la forme des montres aux XVIe et XVIIe siècles et des montres fantaisie du XIXe siècle (en anglais « fancy watches »). La valeur couvre la boîte qui figure un objet ou un être comme celle de forme libre.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shapes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/figural-shape"/>
+    <skos:prefLabel xml:lang="en">Shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

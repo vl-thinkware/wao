@@ -1,0 +1,146 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:radioluminescent-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Radioluminescent materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières radioluminescentes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:radium-luminous-paint",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2808",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2808&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/radium/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-watch-face-lume/"
+        },
+        {
+          "@id": "https://www.bag.admin.ch/dam/fr/sd-web/k7P-SMZiAg8O/Fiche-dinformation-Montres-contenant-du-radium.pdf"
+        },
+        {
+          "@id": "https://www.bfs.de/EN/topics/ion/daily-life/watches/watches_node.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "radium paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "matière lumineuse au radium"
+        },
+        {
+          "@language": "fr",
+          "@value": "peinture au radium"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:radioluminescent-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Luminous paint in which zinc sulphide glows permanently under the radiation of a radium salt; it was laid as a paste on hands and hour markers, and was given up because of its radioactivity."
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse dont le sulfure de zinc luit en permanence sous le rayonnement d'un sel de radium ; on en garnissait, à l'état de pâte, les aiguilles et les repères des heures, et sa radioactivité l'a fait abandonner."
+        }
+      ],
+      "skos:hiddenLabel": [
+        {
+          "@language": "en",
+          "@value": "radium"
+        },
+        {
+          "@language": "fr",
+          "@value": "radium"
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to Revolution, radium luminous paint was invented in 1902 by William J. Hammer and used in the United States from 1914. According to the Berner dictionary, tritium replaced it gradually in Switzerland from 1959, decisively from 1963, and it was given up there in 1968."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon Revolution, la peinture lumineuse au radium est inventée en 1902 par William J. Hammer et employée aux États-Unis à partir de 1914. Selon le Berner, le tritium la remplace progressivement en Suisse à partir de 1959, résolument à partir de 1963, et elle y est abandonnée en 1968."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Radium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au radium"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

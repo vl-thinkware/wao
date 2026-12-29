@@ -1,0 +1,49 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:mirror-polish skos:broader wav:polished-finish ;
+    skos:prefLabel "Mirror polish"@en,
+        "Poli miroir"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:gloss-finish skos:prefLabel "Gloss finish"@en,
+        "Brillant"@fr .
+
+wav:polished-finish a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2659",
+        "Berner, éd. FH, entrée 2660",
+        "Berner, éd. FH, entrée 2661",
+        "Berner, éd. FH, entrée 3434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2659&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2660&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2661&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3434&lang=fr>,
+        <https://horopedia.org/fr/cadrans-laques/>,
+        <https://horopedia.org/fr/polissage/>,
+        <https://www.fratellowatches.com/hands-on-with-the-certina-ds-super-ph1000m-stc-a-dive-tool-done-right/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "polish"@en,
+        "polished"@en ;
+    skos:broader wav:gloss-finish ;
+    skos:definition "State of a surface whose roughness has been removed until it shines and returns light without scattering it."@en,
+        "État d'une surface dont les aspérités ont été effacées jusqu'à ce qu'elle brille et renvoie la lumière sans la diffuser."@fr ;
+    skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Polished finish"@en,
+        "Poli"@fr ;
+    skos:scopeNote "Said of any part: case, bracelet, hands, hour markers, screws and steel parts of the movement. The polish is usually obtained by rubbing, with ever finer abrasives or with a burnisher, sometimes by electrolysis; a polished lacquer shows the same state. The shine given by a varnish or a deposit alone, without polishing, is a gloss without being a polish."@en,
+        "Se dit de toute pièce : boîte, bracelet, aiguilles, index, vis et pièces d'acier du mouvement. Le poli s'obtient d'ordinaire par frottement, avec des abrasifs de plus en plus fins ou au brunissoir, parfois par électrolyse ; une laque polie présente le même état. L'éclat que donne à lui seul un vernis ou un dépôt, sans polissage, est un brillant sans être un poli."@fr .
+
+wav:surface-finishes skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr .
+

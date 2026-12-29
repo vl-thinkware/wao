@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:claspType rdfs:label "clasp type"@en,
+        "type de fermoir"@fr ;
+    wao:aboutPart wav:clasp .
+
+wav:clasp-types skos:prefLabel "Clasps and buckles"@en,
+        "Fermoirs et boucles"@fr ;
+    wao:aboutPart wav:clasp .
+
+wav:diver-extension iso-thes:broaderPartitive wav:clasp ;
+    skos:prefLabel "Diver's extension"@en,
+        "Rallonge plongeur"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-or-strap skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:clasp a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1506",
+        "Berner, éd. FH, entrée 2280",
+        "Berner, éd. FH, entrée 419" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1506&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2280&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=419&lang=fr> ;
+    iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Device that closes a watch bracelet or strap around the wrist, or the chain of a watch, whatever its construction."@en,
+        "Dispositif qui ferme le bracelet d'une montre autour du poignet, ou la chaîne d'une montre, quelle que soit sa construction."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Clasp"@en,
+        "Fermoir"@fr ;
+    skos:scopeNote "Covers the folding clasps with hinged blades (deployant), and the hook, sliding, magnetic and swivel clasps. The Berner dictionary also counts the buckle among clasps; here the buckle is a separate part."@en,
+        "Couvre les fermoirs à lames articulées qui se replient (déployants) et les fermoirs à crochet, coulissants, magnétiques et à mousqueton. Le Berner compte aussi la bouclette parmi les fermoirs ; ici, la boucle est une pièce distincte."@fr .
+

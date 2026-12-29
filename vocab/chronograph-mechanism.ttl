@@ -1,0 +1,96 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:chronographArchitecture rdfs:label "chronograph architecture"@en,
+        "architecture du chronographe"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+
+wav:chronograph-architectures skos:prefLabel "Chronograph architectures"@en,
+        "Architectures de chronographe"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+
+wav:chronograph-control iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    skos:prefLabel "Chronograph control"@en,
+        "Commande du chronographe"@fr .
+
+wav:chronograph-counter iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    skos:prefLabel "Chronograph counter"@en,
+        "Compteur de chronographe"@fr .
+
+wav:chronograph-coupling iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    skos:prefLabel "Chronograph coupling"@en,
+        "Embrayage du chronographe"@fr .
+
+wav:chronograph-module skos:prefLabel "Chronograph module"@en,
+        "Module chronographe"@fr ;
+    skos:related wav:chronograph-mechanism .
+
+wav:chronograph-wheel iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    skos:prefLabel "Chronograph wheel"@en,
+        "Roue de chronographe"@fr .
+
+wav:double-split-seconds-chronograph skos:prefLabel "Double split-seconds chronograph"@en,
+        "Chronographe à double rattrapante"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+
+wav:flyback-chronograph skos:prefLabel "Flyback chronograph"@en,
+        "Chronographe flyback"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+
+wav:heart-cam iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    skos:prefLabel "Heart cam"@en,
+        "Cœur"@fr .
+
+wav:monopusher-chronograph skos:prefLabel "Monopusher chronograph"@en,
+        "Chronographe monopoussoir"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+
+wav:reset-hammer iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    skos:prefLabel "Reset hammer"@en,
+        "Marteau de remise à zéro"@fr .
+
+wav:split-seconds-chronograph skos:prefLabel "Split-seconds chronograph"@en,
+        "Chronographe à rattrapante"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph skos:prefLabel "Chronograph"@en,
+        "Chronographe"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+
+wav:complication-mechanisms skos:prefLabel "Complication mechanisms"@en,
+        "Mécanismes de complication"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:chronograph-mechanism a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2130",
+        "Berner, éd. FH, entrée 663" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr> ;
+    iso-thes:broaderPartitive wav:complication-mechanisms ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "The parts that control the measuring hands of a chronograph (start, stop, return to zero) without interrupting the indication of the time."@en,
+        "Organes qui commandent les aiguilles de mesure d'un chronographe (départ, arrêt, remise à zéro) sans interrompre l'indication de l'heure."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr ;
+    skos:related wav:chronograph .
+

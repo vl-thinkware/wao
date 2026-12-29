@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:alarm skos:broader wav:sound-complications ;
+    skos:prefLabel "Alarm"@en,
+        "Réveil"@fr .
+
+wav:carillon skos:broader wav:sound-complications ;
+    skos:prefLabel "Carillon"@en,
+        "Carillon"@fr .
+
+wav:passing-strike skos:broader wav:sound-complications ;
+    skos:prefLabel "Passing strike"@en,
+        "Sonnerie en passant"@fr .
+
+wav:repeater skos:broader wav:sound-complications ;
+    skos:prefLabel "Repeater"@en,
+        "Répétition"@fr .
+
+wav:tact-strike skos:broader wav:sound-complications ;
+    skos:prefLabel "Tact"@en,
+        "Tact"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:hasTopConcept wav:sound-complications ;
+    skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:sound-complications a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3122",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3122&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://en.wikipedia.org/wiki/Repeater_(horology)>,
+        <https://www.patek.com/fr/glossaire> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Striking complications"@en,
+        "Sonneries"@fr ;
+    skos:definition "Complications that sound the time or a signal, usually with hammers striking gongs: alarm, repeaters, carillon, passing strike, grande and petite sonnerie."@en,
+        "Complications qui font entendre l'heure ou un signal, le plus souvent par des marteaux frappant des timbres : réveil, répétitions, carillon, sonnerie en passant, grande et petite sonnerie."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Sound complications"@en,
+        "Complications sonores"@fr ;
+    skos:scopeNote "Also placed here, as in the Berner dictionary, are the discreet strikes, dumb or 'à tact', which are felt rather than heard."@en,
+        "Y sont rangées aussi, comme dans le Berner, les sonneries discrètes, à toc ou à tact, que l'on perçoit au toucher plus qu'à l'oreille."@fr ;
+    skos:topConceptOf wav:complications .
+

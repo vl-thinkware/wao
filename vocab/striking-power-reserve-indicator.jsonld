@@ -1,0 +1,209 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:power-reserve-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:striking-power-reserve-indicator"
+      }
+    },
+    {
+      "@id": "wav:complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:power-reserve-hand",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de réserve de marche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-power-reserve-indicator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2913",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2913&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Repeater_(horology)"
+        },
+        {
+          "@id": "https://gphg.org/en/watches/grande-sonnerie"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/instructionsforuse/PatekPhilippe_6301P_001_en_fr.pdf"
+        },
+        {
+          "@id": "https://www.patek.com/en/collection/grand-complications/6301P-001"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Chime power reserve"
+        },
+        {
+          "@language": "en",
+          "@value": "Strikework power reserve indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réserve de marche de la sonnerie"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:watch-management-complications"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Indication of the energy left to the striking mechanism, where it has its own source of energy, separate from that of the movement."
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de l'énergie qui reste au mécanisme de sonnerie, quand celui-ci a sa propre source d'énergie, distincte de celle du mouvement."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Patek Philippe reference 6301P: two indicators, one for the movement, the other for the striking mechanism."
+        },
+        {
+          "@language": "fr",
+          "@value": "Patek Philippe référence 6301P : deux indicateurs, l'un pour le mouvement, l'autre pour la sonnerie."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche de la sonnerie"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:power-reserve-indicator"
+      },
+      "vs:term_status": "testing",
+      "wao:aboutPart": [
+        {
+          "@id": "wav:power-reserve-hand"
+        },
+        {
+          "@id": "wav:striking-mechanism"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-management-complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch management complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications de gestion de la montre"
+        }
+      ]
+    }
+  ]
+}

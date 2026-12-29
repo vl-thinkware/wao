@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/original-to-the-watch">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2417</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2417&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/vintage-corner-case-study-on-original-condition-for-vintage-watches-omega-seamaster-300"/>
+    <dcterms:source rdf:resource="https://montrevintage.fr/cadran-refait-montre-vintage/"/>
+    <dcterms:source rdf:resource="https://wristreview.com/golden-era-important-originality/"/>
+    <dcterms:source rdf:resource="https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">original</skos:altLabel>
+    <skos:altLabel xml:lang="fr">d'origine</skos:altLabel>
+    <skos:definition xml:lang="en">Status of a part fitted to an individual watch: it is the one the watch had when it left the factory, whether or not it has been reworked since.</skos:definition>
+    <skos:definition xml:lang="fr">Statut d'une pièce montée sur un exemplaire : elle est celle qui l'équipait à sa sortie de fabrique, qu'elle ait été retravaillée depuis ou non.</skos:definition>
+    <skos:editorialNote xml:lang="en">The preferred labels name the watch, or the fitting, because 'original' alone is often heard as 'not reworked'. 'Original to the watch' was read on one page of the press and on a dealer's page; the French label only on a site that also sells watches.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Les libellés préférés disent la montre, ou le montage, parce que « d'origine » seul s'entend souvent comme « non retravaillé ». « Original to the watch » a été lu sur une page de presse et sur celle d'un marchand ; le libellé français, seulement sur un site qui vend aussi des montres.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Original to the watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Monté d'origine</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Collectors often mean more by 'original': the part the watch left the factory with, and not reworked since. That sense takes two statements, this status and 'Untouched'. In the parts trade, on the other hand, a « pièce d'origine » (genuine part) is one that comes from the manufacturer; the Berner dictionary gives « d'origine » only this sense of guaranteed provenance. A service part is genuine in that sense, without having this status.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Les collectionneurs entendent souvent davantage par « d'origine » : la pièce que la montre avait à sa sortie de fabrique, et qui n'a pas été retravaillée depuis. Ce sens demande deux énoncés, ce statut et « Non retravaillé ». Dans le commerce des fournitures, en revanche, « pièce d'origine » désigne une pièce qui vient du fabricant ; le Berner ne donne à « d'origine » que ce sens de provenance garantie. Une pièce de service est d'origine en ce sens-là, sans avoir ce statut.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/originality-statuses">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/original-to-the-watch"/>
+    <skos:prefLabel xml:lang="en">Originality statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Statuts d'originalité</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

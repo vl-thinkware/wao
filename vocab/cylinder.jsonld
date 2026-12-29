@@ -1,0 +1,109 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:cylinder-escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cylinder escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à cylindre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cylinder",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 968",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=968&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:cylinder-escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "escapement cylinder"
+        },
+        {
+          "@language": "fr",
+          "@value": "cylindre de l'échappement"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The part that takes the place of the balance staff in the cylinder escapement: a small notched tube, of ruby or steel, on which the escape wheel acts with its teeth."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce qui tient lieu d'axe du balancier dans l'échappement à cylindre : un petit tube échancré, en rubis ou en acier, sur lequel la roue d'échappement agit par ses dents."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cylinder"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cylindre"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

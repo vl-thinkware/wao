@@ -1,0 +1,142 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bumper-rotor",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1781",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1781&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1781&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/rotor-central-micro-rotor-peripherique/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/how-mechanical-watches-are-wound-a-comprehensive-guide-to-self-winding-and-manual-movements/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "bumper automatic"
+        },
+        {
+          "@language": "fr",
+          "@value": "bumper"
+        },
+        {
+          "@language": "fr",
+          "@value": "système à marteau"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An oscillating weight that does not turn a full circle: it swings through a limited arc between two buffer springs that bounce it back."
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante qui ne fait pas un tour complet : elle bat sur un arc limité entre deux ressorts-butoirs qui la renvoient."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Bumper calibres by Omega, from the late 1930s through the 1950s, by Jaeger-LeCoultre and by Zenith (Fratello)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibres à butées d'Omega, de la fin des années 1930 aux années 1950, de Jaeger-LeCoultre et de Zenith (Fratello)."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "John Harwood's system, patented in 1923 according to the Berner dictionary (entry 1781), in 1924 according to Fratello; common until the 1950s."
+        },
+        {
+          "@language": "fr",
+          "@value": "Système de John Harwood, breveté en 1923 selon le Berner (entrée 1781), en 1924 selon Fratello ; courant jusque dans les années 1950."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:rotor-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bumper"
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante à butées"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:rotor-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:rotor-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:bumper-rotor"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rotor types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de masse oscillante"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

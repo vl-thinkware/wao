@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/snailing">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1024</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 733</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 734</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 735</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1024&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=733&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=734&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=734&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=735&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/colimaconnage/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-finishing-techniques/"/>
+    <dcterms:source rdf:resource="https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">snailed</skos:altLabel>
+    <skos:altLabel xml:lang="fr">colimaçon (décor)</skos:altLabel>
+    <skos:altLabel xml:lang="fr">colimaçonné</skos:altLabel>
+    <skos:definition xml:lang="en">Decoration of fine rays, all curved the same way, that run from the centre of a round surface, or from the inner edge of a ring-shaped one, to its outer edge; they are usually traced by an abrasive on the turning part, sometimes cut with a diamond tool.</skos:definition>
+    <skos:definition xml:lang="fr">Décor de fins rayons, tous arqués dans le même sens, qui vont du centre d'une surface ronde, ou du bord intérieur d'une surface annulaire, à son bord extérieur ; ils sont le plus souvent tracés par un abrasif sur la pièce en rotation, parfois taillés à l'outil diamant.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Snailing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Colimaçonnage</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/azurage"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/sunburst-finish"/>
+    <skos:scopeNote xml:lang="en">Carried mostly by ratchet wheels, crown wheels and barrels, sometimes by bridges, oscillating weights or parts of a dial. Distinct from the sunburst finish, whose lines are straight, and from azurage, made of close grooves cut as a spiral or as concentric circles: the English of the Berner dictionary renders 'azuré' and 'colimaçonné' by the same word, 'snailed'. Some makers call it 'solarisation'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Porté surtout par les rochets, les roues de couronne et les barillets, parfois par des ponts, des masses oscillantes ou des parties d'un cadran. À distinguer du satiné soleil, dont les traits sont droits, et de l'azuré, fait de sillons serrés en spirale ou en cercles concentriques : l'anglais du Berner rend azuré et colimaçonné par le même mot, « snailed ». Certains fabricants l'appellent « solarisation ».</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/azurage">
+    <skos:prefLabel xml:lang="en">Azurage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Azuré</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/snailing"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/snailing"/>
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sunburst-finish">
+    <skos:prefLabel xml:lang="en">Sunburst finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Satiné soleil</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/snailing"/>
+  </rdf:Description>
+</rdf:RDF>

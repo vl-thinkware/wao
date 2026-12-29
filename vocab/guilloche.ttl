@@ -1,0 +1,83 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:azurage skos:prefLabel "Azurage"@en,
+        "Azuré"@fr ;
+    skos:related wav:guilloche .
+
+wav:clous-de-paris skos:broader wav:guilloche ;
+    skos:prefLabel "Clous de Paris"@en,
+        "Clous de Paris"@fr .
+
+wav:flinque skos:broader wav:guilloche ;
+    skos:prefLabel "Flinqué"@en,
+        "Flinqué"@fr .
+
+wav:grain-d-orge skos:broader wav:guilloche ;
+    skos:prefLabel "Barleycorn"@en,
+        "Grain d'orge"@fr .
+
+wav:wave-pattern skos:prefLabel "Wave pattern"@en,
+        "Motif de vagues"@fr ;
+    skos:related wav:guilloche .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hand-engine-turning skos:prefLabel "Hand engine turning"@en,
+        "Guillochage main"@fr .
+
+wav:mechanical-engine-turning skos:prefLabel "Mechanical engine turning"@en,
+        "Guillochage mécanique"@fr .
+
+wav:mechanical-engraving skos:prefLabel "Mechanical engraving"@en,
+        "Gravure mécanique"@fr .
+
+wav:stamping skos:prefLabel "Stamping"@en,
+        "Frappe"@fr .
+
+wav:surface-decorations skos:hasTopConcept wav:guilloche ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+
+wav:guilloche a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1612",
+        "Berner, éd. FH, entrée 1767",
+        "Berner, éd. FH, entrée 1771",
+        "Berner, éd. FH, entrée 285",
+        "Berner, éd. FH, entrée 3168" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1612&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1771&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=285&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3168&lang=fr>,
+        <https://en.worldtempus.com/article/industry-news/brands/breguet-the-aesthetic-codes-of-breguet-27247.html>,
+        <https://horopedia.org/fr/guillochage/>,
+        <https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "guilloché work"@en,
+        "guillochis"@fr ;
+    skos:definition "Decoration made of a close network of fine, crisp grooves repeated at regular intervals, which together compose a geometric pattern with shifting reflections."@en,
+        "Décor fait d'un réseau serré de sillons fins et nets, répétés à intervalle régulier, dont l'ensemble compose un motif géométrique aux reflets changeants."@fr ;
+    skos:historyNote "The Berner dictionary dates engine turning back to the 1650s on dials and to 1770 on watch cases. The Horopedia encyclopaedia places the first guilloché metal dials in 1786, with Abraham-Louis Breguet, and records no guilloché case before 1770: the two sources agree on cases, not on dials."@en,
+        "Le Berner fait remonter le guillochage aux années 1650 sur les cadrans et à 1770 sur les boîtes de montre. L'encyclopédie Horopedia place les premiers cadrans de métal guillochés en 1786, chez Abraham-Louis Breguet, et ne relève pas de boîte guillochée avant 1770 : les deux sources s'accordent sur les boîtes, non sur les cadrans."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Guilloché"@en,
+        "Guilloché"@fr ;
+    skos:related wav:hand-engine-turning,
+        wav:mechanical-engine-turning,
+        wav:mechanical-engraving,
+        wav:stamping ;
+    skos:scopeNote "The concept names what is seen, whatever the process: catalogues call 'guilloché' a decoration cut on a rose engine or a straight-line machine, machined on a numerically controlled machine or stamped. The Berner dictionary likens stamped decorations to guilloché work; some authors keep the word for the work of the graver on a guilloché machine and hold its other uses to be improper. The process is given separately ('Decoration processes' scheme). The named patterns (Clous de Paris, barleycorn, flinqué) are kinds of it; others, not described here, bear the names of rice grain, basket weave, 'crémaillère' or sunburst. Azurage, which the Berner dictionary says is obtained on a rose engine, and parallel grooves, which it makes a kind of guilloché work under the name of 'stries', also answer this description: they are described separately, under their own names. Found on dials, cases, casebacks and oscillating weights."@en,
+        "Le concept désigne ce que l'on voit, sans préjuger du procédé : les catalogues disent « guilloché » d'un décor taillé au tour à guillocher ou à la ligne droite, usiné sur une machine à commande numérique ou frappé. Le Berner rapproche du guillochis les décors obtenus à la frappe ; des auteurs réservent le mot au travail du burin sur une machine à guillocher et tiennent ses autres emplois pour abusifs. Le procédé se dit à part (schéma « Procédés de décoration »). Les motifs nommés (clous de Paris, grain d'orge, flinqué) en sont des sortes ; d'autres, non décrits ici, portent les noms de grain de riz, panier, crémaillère ou soleil. L'azuré, que le Berner dit obtenu au tour à guillocher, et les sillons parallèles, dont il fait un genre de guillochis sous le nom de stries, répondent aussi à cette description : ils sont décrits à part, sous leur nom. Se rencontre sur des cadrans, des boîtes, des fonds et des masses oscillantes."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+

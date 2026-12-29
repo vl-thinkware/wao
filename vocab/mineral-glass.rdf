@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mineral-glass">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1679</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3436</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1679&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3436&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">mineral crystal</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/crystal-materials"/>
+    <skos:definition xml:lang="en">Silica-based glass, usually hardened by heat tempering or chemical treatment, used for crystals; it resists scratches better than acrylic and less well than sapphire.</skos:definition>
+    <skos:definition xml:lang="fr">Verre à base de silice, d'ordinaire durci par trempe thermique ou par traitement chimique, dont on fait des glaces ; il résiste mieux aux rayures que l'acrylique, moins bien que le saphir.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Mineral glass</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Verre minéral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hardened-glass">
+    <skos:prefLabel xml:lang="en">Hardened glass</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Verre durci</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/mineral-glass"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-materials">
+    <skos:prefLabel xml:lang="en">Crystal materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux de glace</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

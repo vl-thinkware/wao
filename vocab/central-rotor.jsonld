@@ -1,0 +1,119 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:central-rotor",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2990",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2990&lang=fr"
+        },
+        {
+          "@id": "https://fr.worldtempus.com/article/top-5/top-5-cap-sur-lhorlogerie-allemande-83010.html"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/rotor-central-micro-rotor-peripherique/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "full rotor"
+        },
+        {
+          "@language": "fr",
+          "@value": "masse centrale"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An oscillating weight mounted at the centre of the movement, turning freely through a full circle above the bridges."
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante montée au centre du mouvement, qui tourne librement sur un tour complet au-dessus des ponts."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The classic layout since Rolex's Perpetual calibre (1931), the first wristwatch movement whose centrally mounted weight turned through 360° according to Fratello."
+        },
+        {
+          "@language": "fr",
+          "@value": "Disposition classique depuis le calibre Perpetual de Rolex (1931), premier mouvement de montre-bracelet dont la masse, montée au centre, tourne sur 360° selon Fratello."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:rotor-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Central rotor"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rotor central"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:rotor-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:rotor-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:central-rotor"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rotor types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de masse oscillante"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

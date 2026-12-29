@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:caseback-medallion a skos:Concept ;
+    dcterms:source <https://passion-horlogere.com/grand-seiko-tribute-to-44-gs/>,
+        <https://www.fratellowatches.com/omega-constellation-watches/>,
+        <https://www.fratellowatches.com/top-5-vintage-watch-case-backs-styles/>,
+        <https://www.lesrhabilleurs.com/2017/05/omega-constellation/> ;
+    iso-thes:broaderPartitive wav:caseback ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Separate ornamental piece, of metal or enamel, set into the outside of the caseback or fixed on it, which bears an emblem of the maker or of the model line."@en,
+        "Pièce d'ornement rapportée, en métal ou en émail, incrustée dans l'extérieur du fond ou fixée sur lui, qui porte un emblème de la maison ou de la ligne."@fr ;
+    skos:example "Gold observatory medallion of some Omega Constellation; medallions of Grand Seiko and King Seiko; enamel medallions of the Longines Conquest and Flagship of the 1950s."@en,
+        "Médaillon d'or à l'observatoire de certaines Omega Constellation ; médaillons des Grand Seiko et King Seiko ; médaillons émaillés des Longines Conquest et Flagship des années 1950."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Caseback medallion"@en,
+        "Médaillon de fond"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:caseback skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

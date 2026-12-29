@@ -1,0 +1,1548 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:tantalum",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tantalum"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tantale"
+        }
+      ]
+    },
+    {
+      "@id": "wav:yellow-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseMaterial",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matériau de boîte"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:stainless-steel",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier inoxydable"
+        }
+      ]
+    },
+    {
+      "@id": "wav:18k-pink-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat pink gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or rose 18 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:precious-metals",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Precious metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux précieux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:acrylic",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Acrylic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acrylique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivachron",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivachron"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivachron"
+        }
+      ]
+    },
+    {
+      "@id": "wav:soft-materials",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Soft materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières souples"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:904l-steel",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "904L stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier 904L"
+        }
+      ]
+    },
+    {
+      "@id": "wav:super-luminova",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super-LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "Super-LumiNova"
+        }
+      ]
+    },
+    {
+      "@id": "wav:enamel",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Enamel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Émail"
+        }
+      ]
+    },
+    {
+      "@id": "wav:silicon",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silicon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Silicium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:photoluminescent-pigments",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Photoluminescent pigments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pigments photoluminescents"
+        }
+      ]
+    },
+    {
+      "@id": "wav:plastics",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plastics"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières plastiques"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:ornamental-materials",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ornamental materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières d'ornement"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:9k-yellow-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "9-carat yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune 9 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:elastomers",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Elastomers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Élastomères"
+        }
+      ]
+    },
+    {
+      "@id": "wav:9k-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "9-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 9 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:leather",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:ceramic",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ceramic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Céramique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alligator-leather",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alligator leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir d'alligator"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:14k-yellow-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mainspring-alloys",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mainspring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour ressort-moteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:rubber",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rubber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Caoutchouc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:celluloid",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Celluloid"
+        },
+        {
+          "@language": "fr",
+          "@value": "Celluloïd"
+        }
+      ]
+    },
+    {
+      "@id": "wav:glass-fibre-reinforced-plastic",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Glass-fibre-reinforced plastic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plastique renforcé de fibres de verre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:luminova",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "LumiNova"
+        }
+      ]
+    },
+    {
+      "@id": "wav:radium-luminous-paint",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Radium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au radium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tritium-luminous-paint",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tritium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au tritium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:ceramics-and-composites",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ceramics and composites"
+        },
+        {
+          "@language": "fr",
+          "@value": "Céramiques et composites"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:platinum",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Platinum"
+        },
+        {
+          "@language": "fr",
+          "@value": "Platine (métal)"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calfskin",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calfskin"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir de veau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gold-capped",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold-capped"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coiffe or"
+        }
+      ]
+    },
+    {
+      "@id": "wav:14k-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:14k-pink-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat pink gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or rose 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:zirconia-ceramic",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Zirconia ceramic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Céramique de zircone"
+        }
+      ]
+    },
+    {
+      "@id": "wao:material",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matériau"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:radioluminescent-materials",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Radioluminescent materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières radioluminescentes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:18k-white-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat white gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris 18 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:metals",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wao:balanceMaterial",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "balance material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matière du balancier"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:palladium",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Palladium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palladium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sterling-silver",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sterling silver"
+        },
+        {
+          "@language": "fr",
+          "@value": "Argent sterling"
+        }
+      ]
+    },
+    {
+      "@id": "wav:elinvar",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Elinvar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Élinvar"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crystal-materials",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux de glace"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:316l-steel",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "316L stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier 316L"
+        }
+      ]
+    },
+    {
+      "@id": "wav:luminescent-materials",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Luminescent materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières luminescentes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:glucydur",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Glucydur"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glucydur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fkm",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "FKM rubber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Caoutchouc FKM"
+        }
+      ]
+    },
+    {
+      "@id": "wav:steel",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nylon",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nylon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nylon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flexible-pvc",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flexible PVC"
+        },
+        {
+          "@language": "fr",
+          "@value": "PVC souple"
+        }
+      ]
+    },
+    {
+      "@id": "wav:18k-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 18 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:14k-white-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat white gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pink-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pink gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or rose"
+        }
+      ]
+    },
+    {
+      "@id": "wav:textile",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Textile"
+        },
+        {
+          "@language": "fr",
+          "@value": "Textile"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gold-plated",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold-plated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plaqué or galvanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:titanium",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Titanium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Titane"
+        }
+      ]
+    },
+    {
+      "@id": "wav:silver",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silver"
+        },
+        {
+          "@language": "fr",
+          "@value": "Argent"
+        }
+      ]
+    },
+    {
+      "@id": "wav:grade-5-titanium",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Grade 5 titanium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Titane de grade 5"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gold-filled",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold-filled"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plaqué laminé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:ceramics-and-composites"
+        },
+        {
+          "@id": "wav:crystal-materials"
+        },
+        {
+          "@id": "wav:luminescent-materials"
+        },
+        {
+          "@id": "wav:metals"
+        },
+        {
+          "@id": "wav:movement-materials"
+        },
+        {
+          "@id": "wav:ornamental-materials"
+        },
+        {
+          "@id": "wav:plastics"
+        },
+        {
+          "@id": "wav:soft-materials"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the materials of which the parts of a watch are made, in eight families: metals (including precious metals and plated metals), ceramics and composites, plastics, crystal materials, luminescent materials, movement alloys and materials, ornamental materials, soft materials. The criterion is the nature of the material; a material may belong to two families (brass, a metal and a movement material; acrylic and celluloid, plastics and crystal materials; flexible PVC, a plastic and a soft material; glass-fibre-reinforced plastic and carbon composite, plastics and composites). In the same way, '18-carat yellow gold', which gives the fineness and the colour of a gold, is a kind of '18-carat gold' and a kind of 'Yellow gold'. A material in which a polymer binds reinforcing fibres or beads, of carbon or of glass, or a ceramic powder, belongs to the composites; rubber and the other elastomers, to the soft materials. Kinds known by a trade name (Nivarox, Glucydur, Super-LumiNova) carry that name as an annotation. Six properties take their values from this scheme: 'material', 'case material', 'crystal material', 'balance material', 'balance spring material' and 'luminescent material'. Alternative value for each: only one per part, the most specific; a part made of two materials is described through its components. A plating or coating applied to a part (gilding, rhodium plating, PVD) belongs to the 'Surface treatments' scheme; plated metals (gold-plated, gold-filled), which are case materials, remain here."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les matières dont sont faites les pièces d'une montre, en huit familles : métaux (dont métaux précieux et métaux plaqués), céramiques et composites, matières plastiques, matériaux de glace, matières luminescentes, alliages et matériaux du mouvement, matières d'ornement, matières souples. Le critère est la nature de la matière ; une matière peut relever de deux familles (le laiton, métal et matériau du mouvement ; l'acrylique et le celluloïd, matières plastiques et matériaux de glace ; le PVC souple, matière plastique et matière souple ; le plastique renforcé de fibres de verre et le composite de carbone, matières plastiques et composites). De même, « Or jaune 18 carats », qui donne le titre et la couleur d'un or, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune ». Une matière où un polymère lie des fibres ou des billes de renfort, de carbone ou de verre, ou une poudre de céramique, relève des composites ; le caoutchouc et les autres élastomères, des matières souples. Les sortes connues sous un nom commercial (Nivarox, Glucydur, Super-LumiNova) portent ce nom en annotation. Six propriétés y prennent leurs valeurs : « matériau », « matériau de boîte », « matière de la glace », « matière du balancier », « matière du spiral » et « matière luminescente ». Valeur alternative pour chacune : une seule par pièce, la plus précise ; une pièce faite de deux matières se décrit par ses composants. Un dépôt ou un revêtement appliqué à une pièce (dorure, rhodiage, PVD) relève du schéma « Traitements de surface » ; les métaux plaqués (plaqué or, plaqué laminé), matières de boîte, restent ici."
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivaflex",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivaflex"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivaflex"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-materials",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:diamond",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diamond"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diamant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:carbon-composite",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carbon composite"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composite de carbone"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hairspring-alloys",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance-spring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour spiral"
+        }
+      ]
+    },
+    {
+      "@id": "wao:luminescentMaterial",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "luminescent material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matière luminescente"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:promethium-luminous-paint",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Promethium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au prométhium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tritium-gas-tubes",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tritium gas tubes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tubes de tritium gazeux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:aluminium",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aluminium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aluminium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mother-of-pearl",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mother-of-pearl"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nacre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:ostrich-leather",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ostrich leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir d'autruche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bronze",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bronze"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bronze"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chrome-plated",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chrome-plated base metal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métal chromé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:white-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "White gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris"
+        }
+      ]
+    },
+    {
+      "@id": "wav:synthetic-ruby",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Synthetic ruby"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rubis synthétique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sapphire",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Synthetic sapphire"
+        },
+        {
+          "@language": "fr",
+          "@value": "Saphir synthétique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mineral-glass",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mineral glass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Verre minéral"
+        }
+      ]
+    },
+    {
+      "@id": "wav:silicone",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silicone"
+        },
+        {
+          "@language": "fr",
+          "@value": "Silicone"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivarox",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivarox"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivarox"
+        }
+      ]
+    },
+    {
+      "@id": "wav:plated-metals",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plated and clad metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux plaqués"
+        }
+      ]
+    },
+    {
+      "@id": "wao:hairspringMaterial",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "balance spring material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matière du spiral"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:brass",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Brass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Laiton"
+        }
+      ]
+    },
+    {
+      "@id": "wao:crystalMaterial",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "crystal material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matière de la glace"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:materials"
+      }
+    },
+    {
+      "@id": "wav:18k-yellow-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune 18 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:german-silver",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "German silver"
+        },
+        {
+          "@language": "fr",
+          "@value": "Maillechort"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crocodile-leather",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crocodile leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir de crocodile"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:straight-lugs a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 852" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=852&lang=fr>,
+        <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/>,
+        <https://www.lesrhabilleurs.com/2024/12/omega-speedmaster-serie-anniversaire-first-in-space/>,
+        <https://www.patek.com/fr/collection/calatrava/7200r-001> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Lugs that extend the middle in a straight line, with no marked curve or twist; the simplest shape."@en,
+        "Cornes qui prolongent la carrure en ligne droite, sans courbure marquée ni torsion ; la forme la plus simple."@fr ;
+    skos:example "Rolex Explorer; Nomos Tangente; Omega Speedmaster up to reference 105.003."@en,
+        "Rolex Explorer ; Nomos Tangente ; Omega Speedmaster jusqu'à la référence 105.003."@fr ;
+    skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Straight lugs"@en,
+        "Cornes droites"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug-shapes skos:hasTopConcept wav:straight-lugs ;
+    skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr .
+

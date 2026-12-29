@@ -1,0 +1,31 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:motor-racing-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/history-heuer-and-tag-heuer-carrera-chronograph-evergreen-in-depth/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch, usually a chronograph with a tachymeter scale, made to time laps or races and to read an average speed; its design aims at legibility at the wheel."@en,
+        "Montre, en général un chronographe à échelle tachymétrique, faite pour chronométrer des tours ou des épreuves et lire une vitesse moyenne ; son dessin vise la lisibilité au volant."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Motor racing"@en,
+        "Course automobile"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:watch-uses skos:hasTopConcept wav:motor-racing-use ;
+    skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr .
+

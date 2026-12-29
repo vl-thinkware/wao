@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-coupling skos:prefLabel "Chronograph coupling"@en,
+        "Embrayage du chronographe"@fr .
+
+wav:oscillating-pinion a skos:Concept ;
+    dcterms:source <https://archive.horlogerie-suisse.com/Complications/7750/7750.html>,
+        <https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/> ;
+    iso-thes:broaderGeneric wav:chronograph-coupling ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "rocking pinion"@en ;
+    skos:definition "A chronograph clutch made of an arbor with two pinions: the lower one stays meshed with the fourth wheel, and the arbor tilts so that the upper one meshes with the chronograph wheel on starting, then moves away from it on stopping."@en,
+        "Embrayage de chronographe formé d'un axe à deux pignons : l'inférieur reste en prise avec la roue de seconde, et l'axe bascule pour que le supérieur engrène avec la roue de chronographe à la mise en marche, puis s'en écarte à l'arrêt."@fr ;
+    skos:example "Valjoux 7750 and its derivatives (Revolution)."@en,
+        "Valjoux 7750 et ses dérivés (Revolution)."@fr ;
+    skos:historyNote "Invented and patented by Edouard Heuer in 1887, according to Revolution."@en,
+        "Inventé et breveté par Edouard Heuer en 1887, selon Revolution."@fr ;
+    skos:inScheme wav:chronograph-couplings,
+        wav:watch-parts ;
+    skos:prefLabel "Oscillating pinion"@en,
+        "Pignon oscillant"@fr ;
+    skos:topConceptOf wav:chronograph-couplings .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:chronograph-couplings skos:hasTopConcept wav:oscillating-pinion ;
+    skos:prefLabel "Chronograph couplings"@en,
+        "Embrayages de chronographe"@fr .
+

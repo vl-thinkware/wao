@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:9k-yellow-gold a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2405" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr>,
+        <https://wornandwound.com/inside-jaeger-lecoultres-reverso-collectibles-capsule-how-the-brand-is-redefining-vintage-watch-curation/>,
+        <https://www.fratellowatches.com/fratellos-top-5-surprising-vintage-rolex-watches/>,
+        <https://www.vintagewatchstraps.com/sponsorsmarks.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "9K yellow gold"@en ;
+    skos:broader wav:9k-gold,
+        wav:yellow-gold ;
+    skos:definition "A 9-carat gold alloy (375 parts per thousand) of yellow colour."@en,
+        "Alliage d'or à 9 carats (375 millièmes), de couleur jaune."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "9-carat yellow gold"@en,
+        "Or jaune 9 carats"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:9k-gold skos:prefLabel "9-carat gold"@en,
+        "Or 9 carats"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:yellow-gold skos:prefLabel "Yellow gold"@en,
+        "Or jaune"@fr .
+

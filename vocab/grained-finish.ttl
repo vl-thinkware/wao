@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:bead-blasted-finish skos:broader wav:grained-finish ;
+    skos:prefLabel "Bead-blasted finish"@en,
+        "Microbillé"@fr .
+
+wav:sandblasted-finish skos:broader wav:grained-finish ;
+    skos:prefLabel "Sandblasted finish"@en,
+        "Sablé"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:surface-finishes skos:hasTopConcept wav:grained-finish ;
+    skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr .
+
+wav:grained-finish a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1745",
+        "Berner, éd. FH, entrée 1748",
+        "Berner, éd. FH, entrée 468" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1745&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1748&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=468&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/graining-and-shot-peening-endless-tiny-holes-18807.html>,
+        <https://horopedia.org/fr/grenage/>,
+        <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
+        <https://revolutionwatch.com/behind-the-craft-parmigiani-fleuriers-toric-collection/>,
+        <https://www.fratellowatches.com/hands-on-the-new-pink-gold-jaeger-lecoultre-reverso-tribute-monoface-small-seconds/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "frosted finish"@en,
+        "frosting"@en,
+        "grained"@en,
+        "graining"@en,
+        "grenage"@fr ;
+    skos:definition "State of a surface on which minute grains or dots, set close together, scatter the light; it usually looks matt."@en,
+        "État d'une surface où des grains ou des points minuscules, serrés les uns contre les autres, diffusent la lumière ; elle paraît d'ordinaire mate."@fr ;
+    skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Grained finish"@en,
+        "Grené"@fr ;
+    skos:scopeNote "Found on dials, bridges, main plates and external parts. The grain is obtained with a wire brush, by sandblasting, by bead blasting, by shot blasting or chemically; sandblasted and bead-blasted finishes are kinds of it named after the process. The 'bright grained' finish of the Berner dictionary keeps the grain with more sparkle. The English-language press calls 'frosting' a fine grained finish obtained by the same means, a name some makers prefer to 'graining'. Distinct from the satin finish, made of fine lines, and from perlage, made of small circles."@en,
+        "Se rencontre sur des cadrans, des ponts, des platines et des pièces d'habillage. Le grain s'obtient à la brosse métallique, par sablage, par microbillage, par grenaillage ou par voie chimique ; le sablé et le microbillé en sont des sortes nommées d'après le procédé. Le « grené brillant » du Berner garde le grain avec plus d'éclat. La presse de langue anglaise appelle « frosting » un grené fin obtenu par les mêmes moyens, nom que des fabricants préfèrent à « graining ». À distinguer du satiné, fait de fines raies, et du perlage, fait de petits cercles."@fr ;
+    skos:topConceptOf wav:surface-finishes .
+

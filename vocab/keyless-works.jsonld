@@ -1,0 +1,282 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:sliding-pinion",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sliding pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon coulant"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:yoke",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Yoke"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bascule"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wao:windingSystem",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "winding system"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontage"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:keyless-works"
+      }
+    },
+    {
+      "@id": "wav:winding-systems",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontages"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:keyless-works"
+      }
+    },
+    {
+      "@id": "wav:setting-mechanism",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand-setting mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de mise à l'heure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:keyless-works",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2130",
+        "Berner, éd. FH, entrée 316",
+        "Berner, éd. FH, entrée 3288"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=316&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3288&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3294&lang=en"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-movement-parts-watch-education/"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/keylesswork.php"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2026/08/keyless-works-explained.html"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "keyless work"
+        },
+        {
+          "@language": "en",
+          "@value": "winding and setting mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontoir et mise à l'heure"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The parts worked by the crown and its stem that wind the mainspring and set the hands (and, on some calibres, correct the date)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble des pièces actionnées par la couronne et sa tige, qui servent à remonter le ressort et à mettre les aiguilles à l'heure (et, selon les calibres, à corriger la date)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keyless works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontoir et de mise à l'heure"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:winding-mechanism",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-stem",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding stem"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tige de remontoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:setting-lever",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Setting lever"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tirette"
+        }
+      ]
+    }
+  ]
+}

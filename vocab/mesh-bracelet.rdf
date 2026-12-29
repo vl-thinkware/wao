@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mesh-bracelet"/>
+    <skos:prefLabel xml:lang="en">Bracelet and strap constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mesh-bracelet">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2203</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2203&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/eska-signature-le-retour-des-cadrans-en-pierre-dans-une-montre-habillee-de-36-mm/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Bracelet made of woven metal mesh, fine or heavy, forming a supple, continuous band.</skos:definition>
+    <skos:definition xml:lang="fr">Bracelet fait d'une maille de métal tissée, fine ou épaisse, qui forme une bande souple et continue.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Mesh bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maille</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shark-mesh-bracelet">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/mesh-bracelet"/>
+    <skos:prefLabel xml:lang="en">Shark mesh</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Maille requin</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/milanese-mesh-bracelet">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/mesh-bracelet"/>
+    <skos:prefLabel xml:lang="en">Milanese mesh</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Maille milanaise</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-band-makes">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/mesh-bracelet"/>
+    <skos:prefLabel xml:lang="en">Make of the band: links, mesh or bangle</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Façon de la bande : à maillons, à maille ou jonc</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

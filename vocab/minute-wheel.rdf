@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-wheel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2223</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2228</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2284</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2575</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2223&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2228&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2284&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2284&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2575&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/motion-works"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">roue et pignon de minuterie</skos:altLabel>
+    <skos:definition xml:lang="en">The wheel of the motion works, riveted to its pinion: driven by the cannon pinion, it drives in turn the hour wheel, and it is the wheel the setting wheel turns when the hands are set.</skos:definition>
+    <skos:definition xml:lang="fr">Roue de la minuterie, rivée sur son pignon : entraînée par la chaussée, elle entraîne à son tour la roue des heures, et c'est elle que le renvoi fait tourner à la mise à l'heure.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Minute wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de minuterie</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Not to be confused with the French « roue des minutes »: the Berner dictionary gives that name to the centre wheel (entries 1723, 2284 and 2991), and its English version calls the centre wheel 'minute wheel' in entry 2284. Here « roue de minuterie » and 'minute wheel' name the wheel of the motion works.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">À ne pas confondre avec la « roue des minutes » : le Berner donne ce nom à la roue de centre (entrées 1723, 2284 et 2991), et sa version anglaise appelle « minute wheel » la roue de centre à l'entrée 2284. Ici, « roue de minuterie » et « minute wheel » désignent la roue du rouage de minuterie.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/setting-wheel">
+    <skos:prefLabel xml:lang="en">Setting wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Renvoi</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/minute-wheel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/motion-works">
+    <skos:prefLabel xml:lang="en">Motion works</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Minuterie (rouage)</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

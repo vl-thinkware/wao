@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/half-hunter-case">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+    <skos:prefLabel xml:lang="en">Half-hunter case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte demi-savonnette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-openings">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hunter-case"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/open-face-case"/>
+    <skos:prefLabel xml:lang="en">Case openings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ouvertures de boîte</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies pocket-watch cases by the way they cover the dial or leave it visible: open-face case, without a cover, hunter case, with a cover, half-hunter case, with a pierced cover. The open-face, hunter and half-hunter cases are also members of the 'Watch parts' thesaurus, where they name the part. The layout of the movement belongs to the 'Calibre layouts' scheme. The 'case opening' property takes its values from this scheme. Alternative value: only one per case.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les boîtes de montre de poche selon la manière dont elles couvrent ou laissent voir le cadran : boîte lépine, sans couvercle, boîte savonnette, à couvercle, boîte demi-savonnette, à couvercle percé. Les boîtes lépine, savonnette et demi-savonnette sont aussi des membres du thésaurus « Composants de la montre », où elles désignent la pièce. La disposition du mouvement relève du schéma « Dispositions de calibre ». La propriété « ouverture de la boîte » y prend ses valeurs. Valeur alternative : une seule par boîte.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/open-face-case">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+    <skos:prefLabel xml:lang="en">Open-face case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte lépine</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseOpening">
+    <rdfs:label xml:lang="en">case opening</rdfs:label>
+    <rdfs:label xml:lang="fr">ouverture de la boîte</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hunter-case">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+    <skos:prefLabel xml:lang="en">Hunter case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte savonnette</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+  </rdf:Description>
+</rdf:RDF>

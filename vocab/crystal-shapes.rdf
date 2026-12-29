@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flat-crystal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Flat crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace plate</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-shapes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/bevelled-crystal"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/box-crystal"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cheve-crystal"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/concave-crystal"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/domed-crystal"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/flat-crystal"/>
+    <skos:prefLabel xml:lang="en">Crystal shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes de glace</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies crystals by their profile: flat, domed (including double-domed), box, chevé, concave, and by the working of their edge (bevelled). The degree of doming is not distinguished: a highly domed crystal remains a domed crystal. The box crystal is defined by its side, which stands above the bezel as a wall, the chevé crystal by its rounded edge; how far the two overlap is not settled. The material of the crystal is given by the 'crystal material' property; its treatments belong to the 'Crystal treatments' scheme. The 'crystal shape' property takes its values from this scheme. Mixed reading: a profile and a bevelled edge may apply to the same crystal; flat and domed exclude each other. The box crystal and the chevé crystal, defined by their side or their edge, exclude neither.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les glaces selon leur profil : plate, bombée (dont double bombée), « glassbox », chevée, concave, et selon le travail de leur bord (à biseau). Le degré du bombé n'est pas distingué : une glace très bombée reste une glace bombée. La glace « glassbox » se définit par son flanc dressé au-dessus de la lunette, la glace chevée par son bord arrondi ; jusqu'où les deux se recouvrent n'est pas établi. La matière de la glace se dit par la propriété « matière de la glace », ses traitements relèvent du schéma « Traitements de glace ». La propriété « forme de la glace » y prend ses valeurs. Lecture mixte : un profil et un bord biseauté peuvent se dire de la même glace ; plate et bombée s'excluent. La glace « glassbox » et la glace chevée, définies par leur flanc ou leur bord, n'excluent ni l'une ni l'autre.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/crystal"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/box-crystal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Box crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace « glassbox »</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal">
+    <skos:prefLabel xml:lang="en">Crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bevelled-crystal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Bevelled crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace à biseau</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cheve-crystal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Chevé crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace chevée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/concave-crystal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Concave crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace concave</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/domed-crystal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Domed crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace bombée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#crystalShape">
+    <rdfs:label xml:lang="en">crystal shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme de la glace</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-domed-crystal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Double-domed crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace double bombée</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

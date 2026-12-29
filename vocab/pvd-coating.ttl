@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:dlc-coating skos:prefLabel "DLC coating"@en,
+        "Revêtement DLC"@fr ;
+    skos:related wav:pvd-coating .
+
+wav:pvd-coating a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2780",
+        "Berner, éd. FH, entrée 2941" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2780&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2941&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "PVD"@en,
+        "physical vapour deposition"@en,
+        "dépôt physique en phase vapeur"@fr ;
+    skos:definition "Thin film applied to a part to colour it or to alter its surface, for example to make it harder or more resistant to corrosion; it is formed under vacuum by a physical process, such as sputtering or evaporation."@en,
+        "Film mince dont on revêt une pièce pour la colorer ou pour modifier sa surface, par exemple la rendre plus dure ou plus résistante à la corrosion ; il se forme sous vide par un procédé physique, comme la pulvérisation cathodique ou l'évaporation."@fr ;
+    skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "PVD coating"@en,
+        "Revêtement PVD"@fr ;
+    skos:related wav:dlc-coating ;
+    skos:scopeNote "The resulting colour is described separately, as the colour of the part."@en,
+        "La couleur obtenue se décrit à part, comme couleur de la pièce."@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:surface-treatments skos:hasTopConcept wav:pvd-coating ;
+    skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr .
+

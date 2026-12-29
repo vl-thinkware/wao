@@ -1,0 +1,115 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:colours",
+      "skos:hasTopConcept": {
+        "@id": "wav:colour-brown"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Colours"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couleurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:colour-brown",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time"
+        },
+        {
+          "@id": "https://oracleoftime.com/best-brown-dial-luxury-watches/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "chocolate"
+        },
+        {
+          "@language": "fr",
+          "@value": "chocolat"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Brown, from light tobacco to chocolate."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couleur brune, du tabac clair au chocolat."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Brown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Brun"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Meant as the colour of the part as it is produced. A black dial turned brown with age, called 'tropical', keeps black as the colour of the type: its acquired shade is a fact about an individual watch. A dial produced brown to recall that look is brown."
+        },
+        {
+          "@language": "fr",
+          "@value": "S'entend de la couleur de la pièce telle qu'elle est produite. Un cadran noir devenu brun avec l'âge, dit « tropical », garde le noir pour couleur du type : sa teinte acquise est un fait sur un exemplaire. Un cadran produit brun pour rappeler cet aspect est brun."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:circled-t-marking a skos:Concept ;
+    dcterms:bibliographicCitation "Ministry of Defence, Defence Standard 66-4 (Part 4)/Issue 4, 29 February 1980, Watches — Part 4: Watch, wrist, electronic, general service, § 4.b (2)" ;
+    dcterms:source <https://monochrome-watches.com/rolex-submariner-history-part-2-the-55xx-1680references/>,
+        <https://revolutionwatch.com/the-watch-face-lume/>,
+        <https://wornandwound.com/military-watches-of-the-world-great-britain-part-2-post-wwii-through-the-vietnam-war-era/>,
+        <https://wornandwound.com/review/owners-review-cwc-g10-quartz/>,
+        <https://wornandwound.com/time-spec-1970s-british-military-asymmetrical-chronographs/>,
+        <https://www.cwcwatch.com/products/cwc-g10-fatboy-80-watch>,
+        <https://www.h-spot.net/watches/mod/general_service_electronic_wristwatches_1980.pdf> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "T in a circle"@en,
+        "circle T"@en,
+        "encircled T"@en,
+        "T dans un cercle"@fr ;
+    skos:definition "Dial marking made of the letter T inside a circle, which states that the luminous material of the dial and hands contains tritium. It is found on watches supplied by several makers to the British armed forces."@en,
+        "Marquage du cadran fait de la lettre T dans un cercle, qui dit que la matière luminescente du cadran et des aiguilles contient du tritium. Il se rencontre sur les montres fournies par plusieurs maisons aux forces armées britanniques."@fr ;
+    skos:editorialNote "Attested by two specialist magazines and by one issue of the Defence Standard, that of 1980 for the general-service electronic wristwatch, read in a copy hosted by a private site. The issues in force when the earlier watches cited as examples were supplied have not been read."@en,
+        "Attesté par deux magazines spécialisés et par une édition de la norme de défense, celle de 1980 pour la montre-bracelet électronique de dotation générale, lue dans une copie hébergée par un site privé. Les éditions en vigueur quand les montres plus anciennes citées en exemple ont été fournies n'ont pas été lues."@fr ;
+    skos:example "Mark 11 watches by Jaeger-LeCoultre and IWC with tritium dials; Omega Seamaster 300 and Rolex Submariner 5513 issued to the British forces; 1970s pilots' chronographs by Hamilton, CWC, Newmark and Precista; CWC G10."@en,
+        "Montres Mark 11 de Jaeger-LeCoultre et d'IWC à cadran au tritium ; Omega Seamaster 300 et Rolex Submariner 5513 en dotation dans les forces britanniques ; chronographes de pilote des années 1970 de Hamilton, CWC, Newmark et Precista ; CWC G10."@fr ;
+    skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "Circled 'T' marking"@en,
+        "Marquage « T » cerclé"@fr ;
+    skos:related wav:tritium-luminous-paint ;
+    skos:scopeNote "The British Defence Standard 66-4 (Part 4, Issue 4, 1980, clause 4.b) requires that the capital letter of the type of luminous compound be shown on the dial, enclosed in a white circle, 'eg T for Tritium'. The value names the sign, not the specification under which a watch was supplied."@en,
+        "La norme de défense britannique 66-4 (partie 4, édition 4, 1980, § 4.b) exige que la lettre capitale du type de composé lumineux figure sur le cadran, entourée d'un cercle blanc, « eg T for Tritium ». La valeur nomme le signe, non la spécification sous laquelle une montre a été fournie."@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+
+wav:tritium-luminous-paint skos:prefLabel "Tritium luminous paint"@en,
+        "Peinture lumineuse au tritium"@fr .
+
+wav:origin-and-lume-markings skos:hasTopConcept wav:circled-t-marking ;
+    skos:prefLabel "Origin and luminous-material markings"@en,
+        "Marquages d'origine et de luminescence"@fr .
+

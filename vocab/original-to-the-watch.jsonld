@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:originality-statuses",
+      "skos:hasTopConcept": {
+        "@id": "wav:original-to-the-watch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Originality statuses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Statuts d'originalité"
+        }
+      ]
+    },
+    {
+      "@id": "wav:original-to-the-watch",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2417",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2417&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/vintage-corner-case-study-on-original-condition-for-vintage-watches-omega-seamaster-300"
+        },
+        {
+          "@id": "https://montrevintage.fr/cadran-refait-montre-vintage/"
+        },
+        {
+          "@id": "https://wristreview.com/golden-era-important-originality/"
+        },
+        {
+          "@id": "https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "original"
+        },
+        {
+          "@language": "fr",
+          "@value": "d'origine"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Status of a part fitted to an individual watch: it is the one the watch had when it left the factory, whether or not it has been reworked since."
+        },
+        {
+          "@language": "fr",
+          "@value": "Statut d'une pièce montée sur un exemplaire : elle est celle qui l'équipait à sa sortie de fabrique, qu'elle ait été retravaillée depuis ou non."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The preferred labels name the watch, or the fitting, because 'original' alone is often heard as 'not reworked'. 'Original to the watch' was read on one page of the press and on a dealer's page; the French label only on a site that also sells watches."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les libellés préférés disent la montre, ou le montage, parce que « d'origine » seul s'entend souvent comme « non retravaillé ». « Original to the watch » a été lu sur une page de presse et sur celle d'un marchand ; le libellé français, seulement sur un site qui vend aussi des montres."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:originality-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Original to the watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Monté d'origine"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Collectors often mean more by 'original': the part the watch left the factory with, and not reworked since. That sense takes two statements, this status and 'Untouched'. In the parts trade, on the other hand, a « pièce d'origine » (genuine part) is one that comes from the manufacturer; the Berner dictionary gives « d'origine » only this sense of guaranteed provenance. A service part is genuine in that sense, without having this status."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les collectionneurs entendent souvent davantage par « d'origine » : la pièce que la montre avait à sa sortie de fabrique, et qui n'a pas été retravaillée depuis. Ce sens demande deux énoncés, ce statut et « Non retravaillé ». Dans le commerce des fournitures, en revanche, « pièce d'origine » désigne une pièce qui vient du fabricant ; le Berner ne donne à « d'origine » que ce sens de provenance garantie. Une pièce de service est d'origine en ce sens-là, sans avoir ce statut."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:originality-statuses"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

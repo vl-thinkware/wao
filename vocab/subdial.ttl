@@ -1,0 +1,73 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:subdialLayout rdfs:label "sub-dial layout"@en,
+        "disposition des compteurs"@fr ;
+    wao:aboutPart wav:subdial .
+
+wav:24-hour-indicator skos:prefLabel "24-hour indicator"@en,
+        "Indicateur 24 heures"@fr ;
+    wao:aboutPart wav:subdial .
+
+wav:chronograph-counter skos:prefLabel "Chronograph counter"@en,
+        "Compteur de chronographe"@fr ;
+    skos:related wav:subdial .
+
+wav:foudroyante skos:prefLabel "Foudroyante"@en,
+        "Seconde foudroyante"@fr ;
+    wao:aboutPart wav:subdial .
+
+wav:subdial-layouts skos:prefLabel "Sub-dial layouts"@en,
+        "Dispositions des compteurs"@fr ;
+    wao:aboutPart wav:subdial .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:subdial a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3059",
+        "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/glossary/sub-dial/>,
+        <https://passion-horlogere.com/quai-des-bergues-no-33bis/>,
+        <https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V3_N7_Dial_Factory.pdf>,
+        <https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V5_N1_Patents.pdf>,
+        <https://verygoodlord.com/lexique-horlogerie/> ;
+    iso-thes:broaderPartitive wav:dial ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "register"@en,
+        "subsidiary dial"@en,
+        "compteur"@fr,
+        "petit cadran"@fr,
+        "sous-cadran"@fr ;
+    skos:definition "Small dial set within the main dial, with its own scale and hand, which gives an indication other than that of the central hands: small seconds, minutes or hours of a chronograph, second time zone, power reserve, date."@en,
+        "Petit cadran inscrit dans le cadran principal, avec sa graduation et son aiguille, qui donne une indication autre que celle des aiguilles du centre : petite seconde, minutes ou heures d'un chronographe, second fuseau, réserve de marche, quantième."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Sub-dial"@en,
+        "Cadran auxiliaire"@fr ;
+    skos:scopeNote "For the Berner dictionary, the 'compteur' of a chronograph is a mechanism, the one that counts the turns of the chronograph hand and displays them on a dial: it has its own concept, 'Chronograph counter'. The word 'compteur' is given here only as an alternative label for the sub-dial that displays it."@en,
+        "Pour le Berner, le compteur d'un chronographe est un mécanisme, celui qui compte les tours de l'aiguille de chronographe et les affiche sur un cadran : il a son concept, « Compteur de chronographe ». Le mot « compteur » n'est donné ici qu'en libellé alternatif, pour le cadran auxiliaire qui l'affiche."@fr .
+

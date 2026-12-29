@@ -1,0 +1,124 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:safety-clasp",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://businessmontres.com/article/archives-23-le-petit-dictionnaire-illustre-de-lhorlogerie-lettres-f-g"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/rolex-daytona-rolesium-126502-white-enamel-ultimate-cosmograph-steel-platinum-review-price/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/tudor-heritage-black-bay-steel/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/yacht-master-40/"
+        },
+        {
+          "@id": "https://teddybaldassarre.com/en-int/blogs/watches/watch-clasps"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Clasp fitted with a safety flap: a metal flap folds over the closed clasp and snaps into place, forming a second lock against accidental opening."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir muni d'un rabat de sécurité : une lame de métal se rabat sur le fermoir fermé et s'y clipse, formant un second verrou contre toute ouverture accidentelle."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex's Oysterlock clasp (according to Monochrome)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir Oysterlock de Rolex (selon Monochrome)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Safety clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir de sécurité"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The safety flap comes on top of the kind of clasp: it is found on deployant clasps, often those of dive watches, and on some sliding or hook clasps."
+        },
+        {
+          "@language": "fr",
+          "@value": "La sécurité s'ajoute au genre de fermoir : on la rencontre sur des boucles déployantes, souvent celles de montres de plongée, et sur certains fermoirs coulissants ou à crochet."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:clasp-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:safety-clasp"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasps and buckles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoirs et boucles"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

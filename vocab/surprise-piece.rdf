@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quarter-repeater">
+    <skos:prefLabel xml:lang="en">Quarter repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à quarts</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/surprise-piece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surprise-piece">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3191</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3191&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3191&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/horology-301-an-incomplete-introduction-to-the-minute-repeater/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-basics-and-beyond-minute-repeater/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Safety piece of repeater watches, set under the quarter snail or under the minute snail, whose highest step it extends at the passage from one hour, or from one quarter, to the next: it prevents the tail of the rack from dropping onto the lowest step and the watch from striking quarters or minutes that are not due.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce de sûreté des montres à répétition, placée sous le limaçon des quarts ou sous celui des minutes, dont elle prolonge le degré le plus haut au passage d'une heure, ou d'un quart, à l'autre : elle empêche la queue du râteau de tomber sur le degré le plus bas et la montre de sonner des quarts ou des minutes qui ne sont pas dus.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Surprise piece</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Surprise</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/minute-snail"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/quarter-snail"/>
+    <skos:scopeNote xml:lang="en">The piece of the quarter snail acts at the change of hour, that of the minute snail at the beginning of each quarter. Minute repeaters differ: one article of Revolution gives them one piece under each snail; another says that in wristwatches only that of the minute snail is a separate piece, the quarter snail, free to move forward with it, doing the work of the other. The text of the Berner dictionary speaks only of the quarter snail and places the action of the piece at 59 minutes 50 seconds; its figure (entry 3191) shows a piece with four arms, like the minute snail.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La surprise du limaçon des quarts agit au changement d'heure, celle du limaçon des minutes au début de chaque quart. Les répétitions à minutes diffèrent : un article de Revolution leur donne une surprise sous chaque limaçon ; un autre dit que, dans les montres-bracelets, seule celle du limaçon des minutes est une pièce à part, le limaçon des quarts, libre d'avancer avec elle, faisant l'office de l'autre. Le texte du Berner ne parle que du limaçon des quarts et situe l'action de la pièce à 59 minutes 50 secondes ; sa figure (entrée 3191) montre une pièce à quatre bras, comme le limaçon des minutes.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-snail">
+    <skos:prefLabel xml:lang="en">Minute snail</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Limaçon des minutes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/surprise-piece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/half-quarter-repeater">
+    <skos:prefLabel xml:lang="en">Half-quarter repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à demi-quarts</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/surprise-piece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-repeater">
+    <skos:prefLabel xml:lang="en">Minute repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à minutes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/surprise-piece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quarter-snail">
+    <skos:prefLabel xml:lang="en">Quarter snail</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Limaçon des quarts</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/surprise-piece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-mechanism">
+    <skos:prefLabel xml:lang="en">Striking mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de sonnerie</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

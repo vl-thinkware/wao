@@ -1,0 +1,163 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:perlage",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2530",
+        "Berner, éd. FH, entrée 2533"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2530&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2530&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2533&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/perlage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"
+        },
+        {
+          "@id": "https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"
+        },
+        {
+          "@id": "https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "circular graining"
+        },
+        {
+          "@language": "en",
+          "@value": "spotting"
+        },
+        {
+          "@language": "en",
+          "@value": "stippling"
+        },
+        {
+          "@language": "fr",
+          "@value": "bouchonnage"
+        },
+        {
+          "@language": "fr",
+          "@value": "pointillage"
+        },
+        {
+          "@language": "fr",
+          "@value": "œil de perdrix"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Decoration made of the marks of a rotating abrasive tool, set in regular rows: each mark is a small circle of very close concentric lines that overlaps its neighbours."
+        },
+        {
+          "@language": "fr",
+          "@value": "Décor fait des empreintes d'un outil abrasif tournant, posées en rangs réguliers : chacune est un petit cercle de traits concentriques très serrés, qui mord sur les cercles voisins."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perlage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Perlage"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:circular-satin-finish"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Carried mostly by the main plates, the bottoms of recesses and the bridges of a movement, sometimes by the inside of a caseback or by a seconds dial. The English 'circular graining' names it in the Berner dictionary; some makers give this same name to the circular satin finish of wheels."
+        },
+        {
+          "@language": "fr",
+          "@value": "Porté surtout par les platines, les fonds de creusure et les ponts d'un mouvement, parfois par l'intérieur d'un fond de boîte ou par un cadran des secondes. L'anglais « circular graining » le désigne dans le Berner ; des fabricants donnent ce même nom au satiné circulaire des roues."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:surface-decorations",
+      "skos:hasTopConcept": {
+        "@id": "wav:perlage"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:circular-satin-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Circular satin finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné circulaire"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

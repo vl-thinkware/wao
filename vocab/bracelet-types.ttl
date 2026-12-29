@@ -1,0 +1,113 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:braceletType rdfs:label "bracelet or strap construction"@en,
+        "construction du bracelet"@fr ;
+    wao:valueScheme wav:bracelet-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:beads-of-rice-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Beads-of-rice bracelet"@en,
+        "Bracelet grains de riz"@fr .
+
+wav:expanding-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Expanding bracelet"@en,
+        "Bracelet extensible"@fr .
+
+wav:five-piece-link-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Five-link bracelet"@en,
+        "Bracelet à cinq rangs"@fr .
+
+wav:folded-link-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Folded-link bracelet"@en,
+        "Bracelet à maillons pliés"@fr .
+
+wav:h-link-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "H-link bracelet"@en,
+        "Bracelet à maillons en H"@fr .
+
+wav:ladder-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Ladder bracelet"@en,
+        "Bracelet échelle"@fr .
+
+wav:milanese-mesh-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Milanese mesh"@en,
+        "Maille milanaise"@fr .
+
+wav:nato-strap skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "NATO strap"@en,
+        "Bracelet NATO"@fr .
+
+wav:riveted-link-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Riveted bracelet"@en,
+        "Bracelet riveté"@fr .
+
+wav:shark-mesh-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Shark mesh"@en,
+        "Maille requin"@fr .
+
+wav:solid-link-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Solid-link bracelet"@en,
+        "Bracelet à maillons pleins"@fr .
+
+wav:three-piece-link-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Three-link bracelet"@en,
+        "Bracelet à trois rangs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bangle-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Bangle"@en,
+        "Bracelet jonc"@fr ;
+    skos:topConceptOf wav:bracelet-types .
+
+wav:bracelet-or-strap skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:link-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Link bracelet"@en,
+        "Bracelet à maillons"@fr ;
+    skos:topConceptOf wav:bracelet-types .
+
+wav:mesh-bracelet skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Mesh bracelet"@en,
+        "Bracelet à maille"@fr ;
+    skos:topConceptOf wav:bracelet-types .
+
+wav:one-piece-strap skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "One-piece strap"@en,
+        "Bracelet d'une seule pièce"@fr ;
+    skos:topConceptOf wav:bracelet-types .
+
+wav:two-piece-strap skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Two-piece strap"@en,
+        "Bracelet deux pièces"@fr ;
+    skos:topConceptOf wav:bracelet-types .
+
+wav:bracelet-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bangle-bracelet,
+        wav:link-bracelet,
+        wav:mesh-bracelet,
+        wav:one-piece-strap,
+        wav:two-piece-strap ;
+    skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr ;
+    skos:scopeNote "Classifies bracelets and straps by their construction. Three criteria: the make of the band, with links (three or five per row; solid, folded or riveted…), in mesh (Milanese, shark) or as a bangle; for a supple band, the number of pieces by which it holds to the case, two pieces or a single piece threaded under the case back (including the NATO strap); and, for links, their number per row, their make and their assembly. Material is not the criterion: it is given by the 'material' property; the clasp belongs to the 'Clasps and buckles' scheme. The 'bracelet or strap construction' property takes its values from this scheme. Mixed reading: values combine when they state different features (three links per row and solid links; folded and riveted links, as on the first riveted bracelets; mesh and two pieces); two values of the same criterion that exclude each other (links, mesh and bangle; three and five links per row; two pieces and one piece) do not add up, and neither do a number of pieces and links or a bangle, the number of pieces being a criterion of the supple band alone."@en,
+        "Classe les bracelets selon leur construction. Trois critères : la façon de la bande, à maillons (trois rangs, cinq rangs, maillons pleins, pliés, rivetés…), à maille (milanaise, requin) ou en jonc ; pour une bande souple, le nombre de pièces par lesquelles elle tient à la boîte, en deux pièces ou d'une seule pièce glissée sous le fond (dont le bracelet NATO) ; et, pour les maillons, leur nombre par rang, leur façon et leur assemblage. La matière n'est pas le critère : elle se dit par la propriété « matériau » ; le fermoir relève du schéma « Fermoirs et boucles ». La propriété « construction du bracelet » y prend ses valeurs. Lecture mixte : les valeurs se cumulent quand elles disent des caractères différents (trois rangs et maillons pleins ; maillons pliés et rivetés, comme sur les premiers bracelets rivetés ; à maille et en deux pièces) ; deux valeurs d'un même critère qui s'excluent (à maillons, à maille et jonc ; trois rangs et cinq rangs ; en deux pièces et d'une seule pièce) ne se cumulent pas, non plus qu'un nombre de pièces avec des maillons ou un jonc, le nombre de pièces étant un critère de la seule bande souple."@fr ;
+    wao:aboutPart wav:bracelet-or-strap .
+

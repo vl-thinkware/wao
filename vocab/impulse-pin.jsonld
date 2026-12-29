@@ -1,0 +1,138 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:roller",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roller"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plateau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:impulse-pin",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1303",
+        "Berner, éd. FH, entrée 2623",
+        "Berner, éd. FH, entrée 653"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1303&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2623&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=653&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=653&lang=fr"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-movement-parts-watch-education/"
+        },
+        {
+          "@id": "https://www.vintagewatchstraps.com/watchmovement.php"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:roller"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "impulse jewel"
+        },
+        {
+          "@language": "en",
+          "@value": "roller jewel"
+        },
+        {
+          "@language": "en",
+          "@value": "roller pin"
+        },
+        {
+          "@language": "fr",
+          "@value": "ellipse"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Small pin of ruby or sapphire (steel in cheap watches) through which the balance and the lever act on each other: fixed under the roller, it enters the slot of the fork, unlocks the lever and receives the impulse meant for the balance."
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite cheville de rubis ou de saphir (d'acier dans les montres bon marché) par laquelle le balancier et l'ancre agissent l'un sur l'autre : fixée sous le plateau, elle s'engage dans l'entrée de la fourchette, dégage l'ancre et reçoit l'impulsion destinée au balancier."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Impulse pin"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cheville de plateau"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

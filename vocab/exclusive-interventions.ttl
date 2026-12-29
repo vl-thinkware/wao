@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:exclusiveValues rdfs:label "mutually exclusive values"@en,
+        "valeurs qui s'excluent"@fr .
+
+wao:intervention rdfs:label "intervention status"@en,
+        "intervention subie"@fr ;
+    wao:exclusiveValues wav:exclusive-interventions .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:exclusive-interventions a skos:Collection ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:member wav:reworked,
+        wav:undetermined-intervention,
+        wav:untouched ;
+    skos:prefLabel "'Untouched', 'Intervention undetermined' or 'Refinished, restored or modified': each excludes the others"@en,
+        "« Non retravaillé », « Intervention non déterminée » ou « Refait, restauré ou modifié » : chacun exclut les autres"@fr .
+
+wav:reworked skos:prefLabel "Refinished, restored or modified"@en,
+        "Refait, restauré ou modifié"@fr .
+
+wav:undetermined-intervention skos:prefLabel "Intervention undetermined"@en,
+        "Intervention non déterminée"@fr .
+
+wav:untouched skos:prefLabel "Untouched"@en,
+        "Non retravaillé"@fr .
+

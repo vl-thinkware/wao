@@ -1,0 +1,49 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:photoluminescent-pigments skos:broader wav:luminescent-materials ;
+    skos:prefLabel "Photoluminescent pigments"@en,
+        "Pigments photoluminescents"@fr .
+
+wav:radioluminescent-materials skos:broader wav:luminescent-materials ;
+    skos:prefLabel "Radioluminescent materials"@en,
+        "Matières radioluminescentes"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:hasTopConcept wav:luminescent-materials ;
+    skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:luminescent-materials a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2040",
+        "Berner, éd. FH, entrée 2042",
+        "ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, aperçu public, § 2 (définitions)" ;
+    dcterms:source <https://cdn.standards.iteh.ai/samples/8330/b6c9072311874d95b22af387b827ce4c/ISO-3157-1991.pdf>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2040&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2042&lang=fr>,
+        <https://horopedia.org/fr/tampographie/>,
+        <https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/>,
+        <https://monochrome-watches.com/glossary/luminous/>,
+        <https://revolutionwatch.com/the-watch-face-lume/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "lume"@en,
+        "luminous materials"@en,
+        "matières lumineuses"@fr ;
+    skos:definition "Materials applied to hands, indices and dials so that they stay legible in the dark: radioluminescent materials, in which a radionuclide (radium, later tritium or promethium) makes a crystalline powder glow, and non-radioactive photoluminescent materials, which give back the light they have received."@en,
+        "Matières déposées sur les aiguilles, les index et les cadrans pour qu'ils restent lisibles dans l'obscurité : matières radioluminescentes, où un radioélément (radium, puis tritium ou prométhium) fait luire une poudre cristalline, et matières photoluminescentes non radioactives, qui restituent la lumière reçue."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Luminescent materials"@en,
+        "Matières luminescentes"@fr ;
+    skos:topConceptOf wav:materials .
+

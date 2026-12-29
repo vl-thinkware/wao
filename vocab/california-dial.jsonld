@@ -1,0 +1,112 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:numeral-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:california-dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Numeral styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de chiffres"
+        }
+      ]
+    },
+    {
+      "@id": "wav:california-dial",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://en.wikipedia.org/wiki/California_dial"
+        },
+        {
+          "@id": "https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time"
+        },
+        {
+          "@id": "https://passion-horlogere.com/ralf-tech-presente-la-nouvelle-wrv-automatique-1977-california/"
+        },
+        {
+          "@id": "https://thewatchobserver.ouest-france.fr/essais-montres/radiomir-california-pam-249-4895/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "error-proof dial"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Layout of the hour numerals: Roman numerals on the upper half of the dial (10 to 2), Arabic numerals on the lower half (4 to 8), usually with a triangle at 12 and bars at 3, 6 and 9."
+        },
+        {
+          "@language": "fr",
+          "@value": "Disposition des chiffres des heures : romains sur la moitié haute du cadran (de 10 à 2 h), arabes sur la moitié basse (de 4 à 8 h), en général avec un triangle à 12 h et des traits à 3, 6 et 9 h."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "It appeared in the 1930s at Rolex, which patented it in 1942 and called it 'error-proof'; it is also seen on Panerai Radiomir watches with Rolex movements of the Second World War. The name 'California' was given to it only much later."
+        },
+        {
+          "@language": "fr",
+          "@value": "Apparue dans les années 1930 chez Rolex, qui l'a brevetée en 1942 et la disait « error-proof » ; elle se voit aussi sur des Panerai Radiomir à mouvement Rolex de la Seconde Guerre mondiale. Le nom « California » ne lui a été donné que bien plus tard."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "California dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran California"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:numeral-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

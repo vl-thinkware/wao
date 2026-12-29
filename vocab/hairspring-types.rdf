@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/helical-hairspring">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+    <skos:prefLabel xml:lang="en">Helical balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral cylindrique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring">
+    <skos:prefLabel xml:lang="en">Balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/breguet-overcoil"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/flat-hairspring"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/helical-hairspring"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/spherical-hairspring"/>
+    <skos:prefLabel xml:lang="en">Balance spring types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de spiral</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies balance springs by the form of their coiling: flat, Breguet (with a raised terminal curve), helical, spherical. 'Flat balance spring' is meant in the sense of the trade, with no terminal curve: it is set against the Breguet overcoil and is not its broader value. The material of the balance spring is not the criterion: it is given by the 'balance spring material' property. The 'balance spring type' property takes its values from this scheme. Alternative value: only one per calibre.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les spiraux selon la forme de leur enroulement : plat, Breguet (à courbe terminale relevée), cylindrique, sphérique. « Spiral plat » s'entend au sens du métier, sans courbe terminale : il s'oppose au spiral Breguet et n'en est pas le générique. La matière du spiral n'est pas le critère : elle se dit par la propriété « matière du spiral ». La propriété « type de spiral » y prend ses valeurs. Valeur alternative : une seule par calibre.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hairspring"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#hairspringType">
+    <rdfs:label xml:lang="en">balance spring type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de spiral</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flat-hairspring">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+    <skos:prefLabel xml:lang="en">Flat balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral plat</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/breguet-overcoil">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+    <skos:prefLabel xml:lang="en">Breguet overcoil</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral Breguet</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/spherical-hairspring">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+    <skos:prefLabel xml:lang="en">Spherical balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral sphérique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

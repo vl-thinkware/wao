@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-frame-constructions skos:member wav:bridge-calibre ;
+    skos:prefLabel "Construction of the frame: full plate, three-quarter plate or bridges"@en,
+        "Construction du bâti : pleine platine, platine trois-quarts ou ponts"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bridge-calibre a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2686",
+        "Berner, éd. FH, entrée 524" ;
+    dcterms:source <https://antique-pocket-watch.com/pocket-watch-movements.html>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2686&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr>,
+        <https://goodoldtimes.ca/the-different-types-of-mechanical-movements-and-how-they-work>,
+        <https://www.vintagewatchstraps.com/lepine.php>,
+        <https://www.vintagewatchstraps.com/movements.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "bar calibre"@en,
+        "bar movement"@en,
+        "bridge calibre"@en,
+        "separate bridges"@en,
+        "ponts séparés"@fr ;
+    skos:definition "A construction in which the wheels of the train are held by separate bridges, in principle one per wheel, fixed to the main plate."@en,
+        "Construction où les mobiles du rouage sont tenus par des ponts séparés, en principe un par mobile, fixés sur la platine."@fr ;
+    skos:inScheme wav:movement-architectures ;
+    skos:prefLabel "Bridge movement"@en,
+        "Calibre à ponts"@fr ;
+    skos:scopeNote "The Berner dictionary (entry 524) gives each wheel its own bridge. The value also holds for the common calibre in which a shared train bridge holds several wheels: it is a construction with bridges, as opposed to the full plate and the three-quarter plate."@en,
+        "Le Berner (entrée 524) donne à chaque mobile son pont. La valeur vaut aussi pour le calibre courant dont un pont de rouage commun tient plusieurs mobiles : c'est une construction à ponts, que l'on oppose à la pleine platine et à la platine trois-quarts."@fr ;
+    skos:topConceptOf wav:movement-architectures .
+
+wav:movement-architectures skos:hasTopConcept wav:bridge-calibre ;
+    skos:prefLabel "Movement architectures"@en,
+        "Architectures de mouvement"@fr .
+

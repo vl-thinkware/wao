@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:full-balance-bridge skos:prefLabel "Full balance bridge"@en,
+        "Pont de balancier traversant"@fr ;
+    skos:related wav:balance-cock .
+
+wav:regulator-index skos:prefLabel "Regulator index"@en,
+        "Raquette"@fr ;
+    skos:related wav:balance-cock .
+
+wav:stud skos:prefLabel "Stud"@en,
+        "Piton"@fr ;
+    skos:related wav:balance-cock .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:cock skos:prefLabel "Cock"@en,
+        "Coq"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:balance-supports skos:hasTopConcept wav:balance-cock ;
+    skos:prefLabel "Balance supports"@en,
+        "Supports du balancier"@fr .
+
+wav:balance-cock a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2686",
+        "Berner, éd. FH, entrée 845" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2686&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=845&lang=fr>,
+        <https://fr.worldtempus.com/article/top-5/top-5-cap-sur-lhorlogerie-allemande-83010.html> ;
+    iso-thes:broaderGeneric wav:cock ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "The cock in which the upper pivot of the balance staff turns; as a rule the balance-spring stud and the regulator index are mounted on it too, and it often has graduations that help in adjusting the index."@en,
+        "Coq dans lequel l'axe du balancier tourne par son pivot supérieur ; le piton du spiral et la raquette y sont d'ordinaire montés aussi, et il porte souvent des graduations qui aident aux retouches de la raquette."@fr ;
+    skos:inScheme wav:balance-supports,
+        wav:watch-parts ;
+    skos:prefLabel "Balance cock"@en,
+        "Coq de balancier"@fr ;
+    skos:topConceptOf wav:balance-supports .
+

@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:integrated-attachment a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr>,
+        <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/>,
+        <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "integrated bracelet"@en,
+        "bracelet intégré"@fr ;
+    skos:definition "Attachment without separate lugs, in which the bracelet carries on the line of the case: the middle is cut to take the first link, which fits into it."@en,
+        "Attache sans cornes distinctes, où le bracelet prolonge la ligne de la boîte : la carrure est taillée pour recevoir le premier maillon, qui s'y emboîte."@fr ;
+    skos:editorialNote "Both preferred labels are composed: they name the attachment, where the sources name the bracelet, 'integrated bracelet' and « bracelet intégré » (Berner dictionary, entry 434), or the whole, 'integrated case/bracelet design' (Monochrome). 'Integrated lugs' is another thing: in Monochrome, lugs milled from one piece with the case."@en,
+        "Les deux libellés préférés sont composés : ils nomment l'attache, là où les sources nomment le bracelet, « integrated bracelet » et « bracelet intégré » (Berner, entrée 434), ou l'ensemble, « integrated case/bracelet design » (Monochrome). « Integrated lugs » est autre chose : chez Monochrome, des cornes taillées dans la même pièce que la boîte."@fr ;
+    skos:example "Omega Constellation of 1969; Audemars Piguet Royal Oak (1972). The Berner dictionary traces the integrated bracelet to the 'Forme continue' design, created at Omega in 1964 by Pierre Moinat."@en,
+        "Omega Constellation de 1969 ; Audemars Piguet Royal Oak (1972). Le Berner rattache le bracelet intégré au dessin « Forme continue », créé en 1964 chez Omega par Pierre Moinat."@fr ;
+    skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Integrated attachment"@en,
+        "Attache intégrée"@fr ;
+    skos:topConceptOf wav:strap-attachments .
+
+wav:strap-attachments skos:hasTopConcept wav:integrated-attachment ;
+    skos:prefLabel "Strap attachments"@en,
+        "Attaches du bracelet"@fr .
+

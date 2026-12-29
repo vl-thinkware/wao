@@ -1,0 +1,184 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:ceramics-and-composites",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ceramics and composites"
+        },
+        {
+          "@language": "fr",
+          "@value": "Céramiques et composites"
+        }
+      ]
+    },
+    {
+      "@id": "wav:plastics",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plastics"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières plastiques"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:glass-fibre-reinforced-plastic",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2620",
+        "Berner, éd. FH, entrée 2667",
+        "Berner, éd. FH, entrée 764",
+        "Rado Uhren AG, brevet EP 0168009 B1, 18 mai 1988"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://agrovoc.fao.org/skosmosAsfa/asfa/fr/page/c_5863b3db"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2620&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2667&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=764&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/alpina-seastrong-diver-gyre-automatic-protecting-the-oceans/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/EP0168009B1/fr"
+        },
+        {
+          "@id": "https://static.mammut.com/file/2810-00530_SuuntoTechnicalFeatures_EN.pdf"
+        },
+        {
+          "@id": "https://www.chronotempus.com/la-tissot-sideral-quand-le-passe-rencontre-le-futur/"
+        },
+        {
+          "@id": "https://www.schunk-group.com/en/glossary/glass-fibre-reinforced-plastic"
+        },
+        {
+          "@id": "https://www.swatchgroup.com/en/services/archive/2023/tissot-sideral-watch-dares-be-different"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "GRP"
+        },
+        {
+          "@language": "en",
+          "@value": "fibreglass"
+        },
+        {
+          "@language": "fr",
+          "@value": "fibre de verre"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "wav:ceramics-and-composites"
+        },
+        {
+          "@id": "wav:plastics"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A composite in which a plastic, a polyamide for instance, binds glass fibres that reinforce it; watch cases are moulded from it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Composite dans lequel une matière plastique, un polyamide par exemple, lie des fibres de verre qui la renforcent ; on en moule des boîtes de montre."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Alpina Seastrong Diver Gyre Automatic: case of recycled polyamide 6 (70%) and glass fibre (30%) (Monochrome). Tissot Sideral of 1969: the world's first fibreglass watch, according to the Swatch Group."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alpina Seastrong Diver Gyre Automatic : boîte en polyamide 6 recyclé (70 %) et fibre de verre (30 %) (Monochrome). Tissot Sideral de 1969 : première montre au monde en fibre de verre, selon le Swatch Group."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Glass-fibre-reinforced plastic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plastique renforcé de fibres de verre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The value does not say which plastic it is. Not covered: a plastic filled with glass beads or powder alone, which is a composite with nothing more specified; the material whose reinforcement is of carbon fibres, which is 'Carbon composite'. The words 'fibreglass' and « fibre de verre » also name the fibre alone."
+        },
+        {
+          "@language": "fr",
+          "@value": "La valeur ne dit pas de quelle matière plastique il s'agit. Ne sont pas visés : une matière plastique chargée seulement de billes ou de poudre de verre, qui est un composite sans autre précision ; la matière dont le renfort est de fibres de carbone, qui est « Composite de carbone ». Les mots « fibre de verre » et « fibreglass » nomment aussi la fibre seule."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

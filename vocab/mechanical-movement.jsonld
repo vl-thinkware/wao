@@ -1,0 +1,217 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:automatic-movement",
+      "skos:broader": {
+        "@id": "wav:mechanical-movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical oscillator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Oscillateur mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-movement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1872",
+        "Berner, éd. FH, entrée 2282"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1872&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=fr"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/how-mechanical-watches-are-wound-a-comprehensive-guide-to-self-winding-and-manual-movements/"
+        },
+        {
+          "@id": "https://sellita.ch/images/documents/Catalogue2024_ENG.pdf"
+        },
+        {
+          "@id": "https://www.fhs.swiss/fre/statistics.html"
+        },
+        {
+          "@id": "https://www.hamiltonwatch.com/fr-fr/watch-movement-guide"
+        },
+        {
+          "@id": "https://www.longines.com/universe/blog/exploring-the-varied-movements-of-watches"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "mechanical watch movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "mouvement de montre mécanique"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A movement that draws its energy from a mainspring housed in a barrel and whose rate is regulated by a mechanical oscillator, most often a balance and balance spring."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement qui tire son énergie d'un ressort moteur logé dans un barillet et dont la marche est réglée par un oscillateur mécanique, le plus souvent un balancier-spiral."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement mécanique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A generic type: a calibre whose winding system is stated receives the more specific type, 'Hand-wound movement' or 'Automatic movement'. A spring-driven movement regulated by a mechanical oscillator of another kind than the balance and balance spring also receives this type, through the generic value 'Mechanical oscillator'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Type générique : un calibre dont le remontage est dit reçoit le type plus précis, « Mouvement à remontage manuel » ou « Mouvement automatique ». Un mouvement à ressort réglé par un oscillateur mécanique d'un autre genre que le balancier-spiral reçoit aussi ce type, par la valeur générique « Oscillateur mécanique »."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-types"
+      },
+      "vs:term_status": "testing",
+      "wao:definingValue": [
+        {
+          "@id": "wav:barrel"
+        },
+        {
+          "@id": "wav:mechanical-oscillator"
+        }
+      ]
+    },
+    {
+      "@id": "wav:barrel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barrel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barillet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:mechanical-movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:hand-wound-movement",
+      "skos:broader": {
+        "@id": "wav:mechanical-movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand-wound movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à remontage manuel"
+        }
+      ]
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    }
+  ]
+}

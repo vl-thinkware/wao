@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/anglage">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 128</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 365</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 367</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=128&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=365&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=367&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/anglage/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">bevelling</skos:altLabel>
+    <skos:altLabel xml:lang="en">chamfering</skos:altLabel>
+    <skos:definition xml:lang="en">Ornament made of a bevel, flat or rounded, that replaces the sharp edge between two surfaces of a part, usually at 45°; when polished, it outlines the part with a line of light.</skos:definition>
+    <skos:definition xml:lang="fr">Ornement fait d'un biseau, plat ou arrondi, qui remplace l'arête vive entre deux surfaces d'une pièce, le plus souvent à 45° ; poli, il borde la pièce d'un filet de lumière.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Anglage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anglage</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Placed among the decorations and not among the finishes: it is an ornament of the outline, not the state of a whole surface; the state of the bevel itself (polished, satin) is given by a finish. Common on the bridges, plates, springs and levers of the movement; of a case or a bezel, the Berner dictionary says that they are bevelled. Inward angles, which only the hand makes sharp, indicate hand-made anglage.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Rangé parmi les décors et non parmi les finitions : c'est un ornement du contour, non l'état de toute une surface ; l'état du biseau lui-même (poli, satiné) se dit par une finition. Fréquent sur les ponts, les platines, les ressorts et les bascules du mouvement ; d'une boîte ou d'une lunette, le Berner dit qu'elles sont biseautées. Les angles rentrants, que seule la main obtient vifs, signalent un anglage fait à la main.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/anglage"/>
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

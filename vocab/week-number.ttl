@@ -1,0 +1,51 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:week-number a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3069",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3069&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://static.patek.com/pdf/pressreleases/fr/2019_PatekPhilippe_Calatrava_Weekly_Calendar_Ref_5212A.pdf>,
+        <https://www.patek.com/en/collection/complications/5212A-001>,
+        <https://www.patek.com/fr/glossaire> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Week-number indication"@en,
+        "Quantième de la semaine"@fr ;
+    skos:broader wav:calendar-complications ;
+    skos:definition "Indication of the number of the current week in the year."@en,
+        "Indication du numéro d'ordre de la semaine en cours dans l'année."@fr ;
+    skos:example "Patek Philippe Calatrava Weekly Calendar, reference 5212A."@en,
+        "Patek Philippe Calatrava Weekly Calendar, référence 5212A."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Week number"@en,
+        "Numéro de la semaine"@fr ;
+    skos:scopeNote "The Berner dictionary lists the « quantième de la semaine » (week number) among the calendar complications, without defining it."@en,
+        "Le Berner cite le « quantième de la semaine » parmi les complications calendaires, sans le définir."@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:calendar-complications skos:prefLabel "Calendar complications"@en,
+        "Complications calendaires"@fr .
+
+wav:calendar-mechanism skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+

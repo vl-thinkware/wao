@@ -1,0 +1,166 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exclusive-balance-constructions",
+      "skos:member": {
+        "@id": "wav:bimetallic-balance"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Construction of the balance: monometallic or bimetallic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Construction du balancier : monométallique ou bimétallique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:bimetallic-balance"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:guillaume-balance",
+      "skos:broader": {
+        "@id": "wav:bimetallic-balance"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guillaume balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier Guillaume"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:bimetallic-balance",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 298",
+        "Berner, éd. FH, entrée 363",
+        "Berner, éd. FH, entrée 759"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=363&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=759&lang=fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/CH119010A/fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/bahne-bonniksen-karrusel/"
+        },
+        {
+          "@id": "https://www.ferdinandberthoud.ch/fr/nm3-bimetallic-balance.html"
+        },
+        {
+          "@id": "https://www.vintagewatchstraps.com/temperatureeffects.php"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "compensation balance"
+        },
+        {
+          "@language": "en",
+          "@value": "cut balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "balancier bimétallique compensateur"
+        },
+        {
+          "@language": "fr",
+          "@value": "balancier compensateur"
+        },
+        {
+          "@language": "fr",
+          "@value": "balancier coupé"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A balance that offsets the variations that temperature causes in a steel balance spring, by means of its rim, which is cut, usually near the arms, and made of two metals bonded together, brass and steel (or a nickel steel): as these expand differently, heat and cold bend the rim and change the moment of inertia."
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier qui compense les variations que la température cause dans un spiral en acier, au moyen de sa serge, coupée, le plus souvent près des bras, et faite de deux métaux soudés l'un à l'autre, le laiton et l'acier (ou un acier au nickel) : comme ils se dilatent différemment, la chaleur et le froid déforment la serge et changent le moment d'inertie."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bimetallic compensation balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier bimétallique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:balance-types"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

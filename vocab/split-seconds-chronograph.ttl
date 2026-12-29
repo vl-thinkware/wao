@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:double-split-seconds-chronograph skos:broader wav:split-seconds-chronograph ;
+    skos:prefLabel "Double split-seconds chronograph"@en,
+        "Chronographe à double rattrapante"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph skos:prefLabel "Chronograph"@en,
+        "Chronographe"@fr .
+
+wav:chronograph-mechanism skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:split-seconds-chronograph a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2829",
+        "Berner, éd. FH, entrée 663" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2829&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr>,
+        <https://en.wikipedia.org/wiki/Chronograph>,
+        <https://monochrome-watches.com/glossary/split-seconds-chronograph/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Doppelchronograph"@de,
+        "Double chronograph"@en,
+        "Rattrapante"@en,
+        "Rattrapante"@fr ;
+    skos:broader wav:chronograph ;
+    skos:definition "Chronograph with two superimposed seconds hands, one of which, the split-seconds hand, has its own pusher: the two start together; the split-seconds hand can be stopped to read an intermediate time while the other runs on, then catch up with it at the next push."@en,
+        "Chronographe à deux aiguilles trotteuses superposées, dont l'une, la rattrapante, a son propre poussoir : les deux partent ensemble ; la rattrapante peut être arrêtée pour lire un temps intermédiaire pendant que l'autre continue, puis la rattraper à la pression suivante."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Split-seconds chronograph"@en,
+        "Chronographe à rattrapante"@fr ;
+    wao:aboutPart wav:chronograph-mechanism,
+        wav:split-seconds-hand .
+
+wav:split-seconds-hand skos:prefLabel "Split-seconds hand"@en,
+        "Aiguille de rattrapante"@fr .
+

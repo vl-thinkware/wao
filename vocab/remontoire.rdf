@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/remontoire">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2889</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Remontoire"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-complete-story-of-the-multi-axis-tourbillon/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Constant-force device</skos:altLabel>
+    <skos:altLabel xml:lang="en">Remontoir d'égalité</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Dispositif à force constante</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/technical-complications"/>
+    <skos:definition xml:lang="en">Mechanism that delivers a constant driving force to the escape wheel, usually through a small intermediate source of energy that the train rewinds at regular intervals.</skos:definition>
+    <skos:definition xml:lang="fr">Mécanisme qui assure à la roue d'échappement une force motrice constante, d'ordinaire par une petite source d'énergie intermédiaire que le rouage réarme à intervalles réguliers.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Remontoire</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontoir d'égalité</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/constant-force-escapement"/>
+    <skos:scopeNote xml:lang="en">An old term according to the Berner dictionary, whose French text gives « dispositif à force constante » (constant-force device) as the modern one.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Terme ancien selon le Berner, qui donne pour terme moderne « dispositif à force constante ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/constant-force-escapement">
+    <skos:prefLabel xml:lang="en">Constant-force escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à force constante</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/remontoire"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/technical-complications">
+    <skos:prefLabel xml:lang="en">Technical complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications techniques</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

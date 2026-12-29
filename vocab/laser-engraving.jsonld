@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:decoration-processes",
+      "skos:hasTopConcept": {
+        "@id": "wav:laser-engraving"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decoration processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés de décoration"
+        }
+      ]
+    },
+    {
+      "@id": "wav:wave-pattern",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wave pattern"
+        },
+        {
+          "@language": "fr",
+          "@value": "Motif de vagues"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:laser-engraving"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:engraving",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Engraving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravure"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:laser-engraving"
+      }
+    },
+    {
+      "@id": "wav:laser-engraving",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1739",
+        "Berner, éd. FH, entrée 1741"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1739&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1741&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/gravure/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/capturing-the-oceans-energy-with-six-watches-fitted-with-wavey-dials/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "laser-engraved"
+        },
+        {
+          "@language": "fr",
+          "@value": "gravure laser"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Process in which no tool touches the part: the decoration is hollowed out by the beam of a laser, which takes away material along a path set by numerical control."
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédé où aucun outil ne touche la pièce : le décor est creusé par le faisceau d'un laser, qui enlève la matière le long d'un tracé que règle une commande numérique."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:decoration-processes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Laser engraving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravure au laser"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Tells a decoration obtained in this way from one of the same design that is stamped or cut: a wave pattern, for example, may be stamped or laser-engraved."
+        },
+        {
+          "@language": "fr",
+          "@value": "Distingue un décor obtenu ainsi d'un décor de même dessin frappé ou taillé : un motif de vagues, par exemple, peut être frappé ou gravé au laser."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:decoration-processes"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

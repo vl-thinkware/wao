@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:14k-gold skos:broader wav:gold ;
+    skos:prefLabel "14-carat gold"@en,
+        "Or 14 carats"@fr .
+
+wav:18k-gold skos:broader wav:gold ;
+    skos:prefLabel "18-carat gold"@en,
+        "Or 18 carats"@fr .
+
+wav:9k-gold skos:broader wav:gold ;
+    skos:prefLabel "9-carat gold"@en,
+        "Or 9 carats"@fr .
+
+wav:pink-gold skos:broader wav:gold ;
+    skos:prefLabel "Pink gold"@en,
+        "Or rose"@fr .
+
+wav:white-gold skos:broader wav:gold ;
+    skos:prefLabel "White gold"@en,
+        "Or gris"@fr .
+
+wav:yellow-gold skos:broader wav:gold ;
+    skos:prefLabel "Yellow gold"@en,
+        "Or jaune"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:precious-metals skos:prefLabel "Precious metals"@en,
+        "Métaux précieux"@fr .
+
+wav:gold a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2405",
+        "Berner, éd. FH, entrée 3296",
+        "Berner, éd. FH, entrée 550" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3296&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=550&lang=fr>,
+        <https://fratellowatches.com/back-to-basics-watch-case-materials-explained-from-aluminum-to-zirconium-dioxide> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:precious-metals ;
+    skos:definition "A yellow precious metal, untarnishable and very ductile; too soft when pure, it is alloyed with other metals for cases, bracelets and some parts, at a fineness given in thousandths or in carats (24 carats for fine gold)."@en,
+        "Métal précieux jaune, inaltérable et très ductile ; trop tendre à l'état pur, il s'emploie allié à d'autres métaux pour les boîtes, les bracelets et certaines pièces, à un titre exprimé en millièmes ou en carats (24 carats pour l'or fin)."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Gold"@en,
+        "Or"@fr ;
+    skos:scopeNote "Fineness and colour are two independent characters of a gold alloy: fineness states the proportion of fine gold, while the colour (yellow, pink, white) comes from the alloying metals. According to the Berner dictionary, ISO 8654 designates the colours of gold alloys from 0N to 6N, from yellow-green to red, at 14 and 18 carats. '18-carat yellow gold', which gives both, is a kind of '18-carat gold' and a kind of 'Yellow gold'."@en,
+        "Titre et couleur sont deux caractères indépendants d'un alliage d'or : le titre dit la proportion d'or fin, la couleur (jaune, rose, gris) vient des métaux d'alliage. Selon le Berner, la norme ISO 8654 désigne les couleurs des alliages d'or de 0N à 6N, du jaune-vert au rouge, aux titres de 14 et de 18 carats. « Or jaune 18 carats », qui donne les deux, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune »."@fr .
+

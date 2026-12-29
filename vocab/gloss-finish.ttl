@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:polished-finish skos:broader wav:gloss-finish ;
+    skos:prefLabel "Polished finish"@en,
+        "Poli"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:lacquering skos:prefLabel "Lacquered"@en,
+        "Laqué"@fr ;
+    skos:related wav:gloss-finish .
+
+wav:matt-finish skos:prefLabel "Matt finish"@en,
+        "Mat"@fr ;
+    skos:related wav:gloss-finish .
+
+wav:surface-finishes skos:hasTopConcept wav:gloss-finish ;
+    skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr .
+
+wav:gloss-finish a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 453" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=453&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=453&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "brilliant"@en,
+        "gloss"@en,
+        "glossy"@en ;
+    skos:definition "State of a surface that shines and returns light brightly, whatever gives it that look: polishing, a varnish, a lacquer or a deposit."@en,
+        "État d'une surface qui brille et renvoie la lumière avec éclat, quel que soit le moyen qui le lui donne : un polissage, un vernis, une laque ou un dépôt."@fr ;
+    skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Gloss finish"@en,
+        "Brillant"@fr ;
+    skos:related wav:lacquering,
+        wav:matt-finish ;
+    skos:scopeNote "States the glossy look and nothing more, of a dial above all: not what gives it. 'Polished finish' is a kind of it, the gloss obtained by polishing; the shine of a varnish or a lacquer that has not been polished is a gloss without being a polish. On vintage dials, gloss is the opposite of matt."@en,
+        "Dit l'aspect brillant et rien de plus, d'un cadran surtout : non ce qui le donne. « Poli » en est une sorte, le brillant obtenu par polissage ; l'éclat d'un vernis ou d'une laque qui n'ont pas été polis est un brillant sans être un poli. Sur les cadrans d'époque, le brillant s'oppose au mat."@fr ;
+    skos:topConceptOf wav:surface-finishes .
+

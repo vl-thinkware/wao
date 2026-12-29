@@ -1,0 +1,112 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-guard-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:unguarded-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown and pusher guard shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des épaulements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:unguarded-case",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/rolex-submariner-history-part-2-the-55xx-1680references/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "symmetrical case"
+        },
+        {
+          "@language": "fr",
+          "@value": "boîte symétrique"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Case whose middle carries no guards: nothing stands out from it around the crown or the pushers."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte dont la carrure ne porte aucun épaulement : rien n'en dépasse autour de la couronne ni des poussoirs."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Speedmaster from the CK 2915 to the 105.003; Rolex Submariner up to the 5508."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Speedmaster de la CK 2915 à la 105.003 ; Rolex Submariner jusqu'à la 5508."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case without crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte sans épaulements"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

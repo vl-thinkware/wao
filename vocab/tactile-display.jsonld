@@ -1,0 +1,135 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:tactile-display",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Display in which the time is read by touch, from raised marks on the dial or from an arrow outside the case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage où l'heure se lit au toucher, par des repères en relief sur le cadran ou par une flèche extérieure à la boîte."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Breguet's tact watch (montre à tact), invented in 1798 according to the Berner dictionary; watch for the blind."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre à tact de Breguet, inventée en 1798 selon le Berner ; montre pour aveugle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tactile display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à lecture tactile"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:use-by-blind-people"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The touch-controlled watch (French 'montre tactile') is another thing: there, a finger on a key or on the screen operates the functions, whereas this value concerns the reading of the time, not the operation of the watch. A watch with hands made to be read by touch is classed here, not under 'Analogue display': the Berner dictionary places watches for the blind among the displays read by touch. For whom the watch is intended is stated by the use."
+        },
+        {
+          "@language": "fr",
+          "@value": "La montre dite tactile est autre chose : le doigt, sur une touche ou sur l'écran, y commande les fonctions, alors qu'il s'agit ici de la lecture de l'heure, non de la commande de la montre. Une montre à aiguilles faite pour être lue au toucher se range ici, non sous « Affichage analogique » : le Berner range les montres pour aveugles parmi les affichages à lecture tactile. À qui la montre est destinée se dit par l'usage."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:display-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:use-by-blind-people",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Use by blind people"
+        },
+        {
+          "@language": "fr",
+          "@value": "Usage par les personnes aveugles"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:tactile-display"
+      }
+    },
+    {
+      "@id": "wav:display-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:tactile-display"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Display types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'affichage"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:screw-fixed-caseback",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://horopedia.org/fr/fond-de-boite/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/buhlmann-decompression-02-mechanical-dive-watch-decompression-stops-for-dives-review"
+        },
+        {
+          "@id": "https://www.patek.com/fr/glossaire"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "clamped caseback"
+        },
+        {
+          "@language": "en",
+          "@value": "screw-secured caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "fond à vis"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Back clamped to the middle by several screws around its edge, which compress a gasket; the back itself is not threaded."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond plaqué contre la carrure par plusieurs vis réparties sur son pourtour, qui compriment un joint ; le fond lui-même n'est pas fileté."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Gallet Multichron 30 (1939); current Audemars Piguet Royal Oak and Hublot Big Bang."
+        },
+        {
+          "@language": "fr",
+          "@value": "Gallet Multichron 30 (1939) ; Audemars Piguet Royal Oak et Hublot Big Bang actuelles."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback secured by screws"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond tenu par des vis"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Not to be confused with the screw-down caseback, which is threaded and screws as a whole into the middle."
+        },
+        {
+          "@language": "fr",
+          "@value": "À ne pas confondre avec le fond vissé, qui est fileté et se visse d'un bloc dans la carrure."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:caseback-fixings",
+      "skos:hasTopConcept": {
+        "@id": "wav:screw-fixed-caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback fixings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fixations du fond"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

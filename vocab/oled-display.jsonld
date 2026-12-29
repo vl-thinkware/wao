@@ -1,0 +1,114 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:oled-display",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 32",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:broader": {
+        "@id": "wav:digital-display"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Electronic display using organic light-emitting diodes, which emit their own light; it is fitted to digital or analogue-digital watches."
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage électronique à diodes électroluminescentes organiques, qui émettent leur propre lumière ; il équipe des montres numériques ou analogiques-numériques."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "OLED display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage OLED"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:electronic-display"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:digital-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:display-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Display types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'affichage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:electronic-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electronic display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage électronique"
+        }
+      ]
+    }
+  ]
+}

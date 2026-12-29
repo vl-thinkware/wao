@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-frame-constructions skos:member wav:full-plate ;
+    skos:prefLabel "Construction of the frame: full plate, three-quarter plate or bridges"@en,
+        "Construction du bâti : pleine platine, platine trois-quarts ou ponts"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:full-plate a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2624" ;
+    dcterms:source <https://antique-pocket-watch.com/pocket-watch-movements.html>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2624&lang=fr>,
+        <https://horopedia.org/fr/ponts/>,
+        <https://watchesbysjx.com/2013/08/lange-and-the-hallmarks-of-german-watchmaking-explaining-their-background-and-history.html>,
+        <https://www.rmg.co.uk/collections/objects/rmgc-object-79551>,
+        <https://www.vintagewatchstraps.com/movements.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "An old construction in which the train is held between two full plates, the balance and its cock sitting on top of the upper plate; common in old pocket watches, English ones in particular."@en,
+        "Construction ancienne où le rouage est pris entre deux platines entières, le balancier et son coq étant posés au-dessus de la platine supérieure ; courante dans les montres de poche anciennes, notamment anglaises."@fr ;
+    skos:editorialNote "The French label is composed: it was read in no source. The Berner dictionary says only that old pocket watches commonly have « deux platines » (entry 2624), and Horopedia that the wheels turned « entre deux platines »; the Berner dictionary names the « ¾ platine » (entries 524, 2624 and 2686), not its counterpart."@en,
+        "Le libellé français est composé : il n'a été lu dans aucune source. Le Berner dit seulement que les montres de poche anciennes ont couramment « deux platines » (entrée 2624), et Horopedia que les mobiles évoluaient « entre deux platines » ; le Berner nomme la « ¾ platine » (entrées 524, 2624 et 2686), non son pendant."@fr ;
+    skos:inScheme wav:movement-architectures ;
+    skos:prefLabel "Full plate"@en,
+        "Pleine platine"@fr ;
+    skos:topConceptOf wav:movement-architectures .
+
+wav:movement-architectures skos:hasTopConcept wav:full-plate ;
+    skos:prefLabel "Movement architectures"@en,
+        "Architectures de mouvement"@fr .
+

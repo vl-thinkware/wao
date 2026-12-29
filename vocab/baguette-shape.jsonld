@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:rectangular-shape",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rectangular"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rectangulaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shapes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:baguette-shape",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 289",
+        "Berner, éd. FH, entrée 397",
+        "Berner, éd. FH, entrée 524"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=289&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:rectangular-shape"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Very long, narrow rectangle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Rectangle très allongé et étroit."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Baguette"
+        },
+        {
+          "@language": "fr",
+          "@value": "Baguette"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary gives the baguette watch 'an elongated rectangular shape' (entry 289), without its proportions. The rule of a long side at least three times the short one is the one it gives for the baguette calibre, that is, for the movement."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner dit la montre baguette « de forme rectangulaire allongée » (entrée 289), sans en donner les proportions. La règle d'un grand côté au moins triple du petit, il la donne pour le calibre baguette, c'est-à-dire pour le mouvement."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

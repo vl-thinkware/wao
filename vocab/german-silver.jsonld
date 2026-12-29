@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:metals",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:german-silver",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 203",
+        "Berner, éd. FH, entrée 2063"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=203&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2063&lang=fr"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2013/08/lange-and-the-hallmarks-of-german-watchmaking-explaining-their-background-and-history.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "nickel silver"
+        },
+        {
+          "@language": "fr",
+          "@value": "argent d'Allemagne"
+        },
+        {
+          "@language": "fr",
+          "@value": "argentan"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "wav:metals"
+        },
+        {
+          "@id": "wav:movement-materials"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An alloy of copper, zinc and nickel that has the look of silver but contains none. Cases are made of it and, in Glashütte, three-quarter plates, left untreated; it is less prone to tarnish than brass."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage de cuivre, de zinc et de nickel, qui a l'aspect de l'argent mais n'en contient pas. On en fait des boîtes et, à Glashütte, des platines trois-quarts, laissées brutes ; il s'oxyde moins que le laiton."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "German silver"
+        },
+        {
+          "@language": "fr",
+          "@value": "Maillechort"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:movement-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

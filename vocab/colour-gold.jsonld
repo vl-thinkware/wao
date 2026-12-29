@@ -1,0 +1,112 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:colours",
+      "skos:hasTopConcept": {
+        "@id": "wav:colour-gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Colours"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couleurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:colour-gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1192",
+        "Berner, éd. FH, entrée 2405"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1192&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Bright yellow of gold, that of gilt printing, appliqués and dials. Gilding is a surface treatment and gold a material, both described separately."
+        },
+        {
+          "@language": "fr",
+          "@value": "Jaune brillant de l'or, celui des impressions, des appliques et des cadrans dorés. La dorure est un traitement de surface et l'or une matière, décrits à part."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold (colour)"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or (couleur)"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:colour-champagne",
+      "skos:broader": {
+        "@id": "wav:colour-gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Champagne"
+        },
+        {
+          "@language": "fr",
+          "@value": "Champagne"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

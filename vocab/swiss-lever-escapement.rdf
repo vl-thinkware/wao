@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapements">
+    <skos:prefLabel xml:lang="en">Escapements</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/swiss-lever-escapement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 124</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=124&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=fr"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/lever-escapement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">ancre suisse</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/lever-escapement"/>
+    <skos:definition xml:lang="en">A detached lever escapement in which each impulse is given partly on the pallets of the lever and partly on the escape-wheel teeth, which have an inclined face as the pallets do.</skos:definition>
+    <skos:definition xml:lang="fr">Échappement à ancre libre où chaque impulsion se fait en partie sur les palettes de l'ancre, en partie sur les dents de la roue, qui ont comme elles une face inclinée.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Swiss lever escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à ancre suisse</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">According to the Berner dictionary, very few watches or chronometers have any other escapement. 'Straight-line lever' describes the layout of the centres of the wheel, the lever and the balance, not a kind of escapement: it is not a label of this concept.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Selon le Berner, très rares sont les montres et les chronomètres qui ont un autre échappement. « Ancre en ligne droite » (« straight-line lever ») décrit la disposition des centres de la roue, de l'ancre et du balancier, non une sorte d'échappement : ce n'est pas un libellé de ce concept.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lever-escapement">
+    <skos:prefLabel xml:lang="en">Lever escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à ancre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,183 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:led-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "LED display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à LED"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:electronic-display"
+      }
+    },
+    {
+      "@id": "wav:oled-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "OLED display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage OLED"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:electronic-display"
+      }
+    },
+    {
+      "@id": "wav:lcd-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Liquid-crystal display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à cristaux liquides"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:electronic-display"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:electronic-display",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2232",
+        "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 33"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=33&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "afficheur"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The handless display of an electronic watch, showing the time and other data as digits, letters or symbols, by liquid crystals (LCD) or light-emitting diodes (LED, OLED)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage sans aiguilles d'une montre électronique, qui montre l'heure et d'autres données par des chiffres, des lettres ou des symboles, à cristaux liquides (LCD) ou à diodes électroluminescentes (LED, OLED)."
+        }
+      ],
+      "skos:hiddenLabel": [
+        {
+          "@language": "en",
+          "@value": "display module"
+        },
+        {
+          "@language": "fr",
+          "@value": "module d'affichage"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electronic display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage électronique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A display module, in the Berner dictionary (entry 2232), is something wider: any module that comprises a display system, discs and drums included. Numerals carried by discs, flaps or rollers make a mechanical digital display."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un module d'affichage, selon le Berner (entrée 2232), est quelque chose de plus large : tout module qui comporte un système d'affichage, disques et tambours compris. Des chiffres portés par des disques, des palettes ou des rouleaux font un affichage numérique mécanique."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

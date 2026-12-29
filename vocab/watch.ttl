@@ -1,0 +1,99 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:condition rdfs:label "condition"@en,
+        "état"@fr ;
+    wao:aboutPart wav:watch .
+
+wao:displayType rdfs:label "display type"@en,
+        "type d'affichage"@fr ;
+    wao:aboutPart wav:watch .
+
+wao:intervention rdfs:label "intervention status"@en,
+        "intervention subie"@fr ;
+    wao:aboutPart wav:watch .
+
+wao:originality rdfs:label "originality status"@en,
+        "statut d'originalité"@fr ;
+    wao:aboutPart wav:watch .
+
+wao:watchFormat rdfs:label "watch format"@en,
+        "format de montre"@fr ;
+    wao:aboutPart wav:watch .
+
+wao:watchStyle rdfs:label "watch style"@en,
+        "style de montre"@fr ;
+    wao:aboutPart wav:watch .
+
+wao:watchUse rdfs:label "watch use"@en,
+        "usage de la montre"@fr ;
+    wao:aboutPart wav:watch .
+
+wav:conditions skos:prefLabel "Conditions"@en,
+        "États"@fr ;
+    wao:aboutPart wav:watch .
+
+wav:display-types skos:prefLabel "Display types"@en,
+        "Types d'affichage"@fr ;
+    wao:aboutPart wav:watch .
+
+wav:external-parts iso-thes:broaderPartitive wav:watch ;
+    skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:intervention-statuses skos:prefLabel "Intervention statuses"@en,
+        "Interventions subies"@fr ;
+    wao:aboutPart wav:watch .
+
+wav:movement iso-thes:broaderPartitive wav:watch ;
+    skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:originality-statuses skos:prefLabel "Originality statuses"@en,
+        "Statuts d'originalité"@fr ;
+    wao:aboutPart wav:watch .
+
+wav:watch-formats skos:prefLabel "Watch formats"@en,
+        "Formats de montre"@fr ;
+    wao:aboutPart wav:watch .
+
+wav:watch-styles skos:prefLabel "Watch styles"@en,
+        "Styles de montre"@fr ;
+    wao:aboutPart wav:watch .
+
+wav:watch-uses skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr ;
+    wao:aboutPart wav:watch .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:watch-parts skos:hasTopConcept wav:watch ;
+    skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A timekeeping instrument small enough to be worn or carried on the person (on the wrist, in a pocket, as a pendant, etc.) and built to run in any position. It combines a movement with its external parts."@en,
+        "Instrument de mesure du temps assez petit pour être porté sur soi (au poignet, dans une poche, en pendentif…) et construit pour marcher quelle que soit sa position. Il réunit un mouvement et son habillage."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Watch"@en,
+        "Montre"@fr ;
+    skos:topConceptOf wav:watch-parts .
+

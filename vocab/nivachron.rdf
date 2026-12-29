@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivachron">
+    <dcterms:source rdf:resource="https://lenouveaureveil.com/rado-anatom-montres-colorees/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-technical-perspective-the-latest-evolution-of-the-iconic-valjoux-7750-chronograph-by-tissot/"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2018/08/swatch-group-and-audemars-piguet-develop-non-magnetic-balance-spring-alloy.html"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
+    <skos:definition xml:lang="en">A named kind of titanium-based balance-spring alloy, very little affected by magnetic fields.</skos:definition>
+    <skos:definition xml:lang="fr">Sorte nommée d'alliage pour spiral à base de titane, très peu sensible aux champs magnétiques.</skos:definition>
+    <skos:historyNote xml:lang="en">Announced in 2018 by the Swatch Group, which developed it with Audemars Piguet; its makers claim a sensitivity to magnetism reduced by a factor of 10 to 20. According to Watches by SJX, which reports these facts, the registrations of the name found in 2018 were in the names of Nivarox-FAR and the Swatch Group.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Annoncé en 2018 par le Swatch Group, qui l'a développé avec Audemars Piguet ; ses auteurs annoncent une sensibilité au magnétisme réduite d'un facteur 10 à 20. Selon Watches by SJX, qui rapporte ces faits, les enregistrements du nom trouvés en 2018 étaient au nom de Nivarox-FAR et du Swatch Group.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Nivachron</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nivachron</skos:prefLabel>
+    <wao:tradeName>Nivachron</wao:tradeName>
+    <wao:tradeNameHolder>Nivarox-FAR</wao:tradeNameHolder>
+    <wao:tradeNameHolder>Swatch Group</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-alloys">
+    <skos:prefLabel xml:lang="en">Balance-spring alloys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages pour spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
+    <rdfs:label xml:lang="en">trade name holder</rdfs:label>
+    <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

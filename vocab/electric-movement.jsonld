@@ -1,0 +1,197 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:balance-spring-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance and balance spring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier-spiral"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:electric-movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:battery",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Battery or accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile ou accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:electric-movement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1807",
+        "Berner, éd. FH, entrée 1809",
+        "Berner, éd. FH, entrée 1872",
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 298"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1807&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1809&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1872&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr"
+        },
+        {
+          "@id": "https://electric-watches.co.uk/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/electric-watches-in-depth/"
+        },
+        {
+          "@id": "https://wornandwound.com/hamilton-electric-the-race-to-create-the-worlds-first-battery-powered-watch/"
+        },
+        {
+          "@id": "https://www.cliniquehorlogere.ch/fr/archives-diverses/horlogerie-electrique/hamilton-500-ventura.html"
+        },
+        {
+          "@id": "https://www.europastar.com/1004114115.html"
+        },
+        {
+          "@id": "https://www.hamiltonwatch.com/fr-fr/Timing-The-Change"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A movement in which electricity from a battery or an accumulator keeps the balance and balance spring oscillating: the balance drives the movement as well as regulating it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement où l'électricité d'une pile ou d'un accumulateur entretient les oscillations du balancier-spiral : le balancier fait marcher le mouvement en même temps qu'il le règle."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Hamilton 500 (1957); Lip R27 (1958)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Hamilton 500 (1957) ; Lip R27 (1958)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electric movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement électrique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "'Electric' is taken here in the narrow sense of the Berner dictionary, that of a mechanical oscillator worked electrically, and not of any battery-powered movement. The type covers drive through a mechanical contact as well as drive controlled by a transistor, which the Berner dictionary counts among electronic timekeeping instruments: the facets do not tell one from the other. A mechanical movement to which a battery-powered electronic module is added is not an electric movement: its balance is still kept oscillating by the escapement, and the battery of the module is not an energy source of the movement."
+        },
+        {
+          "@language": "fr",
+          "@value": "« Électrique » se prend ici au sens étroit du Berner, celui d'un oscillateur mécanique actionné électriquement, et non de tout mouvement à pile. Le type couvre l'entretien par un contact mécanique comme l'entretien commandé par un transistor, que le Berner range parmi les instruments horaires électroniques : les facettes ne distinguent pas l'un de l'autre. Un mouvement mécanique auquel s'ajoute un module électronique à pile n'est pas un mouvement électrique : son balancier reste entretenu par l'échappement, et la pile du module n'est pas une source d'énergie du mouvement."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-types"
+      },
+      "vs:term_status": "testing",
+      "wao:definingValue": [
+        {
+          "@id": "wav:balance-spring-oscillator"
+        },
+        {
+          "@id": "wav:battery"
+        }
+      ]
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

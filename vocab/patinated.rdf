@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/patinated">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2488</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2488&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/"/>
+    <dcterms:source rdf:resource="https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-ref-105-002-62-sc-a-stainless"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Condition of a part fitted to an individual watch whose tint or surface has changed slowly and naturally over time: yellowed or browned luminous compound, darkened dial or metal.</skos:definition>
+    <skos:definition xml:lang="fr">État d'une pièce montée sur un exemplaire dont la teinte ou la surface s'est modifiée lentement et naturellement avec le temps : matière luminescente jaunie ou brunie, cadran ou métal assombri.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/conditions"/>
+    <skos:prefLabel xml:lang="en">Patinated</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Patiné</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">General term: faded and tropical name particular forms of it. A patina produced on purpose is not a condition: given to the part when it was made, it is a surface treatment; given to it afterwards, it is an intervention.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Terme général : délavé et tropical en nomment des formes particulières. Une patine obtenue à dessein n'est pas un état : donnée à la pièce lors de sa fabrication, c'est un traitement de surface ; donnée après coup, c'est une intervention.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/conditions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/conditions">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/patinated"/>
+    <skos:prefLabel xml:lang="en">Conditions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">États</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tropical">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/patinated"/>
+    <skos:prefLabel xml:lang="en">Tropical</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tropical</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/faded">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/patinated"/>
+    <skos:prefLabel xml:lang="en">Faded</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Délavé</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

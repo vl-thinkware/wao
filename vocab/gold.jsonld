@@ -1,0 +1,219 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:white-gold",
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "White gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris"
+        }
+      ]
+    },
+    {
+      "@id": "wav:precious-metals",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Precious metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux précieux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:18k-gold",
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 18 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:yellow-gold",
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pink-gold",
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pink gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or rose"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:14k-gold",
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2405",
+        "Berner, éd. FH, entrée 3296",
+        "Berner, éd. FH, entrée 550"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3296&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=550&lang=fr"
+        },
+        {
+          "@id": "https://fratellowatches.com/back-to-basics-watch-case-materials-explained-from-aluminum-to-zirconium-dioxide"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:precious-metals"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A yellow precious metal, untarnishable and very ductile; too soft when pure, it is alloyed with other metals for cases, bracelets and some parts, at a fineness given in thousandths or in carats (24 carats for fine gold)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Métal précieux jaune, inaltérable et très ductile ; trop tendre à l'état pur, il s'emploie allié à d'autres métaux pour les boîtes, les bracelets et certaines pièces, à un titre exprimé en millièmes ou en carats (24 carats pour l'or fin)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Fineness and colour are two independent characters of a gold alloy: fineness states the proportion of fine gold, while the colour (yellow, pink, white) comes from the alloying metals. According to the Berner dictionary, ISO 8654 designates the colours of gold alloys from 0N to 6N, from yellow-green to red, at 14 and 18 carats. '18-carat yellow gold', which gives both, is a kind of '18-carat gold' and a kind of 'Yellow gold'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Titre et couleur sont deux caractères indépendants d'un alliage d'or : le titre dit la proportion d'or fin, la couleur (jaune, rose, gris) vient des métaux d'alliage. Selon le Berner, la norme ISO 8654 désigne les couleurs des alliages d'or de 0N à 6N, du jaune-vert au rouge, aux titres de 14 et de 18 carats. « Or jaune 18 carats », qui donne les deux, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune »."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:9k-gold",
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "9-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 9 carats"
+        }
+      ]
+    }
+  ]
+}

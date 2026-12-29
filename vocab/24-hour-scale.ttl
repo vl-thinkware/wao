@@ -1,0 +1,62 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:24-hour-disc skos:prefLabel "24-hour disc"@en,
+        "Disque des 24 heures"@fr ;
+    skos:related wav:24-hour-scale .
+
+wav:24-hour-indicator skos:prefLabel "24-hour indicator"@en,
+        "Indicateur 24 heures"@fr .
+
+wav:gmt skos:prefLabel "GMT function"@en,
+        "Fonction GMT"@fr .
+
+wav:hour-scale skos:prefLabel "Hour scale"@en,
+        "Échelle des heures"@fr .
+
+wav:scales skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:world-time-city-ring skos:prefLabel "City ring"@en,
+        "Anneau des villes"@fr ;
+    skos:related wav:24-hour-scale .
+
+wav:24-hour-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1689",
+        "Berner, éd. FH, entrée 1799",
+        "Berner, éd. FH, entrée 3316" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1689&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1689&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3316&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales>,
+        <https://wornandwound.com/complications-gmt-world-time/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "24-hour track"@en,
+        "échelle 24 heures"@fr ;
+    skos:broader wav:hour-scale ;
+    skos:definition "Scale of the twenty-four hours of the day, numbered up to 24 or from 0 to 23: a hand travels round it once a day, or the disc that carries it makes that turn."@en,
+        "Échelle des vingt-quatre heures du jour, chiffrée jusqu'à 24 ou de 0 à 23 : une aiguille la parcourt en un tour par jour, ou le disque qui la porte fait ce tour."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "24-hour scale"@en,
+        "Échelle de 24 heures"@fr ;
+    skos:related wav:24-hour-disc,
+        wav:24-hour-indicator,
+        wav:gmt,
+        wav:world-time-city-ring ;
+    skos:scopeNote "Its uses come from what reads it, not from the scale: the hour of the day when the hour hand itself turns once in twenty-four hours; the time in a second zone with an additional hand, on the dial or on a bezel; the time in all zones against a city ring. The double hour circle of early dials, from I to XII then from 13 to 24, is not one: the hour hand goes round it twice a day, and it belongs to the 12-hour scale."@en,
+        "Ses emplois tiennent à ce qui la lit, non à l'échelle : l'heure du jour quand l'aiguille des heures fait elle-même un tour en vingt-quatre heures ; l'heure d'un second fuseau avec une aiguille supplémentaire, sur le cadran ou sur une lunette ; l'heure de tous les fuseaux en regard d'un anneau des villes. Le double tour d'heures de cadrans anciens, de I à XII puis de 13 à 24, n'en est pas une : l'aiguille des heures en fait deux fois le tour par jour, et il relève de l'échelle de 12 heures."@fr .
+

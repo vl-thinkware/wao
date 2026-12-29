@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/one-piece-strap"/>
+    <skos:prefLabel xml:lang="en">Bracelet and strap constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/one-piece-strap">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/watch-strap-review-70-straps-for-fixed-lugs-by-glc/"/>
+    <dcterms:source rdf:resource="https://www.gearpatrol.com/watches/a85507/nato-strap-history/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2016/08/bracelets-nato/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Single-piece strap threaded between each bar and the case, so that it runs under the case back, and closed with a buckle.</skos:definition>
+    <skos:definition xml:lang="fr">Bracelet d'un seul tenant qui se glisse entre chaque barrette et la boîte, passe ainsi sous le fond, et se ferme par une boucle.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">One-piece strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet d'une seule pièce</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Follows the same criterion as the two-piece strap, to which it is opposed: the number of pieces by which the strap holds to the case.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Suit le même critère que le bracelet deux pièces, auquel il s'oppose : le nombre de pièces par lesquelles le bracelet tient à la boîte.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-links-bangle-strap-pieces">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/one-piece-strap"/>
+    <skos:prefLabel xml:lang="en">Links, bangle, two-piece strap or one-piece strap: each excludes the others</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">À maillons, jonc, en deux pièces ou d'une seule pièce : chacun exclut les autres</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nato-strap">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/one-piece-strap"/>
+    <skos:prefLabel xml:lang="en">NATO strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet NATO</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

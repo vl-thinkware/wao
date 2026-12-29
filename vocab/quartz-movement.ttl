@@ -1,0 +1,62 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:automatic-quartz-movement skos:broader wav:quartz-movement ;
+    skos:prefLabel "Automatic quartz movement"@en,
+        "Mouvement automatique à quartz"@fr .
+
+wav:solar-quartz-movement skos:broader wav:quartz-movement ;
+    skos:prefLabel "Solar quartz movement"@en,
+        "Mouvement à quartz solaire"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:battery skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr .
+
+wav:quartz-resonator skos:prefLabel "Quartz resonator"@en,
+        "Résonateur à quartz"@fr .
+
+wav:movement-types skos:hasTopConcept wav:quartz-movement ;
+    skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr .
+
+wav:quartz-movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1872",
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 2282",
+        "Berner, éd. FH, entrée 52" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1872&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=fr>,
+        <https://monochrome-watches.com/what-is-the-difference-between-mechanical-and-quartz-watches-horology-101-the-abcs-of-time/>,
+        <https://www.europastar.com/watch-knowledge/1004082406-light-powered-watches.html>,
+        <https://www.longines.com/fr/universe/blog/understanding-automatic-and-quartz-movements> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "An electronic movement whose time base is a quartz resonator and which is powered by a battery or an accumulator."@en,
+        "Mouvement électronique dont la base de temps est un résonateur à quartz et qu'alimente une pile ou un accumulateur."@fr ;
+    skos:inScheme wav:movement-types ;
+    skos:prefLabel "Quartz movement"@en,
+        "Mouvement à quartz"@fr ;
+    skos:scopeNote "The display is no part of the criterion: the Berner dictionary distinguishes the electronic movement with analogue display, in which a stepping motor drives the hands, from the movement with digital display, all of whose organs are electronic; both are quartz movements. The primary cell and the accumulator, kinds of 'Battery or accumulator', both satisfy the criterion; the accumulator is sometimes a capacitor, which is stated by the value 'Accumulator'. A spring-driven movement regulated by a quartz crystal, with neither battery nor accumulator, does not receive this type."@en,
+        "L'affichage n'entre pas dans le critère : le Berner distingue le mouvement électronique à affichage analogique, où un moteur pas à pas entraîne les aiguilles, et le mouvement à affichage numérique, dont tous les organes sont électroniques ; l'un et l'autre sont des mouvements à quartz. La pile et l'accumulateur, sortes de « Pile ou accumulateur », satisfont l'une et l'autre au critère ; l'accumulateur est parfois un condensateur, qui se dit par la valeur « Accumulateur ». Un mouvement à ressort régulé par un quartz, sans pile ni accumulateur, ne reçoit pas ce type."@fr ;
+    skos:topConceptOf wav:movement-types ;
+    wao:definingValue wav:battery,
+        wav:quartz-resonator .
+

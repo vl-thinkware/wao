@@ -1,0 +1,75 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:bezelType rdfs:label "bezel type"@en,
+        "type de lunette"@fr ;
+    wao:valueScheme wav:bezel-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:bidirectional-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Bidirectional rotating bezel"@en,
+        "Lunette tournante bidirectionnelle"@fr .
+
+wav:exposed-screw-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Bezel with exposed screws"@en,
+        "Lunette à vis apparentes"@fr .
+
+wav:screw-down-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Screw-down bezel"@en,
+        "Lunette vissée"@fr .
+
+wav:unidirectional-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Unidirectional rotating bezel"@en,
+        "Lunette tournante unidirectionnelle"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bezel skos:prefLabel "Bezel"@en,
+        "Lunette"@fr .
+
+wav:fixed-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Fixed bezel"@en,
+        "Lunette fixe"@fr ;
+    skos:topConceptOf wav:bezel-types .
+
+wav:fluted-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Fluted bezel"@en,
+        "Lunette cannelée"@fr ;
+    skos:topConceptOf wav:bezel-types .
+
+wav:rotating-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Rotating bezel"@en,
+        "Lunette tournante"@fr ;
+    skos:topConceptOf wav:bezel-types .
+
+wav:smooth-bezel skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Smooth bezel"@en,
+        "Lunette lisse"@fr ;
+    skos:topConceptOf wav:bezel-types .
+
+wav:bezel-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:fixed-bezel,
+        wav:fluted-bezel,
+        wav:rotating-bezel,
+        wav:smooth-bezel ;
+    skos:prefLabel "Bezel types"@en,
+        "Types de lunette"@fr ;
+    skos:scopeNote "Classifies bezels by two criteria that combine: mobility (fixed, rotating in one direction or in both) and make (smooth, fluted). A smooth bezel with a domed profile remains a smooth bezel. Two kinds of fixed bezel also state how it is held on the case: with exposed screws, or screwed onto the middle. The shape of the bezel seen from the front belongs to the 'Shapes' scheme, the scale it carries to the 'Scales' scheme. The 'bezel type' property takes its values from this scheme. Mixed reading: one mobility value and one value for the make may apply to the same bezel; fixed and rotating exclude each other, as do one direction and both, smooth and fluted, exposed screws and a bezel screwed onto the middle."@en,
+        "Classe les lunettes selon deux critères qui se combinent : la mobilité (fixe, tournante dans un sens ou dans les deux) et la façon (lisse, cannelée). Une lunette lisse au profil bombé reste une lunette lisse. Deux sortes de lunette fixe disent en outre comment elle tient sur la boîte : à vis apparentes, ou vissée sur la carrure. La forme de la lunette vue de face relève du schéma « Formes », l'échelle qu'elle porte du schéma « Échelles ». La propriété « type de lunette » y prend ses valeurs. Lecture mixte : une valeur de mobilité et une valeur de façon peuvent se dire de la même lunette ; fixe et tournante s'excluent, comme un sens et les deux, lisse et cannelée, à vis apparentes et vissée sur la carrure."@fr ;
+    wao:aboutPart wav:bezel .
+

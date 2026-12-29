@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3059</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 663</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 768</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3059&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=663&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=768&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/sub-dial/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/quai-des-bergues-no-33bis/"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V3_N7_Dial_Factory.pdf"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V5_N1_Patents.pdf"/>
+    <dcterms:source rdf:resource="https://verygoodlord.com/lexique-horlogerie/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/dial"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">register</skos:altLabel>
+    <skos:altLabel xml:lang="en">subsidiary dial</skos:altLabel>
+    <skos:altLabel xml:lang="fr">compteur</skos:altLabel>
+    <skos:altLabel xml:lang="fr">petit cadran</skos:altLabel>
+    <skos:altLabel xml:lang="fr">sous-cadran</skos:altLabel>
+    <skos:definition xml:lang="en">Small dial set within the main dial, with its own scale and hand, which gives an indication other than that of the central hands: small seconds, minutes or hours of a chronograph, second time zone, power reserve, date.</skos:definition>
+    <skos:definition xml:lang="fr">Petit cadran inscrit dans le cadran principal, avec sa graduation et son aiguille, qui donne une indication autre que celle des aiguilles du centre : petite seconde, minutes ou heures d'un chronographe, second fuseau, réserve de marche, quantième.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Sub-dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran auxiliaire</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">For the Berner dictionary, the 'compteur' of a chronograph is a mechanism, the one that counts the turns of the chronograph hand and displays them on a dial: it has its own concept, 'Chronograph counter'. The word 'compteur' is given here only as an alternative label for the sub-dial that displays it.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Pour le Berner, le compteur d'un chronographe est un mécanisme, celui qui compte les tours de l'aiguille de chronographe et les affiche sur un cadran : il a son concept, « Compteur de chronographe ». Le mot « compteur » n'est donné ici qu'en libellé alternatif, pour le cadran auxiliaire qui l'affiche.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-indicator">
+    <skos:prefLabel xml:lang="en">24-hour indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur 24 heures</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#subdialLayout">
+    <rdfs:label xml:lang="en">sub-dial layout</rdfs:label>
+    <rdfs:label xml:lang="fr">disposition des compteurs</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial-layouts">
+    <skos:prefLabel xml:lang="en">Sub-dial layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions des compteurs</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/foudroyante">
+    <skos:prefLabel xml:lang="en">Foudroyante</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Seconde foudroyante</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-counter">
+    <skos:prefLabel xml:lang="en">Chronograph counter</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteur de chronographe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+  </rdf:Description>
+</rdf:RDF>

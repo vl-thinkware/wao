@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:regulator-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2875",
+        "Berner, éd. FH, entrée 511" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-alternatives-to-central-hands/>,
+        <https://monochrome-watches.com/glossary/regulator/>,
+        <https://www.fratellowatches.com/the-five-best-current-regulator-watches/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "regulator dial"@en,
+        "cadran régulateur"@fr ;
+    skos:definition "Layout taken from watchmakers' regulator clocks: the hour, the minute and the second each have a hand on an arbor of its own, that of the minutes usually at the centre, so that no reading is mistaken for another."@en,
+        "Disposition reprise des régulateurs d'horloger : l'heure, la minute et la seconde ont chacune leur aiguille sur un axe à elle, celle des minutes le plus souvent au centre, pour qu'aucune lecture ne se confonde avec une autre."@fr ;
+    skos:inScheme wav:subdial-layouts ;
+    skos:prefLabel "Regulator display"@en,
+        "Affichage régulateur"@fr ;
+    skos:topConceptOf wav:subdial-layouts .
+
+wav:subdial-layouts skos:hasTopConcept wav:regulator-display ;
+    skos:prefLabel "Sub-dial layouts"@en,
+        "Dispositions des compteurs"@fr .
+

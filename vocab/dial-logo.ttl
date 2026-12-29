@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:dial-logo a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 175",
+        "Berner, éd. FH, entrée 2100" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=175&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2100&lang=fr>,
+        <https://monochrome-watches.com/review-omega-speedmaster-moonwatch-professional-white-dial-lacquered-stainless-steel-sapphire-2024-albino-31030425004001-specs-price/>,
+        <https://quillandpad.com/2025/05/08/tudor-ranger-right-recipe-but-half-baked-3/>,
+        <https://thewatchobserver.ouest-france.fr/actualites-montres/longines-ultra-chron-classic-la-haute-frequence-en-costume-trois-pieces/>,
+        <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html>,
+        <https://wornandwound.com/review/owners-review-the-grand-seiko-sbga375-video/> ;
+    iso-thes:broaderPartitive wav:dial ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "dial logo"@en,
+        "logo du cadran"@fr ;
+    skos:definition "Sign of the maker on the dial: its emblem, its initials or its name drawn as an emblem, printed with the other inscriptions or applied in relief."@en,
+        "Signe de la maison sur le cadran : son emblème, ses initiales ou son nom dessiné comme un emblème, imprimé avec les autres inscriptions ou rapporté en relief."@fr ;
+    skos:example "Grand Seiko SBGA375: applied 'GS' logo below 12 o'clock (Worn & Wound). Omega Speedmaster Moonwatch: logo applied on the version with a sapphire crystal, printed on the Hesalite version (Monochrome). Crown emblem of Rolex dials, applied in gold (SJX)."@en,
+        "Grand Seiko SBGA375 : logo « GS » appliqué sous 12 h (Worn & Wound). Omega Speedmaster Moonwatch : logo appliqué sur la version à glace saphir, imprimé sur la version en Hesalite (Monochrome). Couronne des cadrans Rolex, appliquée en or (SJX)."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Logo"@en,
+        "Logo"@fr ;
+    skos:related wav:applique ;
+    skos:scopeNote "The way it is put on (applied, printed) is stated separately. The maker's name written beside the emblem, the name of a retailer and the other inscriptions of the dial (name of the model, chronometer mention, indication of origin) are not part of it. An applied logo is also an applique: the two concepts overlap, and neither is a kind of the other. The part type of such a component is 'Logo', which says what the thing is; the application mode says that it is applied."@en,
+        "Le mode de pose (appliqué, imprimé) se dit à part. Le nom de la maison écrit à côté de l'emblème, le nom d'un détaillant et les autres mentions du cadran (nom du modèle, mention de chronomètre, indication de provenance) n'en font pas partie. Un logo appliqué est aussi une applique : les deux concepts se recoupent, sans que l'un soit une sorte de l'autre. Le type d'un tel composant est « Logo », qui dit ce qu'est la chose ; le mode d'application dit qu'elle est appliquée."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:applique skos:prefLabel "Applique"@en,
+        "Applique"@fr .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

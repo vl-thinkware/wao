@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:alligator-leather skos:prefLabel "Alligator leather"@en,
+        "Cuir d'alligator"@fr ;
+    skos:related wav:crocodile-leather .
+
+wav:crocodile-leather a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 941" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=941&lang=fr>,
+        <https://revolutionwatch.com/jean-rousseau-and-the-art-of-strap-making/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "crocodile"@en,
+        "crocodile"@fr ;
+    skos:broader wav:leather ;
+    skos:definition "Leather made from crocodile skin; watch straps take large quantities of it."@en,
+        "Cuir tiré de la peau du crocodile ; les bracelets de montre en demandent de grandes quantités."@fr ;
+    skos:historyNote "According to the Berner dictionary, the CITES convention made it illegal in 1976, for some twenty years, to kill crocodiles; their skins are still traded only under control and with a permit."@en,
+        "Selon le Berner, la convention CITES a défendu en 1976, pour quelque vingt ans, d'abattre le crocodile ; ses peaux ne se vendent encore que sous contrôle et avec une autorisation."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Crocodile leather"@en,
+        "Cuir de crocodile"@fr ;
+    skos:related wav:alligator-leather ;
+    skos:scopeNote "In the trade, 'croc' often covers any crocodilian leather, alligator included; this concept covers crocodile leather proper only."@en,
+        "Dans le commerce, « croco » désigne souvent tout cuir de crocodilien, alligator compris ; ce concept ne couvre que le cuir de crocodile proprement dit."@fr .
+
+wav:leather skos:prefLabel "Leather"@en,
+        "Cuir"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+

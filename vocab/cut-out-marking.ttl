@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:sandwich-dial skos:prefLabel "Sandwich dial"@en,
+        "Cadran sandwich"@fr ;
+    skos:related wav:cut-out-marking .
+
+wav:application-modes skos:hasTopConcept wav:cut-out-marking ;
+    skos:prefLabel "Application modes"@en,
+        "Modes d'application"@fr .
+
+wav:cut-out-marking a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 511",
+        "Berner, éd. FH, entrée 66" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=66&lang=fr>,
+        <https://www.fratellowatches.com/watches-pencils-8-sandwich-dial-in-depth/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Markers and numerals cut through the upper plate of the dial, revealing the layer beneath (the luminous compound of a sandwich dial)."@en,
+        "Index et chiffres découpés à jour dans la plaque supérieure du cadran, qui laissent voir la couche placée dessous (la matière luminescente d'un cadran sandwich)."@fr ;
+    skos:inScheme wav:application-modes ;
+    skos:prefLabel "Cut out"@en,
+        "Ajouré"@fr ;
+    skos:related wav:sandwich-dial ;
+    skos:scopeNote "Not to be confused with the skeleton dial, which the Berner dictionary describes as pierced so as to show the movement: here only the markers and numerals are cut through, and the opening gives onto a second plate."@en,
+        "À distinguer du cadran squelette, que le Berner dit « ajouré de manière à laisser visible le mouvement » : ici, seuls les index et les chiffres sont découpés, et l'ouverture donne sur une seconde plaque."@fr ;
+    skos:topConceptOf wav:application-modes .
+

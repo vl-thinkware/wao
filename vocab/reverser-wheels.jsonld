@@ -1,0 +1,118 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:reverser-wheels",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://archive.horlogerie-suisse.com/Complications/Rolex/3135.html"
+        },
+        {
+          "@id": "https://monochrome-watches.com/in-depth-history-eta-2892-a2-thin-automatic-movement-top-range-eta-review/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/a-guide-to-the-automatic-winding-system"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "reversing wheels"
+        },
+        {
+          "@language": "fr",
+          "@value": "roues d'inverseur"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A reverser made of wheels each combining a hollow outer wheel, an inner wheel with wolf teeth and two small pawls; fitted in pairs, meshed or stacked, one drives the winding while the other idles, depending on the direction in which the weight turns."
+        },
+        {
+          "@language": "fr",
+          "@value": "Inverseur fait de roues dont chacune réunit une roue extérieure creuse, une roue intérieure à dents de loup et deux petits cliquets ; montées par paire, engrenées ou superposées, l'une entraîne le remontage pendant que l'autre tourne à vide, selon le sens de rotation de la masse."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex calibres with two meshed reversers; ETA 2824 and Sellita SW200 (Watches by SJX)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibres Rolex à deux inverseurs engrenés ; ETA 2824 et Sellita SW200 (Watches by SJX)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:reverser-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser wheels"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roues d'inversion"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:reverser-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:reverser-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:reverser-wheels"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'inverseur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

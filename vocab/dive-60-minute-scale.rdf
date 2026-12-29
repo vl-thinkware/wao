@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dive-60-minute-scale">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2047</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2047&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2047&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/minute-scale"/>
+    <skos:definition xml:lang="en">Minute scale from 0 to 60 whose zero, shown by a reference mark, is set against the minute hand to read the time elapsed since the start of a dive; the first minutes are often marked one by one.</skos:definition>
+    <skos:definition xml:lang="fr">Échelle des minutes de 0 à 60 dont le zéro, marqué d'un repère, s'amène sur l'aiguille des minutes pour lire le temps écoulé depuis le début d'une plongée ; les premières minutes sont souvent graduées une à une.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">60-minute dive scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de plongée 60 minutes</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Carried by a rotating bezel, external or internal. According to the Berner dictionary, the ISO 6425 standard requires such a time-preselecting device on a dive watch.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Portée par une lunette tournante, extérieure ou intérieure. Selon le Berner, la norme ISO 6425 exige d'une montre de plongée un tel dispositif de présélection du temps.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-scale">
+    <skos:prefLabel xml:lang="en">Minute scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle des minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fully-graduated-dive-scale">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/dive-60-minute-scale"/>
+    <skos:prefLabel xml:lang="en">Dive scale graduated minute by minute over 60 minutes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de plongée graduée minute par minute sur 60 minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/first-15-minutes-dive-scale">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/dive-60-minute-scale"/>
+    <skos:prefLabel xml:lang="en">Dive scale graduated minute by minute over the first 15 minutes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de plongée graduée minute par minute sur les 15 premières minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales">
+    <skos:prefLabel xml:lang="en">Scales</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelles</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/unidirectional-bezel">
+    <skos:prefLabel xml:lang="en">Unidirectional rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante unidirectionnelle</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dive-60-minute-scale"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diving-use">
+    <skos:prefLabel xml:lang="en">Diving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Plongée</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dive-60-minute-scale"/>
+  </rdf:Description>
+</rdf:RDF>

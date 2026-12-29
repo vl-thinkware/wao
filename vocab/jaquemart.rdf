@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automaton">
+    <skos:prefLabel xml:lang="en">Automaton</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Automate</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/jaquemart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/jaquemart">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1905</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1905&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1905&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/ulysse-nardin-hannibal-minute-repeater-tourbillon-review-725000-chf-price/"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2023/02/louis-vuitton-tambour-jacquemart-minute-repeater-200-years.html"/>
+    <dcterms:source rdf:resource="https://www.cnrtl.fr/definition/jaquemart"/>
+    <dcterms:source rdf:resource="https://www.ulysse-nardin.com/en-us/about-us/unvrs/striking-watches"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/complication-mechanisms"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">jacquemart</skos:altLabel>
+    <skos:altLabel xml:lang="en">quarter-jack</skos:altLabel>
+    <skos:altLabel xml:lang="fr">jacquemart</skos:altLabel>
+    <skos:definition xml:lang="en">Animated figure, most often a person, that strikes or appears to strike a bell or a gong as the strike sounds; in a watch it stands on the dial and moves with the strike of a repeater.</skos:definition>
+    <skos:definition xml:lang="fr">Figure animée, personnage le plus souvent, qui frappe ou semble frapper une cloche ou un timbre quand la sonnerie se fait entendre ; dans une montre, elle est placée sur le cadran et se meut avec la sonnerie d'une répétition.</skos:definition>
+    <skos:example xml:lang="en">Ulysse Nardin Hannibal Minute Repeater: the figures on the dial move with the striking of the hours, the quarters and the minutes.</skos:example>
+    <skos:example xml:lang="fr">Ulysse Nardin Hannibal Minute Repeater : les figures du cadran se meuvent avec la sonnerie des heures, des quarts et des minutes.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Jaquemart</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Jaquemart</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary defines it as an automaton, first that of tower clocks, and also gives it for a pocket watch. The figures of an automaton that does not follow the strike have no name of their own.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner le définit comme un automate, d'abord celui des horloges d'édifice, et le donne aussi pour une montre de poche. Les figures d'un automate qui ne suit pas la sonnerie n'ont pas de nom propre.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complication-mechanisms">
+    <skos:prefLabel xml:lang="en">Complication mechanisms</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanismes de complication</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

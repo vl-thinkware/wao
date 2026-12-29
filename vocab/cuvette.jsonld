@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:cuvette",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 507",
+        "Berner, éd. FH, entrée 962"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=507&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=962&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "dome"
+        },
+        {
+          "@language": "en",
+          "@value": "dust cover"
+        },
+        {
+          "@language": "fr",
+          "@value": "cassolette"
+        },
+        {
+          "@language": "fr",
+          "@value": "double fond"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An inner second back, hinged or snapped on, that covers the movement beneath the outer back of a pocket watch and keeps dust out; it is often engraved (dedication, exhibition medals). Some wristwatches have one too."
+        },
+        {
+          "@language": "fr",
+          "@value": "Second fond intérieur, à charnière ou encliqueté, qui recouvre le mouvement sous le fond d'une montre de poche et le protège de la poussière ; il porte souvent une gravure (dédicace, médailles d'exposition). Certaines montres-bracelets en ont aussi."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cuvette"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuvette"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

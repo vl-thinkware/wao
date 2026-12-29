@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-on-the-left",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown on the left"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à gauche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-positions",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Positions de la couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-at-10",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/revisiting-an-icon-the-omega-flightmaster/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/depth-omega-seamaster-professional-300m/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/why-is-the-omega-seamaster-professional-300m-such-a-good-daily-wear/"
+        },
+        {
+          "@id": "https://wornandwound.com/timex-launches-new-divers-in-the-deepwater-collection/"
+        },
+        {
+          "@id": "https://www.watchreport.com/ocean-crawler-ocean-navigator-hands-on-watch-review/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:crown-on-the-left"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crown at about ten o'clock, on the left-hand side of the case; it is usually an additional crown, which sets an inner bezel or a second time zone hand."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne placée vers 10 h, du côté gauche de la boîte ; c'est en général une couronne de plus, qui règle une lunette intérieure ou une aiguille de second fuseau."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Flightmaster: the crown at 10 o'clock sets the second time zone hand (Monochrome); Ocean Crawler Ocean Navigator: it turns the inner bezel (Watch Report)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Flightmaster : la couronne à 10 h règle l'aiguille du second fuseau (Monochrome) ; Ocean Crawler Ocean Navigator : elle fait tourner la lunette intérieure (Watch Report)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 10 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 10 h"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crown-at-8"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The press also calls 'crown' the knob of a helium escape valve placed at 10 o'clock. It is not a crown in the sense of this scheme but a valve, which has its own concept: 'Helium escape valve'."
+        },
+        {
+          "@language": "fr",
+          "@value": "La presse appelle aussi « couronne » le bouton d'une valve à hélium placé à 10 h. Ce n'est pas une couronne au sens de ce schéma, mais une valve, qui a son concept : « Valve à hélium »."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crown-at-8",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 8 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 8 h"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

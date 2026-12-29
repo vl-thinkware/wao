@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/silver">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 201</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2206</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 511</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=201&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=201&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2206&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=511&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/precious-metals"/>
+    <skos:definition xml:lang="en">A white precious metal (symbol Ag) used for cases and dials, at a fineness given in thousandths; left in the air, which contains sulphur compounds, it loses its shine and eventually turns black.</skos:definition>
+    <skos:definition xml:lang="fr">Métal précieux blanc (symbole Ag), dont on fait des boîtes et des cadrans, à un titre exprimé en millièmes ; laissé à l'air, qui contient des composés soufrés, il perd son éclat et finit par noircir.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Silver</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Argent</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/silvering"/>
+    <skos:scopeNote xml:lang="en">The generic term for sterling silver, of a fineness of 925 thousandths; also said of silver of another fineness, or with no fineness specified. According to the Berner dictionary, the legal standards of fineness for silver in Switzerland are 800, 925 and 999 thousandths. A layer of silver deposited on another material is a surface treatment (silvered), not a material.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Générique de l'argent sterling, au titre de 925 millièmes ; se dit aussi d'un argent d'un autre titre ou sans précision de titre. Selon le Berner, les titres légaux de l'argent sont en Suisse 800, 925 et 999 millièmes. Une couche d'argent déposée sur une autre matière est un traitement de surface (argenté), non une matière.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sterling-silver">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/silver"/>
+    <skos:prefLabel xml:lang="en">Sterling silver</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Argent sterling</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/silvering">
+    <skos:prefLabel xml:lang="en">Silvered</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Argenté</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/precious-metals">
+    <skos:prefLabel xml:lang="en">Precious metals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Métaux précieux</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,229 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-guard",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown guard"
+        },
+        {
+          "@language": "fr",
+          "@value": "Épaulement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:asymmetrical-guarded-case",
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Asymmetrical case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte asymétrique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:square-crown-guards",
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case with square crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements carrés"
+        }
+      ]
+    },
+    {
+      "@id": "wav:guarded-case",
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case with crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-guard-shapes"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pointed-crown-guards",
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case with pointed crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements pointus"
+        }
+      ]
+    },
+    {
+      "@id": "wao:crownGuardShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "crown and pusher guard shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme des épaulements"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:crown-guard-shapes"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:rounded-crown-guards",
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case with rounded crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements arrondis"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-guard-shapes",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:guarded-case"
+        },
+        {
+          "@id": "wav:unguarded-case"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown and pusher guard shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des épaulements"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies cases by their crown and pusher guards, the swellings of the middle that protect the crown and the pushers. Each value names a case: case without crown guards or case with crown guards and, for the latter, case with rounded, square or pointed crown guards, or asymmetrical case, whose middle widens on one side only. The 'crown and pusher guard shape' property takes its values from this scheme. Alternative value: only one per case, the most specific."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les boîtes selon leurs épaulements, les renflements de la carrure qui protègent la couronne et les poussoirs. Chaque valeur nomme une boîte : boîte sans épaulements ou boîte à épaulements, et, pour celle-ci, boîte à épaulements arrondis, carrés ou pointus, ou boîte asymétrique, dont la carrure s'élargit d'un seul côté. La propriété « forme des épaulements » y prend ses valeurs. Valeur alternative : une seule par boîte, la plus précise."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:crown-guard"
+      }
+    },
+    {
+      "@id": "wav:unguarded-case",
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case without crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte sans épaulements"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-guard-shapes"
+      }
+    }
+  ]
+}

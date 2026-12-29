@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Screw-down bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette vissée</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exposed-screw-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Bezel with exposed screws</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette à vis apparentes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fixed-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Fixed bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette fixe</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fluted-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Fluted bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette cannelée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rotating-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/smooth-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Smooth bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette lisse</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel">
+    <skos:prefLabel xml:lang="en">Bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bidirectional-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Bidirectional rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante bidirectionnelle</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fixed-bezel"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fluted-bezel"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/rotating-bezel"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/smooth-bezel"/>
+    <skos:prefLabel xml:lang="en">Bezel types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de lunette</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies bezels by two criteria that combine: mobility (fixed, rotating in one direction or in both) and make (smooth, fluted). A smooth bezel with a domed profile remains a smooth bezel. Two kinds of fixed bezel also state how it is held on the case: with exposed screws, or screwed onto the middle. The shape of the bezel seen from the front belongs to the 'Shapes' scheme, the scale it carries to the 'Scales' scheme. The 'bezel type' property takes its values from this scheme. Mixed reading: one mobility value and one value for the make may apply to the same bezel; fixed and rotating exclude each other, as do one direction and both, smooth and fluted, exposed screws and a bezel screwed onto the middle.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les lunettes selon deux critères qui se combinent : la mobilité (fixe, tournante dans un sens ou dans les deux) et la façon (lisse, cannelée). Une lunette lisse au profil bombé reste une lunette lisse. Deux sortes de lunette fixe disent en outre comment elle tient sur la boîte : à vis apparentes, ou vissée sur la carrure. La forme de la lunette vue de face relève du schéma « Formes », l'échelle qu'elle porte du schéma « Échelles ». La propriété « type de lunette » y prend ses valeurs. Lecture mixte : une valeur de mobilité et une valeur de façon peuvent se dire de la même lunette ; fixe et tournante s'excluent, comme un sens et les deux, lisse et cannelée, à vis apparentes et vissée sur la carrure.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#bezelType">
+    <rdfs:label xml:lang="en">bezel type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de lunette</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/unidirectional-bezel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Unidirectional rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante unidirectionnelle</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:graduationMode rdfs:label "graduation mode"@en,
+        "mode de graduation"@fr ;
+    wao:valueScheme wav:graduation-modes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:engraved-filled-graduation skos:inScheme wav:graduation-modes ;
+    skos:prefLabel "Engraved and filled scale"@en,
+        "Graduation gravée et remplie"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:engraved-graduation skos:inScheme wav:graduation-modes ;
+    skos:prefLabel "Engraved scale"@en,
+        "Graduation gravée"@fr ;
+    skos:topConceptOf wav:graduation-modes .
+
+wav:insert-graduation skos:inScheme wav:graduation-modes ;
+    skos:prefLabel "Scale on an insert"@en,
+        "Graduation sur insert"@fr ;
+    skos:topConceptOf wav:graduation-modes .
+
+wav:printed-graduation skos:inScheme wav:graduation-modes ;
+    skos:prefLabel "Printed scale"@en,
+        "Graduation imprimée"@fr ;
+    skos:topConceptOf wav:graduation-modes .
+
+wav:scales-and-graduations skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr .
+
+wav:graduation-modes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:engraved-graduation,
+        wav:insert-graduation,
+        wav:printed-graduation ;
+    skos:prefLabel "Graduation modes"@en,
+        "Modes de graduation"@fr ;
+    skos:scopeNote "Classifies the ways in which a scale is put on its support (dial, flange, bezel, insert) by two criteria that combine. The process, by the name usage gives it: printed (laid flat, without recess or relief, usually in ink), engraved (recessed, the recess being cut, etched, made by laser or moulded), or engraved and filled. The support, when it is a bezel insert: 'Scale on an insert'. Material is not the criterion: that of an insert, like that of a bezel, is given on the part by the 'material' property. A process value does not depend on the support: an engraved and filled scale is stated by 'Engraved and filled scale' on a one-piece bezel as on an insert, and on an insert the support value is added to it. A scale carried directly by the dial, the flange or the bezel has no support value. Not every process has a value of its own in the scheme: a scale in relief, whether the material is removed around it or its numerals are added and fixed, and separate numerals embedded in a clear plastic, have no process value. Nor does any value say on which face of a transparent insert the scale is. The scale itself belongs to the 'Scales' scheme. The 'graduation mode' property takes its values from this scheme. Mixed reading: a process value, the most specific, and the support value may apply to the same graduated support; two process values exclude each other."@en,
+        "Classe les manières dont une échelle est portée sur son support (cadran, réhaut, lunette, insert) selon deux critères qui se combinent. Le procédé, par le nom que l'usage lui donne : imprimée (portée à plat, sans creux ni relief, le plus souvent à l'encre), gravée (en creux, que le creux soit taillé, attaqué à l'acide, fait au laser ou moulé), ou gravée et remplie. Le support, quand c'est un insert de lunette : « Graduation sur insert ». La matière n'est pas le critère : celle d'un insert, comme celle d'une lunette, se donne sur la pièce par la propriété « matériau ». Une valeur de procédé ne dépend pas du support : une échelle gravée et remplie se dit par « Graduation gravée et remplie » sur une lunette d'une seule pièce comme sur un insert, et sur un insert la valeur de support s'y ajoute. Une échelle portée directement par le cadran, le réhaut ou la lunette n'a pas de valeur de support. Certains procédés n'ont pas leur valeur dans le schéma : une échelle en relief, que la matière soit retirée autour d'elle ou que ses chiffres soient rapportés et fixés, et des chiffres distincts noyés dans une matière plastique transparente, n'ont pas de valeur de procédé. Aucune valeur ne dit non plus sur quelle face d'un insert transparent se trouve l'échelle. L'échelle elle-même relève du schéma « Échelles ». La propriété « mode de graduation » y prend ses valeurs. Lecture mixte : une valeur de procédé, la plus précise, et la valeur de support peuvent se dire du même support gradué ; deux valeurs de procédé s'excluent."@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+

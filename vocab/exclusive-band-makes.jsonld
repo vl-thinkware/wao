@@ -1,0 +1,132 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:exclusiveValues",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "mutually exclusive values"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeurs qui s'excluent"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-band-makes",
+      "@type": "skos:Collection",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:member": [
+        {
+          "@id": "wav:bangle-bracelet"
+        },
+        {
+          "@id": "wav:link-bracelet"
+        },
+        {
+          "@id": "wav:mesh-bracelet"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Make of the band: links, mesh or bangle"
+        },
+        {
+          "@language": "fr",
+          "@value": "Façon de la bande : à maillons, à maille ou jonc"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:braceletType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "bracelet or strap construction"
+        },
+        {
+          "@language": "fr",
+          "@value": "construction du bracelet"
+        }
+      ],
+      "wao:exclusiveValues": {
+        "@id": "wav:exclusive-band-makes"
+      }
+    },
+    {
+      "@id": "wav:mesh-bracelet",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mesh bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à maille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bangle-bracelet",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bangle"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet jonc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:link-bracelet",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Link bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à maillons"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

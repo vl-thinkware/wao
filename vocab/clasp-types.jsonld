@@ -1,0 +1,350 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:deployant-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Deployant clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle déployante"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wav:butterfly-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Butterfly clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir papillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:micro-adjust-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Micro-adjustable clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir à réglage fin"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wav:hook-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hook clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir à crochet"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wav:fold-over-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fold-over clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir portefeuille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:clasp",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:safety-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Safety clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir de sécurité"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wav:clasp-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:buckle"
+        },
+        {
+          "@id": "wav:deployant-clasp"
+        },
+        {
+          "@id": "wav:hook-clasp"
+        },
+        {
+          "@id": "wav:magnetic-clasp"
+        },
+        {
+          "@id": "wav:micro-adjust-clasp"
+        },
+        {
+          "@id": "wav:safety-clasp"
+        },
+        {
+          "@id": "wav:sliding-clasp"
+        },
+        {
+          "@id": "wav:swivel-clasp"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasps and buckles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoirs et boucles"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the fastenings of a bracelet or strap, and of the chain of a watch: buckle, deployant clasp and its kinds (butterfly clasp, fold-over clasp, push-button deployant clasp), sliding and hook clasps, swivel clasp, found mainly on chains, magnetic closure, and two devices that are added to a kind of fastening: the safety flap and micro-adjustment. The kinds of the deployant clasp follow two criteria that combine, the arrangement of the blades (butterfly, fold-over) and the locking (push-button). The scheme brings together the clasp and the buckle, which the 'Watch parts' thesaurus treats as two distinct parts; the buckle is also listed there as a part. The 'clasp type' property takes its values from this scheme. Cumulative values: the kind of fastening and its devices combine (a butterfly clasp with pushers, a fold-over clasp with a safety flap and micro-adjustment)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les fermetures d'un bracelet, et de la chaîne d'une montre : boucle, boucle déployante et ses sortes (fermoir papillon, fermoir portefeuille, boucle déployante à poussoirs), fermoirs coulissant et à crochet, fermoir à mousqueton, surtout porté par des chaînes, fermeture magnétique, et deux dispositifs qui s'ajoutent à un genre de fermeture : la sécurité et le réglage fin. Les sortes de la boucle déployante suivent deux critères qui se cumulent, la disposition des lames (papillon, portefeuille) et le verrouillage (à poussoirs). Le schéma réunit le fermoir et la boucle, que le thésaurus « Composants de la montre » tient pour deux pièces distinctes ; la boucle y figure aussi comme pièce. La propriété « type de fermoir » y prend ses valeurs. Valeurs cumulatives : le genre de fermeture et ses dispositifs se combinent (un fermoir papillon à poussoirs, un fermoir portefeuille à sécurité et à réglage fin)."
+        }
+      ],
+      "wao:aboutPart": [
+        {
+          "@id": "wav:buckle"
+        },
+        {
+          "@id": "wav:clasp"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sliding-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sliding clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir coulissant"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:swivel-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Swivel clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir à mousqueton"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wav:buckle",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Buckle"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wav:magnetic-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Magnetic closure"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermeture magnétique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      }
+    },
+    {
+      "@id": "wav:push-button-clasp",
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Push-button deployant clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle déployante à poussoirs"
+        }
+      ]
+    },
+    {
+      "@id": "wao:claspType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "clasp type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de fermoir"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:clasp-types"
+      }
+    }
+  ]
+}

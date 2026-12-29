@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exclusive-caseback-faces",
+      "skos:member": {
+        "@id": "wav:flat-caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Face of the caseback: flat or domed"
+        },
+        {
+          "@language": "fr",
+          "@value": "Face du fond : plate ou bombée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback-profiles",
+      "skos:hasTopConcept": {
+        "@id": "wav:flat-caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils du fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flat-caseback",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1579",
+        "Berner, éd. FH, entrée 2621"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1579&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2621&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/lug-to-lug-size-and-why-we-dont-rely-on-it-letter-from-the-editor/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/"
+        },
+        {
+          "@id": "https://www.ablogtowatch.com/hands-on-loci-pacific-coast-highway-watch/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Back whose outer face is flat, with no doming, so that the watch lies flat on the wrist."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond dont la face extérieure est plane, sans bombé, de sorte que la montre repose à plat sur le poignet."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "IWC Portugieser; TAG Heuer Monaco."
+        },
+        {
+          "@language": "fr",
+          "@value": "IWC Portugieser ; TAG Heuer Monaco."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flat caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond plat"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The opposite of the domed caseback, whose profile is convex."
+        },
+        {
+          "@language": "fr",
+          "@value": "S'oppose au fond bombé, de profil convexe."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-profiles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

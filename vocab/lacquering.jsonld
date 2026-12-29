@@ -1,0 +1,169 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lacquering",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1967",
+        "Berner, éd. FH, entrée 1968",
+        "Berner, éd. FH, entrée 1969",
+        "Berner, éd. FH, entrée 3433",
+        "Berner, éd. FH, entrée 3434"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1967&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1968&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1969&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3433&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3434&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/cadrans-laques/"
+        },
+        {
+          "@id": "https://horopedia.org/fr/laque/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/review-omega-speedmaster-moonwatch-professional-white-dial-lacquered-stainless-steel-sapphire-2024-albino-31030425004001-specs-price/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/dial-finishing-techniques/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"
+        },
+        {
+          "@id": "https://www.phillips.com/article/60673563/a-look-in-the-mirror-admiring-the-gilt-slash-gloss-dial"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "lacquering"
+        },
+        {
+          "@language": "fr",
+          "@value": "laquage"
+        },
+        {
+          "@language": "fr",
+          "@value": "verni"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Coated with lacquer or varnish, opaque, translucent or transparent, in a single coat or in several."
+        },
+        {
+          "@language": "fr",
+          "@value": "Revêtu de laque ou de vernis, opaque, translucide ou transparent, en une seule couche ou en plusieurs."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lacquered"
+        },
+        {
+          "@language": "fr",
+          "@value": "Laqué"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:gloss-finish"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A treatment of dials above all. The lacquer is usually polished to a gloss, but it may remain matt: the look is given by a finish (gloss, polished, matt). Under a transparent lacquer, the colour is that of the deposit it covers. The vegetable lacquer of the Far East (urushi) is an old kind of it. The glossy so-called 'gilt' or 'gloss' dials of the 1950s and 1960s carry a clear varnish over a galvanic deposit."
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitement de cadrans surtout. La laque est d'ordinaire polie jusqu'au brillant, mais elle peut rester mate : l'aspect se dit par une finition (brillant, poli, mat). Sous une laque transparente, la couleur est celle du dépôt qu'elle recouvre. La laque végétale d'Extrême-Orient (urushi) en est une sorte ancienne. Les cadrans brillants dits « gilt » ou « gloss » des années 1950 et 1960 portent un vernis transparent sur un dépôt galvanique."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:surface-treatments",
+      "skos:hasTopConcept": {
+        "@id": "wav:lacquering"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface treatments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitements de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gloss-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gloss finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Brillant"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:lacquering"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

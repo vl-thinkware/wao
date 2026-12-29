@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guarded-case">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1372</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1372&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/fratellos-top-5-tudor-submariner-references-ever-produced/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2017/11/rolex-submariner-5512-steve-mcqueen/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">boîte à protège-couronne</skos:altLabel>
+    <skos:definition xml:lang="en">Case whose middle carries raised guards on either side of the crown, and sometimes of the pushers, to protect them from knocks.</skos:definition>
+    <skos:definition xml:lang="fr">Boîte dont la carrure porte des épaulements en saillie de part et d'autre de la couronne, et parfois des poussoirs, pour les protéger des chocs.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Case with crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rounded-crown-guards">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:prefLabel xml:lang="en">Case with rounded crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements arrondis</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-guard-shapes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:prefLabel xml:lang="en">Crown and pusher guard shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des épaulements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/asymmetrical-guarded-case">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:prefLabel xml:lang="en">Asymmetrical case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte asymétrique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/square-crown-guards">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:prefLabel xml:lang="en">Case with square crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements carrés</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pointed-crown-guards">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:prefLabel xml:lang="en">Case with pointed crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements pointus</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

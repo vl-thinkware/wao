@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:centre-wheel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1723",
+        "Berner, éd. FH, entrée 2991",
+        "Berner, éd. FH, entrée 642" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1723&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2991&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=642&lang=fr> ;
+    iso-thes:broaderPartitive wav:going-train ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "grande moyenne"@fr,
+        "roue des minutes"@fr ;
+    skos:definition "The first wheel of the going train after the barrel; in the classic layout it turns once an hour and its arbor drives the cannon pinion, which carries the minute hand."@en,
+        "Première roue du rouage après le barillet ; dans la disposition classique, elle fait un tour par heure et son axe entraîne la chaussée, qui porte l'aiguille des minutes."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Centre wheel"@en,
+        "Roue de centre"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:going-train skos:prefLabel "Going train"@en,
+        "Rouage de finissage"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

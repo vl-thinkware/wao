@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hairspring-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:breguet-overcoil"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance spring types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de spiral"
+        }
+      ]
+    },
+    {
+      "@id": "wav:breguet-overcoil",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2546",
+        "Berner, éd. FH, entrée 3140",
+        "Berner, éd. FH, entrée 443",
+        "Berner, éd. FH, entrée 897"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2546&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=443&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=897&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "overcoil balance spring"
+        },
+        {
+          "@language": "fr",
+          "@value": "spiral Breguet coudé"
+        },
+        {
+          "@language": "fr",
+          "@value": "spiral à courbe terminale"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A balance spring wound flat whose outer coil is raised above the plane of the others and brought back towards the centre in a terminal curve, so that the spring develops concentrically."
+        },
+        {
+          "@language": "fr",
+          "@value": "Spiral enroulé à plat dont la spire extérieure est relevée au-dessus du plan des autres et ramenée vers le centre par une courbe terminale, pour que le spiral se développe de façon concentrique."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary gives the raised outer coil as an idea of Abraham-Louis Breguet, who arrived at its shape by trial (in 1795, according to the dictionary's entry on Édouard Phillips). Phillips later gave the theory of terminal curves, which the dictionary dates to 1859 in one entry and to 1861 in another."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pour le Berner, la spire extérieure relevée est une idée d'Abraham-Louis Breguet, qui en a trouvé la forme par des essais (en 1795, d'après l'entrée de ce dictionnaire sur Édouard Phillips). Phillips a donné ensuite la théorie des courbes terminales, que le Berner date de 1859 dans une entrée et de 1861 dans une autre."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:hairspring-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Breguet overcoil"
+        },
+        {
+          "@language": "fr",
+          "@value": "Spiral Breguet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:flat-hairspring"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary makes it a flat balance spring, set apart by one terminal curve or two: 'flat' here refers to the spiral winding, as opposed to helical and spherical balance springs, not to all the coils lying in one plane. It is not for all that a kind of the value 'Flat balance spring', which is meant without a terminal curve. A balance spring said to have a 'Phillips curve' is of this kind."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner en fait un spiral plat, que distinguent une courbe terminale ou deux : « plat » dit ici l'enroulement en spirale, par opposition aux spiraux cylindrique et sphérique, et non que toutes les spires sont dans un même plan. Il n'est pas pour autant une sorte de la valeur « Spiral plat », qui s'entend sans courbe terminale. Un spiral dit « à courbe Phillips » est de cette sorte."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hairspring-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:flat-hairspring",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flat balance spring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Spiral plat"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:breguet-overcoil"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

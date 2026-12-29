@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial-layouts">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/small-seconds"/>
+    <skos:prefLabel xml:lang="en">Sub-dial layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions des compteurs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3059</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 663</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 768</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3059&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=663&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=768&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Complication_(horology)"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/sub-dial/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Running seconds</skos:altLabel>
+    <skos:altLabel xml:lang="en">Subsidiary seconds</skos:altLabel>
+    <skos:definition xml:lang="en">Permanent indication of the seconds by a small hand in a sub-dial rather than by a centre hand.</skos:definition>
+    <skos:definition xml:lang="fr">Indication permanente des secondes par une petite aiguille dans un cadran auxiliaire, et non par une aiguille au centre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Small seconds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Generic term for the positions of the small seconds (at 3, at 6, at 9 o'clock). On a chronograph, it is the running-seconds sub-dial: strictly it is not a chronograph counter, but usage counts it among the registers of a chronograph called two-register or three-register.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Terme générique des positions de la petite seconde (à 3 h, à 6 h, à 9 h). Sur un chronographe, c'est le cadran des secondes permanentes : ce n'est pas un compteur du chronographe au sens strict, mais l'usage le compte parmi les compteurs d'un chronographe dit à deux ou à trois compteurs.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/small-seconds-hand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-at-3">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/small-seconds"/>
+    <skos:prefLabel xml:lang="en">Small seconds at 3 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde à 3 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-small-seconds-positions">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/small-seconds"/>
+    <skos:prefLabel xml:lang="en">Position of the small seconds: at 3, at 6 or at 9 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Place de la petite seconde : à 3 h, à 6 h ou à 9 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-hand">
+    <skos:prefLabel xml:lang="en">Small seconds hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille de petite seconde</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-at-9">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/small-seconds"/>
+    <skos:prefLabel xml:lang="en">Small seconds at 9 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde à 9 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-at-6">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/small-seconds"/>
+    <skos:prefLabel xml:lang="en">Small seconds at 6 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde à 6 h</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

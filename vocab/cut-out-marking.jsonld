@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:sandwich-dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sandwich dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran sandwich"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:cut-out-marking"
+      }
+    },
+    {
+      "@id": "wav:cut-out-marking",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 511",
+        "Berner, éd. FH, entrée 66"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=66&lang=fr"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/watches-pencils-8-sandwich-dial-in-depth/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Markers and numerals cut through the upper plate of the dial, revealing the layer beneath (the luminous compound of a sandwich dial)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Index et chiffres découpés à jour dans la plaque supérieure du cadran, qui laissent voir la couche placée dessous (la matière luminescente d'un cadran sandwich)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cut out"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ajouré"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:sandwich-dial"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Not to be confused with the skeleton dial, which the Berner dictionary describes as pierced so as to show the movement: here only the markers and numerals are cut through, and the opening gives onto a second plate."
+        },
+        {
+          "@language": "fr",
+          "@value": "À distinguer du cadran squelette, que le Berner dit « ajouré de manière à laisser visible le mouvement » : ici, seuls les index et les chiffres sont découpés, et l'ouverture donne sur une seconde plaque."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:application-modes",
+      "skos:hasTopConcept": {
+        "@id": "wav:cut-out-marking"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Application modes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Modes d'application"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

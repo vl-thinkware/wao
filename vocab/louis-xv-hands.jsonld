@@ -1,0 +1,109 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hand-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:louis-xv-hands"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles d'aiguilles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:louis-xv-hands",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 55",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=55&lang=fr"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V4_N9_A_Show_of_Hands.pdf"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-hand-style-guide-watch-education/"
+        },
+        {
+          "@id": "https://www.patek.com/en/glossary"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Ornamental hands in the Louis XV style, pierced in scrolls and finely worked with the chasing tool; on fine watches they are often of gold."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles ornementales de style Louis XV, ajourées en volutes qu'une fine ciselure détaille ; sur les montres soignées, elles sont souvent en or."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Louis XV hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles Louis XV"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In the figure of the Berner dictionary (entry 55), the scrolls fill the part near the centre and a long plain point follows them; the hour hand is symmetrical, the minute hand winds in an S. The same entry and the Patek Philippe magazine also name Louis XVI hands: the figure gives them the same build, with more openings in the scrollwork of the two larger sizes. No source read says in words what separates the two."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans la figure du Berner (entrée 55), les volutes occupent la partie proche du centre et une longue pointe unie les suit ; l'aiguille des heures est symétrique, celle des minutes ondule en S. La même entrée et le magazine Patek Philippe nomment aussi des aiguilles Louis XVI : la figure leur donne la même construction, avec davantage d'ajours dans les volutes des deux plus grandes tailles. Aucune source lue ne dit en mots ce qui sépare les deux."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:gasket",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gasket"
+        },
+        {
+          "@language": "fr",
+          "@value": "Joint"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cuvette",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cuvette"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuvette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseOpening",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case opening"
+        },
+        {
+          "@language": "fr",
+          "@value": "ouverture de la boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:crystal",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 397",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:external-parts"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "watchcase"
+        },
+        {
+          "@language": "fr",
+          "@value": "boîte de montre"
+        },
+        {
+          "@language": "fr",
+          "@value": "boîtier"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The outer shell of the watch, which houses the movement and guards it against shocks, moisture and dust. A middle, a bezel and a back make it up, sometimes combined into one or two pieces, and its shape and material largely determine the look of the watch."
+        },
+        {
+          "@language": "fr",
+          "@value": "Enveloppe de la montre, qui loge le mouvement et le met à l'abri des chocs, de l'humidité et de la poussière. Une carrure, une lunette et un fond la composent, parfois réunis en une ou deux pièces, et sa forme comme sa matière font une grande part de l'aspect de la montre."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:caseMaterial",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matériau de boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:middle-case",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Middle case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carrure"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseConstruction",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case construction"
+        },
+        {
+          "@language": "fr",
+          "@value": "construction de la boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme de la boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:case-markings",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case markings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquages de la boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:flange",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flange"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réhaut"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseLengthMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case length (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "longueur de boîte (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wao:caseTreatment",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case treatment"
+        },
+        {
+          "@language": "fr",
+          "@value": "traitement de la boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wao:caseDiameterMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case diameter (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "diamètre de boîte (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:control-device",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Control device"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe de commande"
+        }
+      ]
+    },
+    {
+      "@id": "wav:internal-rotating-bezel",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Internal rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante intérieure"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseFinish",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "finition de la boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wao:caseMarking",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "marquage de la boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:strap-attachment",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachment"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attache du bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hinge",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hinge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Charnière"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseThicknessMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case thickness (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "épaisseur de boîte (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wao:lugToLugLengthMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "lug-to-lug length (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "longueur de corne à corne (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:helium-escape-valve",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Helium escape valve"
+        },
+        {
+          "@language": "fr",
+          "@value": "Valve à hélium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-constructions",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case constructions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Constructions de boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:bezel",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pocket-watch-case",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pocket-watch case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-openings",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case openings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ouvertures de boîte"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wao:waterResistanceM",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "water resistance (m)"
+        },
+        {
+          "@language": "fr",
+          "@value": "étanchéité (m)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wav:casing-ring",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Casing ring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cercle d'emboîtage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:soft-iron-cage",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Soft-iron inner case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calotte antimagnétique"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:caseWidthMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case width (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "largeur de boîte (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    }
+  ]
+}

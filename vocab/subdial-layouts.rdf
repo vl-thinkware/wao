@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial">
+    <skos:prefLabel xml:lang="en">Sub-dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran auxiliaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-at-6">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Small seconds at 6 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde à 6 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial-layouts">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/four-register"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/regulator-display"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/single-register"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/small-seconds"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/three-register"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/two-register"/>
+    <skos:prefLabel xml:lang="en">Sub-dial layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions des compteurs</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the arrangements of the sub-dials and indications of a dial: number of registers of a chronograph (one, two, three, four) and their position (at 3 and 9 o'clock; at 3, 6 and 9; at 6, 9 and 12; at 3, 6, 9 and 12), position of the small seconds (at 3, 6 or 9 o'clock), regulator display. A register is here any sub-dial on the dial of a chronograph, whatever it shows: the minutes or the hours of the time measured, the small seconds, the date, a 24-hour indication; a sub-dial that gives two indications counts once. A counter read by a hand at the centre of the dial is not one, nor is an aperture, which has no hand of its own. The list is open: no value states a chronograph that has no sub-dial. The 'sub-dial layout' property takes its values from this scheme. Mixed reading: three criteria combine here, the layout of the registers, the position of the small seconds and the regulator display: one value of each, the most specific, may apply to the same dial; two register layouts exclude each other, and so do a layout and a small seconds at a place that is not one of its own (registers at 3 and 9 o'clock, small seconds at 6).</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les dispositions des cadrans auxiliaires et des indications d'un cadran : nombre de compteurs d'un chronographe (un, deux, trois, quatre) et leur place (à 3 et 9 h ; à 3, 6 et 9 h ; à 6, 9 et 12 h ; à 3, 6, 9 et 12 h), place de la petite seconde (à 3, 6 ou 9 h), affichage régulateur. Un compteur est ici tout cadran auxiliaire du cadran d'un chronographe, quoi qu'il montre : les minutes ou les heures du temps mesuré, la petite seconde, la date, une indication sur 24 heures ; un cadran auxiliaire qui donne deux indications compte pour un. Un totalisateur qui se lit par une aiguille au centre du cadran n'en est pas un, ni un guichet, qui n'a pas d'aiguille à lui. La liste est ouverte : aucune valeur ne dit un chronographe qui n'a aucun cadran auxiliaire. La propriété « disposition des compteurs » y prend ses valeurs. Lecture mixte : trois critères s'y combinent, la disposition des compteurs, la place de la petite seconde et l'affichage régulateur : une valeur de chacun, la plus précise, peut se dire du même cadran ; deux dispositions de compteurs s'excluent, de même qu'une disposition et une petite seconde à une place qui n'est pas l'une des siennes (compteurs à 3 et 9 h, petite seconde à 6 h).</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-at-3">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Small seconds at 3 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde à 3 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-3-6-9-12">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 3, 6, 9 and 12 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 3, 6, 9 et 12 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/two-register">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Two-register chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à deux compteurs</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#subdialLayout">
+    <rdfs:label xml:lang="en">sub-dial layout</rdfs:label>
+    <rdfs:label xml:lang="fr">disposition des compteurs</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Regulator display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage régulateur</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-3-9">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 3 and 9 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 3 et 9 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/four-register">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Four-register chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à quatre compteurs</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/three-register">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Three-register chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à trois compteurs</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-6-9-12">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 6, 9 and 12 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 6, 9 et 12 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/single-register">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Single-register chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à un compteur</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-3-6-9">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 3, 6 and 9 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 3, 6 et 9 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Small seconds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/small-seconds-at-9">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Small seconds at 9 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite seconde à 9 h</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

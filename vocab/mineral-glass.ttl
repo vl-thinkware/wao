@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:hardened-glass skos:prefLabel "Hardened glass"@en,
+        "Verre durci"@fr ;
+    skos:related wav:mineral-glass .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crystal-materials skos:prefLabel "Crystal materials"@en,
+        "Matériaux de glace"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:mineral-glass a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1679",
+        "Berner, éd. FH, entrée 3436" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3436&lang=fr>,
+        <https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "mineral crystal"@en ;
+    skos:broader wav:crystal-materials ;
+    skos:definition "Silica-based glass, usually hardened by heat tempering or chemical treatment, used for crystals; it resists scratches better than acrylic and less well than sapphire."@en,
+        "Verre à base de silice, d'ordinaire durci par trempe thermique ou par traitement chimique, dont on fait des glaces ; il résiste mieux aux rayures que l'acrylique, moins bien que le saphir."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Mineral glass"@en,
+        "Verre minéral"@fr .
+

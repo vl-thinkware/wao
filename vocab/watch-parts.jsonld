@@ -1,0 +1,3536 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hour-snail",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon des heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:keeper",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keeper"
+        },
+        {
+          "@language": "fr",
+          "@value": "Passant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:diver-extension",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diver's extension"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rallonge plongeur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gasket",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gasket"
+        },
+        {
+          "@language": "fr",
+          "@value": "Joint"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-rack",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking rack"
+        },
+        {
+          "@language": "fr",
+          "@value": "Râteau de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cuvette",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cuvette"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuvette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:link",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Link"
+        },
+        {
+          "@language": "fr",
+          "@value": "Maillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flat-lugs",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flat lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anses plates"
+        }
+      ]
+    },
+    {
+      "@id": "wav:date-magnifier",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date magnifier"
+        },
+        {
+          "@language": "fr",
+          "@value": "Loupe de date"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lug",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug"
+        },
+        {
+          "@language": "fr",
+          "@value": "Corne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:generator",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Generator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Génératrice"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quarter-snail",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quarter snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon des quarts"
+        }
+      ]
+    },
+    {
+      "@id": "wav:equation-cam",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Equation cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came d'équation"
+        }
+      ]
+    },
+    {
+      "@id": "wav:click",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Click"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cliquet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:middle-case",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Middle case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carrure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:integrated-circuit",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Integrated circuit"
+        },
+        {
+          "@language": "fr",
+          "@value": "Circuit intégré"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulating-organ",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe réglant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:ratchet-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ratchet wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rochet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:barrel-arbor",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barrel arbor"
+        },
+        {
+          "@language": "fr",
+          "@value": "Arbre de barillet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-mechanism",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:diashock",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diashock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diashock"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-cover",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cover"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couvercle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dial-plate",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial plate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plaque de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wao:partType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "part type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de composant"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:watch-parts"
+      }
+    },
+    {
+      "@id": "wav:constant-force-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Constant-force escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à force constante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-mechanism",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bow",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bow"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bélière"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lume-plot",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lume plot"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pastille luminescente"
+        }
+      ]
+    },
+    {
+      "@id": "wav:third-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Third wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue moyenne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quartz-resonator",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz resonator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Résonateur à quartz"
+        }
+      ]
+    },
+    {
+      "@id": "wav:coil",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Coil"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bobine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:heart-cam",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Heart cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cœur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:duplex-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Duplex escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement duplex"
+        }
+      ]
+    },
+    {
+      "@id": "wav:distributing-organ",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power distribution organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe distributeur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:battery",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Battery or accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile ou accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tourbillon-carriage",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tourbillon carriage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cage de tourbillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:aperture",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aperture"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guichet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:helium-escape-valve",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Helium escape valve"
+        },
+        {
+          "@language": "fr",
+          "@value": "Valve à hélium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hour-markers",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour markers and numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index et chiffres"
+        }
+      ]
+    },
+    {
+      "@id": "wav:scales-and-graduations",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales and graduations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduations et échelles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:novodiac",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Novodiac"
+        },
+        {
+          "@language": "fr",
+          "@value": "Novodiac"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-seconds-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de seconde de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:impulse-pin",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Impulse pin"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cheville de plateau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bridge",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bridge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pont"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:split-seconds-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Split-seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de rattrapante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tuning-fork",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tuning fork"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diapason"
+        }
+      ]
+    },
+    {
+      "@id": "wav:perpetual-calendar-cam",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perpetual calendar cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came de quantième perpétuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulator-index",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulator index"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-tube",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown tube"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tube de couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:stepping-motor",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stepping motor"
+        },
+        {
+          "@language": "fr",
+          "@value": "Moteur pas à pas"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escape-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escape wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue d'échappement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:accumulator",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:verge-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Verge escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à verge"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crystal",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:stud",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stud"
+        },
+        {
+          "@language": "fr",
+          "@value": "Piton"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cam-lever",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam-and-lever system"
+        },
+        {
+          "@language": "fr",
+          "@value": "Navette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:applique",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applique"
+        },
+        {
+          "@language": "fr",
+          "@value": "Applique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdial",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran auxiliaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:detent-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Detent escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à détente"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": {
+        "@id": "wav:watch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Thesaurus of the parts and organs of the watch, from the external parts to the movement. It starts from the watch and descends by two relations: the part (the bezel is a part of the case) and the kind (the lever escapement is a kind of escapement). It names kinds of parts, not particular parts. A part enters it when three conditions are met: it has an attested name; it is generic, that is, found in the watches of several independent houses or given by the Berner dictionary as a term of its own; and something is stated of it: a facet or a complication is about it, it distinguishes two concepts of the vocabulary, the definition or the note of its whole, or of the complication it serves, names it as a constituent part, descriptions of watches record its presence, or a reuser has asked for it. Fixing parts and return parts (screws, pins, return springs) enter only for one of the first two of these reasons. The thesaurus therefore stops at the parts and mechanisms that a dictionary of horology names: it goes down neither to supplies that have no use in the vocabulary, nor to the dimensions of a part, nor to parts peculiar to one calibre. Two properties take their values from this scheme: 'part type', to state what kind of part a component is (alternative value: only one per component, the most specific), and 'has part of type', to state that a type of watch, a calibre or a component includes a part of that kind, without describing it (cumulative values). The 'about part' annotation also points to it, to tie a class, a property, a scheme or a concept to the part it describes. Some concepts also belong to a facet scheme (escapements, energy sources, time bases, chronograph couplings…): the same value then names the part and characterises the calibre or the case fitted with it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Thésaurus des pièces et des organes de la montre, de l'habillage au mouvement. Il part de la montre et descend par deux relations : la partie (la lunette est une partie de la boîte) et la sorte (l'échappement à ancre est une sorte d'échappement). Il nomme des sortes de pièces, non des pièces particulières. Une pièce y entre quand trois conditions sont réunies : elle a un nom attesté ; elle est générique, c'est-à-dire qu'on la rencontre dans les montres de plusieurs maisons indépendantes ou que le Berner en fait un terme à part entière ; et quelque chose se dit d'elle : une facette ou une complication porte sur elle, elle distingue deux concepts du vocabulaire, la définition ou la note de son tout, ou de la complication qu'elle sert, la nomme comme partie constitutive, des descriptions de montres relèvent sa présence, ou un réutilisateur l'a demandée. Les pièces de fixation et de rappel (vis, goupilles, ressorts de rappel) n'y entrent que pour l'une des deux premières de ces raisons. Le thésaurus s'arrête donc aux pièces et aux mécanismes qu'un dictionnaire d'horlogerie nomme : il ne descend ni aux fournitures sans emploi dans le vocabulaire, ni aux cotes d'une pièce, ni aux pièces propres à un calibre. Deux propriétés y prennent leurs valeurs : « type de composant », pour dire quelle sorte de pièce est un composant (valeur alternative : une seule par composant, la plus précise), et « comporte une pièce de type », pour dire qu'un type de montre, un calibre ou un composant comporte une pièce de cette sorte, sans la décrire (valeurs cumulatives). L'annotation « porte sur la pièce » y renvoie aussi, pour relier une classe, une propriété, un schéma ou un concept à la pièce qu'il décrit. Certains concepts appartiennent en outre à un schéma de facette (échappements, sources d'énergie, bases de temps, embrayages de chronographe…) : la même valeur nomme alors la pièce et caractérise le calibre ou la boîte qui en est équipé."
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-screw",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel screw"
+        },
+        {
+          "@language": "fr",
+          "@value": "Vis de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hunter-case",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hunter case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte savonnette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cap-jewel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Endstone"
+        },
+        {
+          "@language": "fr",
+          "@value": "Contre-pivot"
+        }
+      ]
+    },
+    {
+      "@id": "wav:motor-organ",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motor organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe moteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:control-device",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Control device"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe de commande"
+        }
+      ]
+    },
+    {
+      "@id": "wav:internal-rotating-bezel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Internal rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante intérieure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:corrector",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Corrector"
+        },
+        {
+          "@language": "fr",
+          "@value": "Correcteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mainspring",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mainspring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ressort de barillet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fourth-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fourth wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue de seconde"
+        }
+      ]
+    },
+    {
+      "@id": "wav:star-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Star wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Étoile"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-oscillator",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical oscillator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Oscillateur mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue de minuterie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fusee",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fusee"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fusée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lever-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chaton",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chaton"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chaton"
+        }
+      ]
+    },
+    {
+      "@id": "wav:strap-attachment",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachment"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attache du bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:roller",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roller"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plateau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hinge",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hinge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Charnière"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:setting-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Setting wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Renvoi"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-module",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module"
+        }
+      ]
+    },
+    {
+      "@id": "wav:etachoc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Etachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Etachoc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-counter-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph counter hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de compteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue de couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:full-balance-bridge",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Full balance bridge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pont de balancier traversant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pin-pallet-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pin-pallet escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à chevilles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pallet-stone",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pallet stone"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-control",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph control"
+        },
+        {
+          "@language": "fr",
+          "@value": "Commande du chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cam",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came"
+        }
+      ]
+    },
+    {
+      "@id": "wav:reverser",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser"
+        },
+        {
+          "@language": "fr",
+          "@value": "Inverseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cock",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coq"
+        }
+      ]
+    },
+    {
+      "@id": "wav:power-reserve-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de réserve de marche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bearing",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bracelet-or-strap",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bracelet or strap"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:setting-lever",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Setting lever"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tirette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:buckle",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Buckle"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:swiss-lever-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Swiss lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre suisse"
+        }
+      ]
+    },
+    {
+      "@id": "wav:english-lever-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "English lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre anglaise"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-parts"
+      }
+    },
+    {
+      "@id": "wav:stop-seconds-mechanism",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stop-seconds mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Stop-seconde"
+        }
+      ]
+    },
+    {
+      "@id": "wav:surprise-piece",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surprise piece"
+        },
+        {
+          "@language": "fr",
+          "@value": "Surprise"
+        }
+      ]
+    },
+    {
+      "@id": "wav:barrel-cover",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barrel cover"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couvercle de barillet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:column-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Column wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue à colonnes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:detent",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Detent"
+        },
+        {
+          "@language": "fr",
+          "@value": "Détente"
+        }
+      ]
+    },
+    {
+      "@id": "wav:date-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de quantième"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tourbillon-bridge",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tourbillon bridge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pont de tourbillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:parashock",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Parashock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Parashock"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-module",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fixed-bars",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fixed bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes fixes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:all-or-nothing-piece",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "All-or-nothing piece"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tout-ou-rien"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hole-jewel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jewel hole"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pierre percée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-guard",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown guard"
+        },
+        {
+          "@language": "fr",
+          "@value": "Épaulement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complication-mechanisms",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complication mechanisms"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanismes de complication"
+        }
+      ]
+    },
+    {
+      "@id": "wav:kif",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "KIF"
+        },
+        {
+          "@language": "fr",
+          "@value": "KIF"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flange",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flange"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réhaut"
+        }
+      ]
+    },
+    {
+      "@id": "wav:ball-bearing",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ball bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier à billes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:reset-hammer",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reset hammer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marteau de remise à zéro"
+        }
+      ]
+    },
+    {
+      "@id": "wav:collet",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Collet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Virole"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-counter",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph counter"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteur de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-disc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-snail",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:main-plate",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Main plate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Platine (pièce du mouvement)"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dial-logo",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Logo"
+        },
+        {
+          "@language": "fr",
+          "@value": "Logo"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-coupling",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph coupling"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage du chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:month-disc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des mois"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pare-chute",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pare-chute"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pare-chute"
+        }
+      ]
+    },
+    {
+      "@id": "wav:horizontal-clutch",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Horizontal clutch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage horizontal"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pallet-pin",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pallet pin"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cheville d'ancre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-track",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute track"
+        },
+        {
+          "@language": "fr",
+          "@value": "Minuterie (graduation)"
+        }
+      ]
+    },
+    {
+      "@id": "wav:jaquemart",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jaquemart"
+        },
+        {
+          "@language": "fr",
+          "@value": "Jaquemart"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tri-synchro-regulator",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tri-synchro regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Régulateur Tri-synchro"
+        }
+      ]
+    },
+    {
+      "@id": "wav:clasp",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gong",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gong"
+        },
+        {
+          "@language": "fr",
+          "@value": "Timbre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:centre-seconds-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Centre seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de seconde au centre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback-medallion",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback medallion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Médaillon de fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance-cock",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance cock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coq de balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:automatic-winding",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage automatique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-mechanism",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:strap-bars",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:oscillating-pinion",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Oscillating pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon oscillant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:electronic-display",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electronic display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage électronique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-absorber",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pocket-watch-case",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pocket-watch case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:primary-cell",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Primary cell"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:casing-ring",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Casing ring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cercle d'emboîtage"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:pallet-fork",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pallet fork"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ancre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:verge",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Verge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Verge"
+        }
+      ]
+    },
+    {
+      "@id": "wav:moon-phase-disc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moon-phase disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque de phase de lune"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hairspring",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance spring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Spiral"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-stem",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding stem"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tige de remontoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:half-hunter-case",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Half-hunter case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte demi-savonnette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-snail",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon des minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alarm-mechanism",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alarm mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de réveil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:going-train",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Going train"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rouage de finissage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cylinder",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cylinder"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cylindre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:centre-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Centre wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue de centre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:open-face-case",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Open-face case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte lépine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:city-disc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "City disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des villes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calendar-mechanism",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de quantième"
+        }
+      ]
+    },
+    {
+      "@id": "wav:three-quarter-plate",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Three-quarter plate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Platine trois-quarts"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hour-wheel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue des heures"
+        }
+      ]
+    },
+    {
+      "@id": "wao:hasPartOfType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "has part of type"
+        },
+        {
+          "@language": "fr",
+          "@value": "comporte une pièce de type"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:watch-parts"
+      }
+    },
+    {
+      "@id": "wav:yoke",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Yoke"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bascule"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-virgule-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double virgule escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à double virgule"
+        }
+      ]
+    },
+    {
+      "@id": "wav:removable-spring-bars",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spring bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes à ressort"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de petite seconde"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivachoc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivachoc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:co-axial-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Co-axial escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement co-axial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hour-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:vertical-clutch",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Vertical clutch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage vertical"
+        }
+      ]
+    },
+    {
+      "@id": "wav:rotor",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Oscillating weight"
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alarm-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alarm hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:keyless-works",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keyless works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontoir et de mise à l'heure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:setting-mechanism",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand-setting mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de mise à l'heure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-insert",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel insert"
+        },
+        {
+          "@language": "fr",
+          "@value": "Insert de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback-crystal",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace de fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:date-disc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des quantièmes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:electromechanical-transducer",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electromechanical transducer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Transducteur électromécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quick-release-spring-bars",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quick-release spring bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes à dégagement rapide"
+        }
+      ]
+    },
+    {
+      "@id": "wav:carrousel-carriage",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carrousel carriage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cage de carrousel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sliding-pinion",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sliding pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon coulant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:second-time-zone-hand",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Second time zone hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de second fuseau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-hammer",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking hammer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marteau de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:automatic-module",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module automatique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pendant",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pendant"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pendant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:solar-cell",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Solar cell"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cellule solaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pusher",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pusher"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:end-link",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "End link"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embout"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:motion-works",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motion works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Minuterie (rouage)"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance-spring-oscillator",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance and balance spring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier-spiral"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cylinder-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cylinder escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à cylindre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:slipping-bridle",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Slipping spring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bride glissante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:virgule-escapement",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Virgule escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à virgule"
+        }
+      ]
+    },
+    {
+      "@id": "wav:incabloc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Incabloc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Incabloc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:barrel",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barrel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barillet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:disc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-disc",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des jours"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-pinion",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon de remontoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calendar-module",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module de calendrier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:frame",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Frame"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bâti"
+        }
+      ]
+    },
+    {
+      "@id": "wav:soft-iron-cage",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Soft-iron inner case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calotte antimagnétique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:wire-lugs",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wire lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anses à fil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cannon-pinion",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cannon pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chaussée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dial",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:compressor-caseback",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super Compressor caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond Super Compressor"
+        }
+      ]
+    }
+  ]
+}

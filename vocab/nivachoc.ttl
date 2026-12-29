@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wav:nivachoc a skos:Concept ;
+    dcterms:source <https://gphg.org/en/watches/classique-5177-lever-and-escape-wheel-in-silicon>,
+        <https://monochrome-watches.com/review-longines-avigation-bigeye-vintage-inspired-military-chronograph-price/>,
+        <https://rocket-api-production-public.s3.eu-central-1.amazonaws.com/z7DXgpenxkSRX3Cwhy2cRbg7QC4WFgyc663k/max_bill_Handaufzug.pdf>,
+        <https://www.tissotwatches.com/en-us/magazine-news-valjoux-movement.html> ;
+    iso-thes:broaderGeneric wav:shock-absorber ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:shock-absorber ;
+    skos:definition "A shock absorber with a simple cone, in which the angle of the cone and the shape of the spring are designed to absorb shocks while keeping the balance pivot centred."@en,
+        "Amortisseur à simple cône, dont l'angle du cône et la forme du ressort sont étudiés pour amortir les chocs tout en gardant centré le pivot du balancier."@fr ;
+    skos:editorialNote "No source read other than Tissot describes the construction, or says whether 'A' names a variant. The maker of the device and the holder of the name have not been read in any source: no holder is given."@en,
+        "Aucune source lue autre que Tissot ne décrit la construction, ni ne dit si « A » désigne une variante. Le fabricant du dispositif et le titulaire du nom n'ont été lus dans aucune source : aucun titulaire n'est donné."@fr ;
+    skos:example "Junghans calibre J815.1, hand-wound with small seconds at 6 o'clock, according to the house's own instruction manual; Valjoux calibre A05.291 of the Tissot PR516 Chronograph Mechanical, according to Tissot; calibre L688.2 of the Longines Avigation BigEye, according to Monochrome."@en,
+        "Calibre J815.1 de Junghans, à remontage manuel et petite seconde à 6 h, selon la notice de la maison ; calibre Valjoux A05.291 de la Tissot PR516 Chronograph Mechanical, selon Tissot ; calibre L688.2 de la Longines Avigation BigEye, selon Monochrome."@fr ;
+    skos:historyNote "The Grand Prix d'Horlogerie de Genève entry for the Breguet Classique 5177 presents it as the new balance shock-absorber design of the self-winding calibre 777Q."@en,
+        "La fiche du Grand Prix d'Horlogerie de Genève de la Breguet Classique 5177 le présente comme le nouveau système d'amortisseur de balancier du calibre automatique 777Q."@fr ;
+    skos:inScheme wav:shock-protection-systems,
+        wav:watch-parts ;
+    skos:prefLabel "Nivachoc"@en,
+        "Nivachoc"@fr ;
+    skos:scopeNote "The description is the one Tissot gives of the 'Nivachoc A' of one of its calibres. The name is found in the technical data of Tissot and Longines calibres, and in those of a Junghans calibre."@en,
+        "La description est celle que Tissot donne du « Nivachoc A » d'un de ses calibres. Le nom se rencontre dans les données techniques de calibres de Tissot et de Longines, et dans celles d'un calibre de Junghans."@fr ;
+    wao:tradeName "Nivachoc" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:shock-protection-systems skos:prefLabel "Shock absorber systems"@en,
+        "Systèmes d'amortisseur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:shock-absorber skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+

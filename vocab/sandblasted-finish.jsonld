@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:grained-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Grained finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grené"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sandblasted-finish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1024",
+        "Berner, éd. FH, entrée 1745",
+        "Berner, éd. FH, entrée 3010",
+        "Berner, éd. FH, entrée 3012"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1024&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1745&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3010&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3012&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/sablage-microbillage/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-with-the-futurustic-hamilton-boulton-death-stranding-2-limited-edition/"
+        },
+        {
+          "@id": "https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "sandblasted"
+        },
+        {
+          "@language": "en",
+          "@value": "sandblasting"
+        },
+        {
+          "@language": "fr",
+          "@value": "sablage"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:grained-finish"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Even, matt-looking grained finish left by a jet of abrasive grains blasted onto the surface."
+        },
+        {
+          "@language": "fr",
+          "@value": "Grené régulier, d'aspect mat, laissé par un jet de grains abrasifs projetés sur la surface."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sandblasted finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sablé"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Said of any part: case, dial, bridge, main plate. The abrasives blasted are sand, corundum, glass or steel shot. The Berner dictionary counts sandblasting among the economical decorations of the movement. Its grain is more marked than that of the bead-blasted finish."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se dit de toute pièce : boîte, cadran, pont, platine. Les abrasifs projetés sont le sable, le corindon, le verre ou la grenaille d'acier. Le Berner compte le sablage parmi les décors économiques du mouvement. Son grain est plus marqué que celui du microbillé."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

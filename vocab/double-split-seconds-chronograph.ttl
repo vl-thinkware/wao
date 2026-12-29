@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:double-split-seconds-chronograph a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2829",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2829&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://langepedia.com/a-lange-sohne-double-split-rattrapante/>,
+        <https://monochrome-watches.com/the-uber-chrono-the-a-lange-sohne-double-split-fully-reviewed/>,
+        <https://www.alange-soehne.com/ww-en/timepieces/saxonia/double-split> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Double rattrapante"@en,
+        "Double split"@en,
+        "Double rattrapante"@fr ;
+    skos:broader wav:split-seconds-chronograph ;
+    skos:definition "Split-seconds chronograph in which the chronograph seconds hand and the minute-counter hand are each doubled by a split hand: the two split hands are stopped to read an intermediate time of more than a minute, then rejoin the chronograph hands, which have kept running."@en,
+        "Chronographe à rattrapante dont l'aiguille des secondes et l'aiguille du compteur de minutes sont doublées chacune d'une rattrapante : les deux rattrapantes s'arrêtent pour lire un temps intermédiaire de plus d'une minute, puis rejoignent les aiguilles du chronographe restées en marche."@fr ;
+    skos:editorialNote "The definition follows a manufacturer's description and a review in the specialised press. The English label is composed on 'split-seconds chronograph': the sources read say 'double split' (Berner dictionary, entry 762), 'double rattrapante chronograph' (Langepedia) or 'Double Split', the name of the watch."@en,
+        "La définition suit la description d'un fabricant et un essai de la presse spécialisée. Le libellé anglais est composé sur « split-seconds chronograph » : les sources lues disent « double split » (Berner, entrée 762), « double rattrapante chronograph » (Langepedia) ou « Double Split », nom de la montre."@fr ;
+    skos:example "A. Lange & Söhne Double Split."@en,
+        "A. Lange & Söhne Double Split."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Double split-seconds chronograph"@en,
+        "Chronographe à double rattrapante"@fr ;
+    skos:scopeNote "The Berner dictionary lists the double split-seconds without defining it. Not to be confused with ‘double chronograph’, another name for the split-seconds chronograph."@en,
+        "Le Berner cite la double rattrapante sans la définir. À ne pas confondre avec « double chronographe », autre nom du chronographe à rattrapante."@fr ;
+    wao:aboutPart wav:chronograph-mechanism,
+        wav:split-seconds-hand .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-mechanism skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:split-seconds-chronograph skos:prefLabel "Split-seconds chronograph"@en,
+        "Chronographe à rattrapante"@fr .
+
+wav:split-seconds-hand skos:prefLabel "Split-seconds hand"@en,
+        "Aiguille de rattrapante"@fr .
+

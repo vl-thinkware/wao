@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-bezel">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/fixed-bezel"/>
+    <skos:prefLabel xml:lang="en">Screw-down bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette vissée</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exposed-screw-bezel">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/fixed-bezel"/>
+    <skos:prefLabel xml:lang="en">Bezel with exposed screws</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette à vis apparentes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fixed-bezel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2047</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2047&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Bezel fixed to the case, which does not turn; it may carry a scale (tachymeter, minutes).</skos:definition>
+    <skos:definition xml:lang="fr">Lunette solidaire de la boîte, qui ne tourne pas ; elle peut porter une échelle (tachymètre, minutes).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Fixed bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette fixe</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fixed-bezel"/>
+    <skos:prefLabel xml:lang="en">Bezel types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de lunette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-bezel-mobilities">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/fixed-bezel"/>
+    <skos:prefLabel xml:lang="en">Mobility of the bezel: fixed, or rotating in one direction or in both</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mobilité de la lunette : fixe, ou tournante dans un sens ou dans les deux</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

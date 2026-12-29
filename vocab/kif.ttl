@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+wav:kif a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 107" ;
+    dcterms:source <http://www.bobinchak.com/watchmaking/2018/3/30/shock-protection-kif-vs-incabloc>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=107&lang=fr>,
+        <https://kif-parechoc.ch/en/produits/>,
+        <https://monochrome-watches.com/march-lab-am2-titanium-millesime-march-2024-sports-watch-hands-on-review-specs-price/>,
+        <https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/>,
+        <https://www.fratellowatches.com/hands-on-with-the-impressive-venezianico-redentore-utopia-ii/> ;
+    iso-thes:broaderGeneric wav:shock-absorber ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Kif Parechoc"@en,
+        "Kif Parechoc"@fr ;
+    skos:broader wav:shock-absorber ;
+    skos:definition "A shock absorber with a free bearing held back by a spring, whose setting, lower than that of the Incabloc, leaves the back of the jewel visible; its spring was clover-shaped on older models."@en,
+        "Amortisseur à palier libre rappelé par un ressort, dont le chaton, plus bas que celui de l'Incabloc, laisse voir le dos de la pierre ; son ressort avait la forme d'un trèfle sur les modèles anciens."@fr ;
+    skos:example "La Joux-Perret calibre G100 in the March LAB AM2 Titanium 'Millésime March 2024', according to Monochrome; calibre V5001 of the Venezianico Redentore Utopia II, fitted with the Elastor type, according to Fratello."@en,
+        "Calibre G100 de La Joux-Perret dans la March LAB AM2 Titanium « Millésime March 2024 », selon Monochrome ; calibre V5001 de la Venezianico Redentore Utopia II, doté du type Elastor, selon Fratello."@fr ;
+    skos:historyNote "According to Monochrome, Kif Parechoc SA was founded in 1944 at Le Sentier, in the Vallée de Joux; its first models had blade springs, replaced in the 1950s by a free bearing held back by a spring."@en,
+        "Selon Monochrome, Kif Parechoc SA a été fondée en 1944 au Sentier, dans la vallée de Joux ; ses premiers modèles avaient des ressorts à lame, remplacés dans les années 1950 par un palier libre rappelé par un ressort."@fr ;
+    skos:inScheme wav:shock-protection-systems,
+        wav:watch-parts ;
+    skos:prefLabel "KIF"@en,
+        "KIF"@fr ;
+    skos:scopeNote "The maker sells several types of shock absorber under separate names (Elastor, Ultraflex and Trior are in its catalogue): these are different products, not synonyms of KIF. All are KIF shock absorbers in the sense of this concept."@en,
+        "Le fabricant vend plusieurs types d'amortisseur sous des noms distincts (Elastor, Ultraflex et Trior figurent à son catalogue) : ce sont des produits différents, non des synonymes de KIF. Tous sont des amortisseurs KIF au sens de ce concept."@fr ;
+    wao:tradeName "KIF" ;
+    wao:tradeNameHolder "KIF Parechoc SA" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:shock-protection-systems skos:prefLabel "Shock absorber systems"@en,
+        "Systèmes d'amortisseur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:shock-absorber skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+

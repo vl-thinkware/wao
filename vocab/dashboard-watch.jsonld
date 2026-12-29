@@ -1,0 +1,103 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:dashboard-watch",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2256",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://www.h-spot.net/watches/mod/general_service_electronic_wristwatches_1980.pdf"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "dashboard clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "montre auto-avion"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Watch of a car or an aircraft, fixed to the dashboard; a mechanical one is usually wound and set with its bezel."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre de voiture ou d'avion, fixée au tableau de bord ; si elle est mécanique, c'est en général avec la lunette qu'on la remonte et qu'on la met à l'heure."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-formats"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dashboard watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre de tableau de bord"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-formats"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-formats",
+      "skos:hasTopConcept": {
+        "@id": "wav:dashboard-watch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch formats"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formats de montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

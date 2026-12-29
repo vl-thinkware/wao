@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:flying-tourbillon skos:broader wav:tourbillon ;
+    skos:prefLabel "Flying tourbillon"@en,
+        "Tourbillon volant"@fr .
+
+wav:multi-axis-tourbillon skos:broader wav:tourbillon ;
+    skos:prefLabel "Multi-axis tourbillon"@en,
+        "Tourbillon multiaxial"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:technical-complications skos:prefLabel "Technical complications"@en,
+        "Complications techniques"@fr .
+
+wav:tourbillon-carriage skos:prefLabel "Tourbillon carriage"@en,
+        "Cage de tourbillon"@fr ;
+    skos:related wav:tourbillon .
+
+wav:tourbillon a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3317",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Tourbillon>,
+        <https://monochrome-watches.com/glossary/tourbillon/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:technical-complications ;
+    skos:definition "Device in which the balance, its spring and the escapement are carried round by a rotating carriage, most often once a minute, and so pass through every position; its purpose is to cancel the errors of rate that the vertical positions cause."@en,
+        "Dispositif où le balancier, son spiral et l'échappement sont emportés par une cage tournante, le plus souvent à raison d'un tour par minute, et passent ainsi par toutes les positions ; il est fait pour effacer les écarts de marche dus aux positions verticales."@fr ;
+    skos:historyNote "Devised by Abraham-Louis Breguet; the Berner dictionary dates Breguet's tourbillon to 1801."@en,
+        "Conçu par Abraham-Louis Breguet ; le Berner date le tourbillon de Breguet de 1801."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Tourbillon"@en,
+        "Tourbillon"@fr ;
+    skos:scopeNote "Strictly speaking it is not a complication, since it gives no additional indication; usage nevertheless admits it as an exception, as it does the carrousel."@en,
+        "Au sens strict, ce n'est pas une complication, puisqu'il ne donne aucune indication supplémentaire ; l'usage l'admet pourtant par exception, comme le carrousel."@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+

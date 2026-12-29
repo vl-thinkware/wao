@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:inverted-pushers",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://italianwatchspotter.com/chronograph-pushers/?lang=en"
+        },
+        {
+          "@id": "https://oracleoftime.com/a-beginners-guide-to-chronograph-pusher-design/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Chronograph pushers whose whole head, and not just the stem that carries it, sinks into the case when pressed; they look like pump pushers turned upside down."
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs de chronographe dont la tête entière, et non la seule tige qui la porte, s'enfonce dans la boîte quand on les presse ; ils ont l'aspect de poussoirs à pompe retournés."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The French label is composed on the English one: no French name of these pushers was read. The Berner dictionary (entry 2714) and the Horopedia page on pushers do not name them."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé français est composé d'après l'anglais : aucun nom français de ces poussoirs n'a été lu. Le Berner (entrée 2714) et la page d'Horopedia sur les poussoirs ne les nomment pas."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Mulco Prima with the Valjoux 22 calibre; IWC Top Gun."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mulco Prima à calibre Valjoux 22 ; IWC Top Gun."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Inverted pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs inversés"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:pump-pushers"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A rare shape, which guides hold to be a variant of pump pushers."
+        },
+        {
+          "@language": "fr",
+          "@value": "Forme rare, que les guides tiennent pour une variante des poussoirs à pompe."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:pusher-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:inverted-pushers"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pusher types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de poussoirs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pump-pushers",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pump pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs à pompe"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:inverted-pushers"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

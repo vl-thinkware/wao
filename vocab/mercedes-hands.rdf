@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mercedes-hands">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/hands-time-guide-names-used-watch-hands"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V4_N9_A_Show_of_Hands.pdf"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-hand-style-guide-watch-education/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/review/affordable-vintage-citizen-52-0110/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2016/07/montres-proportions-rolex-patek-audemars/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Mercedes hand</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Aiguille Mercedes</skos:altLabel>
+    <skos:definition xml:lang="en">Handset whose hour hand carries, near its tip, a large open circle divided in three by spokes forming a star, and whose minute hand is straight; usually filled with luminous material.</skos:definition>
+    <skos:definition xml:lang="fr">Jeu d'aiguilles dont l'aiguille des heures porte, près de la pointe, un grand cercle ajouré partagé en trois par des branches en étoile, et dont l'aiguille des minutes est droite ; le plus souvent garnies de matière luminescente.</skos:definition>
+    <skos:example xml:lang="en">Rolex Explorer; Citizen 52-0110.</skos:example>
+    <skos:example xml:lang="fr">Rolex Explorer ; Citizen 52-0110.</skos:example>
+    <skos:historyNote xml:lang="en">The name comes from the likeness of the three-pointed star to the Mercedes-Benz emblem; the origin of the shape itself is not established.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le nom vient de la ressemblance de l'étoile à trois branches avec l'emblème de Mercedes-Benz ; l'origine de la forme elle-même n'est pas établie.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Mercedes hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles Mercedes</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Names the set formed by the hour and minute hands, not the shape of one hand; the seconds hand is not part of it.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Désigne le jeu que forment les aiguilles des heures et des minutes, non la forme d'une aiguille ; la trotteuse n'en fait pas partie.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-styles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mercedes-hands"/>
+    <skos:prefLabel xml:lang="en">Hand styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles d'aiguilles</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

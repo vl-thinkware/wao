@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ostrich-leather">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 950</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=950&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Ostrich_leather"/>
+    <dcterms:source rdf:resource="https://southafrica.co.za/ostrich-leather.html"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/watch-strap-review-52-revisiting-finwatchstraps/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">ostrich</skos:altLabel>
+    <skos:altLabel xml:lang="fr">autruche</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/leather"/>
+    <skos:definition xml:lang="en">Leather made from ostrich skin, recognisable by the small bumps left by the feather follicles, mostly on the back; leg leather, very sturdy, carries a pattern of its own.</skos:definition>
+    <skos:definition xml:lang="fr">Cuir tiré de la peau de l'autruche, reconnaissable aux petites bosses que laissent les follicules des plumes, surtout sur le dos ; le cuir des pattes, très résistant, porte un motif qui lui est propre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Ostrich leather</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cuir d'autruche</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/leather">
+    <skos:prefLabel xml:lang="en">Leather</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cuir</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

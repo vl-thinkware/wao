@@ -1,0 +1,171 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escapements",
+      "skos:hasTopConcept": {
+        "@id": "wav:double-virgule-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapements"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-virgule-escapement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1248",
+        "Encyclopédie, t. V, 1755, art. ÉCHAPPEMENT, p. 232 à 239",
+        "Lepaute, Traité d'horlogerie, éd. de 1767, chap. XIV, p. 191 à 211",
+        "Moinet, Nouveau traité général d'horlogerie, 1848, t. I, § 172 et 173, p. 208 et 209",
+        "Saunier, A Treatise on Modern Horology, trad. Tripplin et Rigg, 1887, § 111 et 580",
+        "Saunier, Traité d'horlogerie moderne, 1887, § 111 et 580"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://archive.org/details/in.ernet.dli.2015.220719"
+        },
+        {
+          "@id": "https://archive.org/details/nouveautraitgnr00moingoog"
+        },
+        {
+          "@id": "https://archive.org/details/traitdhorlogeri00saungoog"
+        },
+        {
+          "@id": "https://archive.org/details/traitedhorlogeri00lepa"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        },
+        {
+          "@id": "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ECHAPPEMENT"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "double hook escapement"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A frictional-rest escapement without a lever: the escape wheel has pins on both faces and passes between two comma-shaped pieces carried by the balance staff, one for each row of pins. The pins rest only in the hollows of the two pieces and push their arms in turn, one impulse at every swing."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à repos frottant, sans ancre : la roue porte des chevilles sur ses deux faces et passe entre deux pièces en forme de virgule portées par l'axe du balancier, une pour chaque rangée de chevilles. Les chevilles ne reposent que dans le creux des deux pièces et poussent leurs bras tour à tour, une impulsion à chaque alternance."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Two watchmakers claimed it. The Encyclopédie (1755) dates it to 1753 and reports that on 24 February 1754 the Académie royale des sciences declared Pierre-Augustin Caron, the future Beaumarchais, its true author, and his opponent an imitator. The opponent, Jean-André Lepaute, writes in his treatise that he found it at the beginning of 1753, for clocks first and then for watches. The Berner dictionary dates it to 1752 and reports the same judgement; Moinet (1848) attributes it to Lepaute. A second dispute, over its improvement, set Caron against Romilly. Which came first, this escapement or the virgule escapement, is not settled: the Berner dictionary puts the virgule first, Moinet gives both the same time."
+        },
+        {
+          "@language": "fr",
+          "@value": "Deux horlogers l'ont revendiqué. L'Encyclopédie (1755) le date de 1753 et rapporte que, le 24 février 1754, l'Académie royale des sciences déclara Pierre-Augustin Caron, le futur Beaumarchais, son véritable auteur, et son adversaire un imitateur. Cet adversaire, Jean-André Lepaute, écrit dans son traité l'avoir trouvé au commencement de 1753, pour les pendules d'abord, puis pour les montres. Le Berner le date de 1752 et rapporte le même jugement ; Moinet (1848) l'attribue à Lepaute. Une seconde dispute, sur son perfectionnement, opposa Caron à Romilly. Lequel est venu le premier, de cet échappement ou de l'échappement à virgule, n'est pas établi : le Berner met la virgule d'abord, Moinet leur donne la même époque."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:escapements"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double virgule escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à double virgule"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Each pin gives one impulse only, and the two rests are at the same distance from the centre; in the virgule escapement, one tooth gives both impulses and rests first outside the piece, then inside. The pins alternate from one face to the other, or go two to a tooth in the version claimed by Romilly. The Encyclopédie calls this escapement « échappement à virgules », and once « échappement à virgule », in the singular. 'Double hook escapement' is the name used in the English translation of Saunier (1887)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Chaque cheville ne donne qu'une impulsion, et les deux repos se font à égale distance du centre ; dans l'échappement à virgule, une même dent donne les deux impulsions et repose d'abord à l'extérieur de la pièce, puis à l'intérieur. Les chevilles alternent d'une face à l'autre, ou vont par deux sur chaque dent dans la version que revendiquait Romilly. L'Encyclopédie nomme cet échappement « échappement à virgules », et une fois « échappement à virgule », au singulier. En anglais, « double hook escapement » est le nom employé par la traduction de Saunier (1887)."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:escapements"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

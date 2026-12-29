@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-night-indicator">
+    <skos:prefLabel xml:lang="en">Day-night indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication jour/nuit</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/disc">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1172</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1172&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1172&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/disc"/>
+    <dcterms:source rdf:resource="https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/disque"/>
+    <dcterms:source rdf:resource="https://www.patek.com/en/glossary"/>
+    <dcterms:source rdf:resource="https://www.patek.com/fr/glossaire"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">disk</skos:altLabel>
+    <skos:definition xml:lang="en">Round, flat, thin part, solid or ring-shaped, that turns under the dial or at its surface and carries an indication, read through an aperture or against a fixed mark or scale.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce ronde, plate et mince, pleine ou en anneau, qui tourne sous le cadran ou à sa surface et porte une indication ; celle-ci se lit à travers un guichet, ou en regard d'un repère ou d'une graduation fixes.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+    <skos:scopeNote xml:lang="en">Generic term for the discs named after their function: date disc, day disc, month disc, moon-phase disc, 24-hour disc, city disc. The term also covers a disc with no name of its own: that of the day-night indicator, that of a tide indicator, that carrying the starry sky of a star chart. Does not cover tool discs (polishing disc, dividing plate), which the Berner dictionary places under the same headword.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Générique des disques nommés par leur fonction : disque des quantièmes, disque des jours, disque des mois, disque de phase de lune, disque des 24 heures, disque des villes. Le terme couvre aussi un disque qui n'a pas de nom propre : celui de l'indication jour/nuit, celui d'un indicateur de marées, celui qui porte le ciel étoilé d'une voûte céleste. Ne couvre pas les disques d'outillage (disque à polir, disque diviseur), que le Berner range sous la même vedette.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/city-disc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <skos:prefLabel xml:lang="en">City disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des villes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date-disc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <skos:prefLabel xml:lang="en">Date disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des quantièmes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aperture">
+    <skos:prefLabel xml:lang="en">Aperture</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guichet</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-disc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <skos:prefLabel xml:lang="en">24-hour disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des 24 heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales-and-graduations">
+    <skos:prefLabel xml:lang="en">Scales and graduations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduations et échelles</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/jumping-hour">
+    <skos:prefLabel xml:lang="en">Jumping hour</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Heure sautante</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sky-chart">
+    <skos:prefLabel xml:lang="en">Star chart</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Voûte céleste</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-disc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <skos:prefLabel xml:lang="en">Month disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des mois</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/moon-phase-disc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <skos:prefLabel xml:lang="en">Moon-phase disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque de phase de lune</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-disc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <skos:prefLabel xml:lang="en">Day disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des jours</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tide-indicator">
+    <skos:prefLabel xml:lang="en">Tide indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de marées</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

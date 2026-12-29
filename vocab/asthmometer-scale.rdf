@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/asthmometer-scale">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 239</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://angelus-watches.com/collections/la-fabrique/chronographe-medical-x-massena-lab/"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=239&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=239&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">asthmometer</skos:altLabel>
+    <skos:altLabel xml:lang="en">asthmometric scale</skos:altLabel>
+    <skos:altLabel xml:lang="fr">asthmomètre</skos:altLabel>
+    <skos:definition xml:lang="en">Scale that gives the rate of respiration in breaths per minute: with the chronograph running, one counts the number of breaths for which the scale is calculated, its base, and reads the rate against the stopped hand.</skos:definition>
+    <skos:definition xml:lang="fr">Échelle qui donne la cadence de la respiration en respirations par minute : chronographe lancé, on compte le nombre de respirations pour lequel l'échelle est calculée, sa base, et on lit la cadence en regard de l'aiguille arrêtée.</skos:definition>
+    <skos:example xml:lang="en">Asthmometer scale of the Angelus Chronographe Médical, based on five breaths and graduated from 40 to 10 breaths per minute.</skos:example>
+    <skos:example xml:lang="fr">Échelle asthmométrique de l'Angelus Chronographe Médical, calculée sur cinq respirations et graduée de 40 à 10 respirations par minute.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Asthmometer scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle asthmométrique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pulsometer-scale"/>
+    <skos:scopeNote xml:lang="en">Same principle as the pulsometer scale. The number of breaths to count is given by 'scale base'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Même principe que l'échelle pulsométrique. Le nombre de respirations à compter se dit par « base de l'échelle ».</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pulsometer-scale">
+    <skos:prefLabel xml:lang="en">Pulsometer scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle pulsométrique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/asthmometer-scale"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/asthmometer-scale"/>
+    <skos:prefLabel xml:lang="en">Scales</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelles</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

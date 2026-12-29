@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:scales",
+      "skos:hasTopConcept": {
+        "@id": "wav:logarithmic-scale"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:logarithmic-scale",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1250",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        },
+        {
+          "@id": "https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"
+        },
+        {
+          "@id": "https://osgalleries.org/journal/pdf_files/24.1/V24.1P10.pdf"
+        },
+        {
+          "@id": "https://www.breitling.com/bs-en/icons/navitimer"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "slide rule"
+        },
+        {
+          "@language": "en",
+          "@value": "slide-rule scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "règle à calcul"
+        },
+        {
+          "@language": "fr",
+          "@value": "échelle de règle à calcul"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Circular scale whose divisions follow the logarithm of the numbers and which forms a slide rule with a second scale of the same kind, one fixed and the other rotating: by setting two values against each other, one multiplies, divides, converts units, and works out a speed, a distance or a fuel consumption."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle circulaire dont les divisions suivent le logarithme des nombres et qui forme, avec une seconde échelle semblable, l'une fixe et l'autre tournante, une règle à calcul : en mettant deux valeurs en regard, on multiplie, on divise, on convertit des unités, on calcule une vitesse, une distance ou une consommation."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Logarithmic slide rule of the Breitling Chronomat of the 1940s, taken up on the rotating bezel of the Navitimer; Sinn 903."
+        },
+        {
+          "@language": "fr",
+          "@value": "Règle à calcul logarithmique des Breitling Chronomat des années 1940, reprise sur la lunette tournante de la Navitimer ; Sinn 903."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Logarithmic scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle logarithmique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The concept names one scale, not the pair. A circular slide rule needs two: one on the rotating bezel, the other, fixed, inside it; each support carries its own. The Berner dictionary lists the 'logarithmic scale' among the scales."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le concept nomme une échelle, non la paire. Une règle à calcul circulaire en demande deux : l'une sur la lunette tournante, l'autre, fixe, à l'intérieur de celle-ci ; chaque support porte la sienne. Le Berner cite l'« échelle logarithmique » parmi les échelles."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

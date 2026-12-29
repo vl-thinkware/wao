@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:automatic-movement skos:broader wav:mechanical-movement ;
+    skos:prefLabel "Automatic movement"@en,
+        "Mouvement automatique"@fr .
+
+wav:hand-wound-movement skos:broader wav:mechanical-movement ;
+    skos:prefLabel "Hand-wound movement"@en,
+        "Mouvement à remontage manuel"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:barrel skos:prefLabel "Barrel"@en,
+        "Barillet"@fr .
+
+wav:mechanical-oscillator skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr .
+
+wav:movement-types skos:hasTopConcept wav:mechanical-movement ;
+    skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr .
+
+wav:mechanical-movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1872",
+        "Berner, éd. FH, entrée 2282" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1872&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=fr>,
+        <https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/>,
+        <https://monochrome-watches.com/how-mechanical-watches-are-wound-a-comprehensive-guide-to-self-winding-and-manual-movements/>,
+        <https://sellita.ch/images/documents/Catalogue2024_ENG.pdf>,
+        <https://www.fhs.swiss/fre/statistics.html>,
+        <https://www.hamiltonwatch.com/fr-fr/watch-movement-guide>,
+        <https://www.longines.com/universe/blog/exploring-the-varied-movements-of-watches> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "mechanical watch movement"@en,
+        "mouvement de montre mécanique"@fr ;
+    skos:definition "A movement that draws its energy from a mainspring housed in a barrel and whose rate is regulated by a mechanical oscillator, most often a balance and balance spring."@en,
+        "Mouvement qui tire son énergie d'un ressort moteur logé dans un barillet et dont la marche est réglée par un oscillateur mécanique, le plus souvent un balancier-spiral."@fr ;
+    skos:inScheme wav:movement-types ;
+    skos:prefLabel "Mechanical movement"@en,
+        "Mouvement mécanique"@fr ;
+    skos:scopeNote "A generic type: a calibre whose winding system is stated receives the more specific type, 'Hand-wound movement' or 'Automatic movement'. A spring-driven movement regulated by a mechanical oscillator of another kind than the balance and balance spring also receives this type, through the generic value 'Mechanical oscillator'."@en,
+        "Type générique : un calibre dont le remontage est dit reçoit le type plus précis, « Mouvement à remontage manuel » ou « Mouvement automatique ». Un mouvement à ressort réglé par un oscillateur mécanique d'un autre genre que le balancier-spiral reçoit aussi ce type, par la valeur générique « Oscillateur mécanique »."@fr ;
+    skos:topConceptOf wav:movement-types ;
+    wao:definingValue wav:barrel,
+        wav:mechanical-oscillator .
+

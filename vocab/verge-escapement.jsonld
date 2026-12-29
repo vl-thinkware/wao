@@ -1,0 +1,194 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escapements",
+      "skos:hasTopConcept": {
+        "@id": "wav:verge-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapements"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:verge-escapement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 3427",
+        "Britten, Old Clocks and Watches and their Makers, 1899, p. 344",
+        "Encyclopédie, t. V, 1755, art. ÉCHAPPEMENT, p. 232 à 239",
+        "Glasgow, Watch and Clock Making, 1885, § 84, p. 124",
+        "Reid, Treatise on Clock and Watch Making, Philadelphie, 1832, p. 172 et 173",
+        "Saunier, A Treatise on Modern Horology, trad. Tripplin et Rigg, 1887, § 141, p. 54",
+        "Saunier, Traité d'horlogerie moderne, 3e éd., 1887, § 141, p. 54"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://archive.org/details/frick-31072003413285"
+        },
+        {
+          "@id": "https://archive.org/details/in.ernet.dli.2015.220719"
+        },
+        {
+          "@id": "https://archive.org/details/traitdhorlogeri00saungoog"
+        },
+        {
+          "@id": "https://archive.org/details/treatiseonclock02reidgoog"
+        },
+        {
+          "@id": "https://archive.org/details/watchandclockma00glasgoog"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3427&lang=fr"
+        },
+        {
+          "@id": "https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ECHAPPEMENT"
+        },
+        {
+          "@id": "https://horopedia.org/fr/sonnerie-detente/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "crown-wheel escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "échappement à roue de rencontre"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The oldest mechanical escapement: a crown-shaped escape wheel pushes in turn on two pallets carried by an arbor, the verge, which makes the balance or foliot oscillate."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le plus ancien échappement mécanique : une roue de rencontre, dentée comme une couronne, pousse tour à tour deux palettes portées par un axe, la verge, qui fait osciller le balancier ou le foliot."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Its inventor is not known (Glasgow, 1885). It was the only escapement of clocks until the time of Huygens, in the seventeenth century (Saunier), and in 1755 it was still the most common one in watches (Encyclopédie). The Berner dictionary, which notes its limited accuracy, has it used in watches until about 1830. Other authors have it made for longer: in the canton of Berne, according to the English translation of Saunier, and in London, in Clerkenwell, until 1882, according to Britten (1899)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Son inventeur n'est pas connu (Glasgow, 1885). Il fut le seul échappement des horloges jusqu'au temps de Huygens, au XVIIe siècle (Saunier), et il était encore en 1755 le plus commun dans les montres (Encyclopédie). Le Berner, qui le dit peu précis, le fait employer dans les montres jusque vers 1830. D'autres auteurs le font fabriquer plus longtemps : dans le canton de Berne, selon la traduction anglaise de Saunier, et à Londres, à Clerkenwell, jusqu'en 1882, selon Britten (1899)."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:escapements"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Verge escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à verge"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:escapements"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:verge",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:verge-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Verge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Verge"
+        }
+      ]
+    }
+  ]
+}

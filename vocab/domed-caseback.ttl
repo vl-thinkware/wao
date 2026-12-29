@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-caseback-faces skos:member wav:domed-caseback ;
+    skos:prefLabel "Face of the caseback: flat or domed"@en,
+        "Face du fond : plate ou bombée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:caseback-profiles skos:hasTopConcept wav:domed-caseback ;
+    skos:prefLabel "Caseback profiles"@en,
+        "Profils du fond"@fr .
+
+wav:domed-caseback a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 401" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=401&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/>,
+        <https://www.lesrhabilleurs.com/2025/06/echo-neutra-1956-chronograph-white/>,
+        <https://www.lesrhabilleurs.com/2025/10/lorier-olympia-series-ii/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Convex back standing proud of the middle, often to make room for a rotor."@en,
+        "Fond convexe qui dépasse de la carrure, souvent pour loger une masse oscillante."@fr ;
+    skos:example "'Bubbleback' case of the Rolex Oyster Perpetual (1933), whose protruding back makes room for the rotor (Monochrome)."@en,
+        "Boîte « Bubbleback » de la Rolex Oyster Perpetual (1933), dont le fond saillant donne sa place au rotor (Monochrome)."@fr ;
+    skos:inScheme wav:caseback-profiles ;
+    skos:prefLabel "Domed caseback"@en,
+        "Fond bombé"@fr ;
+    skos:topConceptOf wav:caseback-profiles .
+

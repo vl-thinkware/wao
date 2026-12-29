@@ -1,0 +1,74 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:frequencyHz rdfs:label "oscillator frequency (Hz)"@en,
+        "fréquence de l'oscillateur (Hz)"@fr ;
+    wao:aboutPart wav:regulating-organ .
+
+wao:frequencyVph rdfs:label "frequency (vph)"@en,
+        "fréquence (alt/h)"@fr ;
+    wao:aboutPart wav:regulating-organ .
+
+wao:timeBase rdfs:label "time base"@en,
+        "base de temps"@fr ;
+    wao:aboutPart wav:regulating-organ .
+
+wav:mechanical-oscillator iso-thes:broaderGeneric wav:regulating-organ ;
+    skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr .
+
+wav:quartz-resonator iso-thes:broaderGeneric wav:regulating-organ ;
+    skos:prefLabel "Quartz resonator"@en,
+        "Résonateur à quartz"@fr .
+
+wav:time-bases skos:prefLabel "Time bases"@en,
+        "Bases de temps"@fr ;
+    wao:aboutPart wav:regulating-organ .
+
+wav:tuning-fork iso-thes:broaderGeneric wav:regulating-organ ;
+    skos:prefLabel "Tuning fork"@en,
+        "Diapason"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapement-oscillator skos:prefLabel "Escapement and oscillator assembly"@en,
+        "Ensemble échappement-oscillateur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:regulating-organ a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2414",
+        "Berner, éd. FH, entrée 2875",
+        "Berner, éd. FH, entrée 2919" ;
+    dcterms:source <https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2919&lang=fr>,
+        <https://www.montres-passion.fr/emera-sentinel-sv1-titane/> ;
+    iso-thes:broaderPartitive wav:escapement-oscillator ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "time base"@en,
+        "base de temps"@fr,
+        "organe régulateur"@fr ;
+    skos:definition "The organ whose oscillations, of stable period, divide time and set the rate of the watch: a mechanical oscillator (most often the balance and balance spring; the pendulum in a clock), a tuning fork or a quartz resonator."@en,
+        "Organe dont les oscillations, de période stable, divisent le temps et fixent la marche de la montre : oscillateur mécanique (le balancier-spiral le plus souvent ; le pendule dans une horloge), diapason ou résonateur à quartz."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Regulating organ"@en,
+        "Organe réglant"@fr .
+

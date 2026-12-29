@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:18k-white-gold a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2405" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr>,
+        <https://magmontres.fr/montres-or-blanc/>,
+        <https://static.patek.com/pdf/pressreleases/en/2016_PatekPhilippe_Annual_Calendar_Ref_5396.pdf>,
+        <https://static.patek.com/pdf/pressreleases/fr/2016_PatekPhilippe_Annual_Calendar_Ref_5396.pdf>,
+        <https://www.fratellowatches.com/in-depth-researching-the-vintage-movado-museum-watch/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "18K white gold"@en,
+        "or blanc 18 carats"@fr ;
+    skos:broader wav:18k-gold,
+        wav:white-gold ;
+    skos:definition "An 18-carat gold alloy (750 parts per thousand) whitened by one or more white metals."@en,
+        "Alliage d'or à 18 carats (750 millièmes), blanchi par un ou plusieurs métaux blancs."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "18-carat white gold"@en,
+        "Or gris 18 carats"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:18k-gold skos:prefLabel "18-carat gold"@en,
+        "Or 18 carats"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:white-gold skos:prefLabel "White gold"@en,
+        "Or gris"@fr .
+

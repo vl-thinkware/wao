@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gasket">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1664</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1921</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1664&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1921&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">seal</skos:altLabel>
+    <skos:altLabel xml:lang="fr">joint d'étanchéité</skos:altLabel>
+    <skos:definition xml:lang="en">Flexible part, of elastomer, plastic or sometimes metal, that makes the case water-resistant where its parts meet: it is compressed between the middle and the back or the bezel, or at the crystal, the crown or the pushers. Most often it is an O-ring.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce souple, en élastomère, en plastique ou parfois en métal, qui rend la boîte étanche là où ses éléments se rejoignent : elle est serrée entre la carrure et le fond ou la lunette, ou bien à la glace, à la couronne ou aux poussoirs. Le plus souvent, c'est un joint torique.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Gasket</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Joint</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

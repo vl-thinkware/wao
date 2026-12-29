@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-bases">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tuning-fork"/>
+    <skos:prefLabel xml:lang="en">Time bases</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bases de temps</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the organs that give a movement its time base, by their principle: balance and balance spring, quartz resonator, tuning fork, and a generic value, the mechanical oscillator. The balance and balance spring is a mechanical oscillator, and has its own value, 'Balance and balance spring', which is more specific; the generic value states only that the oscillator is mechanical, without saying which, and it is the only value for a mechanical oscillator of another kind, such as the flexible one-piece silicon oscillator that takes the place of balance and balance spring. That oscillator has no value of its own: it has no generic name established in both languages, only circumlocutions and house names. All four concepts are also members of the 'Watch parts' thesaurus. The time base does not state the energy source, which belongs to the 'Energy sources' scheme: a spring-driven movement may have a quartz crystal as its time base, and a balance and balance spring may be kept oscillating by a battery. The usual name of a movement (mechanical, automatic, quartz) is therefore not read from the time base alone: it is computed by crossing it with the energy source and the winding system, and belongs to the 'Movement types' scheme. The 'time base' property takes its values from this scheme. Alternative value: only one per calibre.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les organes qui donnent à un mouvement sa base de temps, selon leur principe : balancier-spiral, résonateur à quartz, diapason, et une valeur générique, l'oscillateur mécanique. Le balancier-spiral est un oscillateur mécanique, et a sa propre valeur, « Balancier-spiral », plus précise ; la valeur générique dit seulement que l'oscillateur est mécanique, sans dire lequel, et elle est la seule valeur pour un oscillateur mécanique d'un autre genre, tel l'oscillateur flexible en silicium, d'une seule pièce, qui tient lieu de balancier et de spiral. Cet oscillateur n'a pas de valeur propre : il n'a pas de nom générique établi dans les deux langues, seulement des périphrases et des noms de maison. Les quatre concepts sont aussi des membres du thésaurus « Composants de la montre ». La base de temps ne dit pas la source d'énergie, qui relève du schéma « Sources d'énergie » : un mouvement à ressort peut avoir un quartz pour base de temps, et un balancier-spiral peut être entretenu par une pile. Le nom courant d'un mouvement (mécanique, automatique, à quartz) ne se lit donc pas dans la base de temps seule : il se calcule en la croisant avec la source d'énergie et le remontage, et relève du schéma « Types de mouvement ». La propriété « base de temps » y prend ses valeurs. Valeur alternative : une seule par calibre.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/regulating-organ"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tuning-fork">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:prefLabel xml:lang="en">Tuning fork</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Diapason</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-spring-oscillator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:prefLabel xml:lang="en">Balance and balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier-spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-resonator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:prefLabel xml:lang="en">Quartz resonator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonateur à quartz</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulating-organ">
+    <skos:prefLabel xml:lang="en">Regulating organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe réglant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#timeBase">
+    <rdfs:label xml:lang="en">time base</rdfs:label>
+    <rdfs:label xml:lang="fr">base de temps</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-oscillator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:prefLabel xml:lang="en">Mechanical oscillator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Oscillateur mécanique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

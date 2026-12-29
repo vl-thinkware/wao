@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fire-gilding">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gilding"/>
+    <skos:prefLabel xml:lang="en">Fire gilding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dorure au mercure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gilding">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1024</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1191</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1192</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1195</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 98</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1024&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1191&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1192&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1195&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=98&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/chopard-luc-qualite-fleurier-20th-anniversary-edition-yellow-gold-review-price/"/>
+    <dcterms:source rdf:resource="https://www.vintagewatchstraps.com/movements.php"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">gilding</skos:altLabel>
+    <skos:altLabel xml:lang="en">gilt</skos:altLabel>
+    <skos:altLabel xml:lang="fr">dorage</skos:altLabel>
+    <skos:definition xml:lang="en">Covered with a thin layer of gold, deposited by electrolysis, chemically, as leaf, in a vacuum or, formerly, by an amalgam whose mercury was driven off by heat; a common treatment of the plates and bridges of old movements.</skos:definition>
+    <skos:definition xml:lang="fr">Recouvert d'une fine couche d'or, déposée par électrolyse, par voie chimique, à la feuille, sous vide ou, autrefois, par un amalgame dont le mercure était chassé par la chaleur ; traitement courant des platines et des ponts de mouvements anciens.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Gilded</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Doré</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/gold-plated"/>
+    <skos:scopeNote xml:lang="en">A treatment of a movement or exterior part. The process of so-called 'gilt' dials, in which the metal is left in reserve under a dark galvanic deposit, is not gilding: it is described separately.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Traitement d'une pièce du mouvement ou de l'habillage. Le procédé des cadrans dits « gilt », où le métal est réservé sous un dépôt galvanique sombre, n'est pas une dorure : il se décrit à part.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gold-plated">
+    <skos:prefLabel xml:lang="en">Gold-plated</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Plaqué or galvanique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/gilding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-treatments">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gilding"/>
+    <skos:prefLabel xml:lang="en">Surface treatments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Traitements de surface</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

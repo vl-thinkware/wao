@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exclusive-crystal-profiles",
+      "skos:member": {
+        "@id": "wav:domed-crystal"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Profile of the crystal: flat or domed"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profil de la glace : plate ou bombée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-domed-crystal",
+      "skos:broader": {
+        "@id": "wav:domed-crystal"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-domed crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace double bombée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crystal-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:domed-crystal"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes de glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:domed-crystal",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1679",
+        "Berner, éd. FH, entrée 401"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=401&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"
+        },
+        {
+          "@id": "https://wornandwound.com/review/affordable-vintage-ow-caribbean-1000/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-baltic-hms-002-silver-an-affordable-looker-with-a-sector-dial/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "high-domed crystal"
+        },
+        {
+          "@language": "en",
+          "@value": "highly domed crystal"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Convex crystal, higher at the centre than at the edge; a common shape for vintage acrylic crystals."
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace convexe, plus haute au centre qu'au bord ; forme courante des glaces acryliques anciennes."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Domed crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace bombée"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The degree of doming is not distinguished, for want of a threshold: a crystal described as highly domed or ultra-domed remains a domed crystal."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le degré du bombé n'est pas distingué, faute de seuil : une glace dite très bombée (en anglais « highly domed », « ultra-domed ») reste une glace bombée."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

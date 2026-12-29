@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pallet-stone">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2453</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2453&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/pallet-fork"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Each of the two stones of the pallet fork (usually ruby, sometimes sapphire or garnet), called the entry pallet and the exit pallet: it locks the escape-wheel teeth in its turn and receives their impulse on an inclined plane, and it spares the fork from wear.</skos:definition>
+    <skos:definition xml:lang="fr">Chacune des deux pierres de l'ancre (rubis le plus souvent, parfois saphir ou grenat), dites palette d'entrée et palette de sortie : elle arrête à son tour les dents de la roue d'échappement et reçoit leur impulsion sur un plan incliné, et elle épargne l'usure à l'ancre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Pallet stone</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Palette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pallet-pin">
+    <skos:prefLabel xml:lang="en">Pallet pin</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cheville d'ancre</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pallet-stone"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pallet-fork">
+    <skos:prefLabel xml:lang="en">Pallet fork</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ancre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

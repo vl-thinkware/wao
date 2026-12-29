@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/spiral-tachymeter-scale">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/2021-omega-speedmaster-chronoscope-collection-hands-on-review-price/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/montblanc-presente-deux-nouveaux-modeles-de-la-collection-montblanc-1858/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-watch-face-gilt-dials/"/>
+    <dcterms:source rdf:resource="https://thewatchobserver.ouest-france.fr/actualites-montres/une-nouvelle-speedmaster-chronoscope-pour-lancer-le-compte-a-rebours-des-100-jours-avant-paris-2024/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/the-most-hypnotising-snail-dials-you-can-buy-now/"/>
+    <dcterms:source rdf:resource="https://www.omegawatches.com/en-us/watches/speedmaster/two-counters/chronoscope/product"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">snail tachymeter scale</skos:altLabel>
+    <skos:altLabel xml:lang="en">spiral tachymetre</skos:altLabel>
+    <skos:altLabel xml:lang="fr">tachymètre en colimaçon</skos:altLabel>
+    <skos:altLabel xml:lang="fr">échelle tachymétrique en spirale</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/tachymeter-scale"/>
+    <skos:definition xml:lang="en">Tachymeter scale drawn as a spiral or as several concentric circles, most often at the centre of the dial, which extends the reading beyond the first turn of the chronograph hand, and so towards speeds below 60 units per hour.</skos:definition>
+    <skos:definition xml:lang="fr">Échelle tachymétrique tracée en spirale ou en plusieurs cercles concentriques, le plus souvent au centre du cadran, qui prolonge la lecture au-delà du premier tour de l'aiguille de chronographe, donc vers les vitesses inférieures à 60 unités par heure.</skos:definition>
+    <skos:example xml:lang="en">Central scale on two levels of the Omega Speedmaster Chronoscope, from 60 to 20 units per hour, for a journey of up to three minutes.</skos:example>
+    <skos:example xml:lang="fr">Échelle centrale sur deux niveaux de l'Omega Speedmaster Chronoscope, de 60 à 20 unités par heure, pour un trajet de trois minutes au plus.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Spiral tachymeter scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle tachymétrique en colimaçon</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A criterion of layout, which depends neither on the highest value nor on the inscription.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Critère de tracé, qui ne dépend ni de la valeur la plus haute ni de l'inscription.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales">
+    <skos:prefLabel xml:lang="en">Scales</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelles</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tachymeter-scale">
+    <skos:prefLabel xml:lang="en">Tachymeter scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle tachymétrique</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

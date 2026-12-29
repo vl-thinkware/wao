@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tactile-display">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 32</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=32&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Display in which the time is read by touch, from raised marks on the dial or from an arrow outside the case.</skos:definition>
+    <skos:definition xml:lang="fr">Affichage où l'heure se lit au toucher, par des repères en relief sur le cadran ou par une flèche extérieure à la boîte.</skos:definition>
+    <skos:example xml:lang="en">Breguet's tact watch (montre à tact), invented in 1798 according to the Berner dictionary; watch for the blind.</skos:example>
+    <skos:example xml:lang="fr">Montre à tact de Breguet, inventée en 1798 selon le Berner ; montre pour aveugle.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Tactile display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage à lecture tactile</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/use-by-blind-people"/>
+    <skos:scopeNote xml:lang="en">The touch-controlled watch (French 'montre tactile') is another thing: there, a finger on a key or on the screen operates the functions, whereas this value concerns the reading of the time, not the operation of the watch. A watch with hands made to be read by touch is classed here, not under 'Analogue display': the Berner dictionary places watches for the blind among the displays read by touch. For whom the watch is intended is stated by the use.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La montre dite tactile est autre chose : le doigt, sur une touche ou sur l'écran, y commande les fonctions, alors qu'il s'agit ici de la lecture de l'heure, non de la commande de la montre. Une montre à aiguilles faite pour être lue au toucher se range ici, non sous « Affichage analogique » : le Berner range les montres pour aveugles parmi les affichages à lecture tactile. À qui la montre est destinée se dit par l'usage.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/use-by-blind-people">
+    <skos:prefLabel xml:lang="en">Use by blind people</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Usage par les personnes aveugles</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/tactile-display"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/display-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tactile-display"/>
+    <skos:prefLabel xml:lang="en">Display types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'affichage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+</rdf:RDF>

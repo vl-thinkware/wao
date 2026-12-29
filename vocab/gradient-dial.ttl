@@ -1,0 +1,33 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:gradient-dial a skos:Concept ;
+    dcterms:source <https://quillandpad.com/2022/01/15/5-of-the-coolest-gray-dials-from-breguet-iwc-chopard-glashutte-original-and-tutima-to-celebrate-ultimate-gray-as-a-pantone-2021-color-of-the-year-reprise/>,
+        <https://timeandtidewatches.com/dial-finishing-techniques/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "fumé"@en,
+        "smoked"@en,
+        "fumé"@fr ;
+    skos:definition "Colour that changes gradually across the dial, usually darkening towards the edge."@en,
+        "Couleur qui varie progressivement sur le fond du cadran, le plus souvent en fonçant vers le bord."@fr ;
+    skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Gradient"@en,
+        "Dégradé"@fr ;
+    skos:topConceptOf wav:colour-schemes .
+
+wav:colour-schemes skos:hasTopConcept wav:gradient-dial ;
+    skos:prefLabel "Colour schemes"@en,
+        "Combinaisons de couleurs"@fr .
+

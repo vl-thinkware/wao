@@ -1,0 +1,249 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escapements",
+      "skos:hasTopConcept": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapements"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:swiss-lever-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:broader": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Swiss lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre suisse"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:english-lever-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:broader": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "English lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre anglaise"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lever-escapement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 124",
+        "Berner, éd. FH, entrée 1248"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=124&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An escapement in which an intermediate part, the lever (pallet fork), releases the escape wheel at each swing and passes its impulse to the balance through the roller. The Swiss lever, the English lever, the co-axial and the pin-pallet escapement are kinds of it; the cylinder, detent and verge escapements are not."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement dans lequel une pièce intermédiaire, l'ancre, libère la roue d'échappement à chaque alternance et transmet son impulsion au balancier par le plateau. Ancre suisse, ancre anglaise, co-axial et échappement à chevilles en sont des sortes ; le cylindre, la détente et la verge n'en sont pas."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:escapements"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "As a value, it states a lever escapement and nothing more: what 'lever escapement' says of a calibre, without specifying the kind."
+        },
+        {
+          "@language": "fr",
+          "@value": "Comme valeur, il dit un échappement à ancre et rien de plus : ce que « échappement à ancre » dit d'un calibre, sans préciser la sorte."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:escapements"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:co-axial-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:broader": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Co-axial escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement co-axial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pin-pallet-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:broader": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pin-pallet escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à chevilles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:roller",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roller"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plateau"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:pallet-fork",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pallet fork"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ancre"
+        }
+      ]
+    }
+  ]
+}

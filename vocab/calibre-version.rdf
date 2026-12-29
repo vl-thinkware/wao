@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calibre-version">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">calibre version</skos:altLabel>
+    <skos:altLabel xml:lang="en">version</skos:altLabel>
+    <skos:altLabel xml:lang="fr">version</skos:altLabel>
+    <skos:altLabel xml:lang="fr">version du calibre</skos:altLabel>
+    <skos:definition xml:lang="en">A derivation in which the derived calibre is a successive state of the source calibre, under the same number, which the maker most often marks with a suffix: a part, a material or a dimension changes from one state to the next, while the base designation stays.</skos:definition>
+    <skos:definition xml:lang="fr">Dérivation dans laquelle le calibre dérivé est un état successif du calibre source, sous le même numéro, que le fabricant distingue le plus souvent par un suffixe : une pièce, une matière ou une cote change d'un état à l'autre, la désignation de base reste.</skos:definition>
+    <skos:example xml:lang="en">ETA 2824 (1971), 2824-1 (1979) and 2824-2 (1982), which differ in jewel count and in the keyless works (Monochrome).</skos:example>
+    <skos:example xml:lang="en">ETA 6497-1 and 6497-2: the second, raised to 21,600 vibrations per hour, coexisted with the first (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">ETA 2824 (1971), 2824-1 (1979) et 2824-2 (1982), qui diffèrent par le nombre de rubis et par le mécanisme de remontoir (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">ETA 6497-1 et 6497-2 : la seconde, portée à 21 600 alternances par heure, a coexisté avec la première (Monochrome).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+    <skos:prefLabel xml:lang="en">Version of a calibre</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Version d'un calibre</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/calibre-evolution"/>
+    <skos:scopeNote xml:lang="en">The source of a version is the calibre under its base designation, not the version that precedes it: the versions of one calibre are siblings, and their order is that of the dates at which they appear. The source calibre carries only what holds for all its versions; each version carries what is specific to it, the first state included, which is described as a version as soon as it has a feature of its own. Two versions may be produced side by side for a time: it is the order in which the states appear that makes a version, not the end of the previous state. When production is resumed after a stop, under the same designation and even with no suffix, the calibre made again is the same calibre if nothing in it has changed, and a version of it, a successive state like the others, as soon as it has a feature of its own; neither the length of the stop nor the factory that makes it counts, since the maker is the company that designates the calibre. The same holds when another company has taken the calibre over from its maker; a company that reproduces it on its own account, without having taken it over, makes a clone of it, even if it keeps the old number. A suffix that marks an indication or a function added or removed does not designate a version but a modification. A calibre that receives a new number is not a version but an evolution. Nor is an openworked or skeleton movement that keeps the number and the functions of the calibre: it is an execution, even when it was introduced later.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La source d'une version est le calibre sous sa désignation de base, non la version qui la précède : les versions d'un même calibre sont sœurs, et leur ordre est celui de leurs dates d'apparition. Le calibre source ne porte que ce qui vaut pour toutes ses versions ; chaque version porte ce qui lui est propre, y compris le premier état, qui se décrit comme une version dès qu'il a un trait en propre. Deux versions peuvent être produites un temps côte à côte : c'est l'ordre d'apparition des états qui fait la version, non l'arrêt de l'état précédent. Quand la production reprend après un arrêt, sous la même désignation et même sans suffixe, le calibre produit de nouveau est le même calibre si rien n'y a changé, et une version de ce calibre, état successif comme les autres, dès qu'il a un trait en propre ; ni la durée de l'arrêt ni la fabrique qui le produit ne comptent, puisque le fabricant est l'entreprise qui désigne le calibre. Il en va de même quand une autre entreprise a repris le calibre à son fabricant ; celle qui le reproduit pour son propre compte, sans l'avoir repris, en fait un clone, même si elle garde l'ancien numéro. Un suffixe qui marque une indication ou une fonction ajoutée ou retirée ne désigne pas une version mais une modification. Un calibre qui reçoit un nouveau numéro n'est pas une version, mais une évolution. Un mouvement ajouré ou squelette qui garde le numéro et les fonctions du calibre n'en est pas une non plus : c'est une exécution, même quand il est lancé plus tard.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calibre-evolution">
+    <skos:prefLabel xml:lang="en">In-house evolution</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Évolution maison</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/calibre-version"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/derivation-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/calibre-version"/>
+    <skos:prefLabel xml:lang="en">Derivation types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de dérivation</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

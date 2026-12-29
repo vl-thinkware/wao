@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:14k-pink-gold skos:broader wav:pink-gold ;
+    skos:prefLabel "14-carat pink gold"@en,
+        "Or rose 14 carats"@fr .
+
+wav:18k-pink-gold skos:broader wav:pink-gold ;
+    skos:prefLabel "18-carat pink gold"@en,
+        "Or rose 18 carats"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:gold skos:prefLabel "Gold"@en,
+        "Or"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:pink-gold a skos:Concept ;
+    dcterms:source <https://en.worldtempus.com/article/watches/trends-and-style/gold-watches-all-that-glitters-19515.html>,
+        <https://monochrome-watches.com/glossary/pink-gold/>,
+        <https://monochrome-watches.com/h-moser-cie-streamliner-tourbillon-vantablack-red-gold-introducing-specs-price/>,
+        <https://passion-horlogere.com/blancpain-presente-une-nouvelle-ladybird-colors/>,
+        <https://www.fratellowatches.com/a-guide-to-omegas-exclusive-gold-alloys-moonshine-sedna-canopus-bronze-gold/>,
+        <https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/>,
+        <https://www.montres-passion.fr/les-materiaux-de-l-horlogerie/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Red gold"@en,
+        "Rose gold"@en,
+        "or rouge"@fr ;
+    skos:broader wav:gold ;
+    skos:definition "A gold alloy whose pink to red colour comes from the copper in it; it most often holds a little silver too."@en,
+        "Alliage d'or dont la teinte, du rose au rouge, vient du cuivre qu'il contient ; il contient le plus souvent aussi un peu d'argent."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Pink gold"@en,
+        "Or rose"@fr ;
+    skos:scopeNote "Pink, rose and red gold are one value: watch houses give these names to the same alloy, the colour 5N for instance. Colour says nothing of the fineness, which stays unspecified when the colour is stated alone. '18-carat pink gold' and '14-carat pink gold', which give both, are kinds of it."@en,
+        "L'or rose et l'or rouge sont une seule valeur : les maisons donnent ces noms au même alliage, la couleur 5N par exemple. La couleur ne dit rien du titre, qui reste non précisé quand la couleur est dite seule. « Or rose 18 carats » et « Or rose 14 carats », qui donnent les deux, en sont des sortes."@fr .
+

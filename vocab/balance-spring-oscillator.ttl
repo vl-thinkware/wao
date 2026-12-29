@@ -1,0 +1,73 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:balanceSupport rdfs:label "balance support"@en,
+        "support du balancier"@fr ;
+    wao:aboutPart wav:balance-spring-oscillator .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:balance iso-thes:broaderPartitive wav:balance-spring-oscillator ;
+    skos:prefLabel "Balance"@en,
+        "Balancier"@fr .
+
+wav:balance-supports skos:prefLabel "Balance supports"@en,
+        "Supports du balancier"@fr ;
+    wao:aboutPart wav:balance-spring-oscillator .
+
+wav:electric-movement skos:prefLabel "Electric movement"@en,
+        "Mouvement électrique"@fr ;
+    wao:definingValue wav:balance-spring-oscillator .
+
+wav:hairspring iso-thes:broaderPartitive wav:balance-spring-oscillator ;
+    skos:prefLabel "Balance spring"@en,
+        "Spiral"@fr .
+
+wav:resonance skos:prefLabel "Resonance"@en,
+        "Résonance"@fr ;
+    wao:aboutPart wav:balance-spring-oscillator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:mechanical-oscillator skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr .
+
+wav:time-bases skos:prefLabel "Time bases"@en,
+        "Bases de temps"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:balance-spring-oscillator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 298" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr>,
+        <https://www.vintagewatchstraps.com/temperatureeffects.php> ;
+    iso-thes:broaderGeneric wav:mechanical-oscillator ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "sprung balance"@en,
+        "balancier spiral"@fr ;
+    skos:definition "The pair formed by the balance and its balance spring, which serves as the regulating organ of mechanical watches, and of electric watches, in which it is kept oscillating by electrical means: the restoring force of the spring makes the balance oscillate at a frequency of its own."@en,
+        "Couple formé du balancier et de son spiral, qui sert d'organe réglant aux montres mécaniques, et aux montres électriques, où des moyens électriques l'entretiennent : la force de rappel du spiral fait osciller le balancier à une fréquence qui lui est propre."@fr ;
+    skos:inScheme wav:time-bases,
+        wav:watch-parts ;
+    skos:prefLabel "Balance and balance spring"@en,
+        "Balancier-spiral"@fr .
+

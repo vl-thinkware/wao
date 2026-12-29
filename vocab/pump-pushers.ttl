@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:inverted-pushers skos:prefLabel "Inverted pushers"@en,
+        "Poussoirs inversés"@fr ;
+    skos:related wav:pump-pushers .
+
+wav:pump-pushers a skos:Concept ;
+    dcterms:source <https://italianwatchspotter.com/chronograph-pushers/?lang=en>,
+        <https://monochrome-watches.com/history-rolex-daytona-chronograph-1963-in-depth-review/>,
+        <https://oracleoftime.com/a-beginners-guide-to-chronograph-pusher-design/>,
+        <https://www.lesrhabilleurs.com/2020/02/rolex-daytona-cosmograph-6263-big-red/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Round chronograph pushers that do not screw down and are pressed directly to operate the mechanism; the most common form."@en,
+        "Poussoirs de chronographe ronds, non vissés, qu'on enfonce directement pour actionner le mécanisme ; la forme la plus courante."@fr ;
+    skos:example "Omega Speedmaster; Zenith El Primero."@en,
+        "Omega Speedmaster ; Zenith El Primero."@fr ;
+    skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Pump pushers"@en,
+        "Poussoirs à pompe"@fr ;
+    skos:related wav:inverted-pushers ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pusher-types skos:hasTopConcept wav:pump-pushers ;
+    skos:prefLabel "Pusher types"@en,
+        "Types de poussoirs"@fr .
+

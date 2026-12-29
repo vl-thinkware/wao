@@ -1,0 +1,127 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pad-printing",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3224",
+        "Berner, éd. FH, entrée 997",
+        "Berner, éd. FH, entrée 998"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3224&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=997&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=998&lang=fr"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "transfer"
+        },
+        {
+          "@language": "fr",
+          "@value": "décalquage"
+        },
+        {
+          "@language": "fr",
+          "@value": "décalque"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Printing by transfer: a soft pad picks the ink from an engraved plate and lays it on the dial or the hands. It makes most inscriptions, numerals and minute tracks."
+        },
+        {
+          "@language": "fr",
+          "@value": "Impression par report : un tampon souple prend l'encre sur une plaque gravée et la dépose sur le cadran ou les aiguilles. C'est le procédé de la plupart des inscriptions, chiffres et minuteries."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:printing-processes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pad printing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tampographie"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary treats 'décalquage' (transfer) and pad printing as synonyms."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner tient décalquage et tampographie pour synonymes."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:printing-processes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:printing-processes",
+      "skos:hasTopConcept": {
+        "@id": "wav:pad-printing"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Printing processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés d'impression"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

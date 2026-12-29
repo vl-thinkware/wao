@@ -1,0 +1,109 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:annual-calendar skos:prefLabel "Annual calendar"@en,
+        "Quantième annuel"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:calendar-module skos:prefLabel "Calendar module"@en,
+        "Module de calendrier"@fr ;
+    skos:related wav:calendar-mechanism .
+
+wav:date skos:prefLabel "Date"@en,
+        "Quantième"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:date-disc iso-thes:broaderPartitive wav:calendar-mechanism ;
+    skos:prefLabel "Date disc"@en,
+        "Disque des quantièmes"@fr .
+
+wav:day-disc iso-thes:broaderPartitive wav:calendar-mechanism ;
+    skos:prefLabel "Day disc"@en,
+        "Disque des jours"@fr .
+
+wav:day-of-week skos:prefLabel "Day of the week"@en,
+        "Jour de la semaine"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:full-calendar skos:prefLabel "Triple calendar"@en,
+        "Triple quantième"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:leap-year-indicator skos:prefLabel "Leap-year indicator"@en,
+        "Indication de l'année bissextile"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:month-disc iso-thes:broaderPartitive wav:calendar-mechanism ;
+    skos:prefLabel "Month disc"@en,
+        "Disque des mois"@fr .
+
+wav:month-indication skos:prefLabel "Month indication"@en,
+        "Indication du mois"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:moon-phase-disc iso-thes:broaderPartitive wav:calendar-mechanism ;
+    skos:prefLabel "Moon-phase disc"@en,
+        "Disque de phase de lune"@fr .
+
+wav:perpetual-calendar skos:prefLabel "Perpetual calendar"@en,
+        "Quantième perpétuel"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:perpetual-calendar-cam iso-thes:broaderPartitive wav:calendar-mechanism ;
+    skos:prefLabel "Perpetual calendar cam"@en,
+        "Came de quantième perpétuel"@fr .
+
+wav:secular-perpetual-calendar skos:prefLabel "Secular perpetual calendar"@en,
+        "Quantième séculaire"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:semi-perpetual-calendar skos:prefLabel "Semi-perpetual calendar"@en,
+        "Quantième semi-perpétuel"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:week-number skos:prefLabel "Week number"@en,
+        "Numéro de la semaine"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+wav:year-indication skos:prefLabel "Year indication"@en,
+        "Indication de l'année"@fr ;
+    wao:aboutPart wav:calendar-mechanism .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complication-mechanisms skos:prefLabel "Complication mechanisms"@en,
+        "Mécanismes de complication"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:calendar-mechanism a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2130",
+        "Berner, éd. FH, entrée 2789" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2789&lang=fr>,
+        <https://museum.seiko.co.jp/en/seiko_history/milestone/milestone_05/> ;
+    iso-thes:broaderPartitive wav:complication-mechanisms ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "date mechanism"@en ;
+    skos:definition "The mechanism that advances the calendar indications: the date and, depending on the watch, the day, month, year, moon phase. They are read from hands or from discs placed under apertures."@en,
+        "Mécanisme qui fait avancer les indications du calendrier : la date et, selon les montres, le jour, le mois, l'année, les phases de la lune. Elles se lisent à l'aide d'aiguilles ou sur des disques placés sous des guichets."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+

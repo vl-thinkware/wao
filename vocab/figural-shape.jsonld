@@ -1,0 +1,123 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:figural-shape",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 397",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        },
+        {
+          "@id": "https://www.antique-pocket-watch.com/form-watches.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "novelty shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme fantaisie"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Case shaped as an object or a creature (skull, animal, flower, fruit, musical instrument) or as a free form (star, cross), mostly in the sixteenth, seventeenth and nineteenth centuries."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte qui figure un objet ou un être (crâne, animal, fleur, fruit, instrument de musique) ou une forme libre (étoile, croix), surtout aux XVIe, XVIIe et XIXe siècles."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Both preferred labels are composed. A collectors' site calls 'form watches' the watches whose case has the form of something else (skull, cross, book, animal, flower); the name is that of the watch, not of the shape, and was read there only. The Berner dictionary (entry 397) says « montres fantaisie » in French and 'fancy watches' in English. The French « boîte de forme » is another notion: any case that is not round."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les deux libellés préférés sont composés. Un site de collectionneurs appelle « form watches » les montres dont la boîte a la forme d'autre chose (crâne, croix, livre, animal, fleur) ; ce nom est celui de la montre, non de la forme, et n'a été lu que là. Le Berner (entrée 397) dit « montres fantaisie » en français et « fancy watches » en anglais. La « boîte de forme » est une autre notion : toute boîte qui n'est pas ronde."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Figural shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "Forme figurative"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary speaks of the fancifully shaped cases of the sixteenth and seventeenth centuries and of the fancy watches of the nineteenth ('montres fantaisie' in French). The value covers the case shaped as an object or a creature as well as the free-form case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner parle de la fantaisie apportée à la forme des montres aux XVIe et XVIIe siècles et des montres fantaisie du XIXe siècle (en anglais « fancy watches »). La valeur couvre la boîte qui figure un objet ou un être comme celle de forme libre."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:figural-shape"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

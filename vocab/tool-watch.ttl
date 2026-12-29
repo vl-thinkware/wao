@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:tool-watch a skos:Concept ;
+    dcterms:source <https://passion-horlogere.com/doxa-et-gioielleria-grande-presentent-la-doxa-sub-200-grande-roma/>,
+        <https://www.fratellowatches.com/the-tool-watch-to-the-rescue/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch designed to help with a specific task (diving, flying, timing, exploring): function, robustness and legibility come before ornament."@en,
+        "Montre conçue pour aider à une tâche précise (plonger, piloter, chronométrer, explorer) : fonction, robustesse et lisibilité y priment sur l'ornement."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Tool watch"@en,
+        "Montre outil"@fr ;
+    skos:scopeNote "The task itself is a matter of the watch's use (diving, aviation, exploration…), not of its style."@en,
+        "La tâche elle-même relève de l'usage de la montre (plongée, aviation, exploration…), non de son style."@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:watch-styles skos:hasTopConcept wav:tool-watch ;
+    skos:prefLabel "Watch styles"@en,
+        "Styles de montre"@fr .
+

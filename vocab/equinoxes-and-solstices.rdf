@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/equinoxes-and-solstices">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1396</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3118</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1396&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3118&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.patek.com/en/glossary"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:definition xml:lang="en">Indication of the dates of the equinoxes and solstices, which mark the start of the four seasons of the year.</skos:definition>
+    <skos:definition xml:lang="fr">Indication des dates des équinoxes et des solstices, qui marquent le début des quatre saisons de l'année.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Equinoxes and solstices</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Équinoxes et solstices</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary lists the equinoxes and the solstices among the astronomical complications and defines both phenomena, without describing how they are displayed.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner cite les équinoxes et les solstices parmi les complications astronomiques et définit les deux phénomènes, sans décrire leur affichage.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/astronomical-complications">
+    <skos:prefLabel xml:lang="en">Astronomical complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications astronomiques</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

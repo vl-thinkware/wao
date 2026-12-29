@@ -1,0 +1,189 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bridge",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:frame"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bridge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pont"
+        }
+      ]
+    },
+    {
+      "@id": "wav:frame",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 324",
+        "Berner, éd. FH, entrée 517"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=324&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=517&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "cage"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The fixed structure of the movement, made up of the main plate and the bridges, on which all the other parts are mounted and pivot."
+        },
+        {
+          "@language": "fr",
+          "@value": "Structure fixe du mouvement, formée de la platine et des ponts, sur laquelle sont montés et pivotent tous les autres organes de la montre."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Frame"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bâti"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:movementArchitecture",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement architecture"
+        },
+        {
+          "@language": "fr",
+          "@value": "architecture du mouvement"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:frame"
+      }
+    },
+    {
+      "@id": "wav:movement-architectures",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement architectures"
+        },
+        {
+          "@language": "fr",
+          "@value": "Architectures de mouvement"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:frame"
+      }
+    },
+    {
+      "@id": "wav:main-plate",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:frame"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Main plate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Platine (pièce du mouvement)"
+        }
+      ]
+    }
+  ]
+}

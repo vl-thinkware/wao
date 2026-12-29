@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/resonance">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2918</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2918&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/resonance/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Coupled balances</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Balanciers couplés</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/technical-complications"/>
+    <skos:definition xml:lang="en">Construction with two balances coupled through the vibrations they pass to each other: they beat in unison, in opposite directions, which tends to even out their errors.</skos:definition>
+    <skos:definition xml:lang="fr">Construction à deux balanciers couplés par les vibrations qu'ils se transmettent : ils battent à l'unisson, en sens opposés, ce qui tend à compenser leurs écarts.</skos:definition>
+    <skos:historyNote xml:lang="en">The Berner dictionary gives two dates: 1780 for the invention by Antide Janvier of a resonance regulator, with two pendulums, and 1999 for the earliest resonance wristwatch, by François-Paul Journe.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le Berner donne deux dates : 1780 pour l'invention par Antide Janvier d'un régulateur à résonance, à deux pendules, et 1999 pour la plus ancienne montre-bracelet à résonance, celle de François-Paul Journe.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Resonance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonance</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary does not list it among the complications. It is placed with the technical complications by analogy with the tourbillon: it acts on the rate and gives no indication.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner ne la cite pas parmi les complications. Elle est rangée avec les complications techniques par analogie avec le tourbillon : elle agit sur la marche et ne donne aucune indication.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-spring-oscillator">
+    <skos:prefLabel xml:lang="en">Balance and balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier-spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/technical-complications">
+    <skos:prefLabel xml:lang="en">Technical complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications techniques</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

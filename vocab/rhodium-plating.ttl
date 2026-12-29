@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:rhodium-plating a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2948",
+        "Berner, éd. FH, entrée 2949",
+        "Berner, éd. FH, entrée 2951" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2948&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2949&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2951&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "rhodium plating"@en,
+        "rhodiage"@fr ;
+    skos:definition "Covered with rhodium, a silvery-white metal that does not tarnish, in a thin protective film formed by electrolysis; a costly treatment, met with notably in high-grade movements, on the bridges and the plate."@en,
+        "Recouvert de rhodium, métal blanc argenté qui ne ternit pas, en une mince pellicule protectrice formée par électrolyse ; traitement coûteux, que l'on rencontre notamment dans les mouvements haut de gamme, sur les ponts et la platine."@fr ;
+    skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Rhodium-plated"@en,
+        "Rhodié"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:surface-treatments skos:hasTopConcept wav:rhodium-plating ;
+    skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr .
+

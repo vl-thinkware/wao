@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-coupling skos:prefLabel "Chronograph coupling"@en,
+        "Embrayage du chronographe"@fr .
+
+wav:horizontal-clutch a skos:Concept ;
+    dcterms:source <https://horopedia.org/fr/mesure-temps-courts/>,
+        <https://patents.google.com/patent/CH720479A1/fr>,
+        <https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/>,
+        <https://watchesbysjx.com/2024/08/chronograph-horizontal-clutch-explained.html> ;
+    iso-thes:broaderGeneric wav:chronograph-coupling ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "lateral clutch"@en,
+        "lateral coupling"@en ;
+    skos:definition "A chronograph clutch in which an intermediate wheel, carried by a pivoting arm and driven all the time by a wheel fixed on the fourth-wheel arbor, is moved sideways to mesh with the chronograph wheel; the start can make the hand jump."@en,
+        "Embrayage de chronographe où une roue intermédiaire, portée par un bras pivotant et entraînée en permanence par une roue fixée sur le mobile de seconde, est déplacée de côté pour engrener avec la roue de chronographe ; le départ peut faire sauter l'aiguille."@fr ;
+    skos:inScheme wav:chronograph-couplings,
+        wav:watch-parts ;
+    skos:prefLabel "Horizontal clutch"@en,
+        "Embrayage horizontal"@fr ;
+    skos:topConceptOf wav:chronograph-couplings .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:chronograph-couplings skos:hasTopConcept wav:horizontal-clutch ;
+    skos:prefLabel "Chronograph couplings"@en,
+        "Embrayages de chronographe"@fr .
+

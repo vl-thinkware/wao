@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bidirectional-bezel">
+    <dcterms:source rdf:resource="https://businessmontres.com/article/archives-25-le-petit-dictionnaire-illustre-de-lhorlogerie-lettres-i-j-k-l"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/yacht-master-40/"/>
+    <dcterms:source rdf:resource="https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/rotating-bezel"/>
+    <skos:definition xml:lang="en">Rotating bezel that turns in both directions.</skos:definition>
+    <skos:definition xml:lang="fr">Lunette tournante qui tourne dans les deux sens.</skos:definition>
+    <skos:example xml:lang="en">Bezel of the first Rolex Submariner watches, when that of the Blancpain Fifty Fathoms was already unidirectional; inner bezel of the so-called 'compressor' dive watches, such as the Longines Legend Diver; countdown bezel of the Rolex Yacht-Master II.</skos:example>
+    <skos:example xml:lang="fr">Lunette des premières Rolex Submariner, quand celle de la Blancpain Fifty Fathoms était déjà unidirectionnelle ; lunette intérieure des montres de plongée dites « compressor », comme la Longines Legend Diver ; lunette de compte à rebours de la Rolex Yacht-Master II.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Bidirectional rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante bidirectionnelle</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">It is used to read a second time zone, to make a calculation or to follow a countdown. Dive watches carried one before the unidirectional bezel became the rule, and the inner bezel operated by a crown usually turns in both directions; it does not meet what the ISO 6425 standard requires of a divers' watch.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Elle sert à lire un second fuseau, à faire un calcul ou à suivre un compte à rebours. Des montres de plongée en ont porté une avant que la lunette unidirectionnelle ne s'impose, et la lunette intérieure commandée par une couronne tourne d'ordinaire dans les deux sens ; elle ne répond pas à ce que la norme ISO 6425 demande d'une montre de plongée.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-bezel-mobilities">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/bidirectional-bezel"/>
+    <skos:prefLabel xml:lang="en">Mobility of the bezel: fixed, or rotating in one direction or in both</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mobilité de la lunette : fixe, ou tournante dans un sens ou dans les deux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rotating-bezel">
+    <skos:prefLabel xml:lang="en">Rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-types">
+    <skos:prefLabel xml:lang="en">Bezel types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de lunette</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

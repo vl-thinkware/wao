@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:swan-neck-regulator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2875" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr>,
+        <https://fr.worldtempus.com/article/top-5/top-5-cap-sur-lhorlogerie-allemande-83010.html>,
+        <https://horopedia.org/swan-neck/>,
+        <https://monochrome-watches.com/first-look-glashutte-original-panomaticcalendar-skeleton-blue-of-dawn-limited-edition-calibre-92-11-in-house-review-specs-price-live-pics/>,
+        <https://www.fratellowatches.com/why-i-bought-this-1952-omega-constellation/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "sprung index adjuster"@en,
+        "swan's neck regulator"@en,
+        "régulateur de raquette à ressort"@fr ;
+    skos:broader wav:index-regulation ;
+    skos:definition "A fine-adjustment device that traps the tail of the index between a micrometer screw and a spring in the shape of a swan's neck, itself screwed to the balance cock. Turning the screw shifts the index by tiny amounts, and shocks no longer move it."@en,
+        "Dispositif de réglage fin où la queue de la raquette est prise entre une vis micrométrique et un ressort en forme de col de cygne, lui-même vissé sur le coq. Tourner la vis déplace la raquette de très peu, et les chocs ne la font plus bouger."@fr ;
+    skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Swan-neck regulator"@en,
+        "Raquette à col de cygne"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:index-regulation skos:prefLabel "Index regulation"@en,
+        "Réglage par raquette"@fr .
+
+wav:regulator-types skos:prefLabel "Regulating systems"@en,
+        "Systèmes de réglage"@fr .
+

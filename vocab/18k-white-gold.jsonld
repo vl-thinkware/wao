@@ -1,0 +1,140 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:white-gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "White gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris"
+        }
+      ]
+    },
+    {
+      "@id": "wav:18k-gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 18 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:18k-white-gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2405",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr"
+        },
+        {
+          "@id": "https://magmontres.fr/montres-or-blanc/"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/pressreleases/en/2016_PatekPhilippe_Annual_Calendar_Ref_5396.pdf"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/pressreleases/fr/2016_PatekPhilippe_Annual_Calendar_Ref_5396.pdf"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/in-depth-researching-the-vintage-movado-museum-watch/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "18K white gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "or blanc 18 carats"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "wav:18k-gold"
+        },
+        {
+          "@id": "wav:white-gold"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An 18-carat gold alloy (750 parts per thousand) whitened by one or more white metals."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage d'or à 18 carats (750 millièmes), blanchi par un ou plusieurs métaux blancs."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat white gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris 18 carats"
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

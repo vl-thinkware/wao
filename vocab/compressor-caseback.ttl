@@ -1,0 +1,61 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+wav:compressor-caseback a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/>,
+        <https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/>,
+        <https://passion-horlogere.com/alpina-seastrong-diver-heritage-plongeuse-style/>,
+        <https://wornandwound.com/guide-super-compressors/>,
+        <https://www.gearpatrol.com/watches/a55774/super-compressor-dive-watch/>,
+        <https://www.lesrhabilleurs.com/2021/07/longines-super-compressor-legend-diver/> ;
+    iso-thes:broaderGeneric wav:caseback ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "compressor caseback"@en,
+        "spring-loaded caseback"@en,
+        "fond Compressor"@fr ;
+    skos:definition "Back mounted on a spring, which water pressure presses harder against the gasket as the watch goes deeper; at the surface the gasket is not fully compressed, which spares it."@en,
+        "Fond monté sur un ressort, que la pression de l'eau plaque davantage contre le joint à mesure que la montre descend ; en surface, le joint n'est pas comprimé à fond, ce qui le ménage."@fr ;
+    skos:historyNote "The principle of the 'Super Compressor' cases, patented in 1956 by the Swiss case maker Ervin Piquerez S.A. (EPSA), which made other variants of 'Compressor' cases; they were supplied to more than a hundred brands from the late 1950s to the early 1970s."@en,
+        "Principe des boîtes « Super Compressor », brevetées en 1956 par le fabricant de boîtes suisse Ervin Piquerez S.A. (EPSA), qui a produit d'autres variantes de boîtes « Compressor » ; elles ont été livrées à plus de cent marques de la fin des années 1950 au début des années 1970."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Super Compressor caseback"@en,
+        "Fond Super Compressor"@fr ;
+    skos:related wav:bayonet-caseback,
+        wav:screw-down-caseback ;
+    skos:scopeNote "A kind of caseback, defined by the way it seals the case, not by its fixing: it is almost always threaded, but Enicar mounted it by bayonet, and the fixing is stated separately. It is not a caseback-fixing value: it is stated by 'part type' or by 'has part of type'."@en,
+        "Sorte de fond, définie par la manière dont il assure l'étanchéité, non par sa fixation : il est presque toujours vissé, mais Enicar l'a monté à baïonnette, et la fixation se dit à part. Ce n'est pas une valeur de fixation du fond : il se dit par « type de composant » ou par « comporte une pièce de type »."@fr ;
+    wao:tradeName "Super Compressor" ;
+    wao:tradeNameHolder "Ervin Piquerez S.A. (EPSA)" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bayonet-caseback skos:prefLabel "Bayonet caseback"@en,
+        "Fond à baïonnette"@fr .
+
+wav:caseback skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:screw-down-caseback skos:prefLabel "Screw-down caseback"@en,
+        "Fond vissé"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

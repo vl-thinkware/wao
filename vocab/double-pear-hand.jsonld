@@ -1,0 +1,113 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:double-pear-hand",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 3043",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:pear-hands"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Hour hand whose shaft swells into two bulbs, so that it is not mistaken for the minute hand when the time is read through the aperture of a half-hunter cover."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des heures dont la tige s'élargit en deux renflements, pour qu'on ne la confonde pas avec l'aiguille des minutes quand l'heure se lit par le guichet d'un couvercle de demi-savonnette."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The English label is composed on the French one: the English text of the Berner dictionary (entry 3043) keeps the French words, 'a double poire'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé anglais est composé sur le français : le texte anglais du Berner (entrée 3043) garde les mots français, « a double poire »."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-pear hour hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille à double poire"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:hand-styles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles d'aiguilles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pear-hands",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spade hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles poire"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

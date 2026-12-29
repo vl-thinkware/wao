@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-bezel-mobilities skos:member wav:bidirectional-bezel ;
+    skos:prefLabel "Mobility of the bezel: fixed, or rotating in one direction or in both"@en,
+        "Mobilité de la lunette : fixe, ou tournante dans un sens ou dans les deux"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bezel-types skos:prefLabel "Bezel types"@en,
+        "Types de lunette"@fr .
+
+wav:bidirectional-bezel a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/archives-25-le-petit-dictionnaire-illustre-de-lhorlogerie-lettres-i-j-k-l>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales>,
+        <https://passion-horlogere.com/yacht-master-40/>,
+        <https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:rotating-bezel ;
+    skos:definition "Rotating bezel that turns in both directions."@en,
+        "Lunette tournante qui tourne dans les deux sens."@fr ;
+    skos:example "Bezel of the first Rolex Submariner watches, when that of the Blancpain Fifty Fathoms was already unidirectional; inner bezel of the so-called 'compressor' dive watches, such as the Longines Legend Diver; countdown bezel of the Rolex Yacht-Master II."@en,
+        "Lunette des premières Rolex Submariner, quand celle de la Blancpain Fifty Fathoms était déjà unidirectionnelle ; lunette intérieure des montres de plongée dites « compressor », comme la Longines Legend Diver ; lunette de compte à rebours de la Rolex Yacht-Master II."@fr ;
+    skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Bidirectional rotating bezel"@en,
+        "Lunette tournante bidirectionnelle"@fr ;
+    skos:scopeNote "It is used to read a second time zone, to make a calculation or to follow a countdown. Dive watches carried one before the unidirectional bezel became the rule, and the inner bezel operated by a crown usually turns in both directions; it does not meet what the ISO 6425 standard requires of a divers' watch."@en,
+        "Elle sert à lire un second fuseau, à faire un calcul ou à suivre un compte à rebours. Des montres de plongée en ont porté une avant que la lunette unidirectionnelle ne s'impose, et la lunette intérieure commandée par une couronne tourne d'ordinaire dans les deux sens ; elle ne répond pas à ce que la norme ISO 6425 demande d'une montre de plongée."@fr .
+
+wav:rotating-bezel skos:prefLabel "Rotating bezel"@en,
+        "Lunette tournante"@fr .
+

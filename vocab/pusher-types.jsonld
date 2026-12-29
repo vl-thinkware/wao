@@ -1,0 +1,319 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:screw-down-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Screw-down pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs vissés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:magnetic-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Magnetic pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs magnétiques"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wav:onion-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Onion pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs oignon"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wav:pusher-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:capacitive-pushers"
+        },
+        {
+          "@id": "wav:inverted-pushers"
+        },
+        {
+          "@id": "wav:magnetic-pushers"
+        },
+        {
+          "@id": "wav:mushroom-pushers"
+        },
+        {
+          "@id": "wav:olive-pushers"
+        },
+        {
+          "@id": "wav:onion-pushers"
+        },
+        {
+          "@id": "wav:pump-pushers"
+        },
+        {
+          "@id": "wav:rectangular-pushers"
+        },
+        {
+          "@id": "wav:screw-down-pushers"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pusher types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de poussoirs"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the pushers of a case by their shape (pump, inverted, mushroom, olive, onion, rectangular) and by the way they work (screw-down, magnetic). Capacitive keys are also included: the Berner dictionary counts capacitive buttons, with magnetic ones, among the solutions other than mechanical or electrical; having no moving part, they lie under the crystal or in the middle of an electronic watch. The 'pusher type' property takes its values from this scheme. Cumulative values: a shape and a way of working may apply to the same pushers."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les poussoirs d'une boîte selon leur forme (à pompe, inversés, champignon, olive, oignon, rectangulaires) et selon leur fonctionnement (vissés, magnétiques). Les touches capacitives y figurent aussi : le Berner compte les poussoirs capacitifs, avec les poussoirs magnétiques, parmi les solutions autres que mécaniques ou électriques ; sans pièce mobile, elles sont placées sous la glace ou dans la carrure d'une montre électronique. La propriété « type de poussoirs » y prend ses valeurs. Valeurs cumulatives : une forme et un fonctionnement peuvent se dire des mêmes poussoirs."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:pusher"
+      }
+    },
+    {
+      "@id": "wav:capacitive-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Capacitive keys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Touches capacitives"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wav:olive-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Olive pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs olive"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wav:mushroom-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mushroom pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs champignon"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wav:pusher",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pusher"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoir"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wao:pusherType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "pusher type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de poussoirs"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:inverted-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Inverted pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs inversés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wav:rectangular-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rectangular pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs rectangulaires"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    },
+    {
+      "@id": "wav:pump-pushers",
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pump pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs à pompe"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      }
+    }
+  ]
+}

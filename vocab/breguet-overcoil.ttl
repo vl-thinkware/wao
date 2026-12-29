@@ -1,0 +1,48 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:flat-hairspring skos:prefLabel "Flat balance spring"@en,
+        "Spiral plat"@fr ;
+    skos:related wav:breguet-overcoil .
+
+wav:breguet-overcoil a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2546",
+        "Berner, éd. FH, entrée 3140",
+        "Berner, éd. FH, entrée 443",
+        "Berner, éd. FH, entrée 897" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2546&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=443&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=897&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "overcoil balance spring"@en,
+        "spiral Breguet coudé"@fr,
+        "spiral à courbe terminale"@fr ;
+    skos:definition "A balance spring wound flat whose outer coil is raised above the plane of the others and brought back towards the centre in a terminal curve, so that the spring develops concentrically."@en,
+        "Spiral enroulé à plat dont la spire extérieure est relevée au-dessus du plan des autres et ramenée vers le centre par une courbe terminale, pour que le spiral se développe de façon concentrique."@fr ;
+    skos:historyNote "The Berner dictionary gives the raised outer coil as an idea of Abraham-Louis Breguet, who arrived at its shape by trial (in 1795, according to the dictionary's entry on Édouard Phillips). Phillips later gave the theory of terminal curves, which the dictionary dates to 1859 in one entry and to 1861 in another."@en,
+        "Pour le Berner, la spire extérieure relevée est une idée d'Abraham-Louis Breguet, qui en a trouvé la forme par des essais (en 1795, d'après l'entrée de ce dictionnaire sur Édouard Phillips). Phillips a donné ensuite la théorie des courbes terminales, que le Berner date de 1859 dans une entrée et de 1861 dans une autre."@fr ;
+    skos:inScheme wav:hairspring-types ;
+    skos:prefLabel "Breguet overcoil"@en,
+        "Spiral Breguet"@fr ;
+    skos:related wav:flat-hairspring ;
+    skos:scopeNote "The Berner dictionary makes it a flat balance spring, set apart by one terminal curve or two: 'flat' here refers to the spiral winding, as opposed to helical and spherical balance springs, not to all the coils lying in one plane. It is not for all that a kind of the value 'Flat balance spring', which is meant without a terminal curve. A balance spring said to have a 'Phillips curve' is of this kind."@en,
+        "Le Berner en fait un spiral plat, que distinguent une courbe terminale ou deux : « plat » dit ici l'enroulement en spirale, par opposition aux spiraux cylindrique et sphérique, et non que toutes les spires sont dans un même plan. Il n'est pas pour autant une sorte de la valeur « Spiral plat », qui s'entend sans courbe terminale. Un spiral dit « à courbe Phillips » est de cette sorte."@fr ;
+    skos:topConceptOf wav:hairspring-types .
+
+wav:hairspring-types skos:hasTopConcept wav:breguet-overcoil ;
+    skos:prefLabel "Balance spring types"@en,
+        "Types de spiral"@fr .
+

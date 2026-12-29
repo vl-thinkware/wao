@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exclusive-crown-lockings",
+      "skos:member": {
+        "@id": "wav:push-pull-crown"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Locking of the crown: screw-down or push-pull"
+        },
+        {
+          "@language": "fr",
+          "@value": "Verrouillage de la couronne : vissée ou non vissée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:push-pull-crown",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://en.webchronos.net/features/143255/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/bottom-time-with-the-panerai-luminor-submersible-1950-3-days/"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/instructions/html/GS_9SA4_9SA5_9SC5_fr/BONDSYdolnxytq.html"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2016/07/royal-oak-audemars-piguet-ma-tuer/"
+        },
+        {
+          "@id": "https://www.seikowatches.com/instructions/html/SEIKO_4R35_4R36_4R37_4R38_4R39_4R71_4R72_FR/WMVESYmryqvurp"
+        },
+        {
+          "@id": "https://www.universalgeneve.com/fr-fr/watches/polerouter/the-polerouter-date/UGPO002/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "couronne normale"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crown with no locking thread, pulled out to its setting positions and simply pushed back against the case; its gaskets can nevertheless make it highly water-resistant."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne sans filetage de verrouillage, qu'on tire pour la mettre en position de réglage et qu'on repousse simplement contre la boîte ; ses joints peuvent pourtant la rendre très étanche."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The French preferred label is descriptive: Universal Genève writes « couronne : acier, non vissée » in the specifications of its Polerouter. The French manuals of Seiko and Grand Seiko call this crown « couronne normale », as opposed to « couronne vissée ». « Couronne push-pull » was read neither in a maker's document nor in the specialist press."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé préféré français est descriptif : Universal Genève écrit « couronne : acier, non vissée » dans la fiche de sa Polerouter. Les notices françaises de Seiko et de Grand Seiko appellent cette couronne « couronne normale », par opposition à « couronne vissée ». « Couronne push-pull » n'a été lu ni dans un document de fabricant ni dans la presse spécialisée."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Push-pull crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne non vissée"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The concept is not every crown that is not screwed down. It does not cover a crown that a device other than a thread locks against the case: the lever of a crown-protecting bridge, for example, presses the crown against the case and holds it there, and is lifted to free it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le concept n'est pas toute couronne qui ne se visse pas. Il ne couvre pas la couronne qu'un autre dispositif qu'un filetage verrouille contre la boîte : le levier d'un pont protège-couronne, par exemple, presse la couronne contre la boîte et l'y maintient, et se relève pour la libérer."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crown-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:push-pull-crown"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de couronne"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

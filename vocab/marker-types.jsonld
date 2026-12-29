@@ -1,0 +1,297 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hour-markers",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour markers and numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index et chiffres"
+        }
+      ]
+    },
+    {
+      "@id": "wao:markerType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "hour-marker type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type d'index"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:square-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Square markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index carrés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "wav:surrounded-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Markers with metal surrounds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index à entourage métallique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:triangle-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Triangle markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index triangulaires"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "wav:faceted-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Faceted markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index facettés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "wav:diamond-shaped-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diamond-shaped markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index losange"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:marker-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:arrow-markers"
+        },
+        {
+          "@id": "wav:baton-markers"
+        },
+        {
+          "@id": "wav:diamond-shaped-markers"
+        },
+        {
+          "@id": "wav:faceted-markers"
+        },
+        {
+          "@id": "wav:round-markers"
+        },
+        {
+          "@id": "wav:square-markers"
+        },
+        {
+          "@id": "wav:surrounded-markers"
+        },
+        {
+          "@id": "wav:triangle-markers"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour-marker types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'index"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the hour markers of a dial by their shape (batons, round, square, triangle, arrowhead, diamond-shaped) and by their make (faceted, with metal surrounds). The way they are put on the dial belongs to the 'Application modes' scheme, numerals to the 'Numeral styles' scheme. The 'hour-marker type' property takes its values from this scheme. Cumulative values: one dial often mixes several shapes (batons and a triangle at 12 o'clock)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les index d'un cadran selon leur forme (bâtons, ronds, carrés, triangulaires, flèches, losanges) et selon leur façon (facettés, à entourage métallique). La manière dont ils sont portés sur le cadran relève du schéma « Modes d'application », les chiffres du schéma « Styles de chiffres ». La propriété « type d'index » y prend ses valeurs. Valeurs cumulatives : un même cadran mêle souvent plusieurs formes (des bâtons et un triangle à 12 h)."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hour-markers"
+      }
+    },
+    {
+      "@id": "wav:arrow-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Arrowhead markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index flèches"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "wav:baton-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Baton markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index bâtons"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    },
+    {
+      "@id": "wav:round-markers",
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Round markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index ronds"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      }
+    }
+  ]
+}

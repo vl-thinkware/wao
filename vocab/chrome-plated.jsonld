@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chrome-plated",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2617",
+        "Berner, éd. FH, entrée 660"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2617&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=660&lang=fr"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/tbt-oris-waterproof/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "chrome-plated"
+        },
+        {
+          "@language": "fr",
+          "@value": "chromé"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:plated-metals"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A base metal, usually brass, electroplated with chromium; a material of inexpensive cases, whose wear lets the brass show through on the edges."
+        },
+        {
+          "@language": "fr",
+          "@value": "Métal de base, le plus souvent du laiton, recouvert de chrome par électrolyse ; matière de boîtes économiques, dont l'usure laisse paraître le laiton sur les arêtes."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chrome-plated base metal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métal chromé"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "'Chromed steel' is not kept as a label: the sources describe chromium deposited on brass, and stainless steel already contains chromium."
+        },
+        {
+          "@language": "fr",
+          "@value": "« Acier chromé » n'est pas retenu comme libellé : les sources décrivent du chrome déposé sur du laiton, et l'acier inoxydable contient déjà du chrome."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:plated-metals",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plated and clad metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux plaqués"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

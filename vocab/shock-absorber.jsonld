@@ -1,0 +1,344 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:shock-absorber",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 107",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=107&lang=fr"
+      },
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:bearing"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "shock protection"
+        },
+        {
+          "@language": "fr",
+          "@value": "antichoc"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Balance bearing whose jewel and endstone are not fixed but held by a spring: under a shock they give way, axially or sideways, then settle back exactly where they were, and the pivots of the staff are thus spared."
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier du balancier dont la pierre et le contre-pivot, au lieu d'être fixes, sont tenus par un ressort : sous un choc, ils cèdent, dans l'axe ou de côté, puis se remettent exactement en place, et les pivots de l'axe sont ainsi épargnés."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:shock-protection-systems"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:balance"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "As a value, it states a shock absorber and nothing more: what 'shock absorber', 'shock-resistant' or 'shock protection' say of a calibre, without naming the system. A named system (Incabloc, KIF…) is a named kind of it, which is more specific."
+        },
+        {
+          "@language": "fr",
+          "@value": "Comme valeur, il dit un amortisseur et rien de plus : ce que « amortisseur », « antichoc » ou « shock protection » disent d'un calibre, sans nommer le système. Un système nommé (Incabloc, KIF…) en est une sorte nommée, plus précise."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pare-chute",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pare-chute"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pare-chute"
+        }
+      ]
+    },
+    {
+      "@id": "wav:novodiac",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Novodiac"
+        },
+        {
+          "@language": "fr",
+          "@value": "Novodiac"
+        }
+      ]
+    },
+    {
+      "@id": "wav:etachoc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Etachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Etachoc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-protection-systems",
+      "skos:hasTopConcept": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes d'amortisseur"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:shock-absorber"
+      }
+    },
+    {
+      "@id": "wav:diashock",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diashock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diashock"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivachoc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivachoc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:incabloc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Incabloc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Incabloc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bearing",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:kif",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "KIF"
+        },
+        {
+          "@language": "fr",
+          "@value": "KIF"
+        }
+      ]
+    },
+    {
+      "@id": "wao:shockProtection",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "shock absorber system"
+        },
+        {
+          "@language": "fr",
+          "@value": "système d'amortisseur"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:shock-absorber"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:parashock",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Parashock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Parashock"
+        }
+      ]
+    }
+  ]
+}

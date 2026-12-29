@@ -1,0 +1,256 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:shock-absorber",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shock-protection-systems"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pare-chute",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pare-chute"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pare-chute"
+        }
+      ]
+    },
+    {
+      "@id": "wav:etachoc",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Etachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Etachoc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:novodiac",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Novodiac"
+        },
+        {
+          "@language": "fr",
+          "@value": "Novodiac"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-protection-systems",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes d'amortisseur"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the devices that protect the pivots of the balance from shocks: the generic value 'Shock absorber' and, under it, named kinds, known by the name their maker gave them (Incabloc, KIF, Novodiac, Etachoc, Nivachoc, Diashock, Parashock), together with a historical device, the pare-chute. All are also members of the 'Watch parts' thesaurus. A named kind enters only if a source shows it in the watches of several independent houses, through the device itself or through a movement supplied to other houses, or if the Berner dictionary gives it as a headword; a shock absorber whose name is attested only in the watches of one house or one group comes, in this scheme, under the generic value. The 'shock absorber system' property takes its values from this scheme. Alternative value: only one per calibre, the most specific."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les dispositifs qui protègent des chocs les pivots du balancier : la valeur générique « Amortisseur » et, sous elle, des sortes nommées, connues sous le nom que leur a donné leur fabricant (Incabloc, KIF, Novodiac, Etachoc, Nivachoc, Diashock, Parashock), ainsi qu'un dispositif historique, le pare-chute. Tous sont aussi des membres du thésaurus « Composants de la montre ». Une sorte nommée n'y entre que si une source la montre dans les montres de plusieurs maisons indépendantes, par le dispositif lui-même ou par un mouvement livré à d'autres maisons, ou si le Berner la donne en vedette ; un amortisseur dont le nom n'est attesté que dans les montres d'une maison ou d'un groupe relève, dans ce schéma, de la valeur générique. La propriété « système d'amortisseur » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:shock-absorber"
+      }
+    },
+    {
+      "@id": "wav:diashock",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diashock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diashock"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivachoc",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivachoc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:incabloc",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Incabloc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Incabloc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:kif",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "KIF"
+        },
+        {
+          "@language": "fr",
+          "@value": "KIF"
+        }
+      ]
+    },
+    {
+      "@id": "wao:shockProtection",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "shock absorber system"
+        },
+        {
+          "@language": "fr",
+          "@value": "système d'amortisseur"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:shock-protection-systems"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:parashock",
+      "skos:inScheme": {
+        "@id": "wav:shock-protection-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Parashock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Parashock"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:azurage skos:prefLabel "Azurage"@en,
+        "Azuré"@fr ;
+    skos:related wav:circular-satin-finish .
+
+wav:perlage skos:prefLabel "Perlage"@en,
+        "Perlage"@fr ;
+    skos:related wav:circular-satin-finish .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:satin-finish skos:prefLabel "Satin finish"@en,
+        "Satiné"@fr .
+
+wav:surface-finishes skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr .
+
+wav:circular-satin-finish a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3031",
+        "Berner, éd. FH, entrée 589",
+        "Berner, éd. FH, entrée 592" ;
+    dcterms:source <https://apchronicles.audemarspiguet.com/fr/article/the-first-royal-oak-cases>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=589&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=589&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=592&lang=fr>,
+        <https://horopedia.org/fr/cerclage/>,
+        <https://monochrome-watches.com/a-technical-perspective-all-you-want-to-know-about-finishing-in-haute-horlogerie>,
+        <https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving>,
+        <https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "circular brushing"@en,
+        "cerclage"@fr,
+        "cerclé"@fr,
+        "satinage circulaire"@fr ;
+    skos:broader wav:satin-finish ;
+    skos:definition "Satin finish whose fine lines draw concentric circles around the centre of the surface."@en,
+        "Satiné dont les traits fins dessinent des cercles concentriques autour du centre de la surface."@fr ;
+    skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Circular satin finish"@en,
+        "Satiné circulaire"@fr ;
+    skos:scopeNote "Found on the faces of wheels and the heads of screws of a movement, on a caseback, a bezel or a crown, on a dial or one of its counters. The English 'circular graining' names it at some makers and, for 'cerclage', in the Berner dictionary, but elsewhere names perlage. Distinct from azurage, made of cut grooves."@en,
+        "Se rencontre sur les planches des roues et les têtes de vis d'un mouvement, sur un fond, une lunette ou une couronne, sur un cadran ou l'un de ses compteurs. L'anglais « circular graining » le désigne chez certains fabricants et, pour le cerclage, dans le Berner, mais nomme ailleurs le perlage. À distinguer de l'azuré, fait de sillons taillés."@fr .
+

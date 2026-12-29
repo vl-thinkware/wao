@@ -1,0 +1,168 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:dial-logo",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 175",
+        "Berner, éd. FH, entrée 2100"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=175&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2100&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/review-omega-speedmaster-moonwatch-professional-white-dial-lacquered-stainless-steel-sapphire-2024-albino-31030425004001-specs-price/"
+        },
+        {
+          "@id": "https://quillandpad.com/2025/05/08/tudor-ranger-right-recipe-but-half-baked-3/"
+        },
+        {
+          "@id": "https://thewatchobserver.ouest-france.fr/actualites-montres/longines-ultra-chron-classic-la-haute-frequence-en-costume-trois-pieces/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"
+        },
+        {
+          "@id": "https://wornandwound.com/review/owners-review-the-grand-seiko-sbga375-video/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "dial logo"
+        },
+        {
+          "@language": "fr",
+          "@value": "logo du cadran"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Sign of the maker on the dial: its emblem, its initials or its name drawn as an emblem, printed with the other inscriptions or applied in relief."
+        },
+        {
+          "@language": "fr",
+          "@value": "Signe de la maison sur le cadran : son emblème, ses initiales ou son nom dessiné comme un emblème, imprimé avec les autres inscriptions ou rapporté en relief."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Grand Seiko SBGA375: applied 'GS' logo below 12 o'clock (Worn & Wound). Omega Speedmaster Moonwatch: logo applied on the version with a sapphire crystal, printed on the Hesalite version (Monochrome). Crown emblem of Rolex dials, applied in gold (SJX)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Grand Seiko SBGA375 : logo « GS » appliqué sous 12 h (Worn & Wound). Omega Speedmaster Moonwatch : logo appliqué sur la version à glace saphir, imprimé sur la version en Hesalite (Monochrome). Couronne des cadrans Rolex, appliquée en or (SJX)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Logo"
+        },
+        {
+          "@language": "fr",
+          "@value": "Logo"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:applique"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The way it is put on (applied, printed) is stated separately. The maker's name written beside the emblem, the name of a retailer and the other inscriptions of the dial (name of the model, chronometer mention, indication of origin) are not part of it. An applied logo is also an applique: the two concepts overlap, and neither is a kind of the other. The part type of such a component is 'Logo', which says what the thing is; the application mode says that it is applied."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le mode de pose (appliqué, imprimé) se dit à part. Le nom de la maison écrit à côté de l'emblème, le nom d'un détaillant et les autres mentions du cadran (nom du modèle, mention de chronomètre, indication de provenance) n'en font pas partie. Un logo appliqué est aussi une applique : les deux concepts se recoupent, sans que l'un soit une sorte de l'autre. Le type d'un tel composant est « Logo », qui dit ce qu'est la chose ; le mode d'application dit qu'elle est appliquée."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:applique",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applique"
+        },
+        {
+          "@language": "fr",
+          "@value": "Applique"
+        }
+      ]
+    }
+  ]
+}

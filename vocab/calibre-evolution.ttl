@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:calibre-modification skos:prefLabel "Modification of a calibre"@en,
+        "Modification d'un calibre"@fr ;
+    skos:related wav:calibre-evolution .
+
+wav:calibre-version skos:prefLabel "Version of a calibre"@en,
+        "Version d'un calibre"@fr ;
+    skos:related wav:calibre-evolution .
+
+wav:derivation-types skos:hasTopConcept wav:calibre-evolution ;
+    skos:prefLabel "Derivation types"@en,
+        "Types de dérivation"@fr .
+
+wav:calibre-evolution a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/>,
+        <https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/>,
+        <https://www.omegawatches.com/en-us/speedmaster-iconic-since-1957/watch/1968-racing-dial> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A derivation in which the maker of a calibre, itself or through its supplier, draws another calibre from it, under another number of its own, which does and shows the same things: the architecture and the functions are kept, and most often parts are redesigned, for performance (power reserve, frequency, adjustment) or for manufacture."@en,
+        "Dérivation dans laquelle le fabricant d'un calibre en tire, lui-même ou par son fournisseur, un autre calibre, sous un autre de ses propres numéros, qui fait et montre la même chose : l'architecture et les fonctions sont gardées, et le plus souvent des organes sont redessinés, pour les performances (réserve de marche, fréquence, réglage) ou pour la fabrication."@fr ;
+    skos:example "ETA C07.111, known as the Powermatic 80, drawn from the ETA 2824-2: same architecture, power reserve extended to 80 hours, frequency lowered to 21,600 vibrations per hour (Monochrome, Fratello)."@en,
+        "Omega 1861: the 861 renumbered in 1996-1997, when rhodium plating replaced the former yellow plating (Monochrome)."@en,
+        "Omega 861 (1968), drawn from the 321: the same chronograph functions, a cam in place of the column wheel, frequency raised to 21,600 vibrations per hour; both are produced by Lemania for Omega (Monochrome, Omega)."@en,
+        "ETA C07.111, dit Powermatic 80, tiré de l'ETA 2824-2 : même architecture, réserve de marche portée à 80 heures, fréquence abaissée à 21 600 alternances par heure (Monochrome, Fratello)."@fr,
+        "Omega 1861 : le 861 renuméroté en 1996-1997, quand un rhodiage remplace l'ancien placage jaune (Monochrome)."@fr,
+        "Omega 861 (1968), tiré du 321 : mêmes fonctions de chronographe, came à la place de la roue à colonnes, fréquence portée à 21 600 alternances par heure ; tous deux sont produits par Lemania pour Omega (Monochrome, Omega)."@fr ;
+    skos:inScheme wav:derivation-types ;
+    skos:prefLabel "In-house evolution"@en,
+        "Évolution maison"@fr ;
+    skos:related wav:calibre-modification,
+        wav:calibre-version ;
+    skos:scopeNote "Under the same base number, it is a version or an execution. When the function changes, through an indication or a function added or removed (a counter, a small seconds, a date, automatic winding), it is a modification, even when made by the same maker. The extent of the change does not count: the limiting case is the renumbered calibre in which only a surface treatment or the finish changes. When nothing changes but the number, it is the same calibre under two designations; if it is nevertheless described as two calibres, their derivation is an evolution. The maker is the company that designates the calibre, not the one that produces it."@en,
+        "Sous le même numéro de base, c'est une version ou une exécution. Quand la fonction change, par une indication ou une fonction ajoutée ou retirée (un compteur, une petite seconde, un quantième, le remontage automatique), c'est une modification, même faite par le même fabricant. L'étendue du changement ne compte pas : le cas limite est le calibre renuméroté dont seul un traitement de surface ou la finition change. Quand rien ne change que le numéro, il s'agit du même calibre sous deux désignations ; s'il est néanmoins décrit comme deux calibres, leur dérivation est une évolution. Le fabricant s'entend de l'entreprise qui désigne le calibre, non de celle qui le produit."@fr ;
+    skos:topConceptOf wav:derivation-types .
+

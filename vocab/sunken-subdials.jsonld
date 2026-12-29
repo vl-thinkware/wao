@@ -1,0 +1,118 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:dial-profiles",
+      "skos:hasTopConcept": {
+        "@id": "wav:sunken-subdials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sunken-subdials",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/tudor-presente-le-nouveau-modele-black-bay-chrono-carbon-25/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/stunning-sub-dials-longines-zenith-omega-more/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "recessed sub-dials"
+        },
+        {
+          "@language": "fr",
+          "@value": "compteurs creusés"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Dial whose sub-dials (counters, small seconds) are set below the main plane, leaving a step around them."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran dont les cadrans auxiliaires (compteurs, petite seconde) sont abaissés sous le plan principal, ce qui forme une marche à leur pourtour."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Speedmaster."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Speedmaster."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sunken sub-dials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadrans auxiliaires creusés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

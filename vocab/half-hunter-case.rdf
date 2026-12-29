@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/half-hunter-case">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1764</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3043</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://antique-watch.com/knowing-your-hunter-from-your-half-hunter-four-key-points-in-identifying-different-pocket-watches-and-their-cases/"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1764&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3043&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/pink-gold/"/>
+    <dcterms:source rdf:resource="https://vintagewatchstraps.com/blogsavlep.php"/>
+    <dcterms:source rdf:resource="https://www.antique-pocket-watch.com/pocket-watch-case.html"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/half-hunter-czapek-time-jumper/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/hunter-case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">demi-hunter case</skos:altLabel>
+    <skos:altLabel xml:lang="fr">savonnette à guichet</skos:altLabel>
+    <skos:definition xml:lang="en">A hunter case that, when closed, still shows the dial and the base of the hands, through a hole made in the middle of the cover, with or without a glass.</skos:definition>
+    <skos:definition xml:lang="fr">Boîte savonnette qui, même fermée, laisse voir le cadran et la base des aiguilles, par un jour ménagé au milieu du couvercle, avec ou sans verre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-openings"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Half-hunter case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte demi-savonnette</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Said of the case as a part, because of its pierced cover, and of the way the case opens.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Se dit de la boîte comme pièce, par son couvercle percé, et de la manière dont la boîte s'ouvre.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hunter-case">
+    <skos:prefLabel xml:lang="en">Hunter case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte savonnette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-openings">
+    <skos:prefLabel xml:lang="en">Case openings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ouvertures de boîte</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,34 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hour-angle-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 129" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=129&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=129&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Scale graduated in degrees and minutes of arc, which converts a time read into an hour angle, at the rate of 15 degrees per hour; with a sextant and an almanac, it is used to work out longitude."@en,
+        "Échelle graduée en degrés et minutes d'arc, qui convertit une heure lue en angle horaire, à raison de 15 degrés par heure ; elle sert, avec un sextant et des éphémérides, à calculer la longitude."@fr ;
+    skos:example "Rotating bezel of the Longines Lindbergh Hour Angle (1931)."@en,
+        "Lunette tournante de la Longines Lindbergh à angle horaire (1931)."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Hour-angle scale"@en,
+        "Échelle d'angle horaire"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:scales skos:hasTopConcept wav:hour-angle-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+

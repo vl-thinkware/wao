@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-profiles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/stepped-dial"/>
+    <skos:prefLabel xml:lang="en">Dial profiles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profils de cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stepped-dial">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/2021-omega-speedmaster-moonwatch-professional-master-chronometer-3861-review-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/review-omega-speedmaster-moonwatch-professional-white-dial-lacquered-stainless-steel-sapphire-2024-albino-31030425004001-specs-price/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/introducing-the-speedmaster-321-canopus-gold/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/hands-on-watch-review-omega-speedmaster-moonwatch-new-vs-old/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/speedy-tuesday-omega-speedmaster-professional-145-022-buyers-guide-part-2/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2018/11/omega-speedmaster-145022-vestiaire-collective/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2021/01/omega-speedmaster-moonwatch-professional-2021/"/>
+    <dcterms:source rdf:resource="https://www.welovewatches.fr/omega-speedmaster-moonwatch-liconique-chronographe-passe-au-reverse-panda.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">step dial</skos:altLabel>
+    <skos:altLabel xml:lang="fr">cadran à gradin</skos:altLabel>
+    <skos:altLabel xml:lang="fr">step dial</skos:altLabel>
+    <skos:definition xml:lang="en">Dial on which a step separates the centre from the periphery that carries the minute track: the two zones lie at different levels, the periphery as a rule the lower.</skos:definition>
+    <skos:definition xml:lang="fr">Cadran dont une marche sépare le centre du pourtour qui porte la minuterie : les deux zones sont à des niveaux différents, le pourtour d'ordinaire plus bas.</skos:definition>
+    <skos:editorialNote xml:lang="en">The French label rests on a single page of Les Rhabilleurs, « Step Dial (cadran à trottoir) ». The French press more often keeps the English word; We Love Watches explains it by « à décrochement ». The alternative label « cadran à gradin » is composed.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé français repose sur une seule page des Rhabilleurs, « Step Dial (cadran à trottoir) ». La presse française garde plus souvent le mot anglais ; We Love Watches l'explique par « à décrochement ». Le libellé alternatif « cadran à gradin » est composé.</skos:editorialNote>
+    <skos:example xml:lang="en">Omega Speedmaster up to reference 145.022-71, and the Speedmaster Moonwatch again since 2021 (calibre 3861) (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">Omega Speedmaster jusqu'à la référence 145.022-71, puis de nouveau la Speedmaster Moonwatch depuis 2021 (calibre 3861) (Monochrome).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+    <skos:prefLabel xml:lang="en">Stepped dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran à trottoir</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+  </rdf:Description>
+</rdf:RDF>

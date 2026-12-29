@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/helical-hairspring">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3140</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3140&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/john-arnold"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">cylindrical balance spring</skos:altLabel>
+    <skos:definition xml:lang="en">A balance spring wound as a helix, which marine chronometers use without an index. Each of its ends is curved, one to reach the balance staff, the other the stud.</skos:definition>
+    <skos:definition xml:lang="fr">Spiral enroulé en hélice, que les chronomètres de marine emploient sans raquette. Chacun de ses bouts se recourbe, l'un pour rejoindre l'axe du balancier, l'autre le piton.</skos:definition>
+    <skos:historyNote xml:lang="en">The Berner dictionary says it was applied by John Arnold and dates it to 1782; the encyclopedia of the Fondation de la Haute Horlogerie dates to 1775 Arnold's patent for a helical balance spring with terminal curves.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le Berner le dit appliqué par John Arnold et le date de 1782 ; l'encyclopédie de la Fondation de la Haute Horlogerie date de 1775 le brevet d'Arnold pour un spiral en hélice à courbes terminales.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+    <skos:prefLabel xml:lang="en">Helical balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral cylindrique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hairspring-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/helical-hairspring"/>
+    <skos:prefLabel xml:lang="en">Balance spring types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de spiral</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

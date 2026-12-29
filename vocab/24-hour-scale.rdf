@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-disc">
+    <skos:prefLabel xml:lang="en">24-hour disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des 24 heures</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/24-hour-scale"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-scale">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1689</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1799</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3316</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1689&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1689&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1799&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3316&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/complications-gmt-world-time/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">24-hour track</skos:altLabel>
+    <skos:altLabel xml:lang="fr">échelle 24 heures</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/hour-scale"/>
+    <skos:definition xml:lang="en">Scale of the twenty-four hours of the day, numbered up to 24 or from 0 to 23: a hand travels round it once a day, or the disc that carries it makes that turn.</skos:definition>
+    <skos:definition xml:lang="fr">Échelle des vingt-quatre heures du jour, chiffrée jusqu'à 24 ou de 0 à 23 : une aiguille la parcourt en un tour par jour, ou le disque qui la porte fait ce tour.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">24-hour scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de 24 heures</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/24-hour-disc"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/24-hour-indicator"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/gmt"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/world-time-city-ring"/>
+    <skos:scopeNote xml:lang="en">Its uses come from what reads it, not from the scale: the hour of the day when the hour hand itself turns once in twenty-four hours; the time in a second zone with an additional hand, on the dial or on a bezel; the time in all zones against a city ring. The double hour circle of early dials, from I to XII then from 13 to 24, is not one: the hour hand goes round it twice a day, and it belongs to the 12-hour scale.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Ses emplois tiennent à ce qui la lit, non à l'échelle : l'heure du jour quand l'aiguille des heures fait elle-même un tour en vingt-quatre heures ; l'heure d'un second fuseau avec une aiguille supplémentaire, sur le cadran ou sur une lunette ; l'heure de tous les fuseaux en regard d'un anneau des villes. Le double tour d'heures de cadrans anciens, de I à XII puis de 13 à 24, n'en est pas une : l'aiguille des heures en fait deux fois le tour par jour, et il relève de l'échelle de 12 heures.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-indicator">
+    <skos:prefLabel xml:lang="en">24-hour indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur 24 heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gmt">
+    <skos:prefLabel xml:lang="en">GMT function</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fonction GMT</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales">
+    <skos:prefLabel xml:lang="en">Scales</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelles</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/world-time-city-ring">
+    <skos:prefLabel xml:lang="en">City ring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anneau des villes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/24-hour-scale"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-scale">
+    <skos:prefLabel xml:lang="en">Hour scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle des heures</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

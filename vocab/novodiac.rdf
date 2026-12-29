@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/novodiac">
+    <dcterms:source rdf:resource="https://circulawatches.com/en/blog/Sellita-SW200-1-A-top-class-Swiss-movement"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/farer-introduces-the-aquamatic-collection-four-new-divers-in-fun-summer-colors/"/>
+    <dcterms:source rdf:resource="https://www.incabloc.ch/amortisseurs-de-choc/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:definition xml:lang="en">A simplified version of the Incabloc, intended for low-cost calibres: the lyre-shaped spring is replaced by a three-pronged wire spring, held by friction alone and easy to remove.</skos:definition>
+    <skos:definition xml:lang="fr">Version simplifiée de l'Incabloc, destinée aux calibres économiques : le ressort en lyre y est remplacé par un ressort en fil à trois branches, tenu par simple friction et facile à retirer.</skos:definition>
+    <skos:example xml:lang="en">ETA 2824-2 in its Standard and Elaborated executions, which usually receive the Novodiac or the Etachoc according to Monochrome; Sellita SW200-1 in its Standard execution, according to Circula; Sellita SW220-1 of the Farer AquaMatic, according to Worn &amp; Wound.</skos:example>
+    <skos:example xml:lang="fr">ETA 2824-2 dans ses exécutions Standard et Élaborée, qui reçoivent d'ordinaire le Novodiac ou l'Etachoc selon Monochrome ; Sellita SW200-1 d'exécution Standard, selon Circula ; Sellita SW220-1 de la Farer AquaMatic, selon Worn &amp; Wound.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Novodiac</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Novodiac</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/etachoc"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/incabloc"/>
+    <wao:tradeName>Novodiac</wao:tradeName>
+    <wao:tradeNameHolder>Incabloc SA</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/etachoc">
+    <skos:prefLabel xml:lang="en">Etachoc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Etachoc</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/novodiac"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/incabloc">
+    <skos:prefLabel xml:lang="en">Incabloc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Incabloc</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
+    <rdfs:label xml:lang="en">trade name holder</rdfs:label>
+    <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-absorber">
+    <skos:prefLabel xml:lang="en">Shock absorber</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Amortisseur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-protection-systems">
+    <skos:prefLabel xml:lang="en">Shock absorber systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes d'amortisseur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

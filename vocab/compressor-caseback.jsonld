@@ -1,0 +1,212 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:screw-down-caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Screw-down caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond vissé"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:compressor-caseback",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/alpina-seastrong-diver-heritage-plongeuse-style/"
+        },
+        {
+          "@id": "https://wornandwound.com/guide-super-compressors/"
+        },
+        {
+          "@id": "https://www.gearpatrol.com/watches/a55774/super-compressor-dive-watch/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2021/07/longines-super-compressor-legend-diver/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:caseback"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "compressor caseback"
+        },
+        {
+          "@language": "en",
+          "@value": "spring-loaded caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "fond Compressor"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Back mounted on a spring, which water pressure presses harder against the gasket as the watch goes deeper; at the surface the gasket is not fully compressed, which spares it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond monté sur un ressort, que la pression de l'eau plaque davantage contre le joint à mesure que la montre descend ; en surface, le joint n'est pas comprimé à fond, ce qui le ménage."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The principle of the 'Super Compressor' cases, patented in 1956 by the Swiss case maker Ervin Piquerez S.A. (EPSA), which made other variants of 'Compressor' cases; they were supplied to more than a hundred brands from the late 1950s to the early 1970s."
+        },
+        {
+          "@language": "fr",
+          "@value": "Principe des boîtes « Super Compressor », brevetées en 1956 par le fabricant de boîtes suisse Ervin Piquerez S.A. (EPSA), qui a produit d'autres variantes de boîtes « Compressor » ; elles ont été livrées à plus de cent marques de la fin des années 1950 au début des années 1970."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super Compressor caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond Super Compressor"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:bayonet-caseback"
+        },
+        {
+          "@id": "wav:screw-down-caseback"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A kind of caseback, defined by the way it seals the case, not by its fixing: it is almost always threaded, but Enicar mounted it by bayonet, and the fixing is stated separately. It is not a caseback-fixing value: it is stated by 'part type' or by 'has part of type'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sorte de fond, définie par la manière dont il assure l'étanchéité, non par sa fixation : il est presque toujours vissé, mais Enicar l'a monté à baïonnette, et la fixation se dit à part. Ce n'est pas une valeur de fixation du fond : il se dit par « type de composant » ou par « comporte une pièce de type »."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Super Compressor",
+      "wao:tradeNameHolder": "Ervin Piquerez S.A. (EPSA)"
+    },
+    {
+      "@id": "wav:bayonet-caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bayonet caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à baïonnette"
+        }
+      ]
+    }
+  ]
+}

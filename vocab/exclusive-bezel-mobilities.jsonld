@@ -1,0 +1,148 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:exclusiveValues",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "mutually exclusive values"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeurs qui s'excluent"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bidirectional-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante bidirectionnelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-bezel-mobilities",
+      "@type": "skos:Collection",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:member": [
+        {
+          "@id": "wav:bidirectional-bezel"
+        },
+        {
+          "@id": "wav:fixed-bezel"
+        },
+        {
+          "@id": "wav:rotating-bezel"
+        },
+        {
+          "@id": "wav:unidirectional-bezel"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mobility of the bezel: fixed, or rotating in one direction or in both"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mobilité de la lunette : fixe, ou tournante dans un sens ou dans les deux"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:unidirectional-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Unidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante unidirectionnelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fixed-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fixed bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette fixe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:rotating-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante"
+        }
+      ]
+    },
+    {
+      "@id": "wao:bezelType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "bezel type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de lunette"
+        }
+      ],
+      "wao:exclusiveValues": {
+        "@id": "wav:exclusive-bezel-mobilities"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

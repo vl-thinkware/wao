@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wao:watchStyle rdfs:label "watch style"@en,
+        "style de montre"@fr ;
+    wao:valueScheme wav:watch-styles .
+
+wav:luxury-sports-watch skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Luxury sports watch"@en,
+        "Montre sportive de luxe"@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:dress-watch skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Dress watch"@en,
+        "Montre habillée"@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:jewellery-watch skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Jewellery watch"@en,
+        "Montre-bijou"@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:sports-watch skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Sports watch"@en,
+        "Montre sport"@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:tool-watch skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Tool watch"@en,
+        "Montre outil"@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:watch-styles a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    skos:hasTopConcept wav:dress-watch,
+        wav:jewellery-watch,
+        wav:sports-watch,
+        wav:tool-watch ;
+    skos:prefLabel "Watch styles"@en,
+        "Styles de montre"@fr ;
+    skos:scopeNote "Style of the watch (dress, sports, tool, jewellery), independent of its use. The 'watch style' property takes its values from this scheme. Cumulative values: styles do not all exclude one another (a dress watch may also be a jewellery watch)."@en,
+        "Style de la montre (habillée, sport, outil, bijou), indépendant de son usage. La propriété « style de montre » y prend ses valeurs. Valeurs cumulatives : les styles ne s'excluent pas tous (une montre habillée peut être aussi une montre-bijou)."@fr ;
+    wao:aboutPart wav:watch .
+

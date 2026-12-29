@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:gmt skos:broader wav:geographic-complications ;
+    skos:prefLabel "GMT function"@en,
+        "Fonction GMT"@fr .
+
+wav:world-time skos:broader wav:geographic-complications ;
+    skos:prefLabel "World time"@en,
+        "Heure universelle"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:hasTopConcept wav:geographic-complications ;
+    skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:geographic-complications a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Time-zone indications"@en,
+        "Indications de fuseaux horaires"@fr ;
+    skos:definition "Complications that show the time in more than one time zone, from a second time zone to the time in all the world's zones."@en,
+        "Complications qui indiquent l'heure de plusieurs fuseaux horaires, du second fuseau à l'heure de tous les fuseaux du globe."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Geographic complications"@en,
+        "Complications géographiques"@fr ;
+    skos:topConceptOf wav:complications .
+

@@ -1,0 +1,291 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:tuning-fork-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tuning fork movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à diapason"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:battery"
+      }
+    },
+    {
+      "@id": "wav:quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:battery"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:energy-sources",
+      "skos:hasTopConcept": {
+        "@id": "wav:battery"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Energy sources"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sources d'énergie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:automatic-quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique à quartz"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:battery"
+      }
+    },
+    {
+      "@id": "wav:primary-cell",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:battery"
+      },
+      "skos:broader": {
+        "@id": "wav:battery"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Primary cell"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile"
+        }
+      ]
+    },
+    {
+      "@id": "wav:accumulator",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:battery"
+      },
+      "skos:broader": {
+        "@id": "wav:battery"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:battery",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 14",
+        "Berner, éd. FH, entrée 2578",
+        "Berner, éd. FH, entrée 328",
+        "Berner, éd. FH, entrée 52"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:motor-organ"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "battery"
+        },
+        {
+          "@language": "fr",
+          "@value": "batterie"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The electrical power source of an electric or electronic watch, without stating whether it can be recharged. The concept brings together its two kinds: the cell, a chemical producer of current that cannot be recharged, and the accumulator, which can be recharged and is sometimes a capacitor."
+        },
+        {
+          "@language": "fr",
+          "@value": "Source d'énergie électrique d'une montre électrique ou électronique, sans préciser si elle se recharge. Le concept réunit ses deux sortes : la pile, productrice chimique de courant et non rechargeable, et l'accumulateur, rechargeable, qui est parfois un condensateur."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:energy-sources"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Battery or accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile ou accumulateur"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary keeps the two apart: 'a cell is not the same thing as a battery' (entry 14); in its terms, the cell makes current by chemical means, and the battery that can be recharged is the accumulator (entries 328 and 2578). Each has its own value, 'Primary cell' and 'Accumulator', which are kinds of this one. The generic value states that one of the two powers the movement, without saying which, and it is the one a rule names when it holds for either: it defines the electronic movement types, which a cell or an accumulator satisfies equally. Given beside one of its kinds, it does not state a second organ."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner sépare les deux : « la pile n'est pas une batterie » (entrée 14) ; pour lui, la pile fait du courant par voie chimique, et la batterie qui se recharge est l'accumulateur (entrées 328 et 2578). Chacune a sa valeur, « Pile » et « Accumulateur », sortes de celle-ci. La valeur générique dit que l'une des deux alimente le mouvement, sans dire laquelle, et c'est elle que nomme une règle qui vaut pour l'une comme pour l'autre : elle définit les types de mouvement électroniques, auxquels une pile ou un accumulateur satisfait également. Donnée à côté de l'une de ses sortes, elle ne dit pas un second organe."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:energy-sources"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:electric-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electric movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement électrique"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:battery"
+      }
+    },
+    {
+      "@id": "wav:motor-organ",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motor organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe moteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:solar-quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Solar quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz solaire"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:battery"
+      }
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

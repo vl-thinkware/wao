@@ -1,0 +1,35 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:shark-mesh-bracelet a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:mesh-bracelet ;
+    skos:definition "Heavy mesh of large rings, which became popular in the 1970s on dive watches."@en,
+        "Maille épaisse à gros anneaux, répandue dans les années 1970 sur des montres de plongée."@fr ;
+    skos:editorialNote "The French label is composed on the English one: no French name of this mesh was read. The Berner dictionary (entry 2203) and the Horopedia page on metal bracelets, which name meshes, do not name this one."@en,
+        "Le libellé français est composé d'après l'anglais : aucun nom français de cette maille n'a été lu. Le Berner (entrée 2203) et la page d'Horopedia sur les bracelets métalliques, qui parlent des mailles, ne la nomment pas."@fr ;
+    skos:example "Omega Seamaster Ploprof; Breitling Superocean."@en,
+        "Omega Seamaster Ploprof ; Breitling Superocean."@fr ;
+    skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Shark mesh"@en,
+        "Maille requin"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-types skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr .
+
+wav:mesh-bracelet skos:prefLabel "Mesh bracelet"@en,
+        "Bracelet à maille"@fr .
+

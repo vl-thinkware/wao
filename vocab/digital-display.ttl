@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:lcd-display skos:broader wav:digital-display ;
+    skos:prefLabel "Liquid-crystal display"@en,
+        "Affichage à cristaux liquides"@fr .
+
+wav:led-display skos:broader wav:digital-display ;
+    skos:prefLabel "LED display"@en,
+        "Affichage à LED"@fr .
+
+wav:mechanical-digital-display skos:broader wav:digital-display ;
+    skos:prefLabel "Mechanical digital display"@en,
+        "Affichage numérique mécanique"@fr .
+
+wav:oled-display skos:broader wav:digital-display ;
+    skos:prefLabel "OLED display"@en,
+        "Affichage OLED"@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:display-types skos:hasTopConcept wav:digital-display ;
+    skos:prefLabel "Display types"@en,
+        "Types d'affichage"@fr .
+
+wav:digital-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html>,
+        <https://monochrome-watches.com/glossary/digital/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "affichage digital"@fr ;
+    skos:definition "Display that gives the time in numerals, without hands. In a mechanical one they are carried by discs, flaps or rollers and most often appear in apertures; in an electronic one they are formed on a liquid-crystal or light-emitting-diode screen."@en,
+        "Affichage qui donne l'heure en chiffres, sans aiguilles. Mécanique, il les porte sur des disques, des palettes ou des rouleaux et les montre le plus souvent dans des guichets ; électronique, il les forme sur un écran à cristaux liquides ou à diodes électroluminescentes."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Digital display"@en,
+        "Affichage numérique"@fr ;
+    skos:scopeNote "A particular way of advancing the indication (jumping hour, retrograde hand) is a complication, not a display type."@en,
+        "Une manière particulière de faire avancer l'indication (heure sautante, aiguille rétrograde) est une complication, pas un type d'affichage."@fr ;
+    skos:topConceptOf wav:display-types .
+

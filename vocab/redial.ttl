@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:redial a skos:Concept ;
+    dcterms:source <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://verygoodlord.com/comment-bien-acheter-une-montre-vintage-occasion/>,
+        <https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/>,
+        <https://wornandwound.com/opinion-fake-watches-arent-the-problem-you-think-they-are/>,
+        <https://www.fratellowatches.com/vintage-watches-the-iwc-309-brings-calatrava-looks-at-a-fraction-of-the-price/>,
+        <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/>,
+        <https://www.vintagewatchstraps.com/dialsandhands.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "repainted dial"@en,
+        "cadran refait"@fr ;
+    skos:broader wav:reworked ;
+    skos:definition "Status of a dial fitted to an individual watch: its original finish has been stripped, then it has been repainted and its markings reprinted."@en,
+        "Statut d'un cadran monté sur un exemplaire : sa finition d'origine a été retirée, puis il a été repeint et ses inscriptions réimprimées."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Redial"@en,
+        "Cadran repeint"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:intervention-statuses skos:prefLabel "Intervention statuses"@en,
+        "Interventions subies"@fr .
+
+wav:reworked skos:prefLabel "Refinished, restored or modified"@en,
+        "Refait, restauré ou modifié"@fr .
+

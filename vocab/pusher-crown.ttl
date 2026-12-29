@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:monopusher-chronograph skos:prefLabel "Monopusher chronograph"@en,
+        "Chronographe monopoussoir"@fr .
+
+wav:pusher skos:prefLabel "Pusher"@en,
+        "Poussoir"@fr .
+
+wav:pusher-crown a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 900" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=900&lang=fr>,
+        <https://www.fratellowatches.com/hands-on-the-new-le-chronographe-monopoussoir-louis-erard-x-massena-lab-watches/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "winding crown with push-piece"@en ;
+    skos:definition "Winding crown combined with a pusher that moves within it; the pusher releases the cover of a hunter, or works a sports timer or a monopusher chronograph."@en,
+        "Couronne de remontoir dans laquelle coulisse un poussoir ; celui-ci ouvre le couvercle d'une savonnette, ou commande un compteur de sport ou un chronographe monopoussoir."@fr ;
+    skos:inScheme wav:crown-types ;
+    skos:prefLabel "Crown with pusher"@en,
+        "Couronne à poussoir"@fr ;
+    skos:related wav:monopusher-chronograph,
+        wav:pusher ;
+    skos:topConceptOf wav:crown-types .
+
+wav:crown-types skos:hasTopConcept wav:pusher-crown ;
+    skos:prefLabel "Crown types"@en,
+        "Types de couronne"@fr .
+

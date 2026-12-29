@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:multi-axis-tourbillon",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Multi-axis tourbillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon multiaxial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-axis-tourbillon",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1465024NWA1/document.pdf"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/double-axis-tourbillon/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-complete-story-of-the-multi-axis-tourbillon/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "Tourbillon bi-axial"
+      },
+      "skos:broader": {
+        "@id": "wav:multi-axis-tourbillon"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Multi-axis tourbillon whose carriage is carried by a second carriage, turning about another axis and at another speed."
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon multiaxial dont la cage est portée par une seconde cage, qui tourne autour d'un autre axe et à une autre vitesse."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-axis tourbillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tourbillon à deux axes"
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:aboutPart": {
+        "@id": "wav:tourbillon-carriage"
+      }
+    },
+    {
+      "@id": "wav:tourbillon-carriage",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tourbillon carriage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cage de tourbillon"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

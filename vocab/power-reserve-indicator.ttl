@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:power-reserve-hand skos:prefLabel "Power reserve hand"@en,
+        "Aiguille de réserve de marche"@fr .
+
+wav:power-reserve-indicator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1764",
+        "Berner, éd. FH, entrée 1850",
+        "Berner, éd. FH, entrée 2913" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1764&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1850&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2913&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://en.wikipedia.org/wiki/Power_reserve_indicator> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Power reserve indication"@en,
+        "Indicateur de la réserve de marche"@fr,
+        "Réserve de marche"@fr,
+        "Réserve de marche du mouvement"@fr ;
+    skos:broader wav:watch-management-complications ;
+    skos:definition "Indication, by a hand or through an aperture, of the state of wind of the mainspring of the movement, that is of how long the watch will still run before it needs winding."@en,
+        "Indication, par une aiguille ou dans un guichet, de l'état d'armage du ressort moteur du mouvement, c'est-à-dire de la durée de marche qui reste avant qu'il faille remonter la montre."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Power reserve indicator"@en,
+        "Indicateur de réserve de marche"@fr ;
+    skos:related wav:striking-power-reserve-indicator ;
+    skos:scopeNote "The reserve of a striking work that has its own source of energy is stated by the striking power reserve indicator."@en,
+        "La réserve d'une sonnerie qui a sa propre source d'énergie se dit par l'indicateur de réserve de marche de la sonnerie."@fr ;
+    wao:aboutPart wav:power-reserve-hand .
+
+wav:striking-power-reserve-indicator skos:prefLabel "Striking power reserve indicator"@en,
+        "Indicateur de réserve de marche de la sonnerie"@fr ;
+    skos:related wav:power-reserve-indicator .
+
+wav:watch-management-complications skos:prefLabel "Watch management complications"@en,
+        "Complications de gestion de la montre"@fr .
+

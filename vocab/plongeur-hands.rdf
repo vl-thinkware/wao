@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/plongeur-hands">
+    <dcterms:source rdf:resource="https://archive.nerdist.com/watch-nerdist-review-artego-diver-300m/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/hands-time-guide-names-used-watch-hands"/>
+    <dcterms:source rdf:resource="https://oracleoftime.com/watch-hands-explained/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-hand-style-guide-watch-education/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/review/hands-on-spinnaker-dumas/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/styles-of-watch-hands-and-who-does-them-best-part-two-from-mercedes-to-sword-with-rolex-cartier-kikuchi-nakagawa-and-more/"/>
+    <dcterms:source rdf:resource="https://www.mainspring.watch/review/draken-tugela-"/>
+    <dcterms:source rdf:resource="https://www.thewatchresource.com/reviews/circula-divesport-titanium-petrol-in-depth-review/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Dive-watch handset in which the minute hand, the most useful underwater, is oversized and highly visible next to a reduced hour hand.</skos:definition>
+    <skos:definition xml:lang="fr">Jeu d'aiguilles de montre de plongée où l'aiguille des minutes, la plus utile sous l'eau, est surdimensionnée et très visible face à une aiguille des heures réduite.</skos:definition>
+    <skos:editorialNote xml:lang="en">The French label takes up the name given by the English-language sources. No French source that uses it for these hands was read: neither the guide to hands of Ocarat, nor the lexicon of Verygoodlord, nor the article of the Patek Philippe magazine on the shapes of hands has it.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé français reprend le nom que donnent les sources de langue anglaise. Aucune source française qui l'emploie pour ces aiguilles n'a été lue : ni le guide des aiguilles d'Ocarat, ni le lexique de Verygoodlord, ni l'article du magazine Patek Philippe sur les formes d'aiguilles ne le donnent.</skos:editorialNote>
+    <skos:example xml:lang="en">Omega Seamaster Ploprof; Circula DiveSport; Draken Tugela.</skos:example>
+    <skos:example xml:lang="fr">Omega Seamaster Ploprof ; Circula DiveSport ; Draken Tugela.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Plongeur hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles plongeur</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The name, French for diver, is attached above all to the Omega Ploprof; one source says that it is used specifically for Omega. Others use it for the hands of watches by several other houses (Artego, Circula, Draken, Spinnaker) and for replacement hands fitted to Seiko watches.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le nom, qui veut dire plongeur, est surtout attaché à l'Omega Ploprof ; une source le dit employé spécialement pour Omega. D'autres l'emploient pour les aiguilles de montres de plusieurs autres maisons (Artego, Circula, Draken, Spinnaker) et pour des aiguilles de remplacement posées sur des montres Seiko.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-styles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/plongeur-hands"/>
+    <skos:prefLabel xml:lang="en">Hand styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles d'aiguilles</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

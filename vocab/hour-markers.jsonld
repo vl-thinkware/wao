@@ -1,0 +1,225 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hour-markers",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1799",
+        "Berner, éd. FH, entrée 657"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=657&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "hour symbols"
+        },
+        {
+          "@language": "en",
+          "@value": "indices"
+        },
+        {
+          "@language": "fr",
+          "@value": "heures index"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The signs marking the hours on the dial: numerals (Arabic, Roman, etc.) or markers of various shapes (batons, triangles, dots, arrows), printed, painted or applied."
+        },
+        {
+          "@language": "fr",
+          "@value": "Signes qui marquent les heures sur le cadran : chiffres (arabes, romains…) ou index de formes diverses (bâtons, triangles, points, flèches), imprimés, peints ou appliqués."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour markers and numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index et chiffres"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:applique"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The shape of the markers, the style of the numerals and the way they are put on (applied, printed) are stated separately. An applied marker or numeral is also an applique: the two concepts overlap, and neither is a kind of the other. The part type of such a component, whether it is one marker or the whole set, is 'Hour markers and numerals', which says what the thing is; the application mode says that it is applied."
+        },
+        {
+          "@language": "fr",
+          "@value": "La forme des index, le style des chiffres et le mode de pose (appliqué, imprimé) se disent à part. Un index ou un chiffre appliqué est aussi une applique : les deux concepts se recoupent, sans que l'un soit une sorte de l'autre. Le type d'un tel composant, qu'il s'agisse d'un seul index ou du jeu entier, est « Index et chiffres », qui dit ce qu'est la chose ; le mode d'application dit qu'elle est appliquée."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:markerType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "hour-marker type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type d'index"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hour-markers"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:numeralStyle",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "numeral style"
+        },
+        {
+          "@language": "fr",
+          "@value": "style de chiffres"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hour-markers"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:numeral-styles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Numeral styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de chiffres"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hour-markers"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:marker-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour-marker types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'index"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hour-markers"
+      }
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:applique",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applique"
+        },
+        {
+          "@language": "fr",
+          "@value": "Applique"
+        }
+      ]
+    }
+  ]
+}

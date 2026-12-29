@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/accumulator">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 14</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2578</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 328</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 52</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=14&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=14&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2578&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2578&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=328&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=328&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=52&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=52&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://support.casio.com/global/en/wat/manual/3516_en/PJONSYlxewilhw.html"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">rechargeable battery</skos:altLabel>
+    <skos:altLabel xml:lang="en">secondary battery</skos:altLabel>
+    <skos:altLabel xml:lang="en">secondary cell</skos:altLabel>
+    <skos:altLabel xml:lang="fr">batterie rechargeable</skos:altLabel>
+    <skos:altLabel xml:lang="fr">batterie secondaire</skos:altLabel>
+    <skos:altLabel xml:lang="fr">pile secondaire</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:definition xml:lang="en">The rechargeable electrical power source of an electronic watch: it stores the electrical energy supplied by a solar cell, a generator or a charger outside the watch, and returns it to the movement; it is a secondary battery or, sometimes, a capacitor.</skos:definition>
+    <skos:definition xml:lang="fr">Source d'énergie électrique rechargeable d'une montre électronique : elle emmagasine l'énergie électrique que lui fournit une cellule solaire, une génératrice ou un chargeur extérieur à la montre, et la rend au mouvement ; c'est une batterie secondaire ou, parfois, un condensateur.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Accumulateur</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary gives the word a wider sense, any device that stores energy, the barrel included; the concept keeps only the accumulator of electrical energy. What charges it is stated separately: a solar cell or a generator is another energy source of the movement; an external charger, by cable or by induction, is not a part of the watch, and a movement recharged only from outside has its accumulator as its sole energy source. The converse cannot be read: an accumulator given alone does not state that the watch is recharged from outside, since a solar cell or a generator that is not mentioned is not thereby absent.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner donne au mot un sens plus large, tout dispositif qui emmagasine de l'énergie, le barillet compris ; le concept ne retient que l'accumulateur d'énergie électrique. Ce qui le charge se dit à part : une cellule solaire ou une génératrice est une autre source d'énergie du mouvement ; un chargeur extérieur, par câble ou par induction, n'est pas une pièce de la montre, et un mouvement que l'on ne recharge que de l'extérieur n'a pour source d'énergie que son accumulateur. L'inverse ne se lit pas : un accumulateur donné seul ne dit pas que la montre se recharge de l'extérieur, car une cellule solaire ou une génératrice non citée n'est pas une pièce absente.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/battery">
+    <skos:prefLabel xml:lang="en">Battery or accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile ou accumulateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/energy-sources">
+    <skos:prefLabel xml:lang="en">Energy sources</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sources d'énergie</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

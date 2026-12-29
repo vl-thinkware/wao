@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:three-piece-case a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 397" ;
+    dcterms:source <https://apchronicles.audemarspiguet.com/en/article/the-first-royal-oak-cases>,
+        <https://apchronicles.audemarspiguet.com/fr/article/the-first-royal-oak-cases>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Case whose middle, bezel and back are each a part of their own; the middle takes the other two, which are snapped on, screwed on or hinged."@en,
+        "Boîte dont la carrure, la lunette et le fond sont chacun une pièce à part ; la carrure reçoit les deux autres, qui s'emboîtent, se vissent ou pivotent sur une charnière."@fr ;
+    skos:inScheme wav:case-constructions ;
+    skos:prefLabel "Three-piece case"@en,
+        "Boîte trois pièces"@fr ;
+    skos:topConceptOf wav:case-constructions .
+
+wav:case-constructions skos:hasTopConcept wav:three-piece-case ;
+    skos:prefLabel "Case constructions"@en,
+        "Constructions de boîte"@fr .
+

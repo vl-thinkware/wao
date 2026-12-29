@@ -1,0 +1,177 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:energy-sources",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Energy sources"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sources d'énergie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:primary-cell",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 14",
+        "Berner, éd. FH, entrée 2578",
+        "Berner, éd. FH, entrée 328"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:battery"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "button battery"
+        },
+        {
+          "@language": "en",
+          "@value": "cell"
+        },
+        {
+          "@language": "en",
+          "@value": "primary battery"
+        },
+        {
+          "@language": "fr",
+          "@value": "batterie primaire"
+        },
+        {
+          "@language": "fr",
+          "@value": "pile bouton"
+        },
+        {
+          "@language": "fr",
+          "@value": "pile primaire"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:battery"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The non-rechargeable electrical power source of an electric or electronic watch: its current comes from a chemical reaction, and it is replaced once exhausted; in a wristwatch it is most often a silver-oxide or lithium button battery."
+        },
+        {
+          "@language": "fr",
+          "@value": "Source d'énergie électrique non rechargeable d'une montre électrique ou électronique : son courant naît d'une réaction chimique, et on la remplace une fois épuisée ; dans une montre-bracelet, c'est le plus souvent une pile bouton à l'oxyde d'argent ou au lithium."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:energy-sources"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Primary cell"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "For the Berner dictionary a cell cannot, by definition, be recharged, and to speak of a rechargeable cell is a misuse of words: what is recharged is an accumulator. Everyday usage nevertheless says 'pile' in French, like 'battery' in English, of either: in that usage the word names a 'Battery or accumulator', not a primary cell in the sense of this concept. The Berner dictionary gives 'cell' as the English headword."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pour le Berner, la pile n'est pas rechargeable par définition, et « pile rechargeable » est un abus de langage : ce que l'on recharge est un accumulateur. L'usage courant dit pourtant « pile », comme l'anglais « battery », de l'une comme de l'autre : dans cet usage, le mot nomme une « Pile ou accumulateur », non une pile au sens de ce concept. L'anglais du Berner donne « cell » en vedette."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:battery",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Battery or accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile ou accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

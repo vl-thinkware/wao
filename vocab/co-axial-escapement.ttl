@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wav:co-axial-escapement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1248" ;
+    dcterms:source <https://archive.horlogerie-suisse.com/2006/omega/nouveautes-omega.html>,
+        <https://archive.horlogerie-suisse.com/Echappement/Chap11.htm>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr>,
+        <https://fr.worldtempus.com/article/montres/innovation-et-technique/echappement-la-fuite-en-avant-17542.html>,
+        <https://fr.worldtempus.com/article/omega-sur-le-chemin-des-etoiles-7192.html>,
+        <https://monochrome-watches.com/omega-co-axial-escapement-technical-perspective>,
+        <https://passion-horlogere.com/omega-presente-la-certification-master-chronometer/>,
+        <https://watchesbysjx.com/2023/02/george-daniels-co-axial-fasoldt-chronometer-escapement.html> ;
+    iso-thes:broaderGeneric wav:lever-escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Daniels co-axial escapement"@en,
+        "coaxial escapement"@en,
+        "échappement coaxial"@fr,
+        "échappement coaxial de Daniels"@fr ;
+    skos:broader wav:lever-escapement ;
+    skos:definition "A lever escapement whose wheel, with two tiers of teeth on one arbor, gives the impulse directly to the balance roller in one direction and through the lever in the other; the lever carries three pallets, which separate locking from impulse. The impulse is given by pushing rather than sliding, which reduces friction."@en,
+        "Échappement à ancre dont la roue, à deux étages de dents sur un même axe, donne l'impulsion directement au plateau du balancier dans un sens, et par l'intermédiaire de l'ancre dans l'autre ; l'ancre porte trois palettes, qui séparent le repos de l'impulsion. L'impulsion se fait par poussée plutôt que par glissement, ce qui réduit le frottement."@fr ;
+    skos:example "Omega calibres since 1999; watches by Roger W. Smith, whose single wheel carries two tiers of teeth (Watches by SJX)."@en,
+        "Calibres Omega depuis 1999 ; montres de Roger W. Smith, dont la roue unique porte deux étages de dents (Watches by SJX)."@fr ;
+    skos:historyNote "Invented by George Daniels, in 1974 according to Watches by SJX, in 1975 according to the Berner dictionary, which dates the escapement to 1977; designed to work without lubrication; produced industrially by Omega from 1999."@en,
+        "Inventé par George Daniels, en 1974 selon Watches by SJX, en 1975 selon le Berner, qui date l'échappement de 1977 ; conçu pour se passer de lubrification ; industrialisé par Omega à partir de 1999."@fr ;
+    skos:inScheme wav:escapements,
+        wav:watch-parts ;
+    skos:prefLabel "Co-axial escapement"@en,
+        "Échappement co-axial"@fr ;
+    skos:scopeNote "A principle of construction that has no other name: the concept applies whoever the maker is. 'Co-Axial' is also used as a trade name."@en,
+        "Principe de construction qui n'a pas d'autre nom : le concept vaut quel que soit le fabricant. « Co-Axial » est aussi employé comme nom commercial."@fr ;
+    wao:tradeName "Co-Axial" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapements skos:prefLabel "Escapements"@en,
+        "Échappements"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:lever-escapement skos:prefLabel "Lever escapement"@en,
+        "Échappement à ancre"@fr .
+

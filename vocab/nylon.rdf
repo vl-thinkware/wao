@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nylon">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2667</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2667&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.gearpatrol.com/watches/a85507/nato-strap-history/"/>
+    <dcterms:source rdf:resource="https://www.gearpatrol.com/watches/a89121/watches-you-should-know-rolex-military-submariner-milsub/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">nylon webbing</skos:altLabel>
+    <skos:altLabel xml:lang="fr">sangle de nylon</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/textile"/>
+    <skos:definition xml:lang="en">Textile woven or braided from fibres of a synthetic polyamide, strong in tension and resistant to fatigue but absorbing water; as webbing, it is the material of one-piece straps of the NATO type and of military straps.</skos:definition>
+    <skos:definition xml:lang="fr">Textile tissé ou tressé en fibres d'un polyamide de synthèse, résistant à la traction et à la fatigue mais qui absorbe l'eau ; en sangle, c'est la matière des bracelets d'une seule pièce de type NATO et des bracelets militaires.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Nylon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nylon</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Nylon as a textile, as used for straps. Moulded, glass-filled polyamide used for some cases is not covered.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le nylon textile, celui des bracelets. Le polyamide moulé et chargé de fibres de verre de certaines boîtes n'est pas visé.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/textile">
+    <skos:prefLabel xml:lang="en">Textile</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Textile</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

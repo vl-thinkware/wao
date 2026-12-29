@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:swiss-marking skos:prefLabel "'SWISS' marking"@en,
+        "Marquage « SWISS »"@fr ;
+    skos:related wav:swiss-made-marking .
+
+wav:t-swiss-made-t-marking skos:prefLabel "'T SWISS MADE T' marking"@en,
+        "Marquage « T SWISS MADE T »"@fr ;
+    skos:related wav:swiss-made-marking .
+
+wav:origin-and-lume-markings skos:hasTopConcept wav:swiss-made-marking ;
+    skos:prefLabel "Origin and luminous-material markings"@en,
+        "Marquages d'origine et de luminescence"@fr .
+
+wav:swiss-made-marking a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2100",
+        "Berner, éd. FH, entrée 2417",
+        "Ordonnance du 23 décembre 1971 réglant l'utilisation du nom « Suisse » pour les montres (RS 232.119), art. 1a, 3 et 5 ; traduction anglaise non officielle diffusée par la Fédération de l'industrie horlogère suisse, état au 1er janvier 2017" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2100&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2417&lang=fr>,
+        <https://www.fhs.swiss/documents/swiss-made/eng/swiss-made-ordinance.pdf> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Indication of origin 'SWISS MADE' carried by the dial of a watch. In Switzerland its use is reserved for Swiss watches and Swiss movements, as defined by the Federal Council ordinance of 23 December 1971 governing the use of the name 'Swiss' for watches."@en,
+        "Indication de provenance « SWISS MADE » portée par le cadran d'une montre. En Suisse, son emploi est réservé aux montres et aux mouvements suisses, tels que les définit l'ordonnance du Conseil fédéral du 23 décembre 1971 réglant l'utilisation du nom « Suisse » pour les montres."@fr ;
+    skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "'SWISS MADE' marking"@en,
+        "Marquage « SWISS MADE »"@fr ;
+    skos:related wav:swiss-marking,
+        wav:t-swiss-made-t-marking ;
+    skos:scopeNote "The value says that the dial bears these two words and nothing more. The forms in which a letter T stands on either side of the indication are separate values, as is the word 'SWISS' alone."@en,
+        "La valeur dit que le cadran porte ces deux mots et rien de plus. Les formes où une lettre T encadre l'indication sont des valeurs distinctes, de même que le mot « SWISS » seul."@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+

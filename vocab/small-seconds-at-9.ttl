@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-small-seconds-positions skos:member wav:small-seconds-at-9 ;
+    skos:prefLabel "Position of the small seconds: at 3, at 6 or at 9 o'clock"@en,
+        "Place de la petite seconde : à 3 h, à 6 h ou à 9 h"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:small-seconds skos:prefLabel "Small seconds"@en,
+        "Petite seconde"@fr .
+
+wav:small-seconds-at-9 a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3059" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr>,
+        <https://monochrome-watches.com/valjoux-7750-chronograph-history-50-years-technical-explanation-evolution-clones-in-depth-review/>,
+        <https://www.fratellowatches.com/how-watches-work-bi-compax-vs-tri-compax/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:small-seconds ;
+    skos:definition "Small seconds shown in a sub-dial at 9 o'clock, a frequent place on chronographs."@en,
+        "Petite seconde indiquée dans un cadran auxiliaire à 9 h, place fréquente sur les chronographes."@fr ;
+    skos:example "Chronographs built on the Valjoux 7750, whose running seconds are at 9 o'clock, opposite the crown."@en,
+        "Chronographes à calibre Valjoux 7750, dont la petite seconde est à 9 h, à l'opposé de la couronne."@fr ;
+    skos:inScheme wav:subdial-layouts ;
+    skos:prefLabel "Small seconds at 9 o'clock"@en,
+        "Petite seconde à 9 h"@fr .
+
+wav:subdial-layouts skos:prefLabel "Sub-dial layouts"@en,
+        "Dispositions des compteurs"@fr .
+

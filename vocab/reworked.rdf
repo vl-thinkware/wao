@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reworked">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2923</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2923&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2018/09/22/why-i-pimped-my-rolex-archive/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/rolex-daytona-116520-52mondayz-week-11-2020/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/"/>
+    <dcterms:source rdf:resource="https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">refinished or restored</skos:altLabel>
+    <skos:altLabel xml:lang="en">reworked</skos:altLabel>
+    <skos:altLabel xml:lang="fr">refait ou restauré</skos:altLabel>
+    <skos:altLabel xml:lang="fr">retravaillé</skos:altLabel>
+    <skos:definition xml:lang="en">Status of a part fitted to an individual watch: a part reworked after it was made and no longer as made (repainted dial, renewed luminous compound, repolished or laser-welded case, coating applied or stones set afterwards), wherever the part comes from and whoever did the work.</skos:definition>
+    <skos:definition xml:lang="fr">Statut d'une pièce montée sur un exemplaire : pièce retravaillée après sa fabrication, qui n'est plus dans l'état où elle a été faite (cadran repeint, matière luminescente refaite, boîte repolie ou rechargée au laser, revêtement appliqué ou pierres serties après coup), d'où qu'elle vienne et quel que soit l'auteur du travail.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+    <skos:prefLabel xml:lang="en">Refinished, restored or modified</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Refait, restauré ou modifié</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary keeps « restauration » (restoration) for returning a piece to its initial state, preferably with the techniques and materials of its period; the status also covers rework that departs from this, and changes that were never meant to restore anything. It says nothing of where the part comes from, which 'originality status' states.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner réserve « restauration » à la remise d'une pièce dans son état initial, de préférence avec les techniques et les matériaux de son époque ; le statut couvre aussi les reprises qui s'en écartent, et les changements qui ne visaient pas à restaurer. Il ne dit rien de la provenance de la pièce, que donne « statut d'originalité ».</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/relumed">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/reworked"/>
+    <skos:prefLabel xml:lang="en">Relumed</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Relumé</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-interventions">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/reworked"/>
+    <skos:prefLabel xml:lang="en">'Untouched', 'Intervention undetermined' or 'Refinished, restored or modified': each excludes the others</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">« Non retravaillé », « Intervention non déterminée » ou « Refait, restauré ou modifié » : chacun exclut les autres</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/intervention-statuses">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/reworked"/>
+    <skos:prefLabel xml:lang="en">Intervention statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Interventions subies</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/redial">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/reworked"/>
+    <skos:prefLabel xml:lang="en">Redial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran repeint</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

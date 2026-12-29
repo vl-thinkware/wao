@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:cathedral-hands skos:broader wav:skeleton-hands ;
+    skos:prefLabel "Cathedral hands"@en,
+        "Aiguilles cathédrale"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hand-styles skos:hasTopConcept wav:skeleton-hands ;
+    skos:prefLabel "Hand styles"@en,
+        "Styles d'aiguilles"@fr .
+
+wav:skeleton-hands a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3148",
+        "Berner, éd. FH, entrée 55" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3148&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=55&lang=fr>,
+        <https://www.themodestman.com/types-of-watch-hands> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Hands pierced along their length. 'Radium hands' is the old name of those whose opening is filled with luminous paste."@en,
+        "Aiguilles ajourées sur leur longueur. « Aiguilles radium » est l'ancien nom de celles dont l'ajour est garni de pâte luminescente."@fr ;
+    skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Skeleton hands"@en,
+        "Aiguilles squelette"@fr ;
+    skos:scopeNote "The value states the piercing, not an outline: it combines with a shape (the Berner dictionary names a 'bâton squelette' hand). Cathedral hands are a named kind of it. For the Berner dictionary the opening receives a luminous material; today the name is also given to pierced hands left empty, which let the dial show through."@en,
+        "La valeur dit l'ajourage, non un contour : elle se cumule avec une forme (le Berner nomme une aiguille « bâton squelette »). Les aiguilles cathédrale en sont une sorte nommée. Pour le Berner, l'ajour reçoit une matière luminescente ; le nom se dit aussi aujourd'hui d'aiguilles ajourées laissées vides, qui laissent voir le cadran."@fr ;
+    skos:topConceptOf wav:hand-styles .
+

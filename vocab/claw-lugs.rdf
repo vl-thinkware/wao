@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dog-leg-lugs">
+    <skos:prefLabel xml:lang="en">Dog-leg lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cornes « dog-leg »</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/claw-lugs"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/claw-lugs">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Angular lugs that each stand clear of the middle and angle down sharply towards the wrist.</skos:definition>
+    <skos:definition xml:lang="fr">Cornes anguleuses qui se détachent une à une de la carrure et plongent aussitôt vers le poignet.</skos:definition>
+    <skos:editorialNote xml:lang="en">The French label is composed on the English one: no French name of this lug was read. The Berner dictionary (entry 852) and the Horopedia page on lugs do not name it.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé français est composé d'après l'anglais : aucun nom français de cette corne n'a été lu. Le Berner (entrée 852) et la page d'Horopedia sur les cornes ne la nomment pas.</skos:editorialNote>
+    <skos:example xml:lang="en">Cuervo y Sobrinos Historiador; Tissot T-Complication Squelette.</skos:example>
+    <skos:example xml:lang="fr">Cuervo y Sobrinos Historiador ; Tissot T-Complication Squelette.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/lug-shapes"/>
+    <skos:prefLabel xml:lang="en">Claw lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cornes en griffe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dog-leg-lugs"/>
+    <skos:scopeNote xml:lang="en">Bent 'dog-leg' lugs are a distinct shape.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Les cornes coudées dites « dog-leg » sont une forme distincte.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/lug-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lug-shapes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/claw-lugs"/>
+    <skos:prefLabel xml:lang="en">Lug shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des cornes</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

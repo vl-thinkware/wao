@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pad-printing">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3224</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 997</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 998</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3224&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=997&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=998&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">transfer</skos:altLabel>
+    <skos:altLabel xml:lang="fr">décalquage</skos:altLabel>
+    <skos:altLabel xml:lang="fr">décalque</skos:altLabel>
+    <skos:definition xml:lang="en">Printing by transfer: a soft pad picks the ink from an engraved plate and lays it on the dial or the hands. It makes most inscriptions, numerals and minute tracks.</skos:definition>
+    <skos:definition xml:lang="fr">Impression par report : un tampon souple prend l'encre sur une plaque gravée et la dépose sur le cadran ou les aiguilles. C'est le procédé de la plupart des inscriptions, chiffres et minuteries.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+    <skos:prefLabel xml:lang="en">Pad printing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tampographie</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary treats 'décalquage' (transfer) and pad printing as synonyms.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner tient décalquage et tampographie pour synonymes.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/printing-processes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pad-printing"/>
+    <skos:prefLabel xml:lang="en">Printing processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés d'impression</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

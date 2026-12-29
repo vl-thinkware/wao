@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-types">
+    <skos:prefLabel xml:lang="en">Bracelet and strap constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-link-row-counts">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/three-piece-link-bracelet"/>
+    <skos:prefLabel xml:lang="en">Number of links per row: three or five</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nombre de maillons par rang : trois ou cinq</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/three-piece-link-bracelet">
+    <dcterms:source rdf:resource="https://businessmontres.com/article/septmontres-atouts-exprimer-originalite-gregorypons-businessmontres-jacquespons-eberhard-ferragamo-oris-ressence-speakemarin-venezianico-zenith"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/baume-mercier-clifton-club/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/were-all-one-the-integrated-bracelet-sports-watch-story/"/>
+    <dcterms:source rdf:resource="https://teddybaldassarre.com/blogs/watches/watch-bracelet-types"/>
+    <dcterms:source rdf:resource="https://www.bobswatches.com/rolex-blog/watch-101/rolex-bracelets-official-guide.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">three-piece link bracelet</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/link-bracelet"/>
+    <skos:definition xml:lang="en">Link bracelet in which each row has three pieces, a centre link between two outer links.</skos:definition>
+    <skos:definition xml:lang="fr">Bracelet à maillons dont chaque rangée compte trois éléments, un maillon central entre deux maillons latéraux.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Three-link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à trois rangs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/link-bracelet">
+    <skos:prefLabel xml:lang="en">Link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maillons</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

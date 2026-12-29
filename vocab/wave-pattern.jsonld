@@ -1,0 +1,182 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:surface-decorations",
+      "skos:hasTopConcept": {
+        "@id": "wav:wave-pattern"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:wave-pattern",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 870",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=870&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/guillochage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/capturing-the-oceans-energy-with-six-watches-fitted-with-wavey-dials/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/collectors-corner-omega-seamaster-professional-diver-smp-300-bond-watch/"
+        },
+        {
+          "@id": "https://www.welovewatches.fr/omega-seamaster-diver-300m-chronograph-007-first-light-du-jeu-video-au-poignet.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "wave dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "cadran à vagues"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Decoration of wavy lines, sunk or raised, covering the surface like a swell."
+        },
+        {
+          "@language": "fr",
+          "@value": "Décor de lignes ondulées, en creux ou en relief, qui couvrent la surface comme une houle."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Seamaster Professional Diver 300M (stamped waves, later laser-engraved); Breguet Marine (engine-turned waves); Grand Seiko SLGA007 (embossed waves)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Seamaster Professional Diver 300M (vagues étampées, plus tard gravées au laser) ; Breguet Marine (vagues guillochées) ; Grand Seiko SLGA007 (vagues en relief)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wave pattern"
+        },
+        {
+          "@language": "fr",
+          "@value": "Motif de vagues"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:guilloche"
+        },
+        {
+          "@id": "wav:laser-engraving"
+        },
+        {
+          "@id": "wav:stamping"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Common on the dials of dive and marine watches; it may be stamped, laser-engraved or engine-turned. Distinct from Côtes de Genève, also called 'vagues de Genève'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fréquent sur les cadrans des montres de plongée et de marine ; il peut être frappé, gravé au laser ou guilloché. À distinguer des Côtes de Genève, dites aussi « vagues de Genève »."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:stamping",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stamping"
+        },
+        {
+          "@language": "fr",
+          "@value": "Frappe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:guilloche",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guilloché"
+        }
+      ]
+    },
+    {
+      "@id": "wav:laser-engraving",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Laser engraving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravure au laser"
+        }
+      ]
+    }
+  ]
+}

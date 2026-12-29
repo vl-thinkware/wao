@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:crownGuardShape rdfs:label "crown and pusher guard shape"@en,
+        "forme des épaulements"@fr ;
+    wao:valueScheme wav:crown-guard-shapes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:asymmetrical-guarded-case skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Asymmetrical case"@en,
+        "Boîte asymétrique"@fr .
+
+wav:pointed-crown-guards skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Case with pointed crown guards"@en,
+        "Boîte à épaulements pointus"@fr .
+
+wav:rounded-crown-guards skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Case with rounded crown guards"@en,
+        "Boîte à épaulements arrondis"@fr .
+
+wav:square-crown-guards skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Case with square crown guards"@en,
+        "Boîte à épaulements carrés"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-guard skos:prefLabel "Crown guard"@en,
+        "Épaulement"@fr .
+
+wav:guarded-case skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Case with crown guards"@en,
+        "Boîte à épaulements"@fr ;
+    skos:topConceptOf wav:crown-guard-shapes .
+
+wav:unguarded-case skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Case without crown guards"@en,
+        "Boîte sans épaulements"@fr ;
+    skos:topConceptOf wav:crown-guard-shapes .
+
+wav:crown-guard-shapes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:guarded-case,
+        wav:unguarded-case ;
+    skos:prefLabel "Crown and pusher guard shapes"@en,
+        "Formes des épaulements"@fr ;
+    skos:scopeNote "Classifies cases by their crown and pusher guards, the swellings of the middle that protect the crown and the pushers. Each value names a case: case without crown guards or case with crown guards and, for the latter, case with rounded, square or pointed crown guards, or asymmetrical case, whose middle widens on one side only. The 'crown and pusher guard shape' property takes its values from this scheme. Alternative value: only one per case, the most specific."@en,
+        "Classe les boîtes selon leurs épaulements, les renflements de la carrure qui protègent la couronne et les poussoirs. Chaque valeur nomme une boîte : boîte sans épaulements ou boîte à épaulements, et, pour celle-ci, boîte à épaulements arrondis, carrés ou pointus, ou boîte asymétrique, dont la carrure s'élargit d'un seul côté. La propriété « forme des épaulements » y prend ses valeurs. Valeur alternative : une seule par boîte, la plus précise."@fr ;
+    wao:aboutPart wav:crown-guard .
+

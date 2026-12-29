@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+wav:nivachron a skos:Concept ;
+    dcterms:source <https://lenouveaureveil.com/rado-anatom-montres-colorees/>,
+        <https://monochrome-watches.com/a-technical-perspective-the-latest-evolution-of-the-iconic-valjoux-7750-chronograph-by-tissot/>,
+        <https://watchesbysjx.com/2018/08/swatch-group-and-audemars-piguet-develop-non-magnetic-balance-spring-alloy.html>,
+        <https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:hairspring-alloys ;
+    skos:definition "A named kind of titanium-based balance-spring alloy, very little affected by magnetic fields."@en,
+        "Sorte nommée d'alliage pour spiral à base de titane, très peu sensible aux champs magnétiques."@fr ;
+    skos:historyNote "Announced in 2018 by the Swatch Group, which developed it with Audemars Piguet; its makers claim a sensitivity to magnetism reduced by a factor of 10 to 20. According to Watches by SJX, which reports these facts, the registrations of the name found in 2018 were in the names of Nivarox-FAR and the Swatch Group."@en,
+        "Annoncé en 2018 par le Swatch Group, qui l'a développé avec Audemars Piguet ; ses auteurs annoncent une sensibilité au magnétisme réduite d'un facteur 10 à 20. Selon Watches by SJX, qui rapporte ces faits, les enregistrements du nom trouvés en 2018 étaient au nom de Nivarox-FAR et du Swatch Group."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Nivachron"@en,
+        "Nivachron"@fr ;
+    wao:tradeName "Nivachron" ;
+    wao:tradeNameHolder "Nivarox-FAR",
+        "Swatch Group" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hairspring-alloys skos:prefLabel "Balance-spring alloys"@en,
+        "Alliages pour spiral"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+

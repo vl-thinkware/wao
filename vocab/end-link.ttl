@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:end-link a skos:Concept ;
+    dcterms:source <https://www.fratellowatches.com/the-art-of-end-links>,
+        <https://www.lesrhabilleurs.com/2017/02/bracelet-acier/>,
+        <https://www.welovewatches.fr/antarctic-spider-green-nivada-x-ocarat-test-avis.html> ;
+    iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "end piece"@en,
+        "embout de bracelet"@fr,
+        "pièce de bout"@fr ;
+    skos:definition "The piece that joins the first link of a bracelet to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined."@en,
+        "Pièce qui relie le premier maillon d'un bracelet à la boîte, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "End link"@en,
+        "Embout"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-or-strap skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

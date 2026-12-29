@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chrome-plated">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2617</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 660</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2617&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=660&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/tbt-oris-waterproof/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">chrome-plated</skos:altLabel>
+    <skos:altLabel xml:lang="fr">chromé</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/plated-metals"/>
+    <skos:definition xml:lang="en">A base metal, usually brass, electroplated with chromium; a material of inexpensive cases, whose wear lets the brass show through on the edges.</skos:definition>
+    <skos:definition xml:lang="fr">Métal de base, le plus souvent du laiton, recouvert de chrome par électrolyse ; matière de boîtes économiques, dont l'usure laisse paraître le laiton sur les arêtes.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Chrome-plated base metal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Métal chromé</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">'Chromed steel' is not kept as a label: the sources describe chromium deposited on brass, and stainless steel already contains chromium.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">« Acier chromé » n'est pas retenu comme libellé : les sources décrivent du chrome déposé sur du laiton, et l'acier inoxydable contient déjà du chrome.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/plated-metals">
+    <skos:prefLabel xml:lang="en">Plated and clad metals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Métaux plaqués</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:pare-chute a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/> ;
+    iso-thes:broaderGeneric wav:shock-absorber ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "parachute"@en ;
+    skos:broader wav:shock-absorber ;
+    skos:definition "An early shock absorber: the conical balance pivots run in bearings carried by small leaf springs."@en,
+        "Amortisseur ancien : les pivots du balancier, de forme conique, reposent dans des paliers portés par de petits ressorts à lame."@fr ;
+    skos:historyNote "The Berner dictionary makes it the first of the axial shock absorbers and dates its construction by Abraham-Louis Breguet to 1790. According to Monochrome, Breguet at first reserved it for his perpétuelle watches (1792) and gave it its final form in 1806."@en,
+        "Le Berner en fait le premier des amortisseurs axiaux et date de 1790 sa construction par Abraham-Louis Breguet. Selon Monochrome, Breguet l'a d'abord réservé à ses montres perpétuelles (1792) et lui a donné sa forme définitive en 1806."@fr ;
+    skos:inScheme wav:shock-protection-systems,
+        wav:watch-parts ;
+    skos:prefLabel "Pare-chute"@en,
+        "Pare-chute"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:shock-protection-systems skos:prefLabel "Shock absorber systems"@en,
+        "Systèmes d'amortisseur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:shock-absorber skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+

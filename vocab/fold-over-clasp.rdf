@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/deployant-clasp">
+    <skos:prefLabel xml:lang="en">Deployant clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boucle déployante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fold-over-clasp">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1506</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 419</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1506&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1506&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=419&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"/>
+    <dcterms:source rdf:resource="https://www.cortinawatch.com/th/en/news/types-of-watch-clasps/"/>
+    <dcterms:source rdf:resource="https://www.patek.com/en/glossary"/>
+    <dcterms:source rdf:resource="https://www.patek.com/en/manufacture/quality-and-fine-workmanship/bracelets"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">wallet clasp</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/deployant-clasp"/>
+    <skos:definition xml:lang="en">Deployant clasp whose blades fold over one another under a cover, on one side of the bracelet.</skos:definition>
+    <skos:definition xml:lang="fr">Boucle déployante dont les lames se replient l'une sur l'autre sous un capot, d'un seul côté du bracelet.</skos:definition>
+    <skos:editorialNote xml:lang="en">The English label is read mainly for something wider: Patek Philippe's glossary and its page on bracelets call 'fold-over clasp' any deployant clasp, on a strap as on a metal bracelet. Only one source read, a retailer's guide (Cortina Watch), keeps the name for a clasp of metal bracelets, set apart from the single-fold and butterfly deployant clasps. The Berner dictionary has 'wallet clasp' (entry 1506), without defining it; no other source read uses that name.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé anglais se lit surtout pour une chose plus large : le glossaire de Patek Philippe et sa page sur les bracelets nomment « fold-over clasp » toute boucle déployante, sur un bracelet de cuir comme sur un bracelet de métal. Une seule source lue, le guide d'un détaillant (Cortina Watch), réserve ce nom à un fermoir de bracelet métallique, distinct de la boucle déployante à simple pli et du fermoir papillon. Le Berner a « wallet clasp » (entrée 1506), sans le définir ; aucune autre source lue n'emploie ce nom.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Fold-over clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir portefeuille</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/clasp-types">
+    <skos:prefLabel xml:lang="en">Clasps and buckles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoirs et boucles</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

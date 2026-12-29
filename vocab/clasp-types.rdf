@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/buckle">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Buckle</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boucle</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/deployant-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Deployant clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boucle déployante</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/clasp-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/buckle"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/deployant-clasp"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hook-clasp"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/magnetic-clasp"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/micro-adjust-clasp"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/safety-clasp"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sliding-clasp"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/swivel-clasp"/>
+    <skos:prefLabel xml:lang="en">Clasps and buckles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoirs et boucles</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the fastenings of a bracelet or strap, and of the chain of a watch: buckle, deployant clasp and its kinds (butterfly clasp, fold-over clasp, push-button deployant clasp), sliding and hook clasps, swivel clasp, found mainly on chains, magnetic closure, and two devices that are added to a kind of fastening: the safety flap and micro-adjustment. The kinds of the deployant clasp follow two criteria that combine, the arrangement of the blades (butterfly, fold-over) and the locking (push-button). The scheme brings together the clasp and the buckle, which the 'Watch parts' thesaurus treats as two distinct parts; the buckle is also listed there as a part. The 'clasp type' property takes its values from this scheme. Cumulative values: the kind of fastening and its devices combine (a butterfly clasp with pushers, a fold-over clasp with a safety flap and micro-adjustment).</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les fermetures d'un bracelet, et de la chaîne d'une montre : boucle, boucle déployante et ses sortes (fermoir papillon, fermoir portefeuille, boucle déployante à poussoirs), fermoirs coulissant et à crochet, fermoir à mousqueton, surtout porté par des chaînes, fermeture magnétique, et deux dispositifs qui s'ajoutent à un genre de fermeture : la sécurité et le réglage fin. Les sortes de la boucle déployante suivent deux critères qui se cumulent, la disposition des lames (papillon, portefeuille) et le verrouillage (à poussoirs). Le schéma réunit le fermoir et la boucle, que le thésaurus « Composants de la montre » tient pour deux pièces distinctes ; la boucle y figure aussi comme pièce. La propriété « type de fermoir » y prend ses valeurs. Valeurs cumulatives : le genre de fermeture et ses dispositifs se combinent (un fermoir papillon à poussoirs, un fermoir portefeuille à sécurité et à réglage fin).</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/buckle"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/clasp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/micro-adjust-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Micro-adjustable clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir à réglage fin</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/safety-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Safety clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir de sécurité</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#claspType">
+    <rdfs:label xml:lang="en">clasp type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de fermoir</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/push-button-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Push-button deployant clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boucle déployante à poussoirs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fold-over-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Fold-over clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir portefeuille</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/swivel-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Swivel clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir à mousqueton</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/clasp">
+    <skos:prefLabel xml:lang="en">Clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/magnetic-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Magnetic closure</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermeture magnétique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sliding-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Sliding clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir coulissant</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hook-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Hook clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir à crochet</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/butterfly-clasp">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+    <skos:prefLabel xml:lang="en">Butterfly clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir papillon</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

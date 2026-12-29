@@ -1,0 +1,48 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+wav:magic-lever a skos:Concept ;
+    dcterms:source <https://museum.seiko.co.jp/en/knowledge/trivia04/>,
+        <https://museum.seiko.co.jp/en/seiko_history/milestone/milestone_05/>,
+        <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html>,
+        <https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9r20th/chapter7/index> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "levier magique"@fr ;
+    skos:broader wav:pawl-winding ;
+    skos:definition "A pawl winding whose one-piece, slightly elastic lever ends in two prongs, one that pulls and one that pushes, engaged with a ratchet-toothed wheel; carried by an eccentric pin driven by the weight, it turns the wheel in the same direction whichever way the weight rotates."@en,
+        "Remontage à cliquets dont le levier, d'une seule pièce et légèrement élastique, se termine par deux becs, l'un qui tire, l'autre qui pousse, en prise avec une roue à denture de rochet ; porté par un tourillon excentré qu'entraîne la masse, il fait tourner la roue dans le même sens quel que soit le sens de rotation de la masse."@fr ;
+    skos:historyNote "Developed by Seiko in 1959 and first fitted to the Gyro Marvel, then to the Sportsmatic 5 of 1963 (Seiko Museum)."@en,
+        "Mis au point par Seiko en 1959 et monté d'abord sur la Gyro Marvel, puis sur la Sportsmatic 5 de 1963 (Seiko Museum)."@fr ;
+    skos:inScheme wav:reverser-types ;
+    skos:prefLabel "Magic Lever"@en,
+        "Magic Lever"@fr ;
+    skos:scopeNote "The name belongs to a single maker; according to Watches by SJX, other houses use a lever of the same kind. The maker gives 'pallet lever mechanism' as the generic name."@en,
+        "Le nom appartient à un seul fabricant ; selon Watches by SJX, d'autres maisons emploient un levier du même genre. Le fabricant donne « pallet lever mechanism » pour nom générique."@fr ;
+    wao:tradeName "Magic Lever" ;
+    wao:tradeNameHolder "Seiko" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pawl-winding skos:prefLabel "Pawl winding"@en,
+        "Remontage à cliquets"@fr .
+
+wav:reverser-types skos:prefLabel "Reverser types"@en,
+        "Types d'inverseur"@fr .
+

@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:chrome-plated skos:broader wav:plated-metals ;
+    skos:prefLabel "Chrome-plated base metal"@en,
+        "Métal chromé"@fr .
+
+wav:gold-capped skos:broader wav:plated-metals ;
+    skos:prefLabel "Gold-capped"@en,
+        "Coiffe or"@fr .
+
+wav:gold-filled skos:broader wav:plated-metals ;
+    skos:prefLabel "Gold-filled"@en,
+        "Plaqué laminé"@fr .
+
+wav:gold-plated skos:broader wav:plated-metals ;
+    skos:prefLabel "Gold-plated"@en,
+        "Plaqué or galvanique"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:metals skos:prefLabel "Metals"@en,
+        "Métaux"@fr .
+
+wav:plated-metals a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1196",
+        "Berner, éd. FH, entrée 2617" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1196&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2617&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:metals ;
+    skos:definition "A base metal (brass, steel, German silver) covered with a layer of another, more precious or more resistant metal, by rolling or by electroplating; a material of inexpensive cases and bracelets."@en,
+        "Métal de base (laiton, acier, maillechort) recouvert d'une couche d'un autre métal, plus précieux ou plus résistant, par laminage ou par dépôt galvanique ; matière de boîtes et de bracelets économiques."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Plated and clad metals"@en,
+        "Métaux plaqués"@fr .
+

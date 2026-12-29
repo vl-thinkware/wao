@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapements">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/constant-force-escapement"/>
+    <skos:prefLabel xml:lang="en">Escapements</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/constant-force-escapement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2013/03/explaining-the-innovative-and-long-awaited-girard-perregaux-constant-escapement.html"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">An escapement that seeks to shield the regulating organ from the varying force of the train and to pass it a constant one. Most constructions put a spring between the two, rewound at intervals, each time by the same amount: it is this spring, not the train, that acts on the regulating organ.</skos:definition>
+    <skos:definition xml:lang="fr">Échappement qui cherche à soustraire l'organe réglant aux variations de force du rouage et à lui transmettre une force constante. La plupart des constructions placent entre les deux un ressort, réarmé à intervalles, chaque fois de la même quantité : c'est lui, et non le rouage, qui agit sur l'organe réglant.</skos:definition>
+    <skos:example xml:lang="en">Girard-Perregaux's 'Constant Escapement', shown at Baselworld in 2013: a buckled silicon blade gives a constant impulse.</skos:example>
+    <skos:example xml:lang="fr">« Constant Escapement » de Girard-Perregaux, présenté à Baselworld en 2013 : une lame de silicium flambée donne une impulsion constante.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Constant-force escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à force constante</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/remontoire"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/remontoire">
+    <skos:prefLabel xml:lang="en">Remontoire</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontoir d'égalité</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/constant-force-escapement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement">
+    <skos:prefLabel xml:lang="en">Escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

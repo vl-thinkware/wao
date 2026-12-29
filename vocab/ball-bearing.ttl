@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:ball-bearing a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2454",
+        "Sellita Watch Co SA, Documentation technique SW 200-1, 02.09.2024" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2454&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2454&lang=fr>,
+        <https://monochrome-watches.com/rolex-gmt-master-ii-steel-yellow-gold-two-tone-rolesor-126713grnr-hands-on-review-price/>,
+        <https://monochrome-watches.com/schwarz-etienne-1902-gmt-micro-rotor-price-review/>,
+        <https://vauchermanufacture.ch/wp-content/uploads/2022/07/SEED_VMF_6710.pdf>,
+        <https://www.fratellowatches.com/how-do-you-like-your-rotor/>,
+        <https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf> ;
+    iso-thes:broaderGeneric wav:bearing ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "roulement à billes"@fr ;
+    skos:definition "A bearing that reduces friction because balls roll between the part that turns and the part that supports it; they are of ruby, steel or ceramic. In a watch, the oscillating weight of many automatic movements, in particular, is mounted in this way."@en,
+        "Palier qui diminue le frottement parce que des billes roulent entre la pièce qui tourne et celle qui la soutient ; elles sont en rubis, en acier ou en céramique. Dans la montre, c'est notamment la masse oscillante de beaucoup de mouvements automatiques qui est montée ainsi."@fr ;
+    skos:example "Sellita SW200-1 and Rolex 3285: oscillating weight on a ball bearing; Vaucher VMF 6710: oscillating weight on a bearing with ceramic balls."@en,
+        "Sellita SW200-1 et Rolex 3285 : masse oscillante sur palier à billes ; Vaucher VMF 6710 : masse oscillante sur palier à billes de céramique."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Ball bearing"@en,
+        "Palier à billes"@fr ;
+    skos:scopeNote "The Berner dictionary also gives it for certain arbors: that a movement has a ball bearing does not say which of its parts turns on it. Stated of an oscillating weight, the ball bearing is the one on which that weight turns."@en,
+        "Le Berner le donne aussi pour certains arbres : qu'un mouvement ait un palier à billes ne dit pas laquelle de ses pièces tourne dessus. Dit d'une masse oscillante, le palier à billes est celui sur lequel tourne cette masse."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bearing skos:prefLabel "Bearing"@en,
+        "Palier"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

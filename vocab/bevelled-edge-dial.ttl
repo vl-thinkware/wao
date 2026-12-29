@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pie-pan-dial skos:prefLabel "Pie-pan dial"@en,
+        "Cadran pie-pan"@fr ;
+    skos:related wav:bevelled-edge-dial .
+
+wav:bevelled-edge-dial a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 511" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Dial whose rim slopes down in a straight line from the central part, which is flat, domed or cylindrical, with a sharp angle between the two."@en,
+        "Cadran dont le pourtour descend en pente droite depuis la partie centrale, plane, bombée ou cylindrique, avec une arête vive entre les deux."@fr ;
+    skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Dial with bevelled edges"@en,
+        "Cadran à bords biseautés"@fr ;
+    skos:related wav:pie-pan-dial ;
+    skos:scopeNote "In the figure of the Berner dictionary (entry 511), the dial keeps the same thickness throughout: the whole rim slopes, its edge is not cut away. On the cylindrical dial, only two opposite edges slope. The same entry sets apart the dial with arched edges, flat at the centre, whose rim comes down in a curve, without an angle."@en,
+        "Dans la figure du Berner (entrée 511), le cadran garde partout la même épaisseur : c'est tout le pourtour qui est en pente, son bord n'est pas taillé dans la matière. Sur le cadran cylindrique, seuls deux bords opposés sont en pente. La même entrée distingue le cadran à bords arqués, plat au centre, dont le pourtour descend en courbe, sans arête."@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:dial-profiles skos:hasTopConcept wav:bevelled-edge-dial ;
+    skos:prefLabel "Dial profiles"@en,
+        "Profils de cadran"@fr .
+

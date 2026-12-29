@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:telemeter-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1250",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales/>,
+        <https://www.chronotempus.com/gallet-retour-200-ans-breitling/>,
+        <https://www.fratellowatches.com/how-watches-work-our-definitive-guide-to-chronograph-scales/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "telemeter"@en,
+        "telemetric scale"@en,
+        "télémètre"@fr ;
+    skos:definition "Scale giving the distance of an event both seen and heard (lightning and thunder, a gunshot) from the time sound takes to travel, about 340 m per second."@en,
+        "Échelle qui donne la distance d'un phénomène à la fois vu et entendu (éclair et tonnerre, coup de canon), d'après le temps que met le son, environ 340 m par seconde."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Telemeter scale"@en,
+        "Échelle télémétrique"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:scales skos:hasTopConcept wav:telemeter-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+

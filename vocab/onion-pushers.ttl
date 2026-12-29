@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:onion-crown skos:prefLabel "Onion crown"@en,
+        "Couronne oignon"@fr .
+
+wav:onion-pushers a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/chronoswiss-opus-chronograph-flag-skeleton-introducing-specs-price/>,
+        <https://swisswatches-magazine.com/breitling-40-years-of-the-chronomat/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "onion-shaped pushers"@en ;
+    skos:definition "Chronograph pushers with a swollen, bulb-shaped head, matching an onion crown."@en,
+        "Poussoirs de chronographe à tête renflée en forme de bulbe, assortis à une couronne oignon."@fr ;
+    skos:editorialNote "Both preferred labels are composed on the name of the matching crown, 'onion crown' and « couronne oignon », which are attested. For these pushers, Swisswatches Magazine has 'onion-shaped pushers'; no French name was read. The Berner dictionary (entry 2714) and the Horopedia page on pushers do not name them."@en,
+        "Les deux libellés préférés sont composés sur le nom de la couronne assortie, « onion crown » et « couronne oignon », qui sont attestés. Pour ces poussoirs, Swisswatches Magazine a « onion-shaped pushers » ; aucun nom français n'a été lu. Le Berner (entrée 2714) et la page d'Horopedia sur les poussoirs ne les nomment pas."@fr ;
+    skos:example "Breitling Chronomat of 1984 (ref. 81950), which Swisswatches Magazine describes with onion-shaped pushers and crown."@en,
+        "Chronoswiss Opus Chronograph, whose two pushers Monochrome describes as ending in a flattened onion shape, matching the crown."@en,
+        "Breitling Chronomat de 1984 (réf. 81950), que Swisswatches Magazine décrit avec des poussoirs et une couronne en forme d'oignon."@fr,
+        "Chronoswiss Opus Chronograph, dont Monochrome décrit les deux poussoirs comme terminés en oignon aplati, assortis à la couronne."@fr ;
+    skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Onion pushers"@en,
+        "Poussoirs oignon"@fr ;
+    skos:related wav:onion-crown ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pusher-types skos:hasTopConcept wav:onion-pushers ;
+    skos:prefLabel "Pusher types"@en,
+        "Types de poussoirs"@fr .
+

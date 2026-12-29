@@ -1,0 +1,49 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:dive-60-minute-scale skos:broader wav:minute-scale ;
+    skos:prefLabel "60-minute dive scale"@en,
+        "Échelle de plongée 60 minutes"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:minute-track skos:prefLabel "Minute track"@en,
+        "Minuterie (graduation)"@fr ;
+    skos:related wav:minute-scale .
+
+wav:scales skos:hasTopConcept wav:minute-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:minute-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1250",
+        "Berner, éd. FH, entrée 2047",
+        "Berner, éd. FH, entrée 2218" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2047&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2218&lang=fr>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "60-minute scale"@en,
+        "échelle de 60 minutes"@fr ;
+    skos:definition "Scale of the sixty minutes of the hour, read against the minute hand: it gives the minute of the hour or, when its zero can be brought to the hand, a time elapsed."@en,
+        "Échelle des soixante minutes de l'heure, lue par l'aiguille des minutes : elle donne la minute de l'heure ou, quand son zéro peut être amené sur l'aiguille, un temps écoulé."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Minute scale"@en,
+        "Échelle des minutes"@fr ;
+    skos:related wav:minute-track ;
+    skos:scopeNote "On the dial it is carried by the minute track, which the 'Watch parts' thesaurus describes as a part, with its form. On a rotating bezel it has the same pitch as that of the dial and serves to measure a time elapsed or to mark a deadline; the 60-minute dive scale is one kind of it."@en,
+        "Sur le cadran, elle est portée par la minuterie, que le thésaurus « Composants de la montre » décrit comme une pièce, avec sa forme. Sur une lunette tournante, elle reprend le pas de celle du cadran et sert à mesurer un temps écoulé ou à marquer une échéance ; l'échelle de plongée 60 minutes en est une sorte."@fr ;
+    skos:topConceptOf wav:scales .
+

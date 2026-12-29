@@ -1,0 +1,281 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:three-piece-link-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Three-link bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à trois rangs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-band-makes",
+      "skos:member": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Make of the band: links, mesh or bangle"
+        },
+        {
+          "@language": "fr",
+          "@value": "Façon de la bande : à maillons, à maille ou jonc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:ladder-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ladder bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet échelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:beads-of-rice-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Beads-of-rice bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet grains de riz"
+        }
+      ]
+    },
+    {
+      "@id": "wav:h-link-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "H-link bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à maillons en H"
+        }
+      ]
+    },
+    {
+      "@id": "wav:riveted-link-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Riveted bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet riveté"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bracelet-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bracelet and strap constructions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Constructions de bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:expanding-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Expanding bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet extensible"
+        }
+      ]
+    },
+    {
+      "@id": "wav:five-piece-link-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Five-link bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à cinq rangs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-links-bangle-strap-pieces",
+      "skos:member": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Links, bangle, two-piece strap or one-piece strap: each excludes the others"
+        },
+        {
+          "@language": "fr",
+          "@value": "À maillons, jonc, en deux pièces ou d'une seule pièce : chacun exclut les autres"
+        }
+      ]
+    },
+    {
+      "@id": "wav:link-bracelet",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2065",
+        "Berner, éd. FH, entrée 434"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2065&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/"
+        },
+        {
+          "@id": "https://www.chanel.com/us/watches/the-j12-watch/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-with-three-striking-rado-anatom-models-with-high-tech-ceramic-bracelets/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Bracelet made of links jointed together, in metal or in another rigid material such as ceramic."
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet fait de maillons articulés entre eux, en métal ou dans une autre matière rigide, comme la céramique."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:bracelet-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Link bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à maillons"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:bracelet-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:folded-link-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Folded-link bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à maillons pliés"
+        }
+      ]
+    },
+    {
+      "@id": "wav:solid-link-bracelet",
+      "skos:broader": {
+        "@id": "wav:link-bracelet"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Solid-link bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet à maillons pleins"
+        }
+      ]
+    }
+  ]
+}

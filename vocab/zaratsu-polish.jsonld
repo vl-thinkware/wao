@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:black-polish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Black polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli noir"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:zaratsu-polish"
+      }
+    },
+    {
+      "@id": "wav:zaratsu-polish",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-finishing-techniques/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/what-is-zaratsu-polishing-watch-education/"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9s25th/chapter10/index"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:mirror-polish"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Flat, distortion-free mirror polish with crisp edges, obtained by holding the part against the front face of a rotating disc rather than its edge."
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli miroir plan et sans distorsion, aux arêtes nettes, obtenu en appliquant la pièce contre la face d'un disque tournant et non contre sa tranche."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Grand Seiko cases."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîtes Grand Seiko."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The word comes from 'Sallaz', the name engraved ('GEBR. SALLAZ') on the polishing machines acquired by Seiko in the early 1950s and pronounced 'zaratsu' in Japan. The technique is not exclusive to Grand Seiko: Credor and other watches of the Seiko group use it, as does Citizen, outside that group."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le mot vient de « Sallaz », nom gravé (« GEBR. SALLAZ ») sur les machines à polir acquises par Seiko au début des années 1950 et prononcé « zaratsu » au Japon. La technique n'est pas propre à Grand Seiko : Credor et d'autres montres du groupe Seiko l'emploient, de même que Citizen, hors de ce groupe."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Zaratsu polishing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polissage Zaratsu"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:black-polish"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Given mostly to cases, hands and hour markers, on larger surfaces than those of the black polish of movement parts, to which the press likens it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Donné surtout aux boîtes, aux aiguilles et aux index, sur des surfaces plus grandes que celles du poli noir des pièces de mouvement, dont la presse le rapproche."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:mirror-polish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mirror polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli miroir"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    }
+  ]
+}

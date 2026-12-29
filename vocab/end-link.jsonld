@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bracelet-or-strap",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bracelet or strap"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:end-link",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://www.fratellowatches.com/the-art-of-end-links"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2017/02/bracelet-acier/"
+        },
+        {
+          "@id": "https://www.welovewatches.fr/antarctic-spider-green-nivada-x-ocarat-test-avis.html"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bracelet-or-strap"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "end piece"
+        },
+        {
+          "@language": "fr",
+          "@value": "embout de bracelet"
+        },
+        {
+          "@language": "fr",
+          "@value": "pièce de bout"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The piece that joins the first link of a bracelet to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce qui relie le premier maillon d'un bracelet à la boîte, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "End link"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embout"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

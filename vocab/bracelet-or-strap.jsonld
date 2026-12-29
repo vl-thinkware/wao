@@ -1,0 +1,271 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:braceletType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "bracelet or strap construction"
+        },
+        {
+          "@language": "fr",
+          "@value": "construction du bracelet"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:bracelet-or-strap"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:keeper",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bracelet-or-strap"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keeper"
+        },
+        {
+          "@language": "fr",
+          "@value": "Passant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bracelet-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bracelet and strap constructions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Constructions de bracelet"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:bracelet-or-strap"
+      }
+    },
+    {
+      "@id": "wav:link",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bracelet-or-strap"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Link"
+        },
+        {
+          "@language": "fr",
+          "@value": "Maillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:clasp",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bracelet-or-strap"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:strap-attachment",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachment"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attache du bracelet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bracelet-or-strap"
+      }
+    },
+    {
+      "@id": "wav:bracelet-or-strap",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 434",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:external-parts"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "strap"
+        },
+        {
+          "@language": "en",
+          "@value": "wristlet"
+        },
+        {
+          "@language": "fr",
+          "@value": "bracelet de montre"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The flexible or articulated band that holds the watch on the wrist, attached to the lugs or other fittings of the case: a bracelet made of links, most often of metal, or a leather, fabric, rubber, silicone or plastic strap closed by a buckle or a clasp."
+        },
+        {
+          "@language": "fr",
+          "@value": "Bande souple ou articulée qui tient la montre au poignet, fixée aux cornes ou aux attaches de la boîte : bracelet à maillons, le plus souvent de métal, ou bracelet de cuir, de tissu, de caoutchouc, de silicone ou de plastique fermé par une boucle ou un fermoir."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bracelet or strap"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:end-link",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bracelet-or-strap"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "End link"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embout"
+        }
+      ]
+    },
+    {
+      "@id": "wav:buckle",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bracelet-or-strap"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Buckle"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:strap-bars",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bracelet-or-strap"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

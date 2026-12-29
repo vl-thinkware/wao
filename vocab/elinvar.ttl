@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wav:elinvar a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1301",
+        "Berner, éd. FH, entrée 264",
+        "Berner, éd. FH, entrée 3140" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1301&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=264&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr>,
+        <https://watchesbysjx.com/2025/07/hairspring-materials-evolution-part-1.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:hairspring-alloys ;
+    skos:definition "A nickel steel with added chromium whose elasticity stays practically constant at ordinary temperatures; it made possible the self-compensating balance spring, used with a monometallic balance."@en,
+        "Acier au nickel additionné de chrome, dont l'élasticité reste pratiquement constante aux températures usuelles ; il a permis le spiral autocompensateur, associé à un balancier monométallique."@fr ;
+    skos:historyNote "Devised by Charles-Édouard Guillaume; the Berner dictionary names the Imphy steelworks as partner and gives the year 1913. The name contracts the French 'élasticité invariable' (invariable elasticity)."@en,
+        "Mis au point par Charles-Édouard Guillaume ; le Berner y associe les Aciéries d'Imphy et donne l'année 1913. Le nom contracte « élasticité invariable »."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Elinvar"@en,
+        "Élinvar"@fr ;
+    skos:scopeNote "The Berner dictionary also uses 'elinvar' as a common noun for nickel steels with a thermoelastic coefficient close to zero, from which Metelinvar, Durinval, Nivarox and Isoval derive."@en,
+        "Le Berner emploie aussi « élinvar » comme nom commun des aciers au nickel à coefficient thermoélastique presque nul, dont dérivent mételinvar, durinval, nivarox et isoval."@fr ;
+    wao:tradeName "Elinvar" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hairspring-alloys skos:prefLabel "Balance-spring alloys"@en,
+        "Alliages pour spiral"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+

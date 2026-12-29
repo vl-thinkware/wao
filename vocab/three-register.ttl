@@ -1,0 +1,61 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-register-layouts skos:member wav:three-register ;
+    skos:prefLabel "Layout of the registers: their number and their positions"@en,
+        "Disposition des compteurs : leur nombre et leurs places"@fr .
+
+wav:subdials-3-6-9 skos:broader wav:three-register ;
+    skos:prefLabel "Sub-dials at 3, 6 and 9 o'clock"@en,
+        "Compteurs à 3, 6 et 9 h"@fr .
+
+wav:subdials-6-9-12 skos:broader wav:three-register ;
+    skos:prefLabel "Sub-dials at 6, 9 and 12 o'clock"@en,
+        "Compteurs à 6, 9 et 12 h"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:subdial-layouts skos:hasTopConcept wav:three-register ;
+    skos:prefLabel "Sub-dial layouts"@en,
+        "Dispositions des compteurs"@fr .
+
+wav:three-register a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/frederique-constant-flyback-chronograph-manufacture-panda-navy-price/>,
+        <https://monochrome-watches.com/patek-philippe-5270-perpetual-calendar-chronograph-blue-hands-live-photos-specs-price/>,
+        <https://monochrome-watches.com/the-abcs-of-time-beyond-telling-time-the-important-additional-hands-on-a-mechanical-watch/>,
+        <https://revolutionwatch.com/the-watch-face-gilt-dials/>,
+        <https://timeandtidewatches.com/best-bicompax-chronographs/>,
+        <https://wornandwound.com/chronography-3-counting-registers/>,
+        <https://wornandwound.com/frederique-constant-flyback-chronograph-manufacture/>,
+        <https://www.automotivpress.fr/frederique-constant-chronographe-manufacture-flyback-panda-edition-limitee-speciale-france-et-belux/>,
+        <https://www.fratellowatches.com/how-watches-work-bi-compax-vs-tri-compax/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "tri-compax"@en,
+        "tricompax"@en,
+        "tri-compax"@fr,
+        "tricompax"@fr ;
+    skos:definition "Chronograph with three sub-dials: usually a minute counter, an hour counter and the small seconds."@en,
+        "Chronographe à trois cadrans auxiliaires : d'ordinaire un compteur des minutes, un compteur des heures et la petite seconde."@fr ;
+    skos:historyNote "The Tri-Compax of Universal Genève (1944) was named after its three functions, calendar, chronograph and moon phases, not after its sub-dials, of which it has four. Common usage, which counts the sub-dials, is followed here: in that sense it is a four-register chronograph."@en,
+        "La Tri-Compax d'Universal Genève (1944) tenait son nom de ses trois fonctions, quantième, chronographe et phases de Lune, et non de ses cadrans auxiliaires, qui sont quatre. On suit ici l'usage courant, qui compte les cadrans : en ce sens, c'est un chronographe à quatre compteurs."@fr ;
+    skos:inScheme wav:subdial-layouts ;
+    skos:prefLabel "Three-register chronograph"@en,
+        "Chronographe à trois compteurs"@fr ;
+    skos:scopeNote "The name counts the sub-dials, whatever each of them shows. The small seconds is one of them: the Berner dictionary itself says that the small seconds is 'indicated by the third counter'. Usage is divided on a sub-dial that shows something else, such as the date. Of the same layout, a 30-minute counter at 3 o'clock, a date sub-dial at 6 and the small seconds at 9, the press says three registers or tri-compax for one chronograph and bi-compax for another, leaving the date sub-dial out of the count; it also says that the name counts the timing elements and not the sub-dials. The count of the sub-dials is followed here, the date sub-dial included. Strictly, a chronograph counter totals the minutes or the hours of the time measured; the small-seconds sub-dial, which runs permanently, is not one."@en,
+        "Le nom compte les cadrans auxiliaires, quoi que montre chacun d'eux. La petite seconde en est un : le Berner dit lui-même qu'elle est « indiquée par le troisième compteur ». L'usage est partagé sur le cadran auxiliaire qui montre autre chose, la date par exemple. D'une même disposition, un compteur de 30 minutes à 3 h, un cadran de date à 6 h et la petite seconde à 9 h, la presse dit trois compteurs ou tri-compax pour un chronographe et bi-compax pour un autre, sans compter alors le cadran de date ; elle dit aussi que le nom compte les éléments du chronométrage et non les cadrans. On suit ici le compte des cadrans auxiliaires, cadran de date compris. Au sens strict, un compteur de chronographe totalise les minutes ou les heures du temps mesuré ; le cadran de la petite seconde, qui marche en permanence, n'en est pas un."@fr ;
+    skos:topConceptOf wav:subdial-layouts .
+

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-mechanism">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2130</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2889</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2130&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/keyless-works"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">mécanisme de remontoir</skos:altLabel>
+    <skos:altLabel xml:lang="fr">remontoir</skos:altLabel>
+    <skos:definition xml:lang="en">The part of the keyless works used to wind the mainspring: the turning of the crown passes through the winding pinion and the crown wheel to the barrel ratchet wheel.</skos:definition>
+    <skos:definition xml:lang="fr">Partie du mécanisme de remontoir et de mise à l'heure qui sert à tendre le ressort-moteur : la rotation de la couronne passe par le pignon de remontoir et la roue de couronne jusqu'au rochet du barillet.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Winding mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de remontage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-pinion">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/winding-mechanism"/>
+    <skos:prefLabel xml:lang="en">Winding pinion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pignon de remontoir</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-wheel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/winding-mechanism"/>
+    <skos:prefLabel xml:lang="en">Crown wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de couronne</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ratchet-wheel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/winding-mechanism"/>
+    <skos:prefLabel xml:lang="en">Ratchet wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rochet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/click">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/winding-mechanism"/>
+    <skos:prefLabel xml:lang="en">Click</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cliquet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/keyless-works">
+    <skos:prefLabel xml:lang="en">Keyless works</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de remontoir et de mise à l'heure</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

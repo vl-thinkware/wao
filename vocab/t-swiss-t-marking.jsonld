@@ -1,0 +1,188 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:origin-and-lume-markings",
+      "skos:hasTopConcept": {
+        "@id": "wav:t-swiss-t-marking"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Origin and luminous-material markings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquages d'origine et de luminescence"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tritium-luminous-paint",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tritium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au tritium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:t-swiss-t-marking",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, § 3.3.1 et 3.7 (aperçu public d'un distributeur de normes)",
+      "dcterms:source": [
+        {
+          "@id": "https://cdn.standards.iteh.ai/samples/8330/e85f61bb153d4b2681b102a1eec88dbd/ISO-3157-1991.pdf"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/what-sealed-the-deal-chris-iwc-3706-fliegerchronograph/"
+        },
+        {
+          "@id": "https://wornandwound.com/shom-or-sham-omegas-200-meter-diver-from-the-70s/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/vintage-watches-the-iwc-309-brings-calatrava-looks-at-a-fraction-of-the-price/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Dial marking in which the word 'SWISS' stands between two letters T. T is the letter by which ISO 3157 marks tritium: it states that the luminous deposits of the watch are activated by tritium."
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage du cadran où le mot « SWISS » est encadré par deux lettres T. T est la lettre par laquelle l'ISO 3157 marque le tritium : elle dit que les dépôts luminescents de la montre sont activés au tritium."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The specialist press gives 'T SWISS T' as a dial designation of the tritium period and reports it on dials of Rolex, IWC and Omega. No source read states a rule for the choice between 'T SWISS T' and 'T SWISS MADE T'."
+        },
+        {
+          "@language": "fr",
+          "@value": "La presse spécialisée donne « T SWISS T » comme une mention des cadrans de la période du tritium et la relève sur des cadrans de Rolex, d'IWC et d'Omega. Aucune source lue ne donne de règle pour le choix entre « T SWISS T » et « T SWISS MADE T »."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex dials of the tritium period; IWC Fliegerchronograph ref. 3706; some Omega Seamaster 200 known as 'SHOM'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadrans Rolex de la période du tritium ; IWC Fliegerchronograph réf. 3706 ; certaines Omega Seamaster 200 dites « SHOM »."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T SWISS T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T SWISS T »"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:swiss-marking"
+        },
+        {
+          "@id": "wav:t-swiss-made-t-marking"
+        },
+        {
+          "@id": "wav:tritium-luminous-paint"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Under ISO 3157:1991 (clause 3.7) the letter T is optional on an ordinary instrument; only a special instrument must be marked, with 'T 25'. The marking states what the dial declares, not what the watch still contains."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon l'ISO 3157:1991 (§ 3.7), la lettre T est facultative sur un instrument ordinaire ; seul un instrument spécial doit être marqué, par « T 25 ». Le marquage dit ce que le cadran déclare, non ce que la montre contient encore."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:t-swiss-made-t-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T SWISS MADE T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T SWISS MADE T »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:t-swiss-t-marking"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:swiss-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'SWISS' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « SWISS »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:t-swiss-t-marking"
+      }
+    }
+  ]
+}

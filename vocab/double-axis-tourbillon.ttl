@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:double-axis-tourbillon a skos:Concept ;
+    dcterms:source <https://data.epo.org/publication-server/rest/v1.2/patents/EP1465024NWA1/document.pdf>,
+        <https://monochrome-watches.com/glossary/double-axis-tourbillon/>,
+        <https://revolutionwatch.com/the-complete-story-of-the-multi-axis-tourbillon/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Tourbillon bi-axial"@fr ;
+    skos:broader wav:multi-axis-tourbillon ;
+    skos:definition "Multi-axis tourbillon whose carriage is carried by a second carriage, turning about another axis and at another speed."@en,
+        "Tourbillon multiaxial dont la cage est portée par une seconde cage, qui tourne autour d'un autre axe et à une autre vitesse."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Double-axis tourbillon"@en,
+        "Tourbillon à deux axes"@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:multi-axis-tourbillon skos:prefLabel "Multi-axis tourbillon"@en,
+        "Tourbillon multiaxial"@fr .
+
+wav:tourbillon-carriage skos:prefLabel "Tourbillon carriage"@en,
+        "Cage de tourbillon"@fr .
+

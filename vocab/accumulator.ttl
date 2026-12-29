@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:accumulator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 14",
+        "Berner, éd. FH, entrée 2578",
+        "Berner, éd. FH, entrée 328",
+        "Berner, éd. FH, entrée 52" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=fr>,
+        <https://support.casio.com/global/en/wat/manual/3516_en/PJONSYlxewilhw.html> ;
+    iso-thes:broaderGeneric wav:battery ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "rechargeable battery"@en,
+        "secondary battery"@en,
+        "secondary cell"@en,
+        "batterie rechargeable"@fr,
+        "batterie secondaire"@fr,
+        "pile secondaire"@fr ;
+    skos:broader wav:battery ;
+    skos:definition "The rechargeable electrical power source of an electronic watch: it stores the electrical energy supplied by a solar cell, a generator or a charger outside the watch, and returns it to the movement; it is a secondary battery or, sometimes, a capacitor."@en,
+        "Source d'énergie électrique rechargeable d'une montre électronique : elle emmagasine l'énergie électrique que lui fournit une cellule solaire, une génératrice ou un chargeur extérieur à la montre, et la rend au mouvement ; c'est une batterie secondaire ou, parfois, un condensateur."@fr ;
+    skos:inScheme wav:energy-sources,
+        wav:watch-parts ;
+    skos:prefLabel "Accumulator"@en,
+        "Accumulateur"@fr ;
+    skos:scopeNote "The Berner dictionary gives the word a wider sense, any device that stores energy, the barrel included; the concept keeps only the accumulator of electrical energy. What charges it is stated separately: a solar cell or a generator is another energy source of the movement; an external charger, by cable or by induction, is not a part of the watch, and a movement recharged only from outside has its accumulator as its sole energy source. The converse cannot be read: an accumulator given alone does not state that the watch is recharged from outside, since a solar cell or a generator that is not mentioned is not thereby absent."@en,
+        "Le Berner donne au mot un sens plus large, tout dispositif qui emmagasine de l'énergie, le barillet compris ; le concept ne retient que l'accumulateur d'énergie électrique. Ce qui le charge se dit à part : une cellule solaire ou une génératrice est une autre source d'énergie du mouvement ; un chargeur extérieur, par câble ou par induction, n'est pas une pièce de la montre, et un mouvement que l'on ne recharge que de l'extérieur n'a pour source d'énergie que son accumulateur. L'inverse ne se lit pas : un accumulateur donné seul ne dit pas que la montre se recharge de l'extérieur, car une cellule solaire ou une génératrice non citée n'est pas une pièce absente."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:energy-sources skos:prefLabel "Energy sources"@en,
+        "Sources d'énergie"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:battery skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr .
+

@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:push-button-clasp a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 419" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=419&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/>,
+        <https://www.fratellowatches.com/hands-on-rze-utd-8000-bk/>,
+        <https://www.lesrhabilleurs.com/2025/10/lorier-olympia-series-ii/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "push-button folding clasp"@en ;
+    skos:broader wav:deployant-clasp ;
+    skos:definition "Deployant clasp kept shut by pushers on its sides: pressing them, often together, releases it."@en,
+        "Boucle déployante que des poussoirs placés sur ses côtés retiennent fermée : elle s'ouvre quand on les enfonce, souvent ensemble."@fr ;
+    skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Push-button deployant clasp"@en,
+        "Boucle déployante à poussoirs"@fr ;
+    skos:scopeNote "The pushers come on top of the kind of deployant clasp: they are found on butterfly clasps as well as on fold-over clasps."@en,
+        "Les poussoirs s'ajoutent à la sorte de boucle déployante : on les rencontre sur des fermoirs papillon comme sur des fermoirs portefeuille."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:clasp-types skos:prefLabel "Clasps and buckles"@en,
+        "Fermoirs et boucles"@fr .
+
+wav:deployant-clasp skos:prefLabel "Deployant clasp"@en,
+        "Boucle déployante"@fr .
+

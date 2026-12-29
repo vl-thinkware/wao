@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:dodecagonal-shape a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/septjugements-critiques-septpropositions-jacquespons-businessmontres-gregorypons-century-davidcandaux-hamilton-rolex-seiko-swatch-tagheuer>,
+        <https://monochrome-watches.com/2021-tag-heuer-aquaracer-professional-300-calibre-5-automatic-collection-review-price/>,
+        <https://revolutionwatch.com/lvmh-watch-week-introducing-the-zenith-defy-skyline/>,
+        <https://www.lesrhabilleurs.com/2017/05/omega-constellation/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "12-sided"@en,
+        "à douze pans"@fr ;
+    skos:definition "Twelve-sided outline."@en,
+        "Contour à douze côtés."@fr ;
+    skos:example "Bezel of the TAG Heuer Aquaracer; bezel of the Zenith Defy Skyline."@en,
+        "Lunette de la TAG Heuer Aquaracer ; lunette de la Zenith Defy Skyline."@fr ;
+    skos:inScheme wav:shapes ;
+    skos:prefLabel "Dodecagonal"@en,
+        "Dodécagonale"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:shapes skos:hasTopConcept wav:dodecagonal-shape ;
+    skos:prefLabel "Shapes"@en,
+        "Formes"@fr .
+

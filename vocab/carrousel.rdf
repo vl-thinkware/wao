@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/carrousel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 556</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=556&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Tourbillon"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/carrousel/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Karrusel</skos:altLabel>
+    <skos:altLabel xml:lang="en">Karussel</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/technical-complications"/>
+    <skos:definition xml:lang="en">Device in which a rotating carriage takes the balance and the escapement round with it, as in a tourbillon, but without a fixed wheel: the wheel that drives the carriage is not the one that drives the escapement.</skos:definition>
+    <skos:definition xml:lang="fr">Dispositif où une cage tournante emporte le balancier et l'échappement, comme dans un tourbillon, mais sans roue fixe : le mobile qui entraîne la cage n'est pas celui qui anime l'échappement.</skos:definition>
+    <skos:historyNote xml:lang="en">The Berner dictionary dates it to 1892 and names Bahne Bonniksen as its author; the carriage it describes takes its drive from the third wheel and turns more slowly than that of a tourbillon.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le Berner le date de 1892 et lui donne pour auteur Bahne Bonniksen ; la cage qu'il décrit reçoit son mouvement de la roue moyenne et tourne plus lentement que celle d'un tourbillon.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Carrousel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carrousel</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Like the tourbillon, it gives no additional indication; usage nevertheless counts it among the complications.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Comme le tourbillon, il ne donne aucune indication supplémentaire ; l'usage le range pourtant parmi les complications.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/carrousel-carriage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/technical-complications">
+    <skos:prefLabel xml:lang="en">Technical complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications techniques</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/carrousel-carriage">
+    <skos:prefLabel xml:lang="en">Carrousel carriage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cage de carrousel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

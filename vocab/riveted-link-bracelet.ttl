@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:riveted-link-bracelet a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/>,
+        <https://www.lesrhabilleurs.com/2017/08/gay-freres-bracelet-montres-histoire/>,
+        <https://www.lesrhabilleurs.com/2019/02/questions-reponses-3/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:link-bracelet ;
+    skos:definition "Bracelet whose links are held together by rivets showing on its sides."@en,
+        "Bracelet dont les maillons sont assemblés par des rivets apparents sur les flancs."@fr ;
+    skos:example "Rolex's first Oyster bracelets, designed by Gay Frères (patent of 1947), with hollow folded links secured by rivets."@en,
+        "Premiers bracelets Oyster de Rolex, dessinés par Gay Frères (brevet de 1947), à maillons creux pliés et rivetés."@fr ;
+    skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Riveted bracelet"@en,
+        "Bracelet riveté"@fr ;
+    skos:scopeNote "The first riveted bracelets have hollow folded links: 'Riveted bracelet' and 'Folded-link bracelet' state two features, the assembly and the make of the links, and combine."@en,
+        "Les premiers bracelets rivetés ont des maillons creux pliés : « Bracelet riveté » et « Bracelet à maillons pliés » disent deux caractères, l'assemblage et la façon des maillons, et se cumulent."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-types skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr .
+
+wav:link-bracelet skos:prefLabel "Link bracelet"@en,
+        "Bracelet à maillons"@fr .
+

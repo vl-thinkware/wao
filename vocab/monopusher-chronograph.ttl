@@ -1,0 +1,49 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:pusher-crown skos:prefLabel "Crown with pusher"@en,
+        "Couronne à poussoir"@fr ;
+    skos:related wav:monopusher-chronograph .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph skos:prefLabel "Chronograph"@en,
+        "Chronographe"@fr .
+
+wav:chronograph-mechanism skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:monopusher-chronograph a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2253",
+        "Berner, éd. FH, entrée 663" ;
+    dcterms:source <https://angelus-watches.com/collections/la-fabrique/chronographe-medical-x-massena-lab/>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2253&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr>,
+        <https://www.longines.com/universe/blog/monopusher-chronograph-history> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Single-pusher chronograph"@en ;
+    skos:broader wav:chronograph ;
+    skos:definition "Chronograph whose start, stop and return to zero are all operated by a single pusher, by successive presses, always in that order."@en,
+        "Chronographe dont la mise en marche, l'arrêt et le retour à zéro se commandent par un seul poussoir, par pressions successives, toujours dans cet ordre."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Monopusher chronograph"@en,
+        "Chronographe monopoussoir"@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+

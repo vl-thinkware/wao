@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crosshair-dial a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/the-abcs-of-time-guide-and-history-of-sector-dials/>,
+        <https://www.fratellowatches.com/why-i-bought-this-1952-omega-constellation/>,
+        <https://www.lesrhabilleurs.com/2017/05/omega-constellation/>,
+        <https://www.lesrhabilleurs.com/2026/10/montres-dessinees-par-gerald-genta/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "cadran crosshair"@fr,
+        "cadran à croix de visée"@fr ;
+    skos:definition "Dial design in which two perpendicular lines, from 12 to 6 o'clock and from 9 to 3 o'clock, cross at the centre."@en,
+        "Dessin de cadran où deux lignes perpendiculaires, de 12 à 6 h et de 9 à 3 h, se croisent au centre."@fr ;
+    skos:editorialNote "The French label rests on a single page of Les Rhabilleurs, which writes « à réticule (crosshair) »; other pages of the same site use the English word alone. The alternative label « cadran à croix de visée » is composed."@en,
+        "Le libellé français repose sur une seule page des Rhabilleurs, qui écrit « à réticule (crosshair) » ; d'autres pages du même site n'emploient que le mot anglais. Le libellé alternatif « cadran à croix de visée » est composé."@fr ;
+    skos:historyNote "It appeared in the 1930s and became widespread in the 1950s."@en,
+        "Apparu dans les années 1930, répandu dans les années 1950."@fr ;
+    skos:inScheme wav:dial-styles ;
+    skos:prefLabel "Crosshair dial"@en,
+        "Cadran à réticule"@fr ;
+    skos:scopeNote "Not every sector dial has a crosshair, and not every crosshair dial is a sector dial."@en,
+        "Tous les cadrans secteur n'ont pas de croix, et tous les cadrans à croix ne sont pas des cadrans secteur."@fr ;
+    skos:topConceptOf wav:dial-styles .
+
+wav:dial-styles skos:hasTopConcept wav:crosshair-dial ;
+    skos:prefLabel "Dial styles"@en,
+        "Styles de cadran"@fr .
+

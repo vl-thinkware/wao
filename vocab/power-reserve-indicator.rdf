@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/power-reserve-indicator">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1764</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1850</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2913</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1764&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1850&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2913&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Complication_(horology)"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Power_reserve_indicator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Power reserve indication</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Indicateur de la réserve de marche</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Réserve de marche</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Réserve de marche du mouvement</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/watch-management-complications"/>
+    <skos:definition xml:lang="en">Indication, by a hand or through an aperture, of the state of wind of the mainspring of the movement, that is of how long the watch will still run before it needs winding.</skos:definition>
+    <skos:definition xml:lang="fr">Indication, par une aiguille ou dans un guichet, de l'état d'armage du ressort moteur du mouvement, c'est-à-dire de la durée de marche qui reste avant qu'il faille remonter la montre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Power reserve indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de réserve de marche</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/striking-power-reserve-indicator"/>
+    <skos:scopeNote xml:lang="en">The reserve of a striking work that has its own source of energy is stated by the striking power reserve indicator.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La réserve d'une sonnerie qui a sa propre source d'énergie se dit par l'indicateur de réserve de marche de la sonnerie.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/power-reserve-hand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-management-complications">
+    <skos:prefLabel xml:lang="en">Watch management complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications de gestion de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-power-reserve-indicator">
+    <skos:prefLabel xml:lang="en">Striking power reserve indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de réserve de marche de la sonnerie</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/power-reserve-indicator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/power-reserve-hand">
+    <skos:prefLabel xml:lang="en">Power reserve hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille de réserve de marche</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

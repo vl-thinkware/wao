@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-mechanism">
+    <skos:prefLabel xml:lang="en">Calendar mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-complications">
+    <skos:prefLabel xml:lang="en">Calendar complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications calendaires</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/semi-perpetual-calendar">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2789</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 521</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2789&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2789&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=521&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Quadrennial calendar</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Calendrier semi-perpétuel</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Quantième quadriennal</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:definition xml:lang="en">Calendar that allows by itself for the unequal lengths of the months, but counts 28 days in every February: the 29 February of leap years escapes it, and it has to be corrected once every four years.</skos:definition>
+    <skos:definition xml:lang="fr">Quantième qui tient compte de lui-même de la longueur inégale des mois, mais compte toujours vingt-huit jours en février : le 29 février des années bissextiles lui échappe, et il se corrige une fois tous les quatre ans.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Semi-perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième semi-perpétuel</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Between the annual calendar, corrected every year at the end of February, and the perpetual calendar, which allows for leap years.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Entre le quantième annuel, corrigé chaque année à la fin de février, et le quantième perpétuel, qui tient compte des années bissextiles.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

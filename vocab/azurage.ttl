@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:circular-satin-finish skos:prefLabel "Circular satin finish"@en,
+        "Satiné circulaire"@fr .
+
+wav:guilloche skos:prefLabel "Guilloché"@en,
+        "Guilloché"@fr .
+
+wav:snailing skos:prefLabel "Snailing"@en,
+        "Colimaçonnage"@fr ;
+    skos:related wav:azurage .
+
+wav:azurage a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 285",
+        "Berner, éd. FH, entrée 286",
+        "Berner, éd. FH, entrée 734" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=285&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=285&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=286&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=734&lang=fr>,
+        <https://monochrome-watches.com/omega-speedmaster-38mm-milano-cortina-2026-olympic-winter-games-100-days-countdown-review-price/>,
+        <https://quillandpad.com/2026/12/20/the-new-glashutte-original-senator-chronographs-reveal-a-technical-pragmatic-character/>,
+        <https://timeandtidewatches.com/watch-finishing-techniques/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "azuré"@en,
+        "azurage"@fr ;
+    skos:definition "Decoration of fine, very close grooves, cut as a spiral or as concentric circles."@en,
+        "Décor de sillons fins et très serrés, tracés en spirale ou en cercles concentriques."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Azurage"@en,
+        "Azuré"@fr ;
+    skos:related wav:circular-satin-finish,
+        wav:guilloche,
+        wav:snailing ;
+    skos:scopeNote "Common on sub-dials. For the Berner dictionary, its lines are spirals set close together, made on a rose engine or an azurage machine; for English-language writing, they are concentric circles. Distinct from snailing, whose curved rays run outwards to the edge instead of circling the centre, and from the circular satin finish, whose lines are not cut grooves. The English of the Berner dictionary renders 'azuré' and 'colimaçonné' by the same word, 'snailed'."@en,
+        "Fréquent sur les cadrans auxiliaires. Pour le Berner, ses traits sont des spirales rapprochées, faites sur un tour à guillocher ou une machine à azurer ; pour la presse de langue anglaise, ce sont des cercles concentriques. À distinguer du colimaçonnage, dont les rayons arqués vont vers le bord au lieu de tourner autour du centre, et du satiné circulaire, dont les traits ne sont pas des sillons taillés. L'anglais du Berner rend azuré et colimaçonné par le même mot, « snailed »."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:surface-decorations skos:hasTopConcept wav:azurage ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+

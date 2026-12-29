@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/laser-engraving">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1739</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1741</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1739&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1741&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/gravure/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/capturing-the-oceans-energy-with-six-watches-fitted-with-wavey-dials/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">laser-engraved</skos:altLabel>
+    <skos:altLabel xml:lang="fr">gravure laser</skos:altLabel>
+    <skos:definition xml:lang="en">Process in which no tool touches the part: the decoration is hollowed out by the beam of a laser, which takes away material along a path set by numerical control.</skos:definition>
+    <skos:definition xml:lang="fr">Procédé où aucun outil ne touche la pièce : le décor est creusé par le faisceau d'un laser, qui enlève la matière le long d'un tracé que règle une commande numérique.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Laser engraving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravure au laser</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Tells a decoration obtained in this way from one of the same design that is stamped or cut: a wave pattern, for example, may be stamped or laser-engraved.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Distingue un décor obtenu ainsi d'un décor de même dessin frappé ou taillé : un motif de vagues, par exemple, peut être frappé ou gravé au laser.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decoration-processes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/laser-engraving"/>
+    <skos:prefLabel xml:lang="en">Decoration processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés de décoration</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/wave-pattern">
+    <skos:prefLabel xml:lang="en">Wave pattern</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Motif de vagues</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/laser-engraving"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraving">
+    <skos:prefLabel xml:lang="en">Engraving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravure</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/laser-engraving"/>
+  </rdf:Description>
+</rdf:RDF>

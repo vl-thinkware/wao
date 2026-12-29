@@ -1,0 +1,96 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:claspType rdfs:label "clasp type"@en,
+        "type de fermoir"@fr ;
+    wao:valueScheme wav:clasp-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:butterfly-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Butterfly clasp"@en,
+        "Fermoir papillon"@fr .
+
+wav:fold-over-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Fold-over clasp"@en,
+        "Fermoir portefeuille"@fr .
+
+wav:push-button-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Push-button deployant clasp"@en,
+        "Boucle déployante à poussoirs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:clasp skos:prefLabel "Clasp"@en,
+        "Fermoir"@fr .
+
+wav:deployant-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Deployant clasp"@en,
+        "Boucle déployante"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:hook-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Hook clasp"@en,
+        "Fermoir à crochet"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:magnetic-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Magnetic closure"@en,
+        "Fermeture magnétique"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:micro-adjust-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Micro-adjustable clasp"@en,
+        "Fermoir à réglage fin"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:safety-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Safety clasp"@en,
+        "Fermoir de sécurité"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:sliding-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Sliding clasp"@en,
+        "Fermoir coulissant"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:swivel-clasp skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Swivel clasp"@en,
+        "Fermoir à mousqueton"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:buckle skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Buckle"@en,
+        "Boucle"@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:clasp-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:buckle,
+        wav:deployant-clasp,
+        wav:hook-clasp,
+        wav:magnetic-clasp,
+        wav:micro-adjust-clasp,
+        wav:safety-clasp,
+        wav:sliding-clasp,
+        wav:swivel-clasp ;
+    skos:prefLabel "Clasps and buckles"@en,
+        "Fermoirs et boucles"@fr ;
+    skos:scopeNote "Classifies the fastenings of a bracelet or strap, and of the chain of a watch: buckle, deployant clasp and its kinds (butterfly clasp, fold-over clasp, push-button deployant clasp), sliding and hook clasps, swivel clasp, found mainly on chains, magnetic closure, and two devices that are added to a kind of fastening: the safety flap and micro-adjustment. The kinds of the deployant clasp follow two criteria that combine, the arrangement of the blades (butterfly, fold-over) and the locking (push-button). The scheme brings together the clasp and the buckle, which the 'Watch parts' thesaurus treats as two distinct parts; the buckle is also listed there as a part. The 'clasp type' property takes its values from this scheme. Cumulative values: the kind of fastening and its devices combine (a butterfly clasp with pushers, a fold-over clasp with a safety flap and micro-adjustment)."@en,
+        "Classe les fermetures d'un bracelet, et de la chaîne d'une montre : boucle, boucle déployante et ses sortes (fermoir papillon, fermoir portefeuille, boucle déployante à poussoirs), fermoirs coulissant et à crochet, fermoir à mousqueton, surtout porté par des chaînes, fermeture magnétique, et deux dispositifs qui s'ajoutent à un genre de fermeture : la sécurité et le réglage fin. Les sortes de la boucle déployante suivent deux critères qui se cumulent, la disposition des lames (papillon, portefeuille) et le verrouillage (à poussoirs). Le schéma réunit le fermoir et la boucle, que le thésaurus « Composants de la montre » tient pour deux pièces distinctes ; la boucle y figure aussi comme pièce. La propriété « type de fermoir » y prend ses valeurs. Valeurs cumulatives : le genre de fermeture et ses dispositifs se combinent (un fermoir papillon à poussoirs, un fermoir portefeuille à sécurité et à réglage fin)."@fr ;
+    wao:aboutPart wav:buckle,
+        wav:clasp .
+

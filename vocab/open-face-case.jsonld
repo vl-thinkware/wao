@@ -1,0 +1,148 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pocket-watch-case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pocket-watch case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-openings",
+      "skos:hasTopConcept": {
+        "@id": "wav:open-face-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case openings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ouvertures de boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:open-face-case",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3043",
+        "Berner, éd. FH, entrée 397"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/opinion-is-there-still-a-place-for-pocket-watches-in-the-21st-century/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:pocket-watch-case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Lépine case"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Pocket-watch case with no cover over the dial, its crown at twelve o'clock, so that the winding stem lines up with the twelve of the dial; its thickness is kept to a minimum, and its bezel leaves a wide opening."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche sans couvercle sur le cadran, dont la couronne est à 12 h, si bien que la tige de remontoir s'aligne sur le midi du cadran ; son épaisseur est réduite au minimum, et sa lunette laisse une large ouverture."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:case-openings"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Open-face case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte lépine"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Said of the case as a part and of the way the case opens. Not to be confused with the Lépine calibre, in which it is the small seconds that lines up with the stem."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se dit de la boîte comme pièce et de la manière dont la boîte s'ouvre. À distinguer du calibre lépine, où c'est la petite seconde qui est alignée avec la tige."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-openings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:chronograph-coupling",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph coupling"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage du chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:vertical-clutch",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://horopedia.org/fr/mesure-temps-courts/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/CH720479A1/fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2024/09/chronograph-vertical-clutch-explained.html"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:chronograph-coupling"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A friction chronograph clutch, coaxial with the chronograph seconds wheel: a spring presses a friction part against a flywheel driven by the going train, and pincers separate them on stopping; the drive involves no meshing of teeth and needs no separate brake lever."
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage de chronographe à friction, coaxial au mobile de seconde du chronographe : un ressort presse une pièce de friction contre un volant entraîné par le rouage, et des pinces les séparent à l'arrêt ; l'entraînement se fait sans engrènement de dentures et aucun levier de frein séparé n'est nécessaire."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:chronograph-couplings"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Vertical clutch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage vertical"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:chronograph-couplings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:chronograph-couplings",
+      "skos:hasTopConcept": {
+        "@id": "wav:vertical-clutch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph couplings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayages de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

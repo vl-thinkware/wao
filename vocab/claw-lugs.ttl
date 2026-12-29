@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:dog-leg-lugs skos:prefLabel "Dog-leg lugs"@en,
+        "Cornes « dog-leg »"@fr ;
+    skos:related wav:claw-lugs .
+
+wav:claw-lugs a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Angular lugs that each stand clear of the middle and angle down sharply towards the wrist."@en,
+        "Cornes anguleuses qui se détachent une à une de la carrure et plongent aussitôt vers le poignet."@fr ;
+    skos:editorialNote "The French label is composed on the English one: no French name of this lug was read. The Berner dictionary (entry 852) and the Horopedia page on lugs do not name it."@en,
+        "Le libellé français est composé d'après l'anglais : aucun nom français de cette corne n'a été lu. Le Berner (entrée 852) et la page d'Horopedia sur les cornes ne la nomment pas."@fr ;
+    skos:example "Cuervo y Sobrinos Historiador; Tissot T-Complication Squelette."@en,
+        "Cuervo y Sobrinos Historiador ; Tissot T-Complication Squelette."@fr ;
+    skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Claw lugs"@en,
+        "Cornes en griffe"@fr ;
+    skos:related wav:dog-leg-lugs ;
+    skos:scopeNote "Bent 'dog-leg' lugs are a distinct shape."@en,
+        "Les cornes coudées dites « dog-leg » sont une forme distincte."@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug-shapes skos:hasTopConcept wav:claw-lugs ;
+    skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr .
+

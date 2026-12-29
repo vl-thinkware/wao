@@ -1,0 +1,293 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:mechanical-engine-turning",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical engine turning"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guillochage mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:clous-de-paris",
+      "skos:broader": {
+        "@id": "wav:guilloche"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clous de Paris"
+        },
+        {
+          "@language": "fr",
+          "@value": "Clous de Paris"
+        }
+      ]
+    },
+    {
+      "@id": "wav:grain-d-orge",
+      "skos:broader": {
+        "@id": "wav:guilloche"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barleycorn"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grain d'orge"
+        }
+      ]
+    },
+    {
+      "@id": "wav:surface-decorations",
+      "skos:hasTopConcept": {
+        "@id": "wav:guilloche"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:wave-pattern",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wave pattern"
+        },
+        {
+          "@language": "fr",
+          "@value": "Motif de vagues"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:guilloche"
+      }
+    },
+    {
+      "@id": "wav:azurage",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Azurage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Azuré"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:guilloche"
+      }
+    },
+    {
+      "@id": "wav:mechanical-engraving",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical engraving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravure mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flinque",
+      "skos:broader": {
+        "@id": "wav:guilloche"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flinqué"
+        },
+        {
+          "@language": "fr",
+          "@value": "Flinqué"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:stamping",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stamping"
+        },
+        {
+          "@language": "fr",
+          "@value": "Frappe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:guilloche",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1612",
+        "Berner, éd. FH, entrée 1767",
+        "Berner, éd. FH, entrée 1771",
+        "Berner, éd. FH, entrée 285",
+        "Berner, éd. FH, entrée 3168"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1612&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1771&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=285&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3168&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/industry-news/brands/breguet-the-aesthetic-codes-of-breguet-27247.html"
+        },
+        {
+          "@id": "https://horopedia.org/fr/guillochage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "guilloché work"
+        },
+        {
+          "@language": "fr",
+          "@value": "guillochis"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Decoration made of a close network of fine, crisp grooves repeated at regular intervals, which together compose a geometric pattern with shifting reflections."
+        },
+        {
+          "@language": "fr",
+          "@value": "Décor fait d'un réseau serré de sillons fins et nets, répétés à intervalle régulier, dont l'ensemble compose un motif géométrique aux reflets changeants."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary dates engine turning back to the 1650s on dials and to 1770 on watch cases. The Horopedia encyclopaedia places the first guilloché metal dials in 1786, with Abraham-Louis Breguet, and records no guilloché case before 1770: the two sources agree on cases, not on dials."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner fait remonter le guillochage aux années 1650 sur les cadrans et à 1770 sur les boîtes de montre. L'encyclopédie Horopedia place les premiers cadrans de métal guillochés en 1786, chez Abraham-Louis Breguet, et ne relève pas de boîte guillochée avant 1770 : les deux sources s'accordent sur les boîtes, non sur les cadrans."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guilloché"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:hand-engine-turning"
+        },
+        {
+          "@id": "wav:mechanical-engine-turning"
+        },
+        {
+          "@id": "wav:mechanical-engraving"
+        },
+        {
+          "@id": "wav:stamping"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The concept names what is seen, whatever the process: catalogues call 'guilloché' a decoration cut on a rose engine or a straight-line machine, machined on a numerically controlled machine or stamped. The Berner dictionary likens stamped decorations to guilloché work; some authors keep the word for the work of the graver on a guilloché machine and hold its other uses to be improper. The process is given separately ('Decoration processes' scheme). The named patterns (Clous de Paris, barleycorn, flinqué) are kinds of it; others, not described here, bear the names of rice grain, basket weave, 'crémaillère' or sunburst. Azurage, which the Berner dictionary says is obtained on a rose engine, and parallel grooves, which it makes a kind of guilloché work under the name of 'stries', also answer this description: they are described separately, under their own names. Found on dials, cases, casebacks and oscillating weights."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le concept désigne ce que l'on voit, sans préjuger du procédé : les catalogues disent « guilloché » d'un décor taillé au tour à guillocher ou à la ligne droite, usiné sur une machine à commande numérique ou frappé. Le Berner rapproche du guillochis les décors obtenus à la frappe ; des auteurs réservent le mot au travail du burin sur une machine à guillocher et tiennent ses autres emplois pour abusifs. Le procédé se dit à part (schéma « Procédés de décoration »). Les motifs nommés (clous de Paris, grain d'orge, flinqué) en sont des sortes ; d'autres, non décrits ici, portent les noms de grain de riz, panier, crémaillère ou soleil. L'azuré, que le Berner dit obtenu au tour à guillocher, et les sillons parallèles, dont il fait un genre de guillochis sous le nom de stries, répondent aussi à cette description : ils sont décrits à part, sous leur nom. Se rencontre sur des cadrans, des boîtes, des fonds et des masses oscillantes."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:hand-engine-turning",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand engine turning"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guillochage main"
+        }
+      ]
+    }
+  ]
+}

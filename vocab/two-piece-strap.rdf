@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/two-piece-strap">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 434</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=434&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/strap-check-two-piece-nato/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/watch-straps-buckles-spring-bars/"/>
+    <dcterms:source rdf:resource="https://www.hamiltonwatch.com/en-us/straps.html"/>
+    <dcterms:source rdf:resource="https://www.hamiltonwatch.com/fr-fr/straps.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Strap whose band is supple and continuous, of leather, textile, rubber or metal mesh for instance, and not made of jointed links, in two pieces, each attached to one side of the case and joined on the wrist by a buckle or a clasp; with a tang buckle, the long piece is punched with holes.</skos:definition>
+    <skos:definition xml:lang="fr">Bracelet dont la bande est souple et continue, de cuir, de textile, de caoutchouc ou de maille de métal par exemple, et non faite de maillons articulés, en deux brins attachés chacun à un côté de la boîte et réunis au poignet par une boucle ou un fermoir ; avec une boucle à ardillon, le brin long (sanglon) est percé de trous.</skos:definition>
+    <skos:editorialNote xml:lang="en">No source read calls a metal link bracelet 'two-piece'. Two say that it is made of two parts: Hamilton, for which metal, leather and rubber straps alike are sold 'as two separate pieces', and Monochrome, which speaks of 'the two bracelet halves' that a butterfly clasp brings together. Hamilton's catalogue nevertheless lists the bracelet apart: 'Nato', 'Bracelet' and 'Strap' in English, « Nato », « Bracelet » and « Bracelet deux pièces » in French. Monochrome says that a deployant clasp left attached to both pieces of a leather strap makes it a continuous loop, 'like a bracelet': the definition does not follow it there, and a strap on a deployant clasp remains a two-piece strap.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Aucune source lue ne nomme « deux pièces » un bracelet de métal à maillons. Deux disent qu'il est fait de deux parties : Hamilton, pour qui les bracelets de métal, de cuir et de caoutchouc sont pareillement vendus « en deux pièces distinctes », et Monochrome, qui parle des deux moitiés du bracelet (« the two bracelet halves ») qu'un fermoir papillon réunit. Le catalogue de Hamilton range pourtant le bracelet de métal à part : « Nato », « Bracelet » et « Bracelet deux pièces » en français, « Nato », « Bracelet » et « Strap » en anglais. Monochrome dit qu'un fermoir déployant laissé attaché aux deux brins d'un bracelet de cuir en fait une boucle continue, « like a bracelet » : la définition ne le suit pas sur ce point, et un bracelet à boucle déployante reste un bracelet deux pièces.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Two-piece strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet deux pièces</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The value states that the strap is a supple band in two pieces, as opposed to the one-piece strap threaded under the case back; it states neither the material nor, for a metal band, the mesh. It is the ordinary construction of a leather, textile or rubber strap (Fratello speaks of a 'two-piece nylon strap'); it also holds for a metal mesh bracelet made of two halves joined by the clasp (Monochrome speaks of 'the two-piece design' of the Milanese bracelet), and then combines with the value that states the mesh. A bracelet of jointed links is not a two-piece strap, although it too is made of two halves that the clasp joins: usage keeps the name for the strap and sets the bracelet apart from it. On one bracelet, 'Two-piece strap' and 'Link bracelet', or one of its kinds, therefore exclude each other, as links and mesh do: together the two values do not describe a link bracelet in two halves. On a configuration set they state, as the values of any facet do there, that the set covers watches on a two-piece strap and watches on a link bracelet. An expanding bracelet, which has no clasp, or a bangle, an open ring, is neither in two pieces nor threaded under the case back.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La valeur dit que le bracelet est une bande souple en deux brins, par opposition au bracelet d'une seule pièce glissé sous le fond ; elle ne dit ni la matière ni, pour une bande de métal, la maille. C'est la construction ordinaire d'un bracelet de cuir, de textile ou de caoutchouc (Fratello dit « two-piece nylon strap ») ; elle vaut aussi pour un bracelet de métal à maille fait de deux moitiés que le fermoir réunit (Monochrome dit du bracelet milanais « the two-piece design »), et se cumule alors avec la valeur qui dit la maille. Un bracelet de maillons articulés n'est pas un bracelet deux pièces, bien qu'il soit lui aussi fait de deux moitiés que le fermoir réunit : l'usage garde le nom au bracelet souple et range à part le bracelet à maillons. Sur un même bracelet, « Bracelet deux pièces » et « Bracelet à maillons », ou l'une de ses sortes, s'excluent donc, comme les maillons et la maille : ensemble, les deux valeurs ne décrivent pas un bracelet à maillons en deux moitiés. Sur un ensemble de configurations, elles disent, comme les valeurs de toute facette, que l'ensemble couvre des montres à bracelet deux pièces et des montres à bracelet à maillons. Un bracelet extensible, sans fermoir, ou un jonc, anneau ouvert, n'est ni en deux pièces ni glissé sous le fond.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/two-piece-strap"/>
+    <skos:prefLabel xml:lang="en">Bracelet and strap constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-links-bangle-strap-pieces">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/two-piece-strap"/>
+    <skos:prefLabel xml:lang="en">Links, bangle, two-piece strap or one-piece strap: each excludes the others</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">À maillons, jonc, en deux pièces ou d'une seule pièce : chacun exclut les autres</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

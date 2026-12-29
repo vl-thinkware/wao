@@ -1,0 +1,88 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:colours",
+      "skos:hasTopConcept": {
+        "@id": "wav:colour-blue"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Colours"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couleurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:colour-blue",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 376",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=376&lang=fr"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The colour blue. In watchmaking it is also the tint that heating gives to hardened steel (blued hands and screws); bluing itself is a surface treatment, described separately."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couleur bleue. En horlogerie, c'est aussi la teinte que la chauffe donne à l'acier trempé (aiguilles et vis bleuies) ; le bleuissage lui-même est un traitement de surface, décrit à part."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Blue"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bleu"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

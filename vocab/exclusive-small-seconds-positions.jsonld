@@ -1,0 +1,148 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:exclusiveValues",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "mutually exclusive values"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeurs qui s'excluent"
+        }
+      ]
+    },
+    {
+      "@id": "wao:subdialLayout",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "sub-dial layout"
+        },
+        {
+          "@language": "fr",
+          "@value": "disposition des compteurs"
+        }
+      ],
+      "wao:exclusiveValues": {
+        "@id": "wav:exclusive-small-seconds-positions"
+      }
+    },
+    {
+      "@id": "wav:small-seconds-at-6",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds at 6 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde à 6 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds-at-3",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds at 3 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde à 3 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds-at-9",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds at 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde à 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:exclusive-small-seconds-positions",
+      "@type": "skos:Collection",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:member": [
+        {
+          "@id": "wav:small-seconds"
+        },
+        {
+          "@id": "wav:small-seconds-at-3"
+        },
+        {
+          "@id": "wav:small-seconds-at-6"
+        },
+        {
+          "@id": "wav:small-seconds-at-9"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Position of the small seconds: at 3, at 6 or at 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Place de la petite seconde : à 3 h, à 6 h ou à 9 h"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:small-seconds",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde"
+        }
+      ]
+    }
+  ]
+}

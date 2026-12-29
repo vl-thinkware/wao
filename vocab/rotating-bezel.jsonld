@@ -1,0 +1,155 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bidirectional-bezel",
+      "skos:broader": {
+        "@id": "wav:rotating-bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante bidirectionnelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-bezel-mobilities",
+      "skos:member": {
+        "@id": "wav:rotating-bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mobility of the bezel: fixed, or rotating in one direction or in both"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mobilité de la lunette : fixe, ou tournante dans un sens ou dans les deux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:unidirectional-bezel",
+      "skos:broader": {
+        "@id": "wav:rotating-bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Unidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante unidirectionnelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:rotating-bezel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2047",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2047&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "lunette mobile"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Bezel that turns around the case, rotated to bring a reference mark or a scale opposite the hands or the dial: presetting a time, reading another time zone, making a calculation."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette mobile autour de la boîte, que l'on tourne pour amener un repère ou une échelle en regard des aiguilles ou du cadran : présélection d'un temps, lecture d'un autre fuseau horaire, calcul."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Whether it is ratcheted or friction-fitted, turns one way or both, and carries minutes, hours, degrees or a slide rule. A rotating bezel placed under the crystal and operated by a crown is one too."
+        },
+        {
+          "@language": "fr",
+          "@value": "Qu'elle soit crantée ou à friction, qu'elle tourne dans un sens ou dans les deux, qu'elle porte des minutes, des heures, des degrés ou une règle à calcul. Une lunette tournante placée sous la glace et commandée par une couronne en est une aussi."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:bezel-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:bezel-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:rotating-bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

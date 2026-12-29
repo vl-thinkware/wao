@@ -1,0 +1,131 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:twisted-lugs"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:twisted-lugs",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 852",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=852&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/omega-speedmaster-histoire-dun-mythe/"
+        },
+        {
+          "@id": "https://verygoodlord.com/universal-geneve-polerouter/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/omega-speedmaster-history-moonwatch/"
+        },
+        {
+          "@id": "https://www.universalgeneve.com/fr-fr/collection/polerouter/"
+        },
+        {
+          "@id": "https://www.universalgeneve.com/fr-fr/watches/polerouter/the-polerouter-date/UGPO002/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "lyre lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "cornes lyre"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Lugs that curve down towards the wrist with a slight twist, a wide bevel turning from their tips to the side of the middle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes qui plongent vers le poignet en se vrillant légèrement, un large biseau tournant de leur pointe jusqu'au flanc de la carrure."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Universal Genève Polerouter (1950s); Omega Speedmaster from reference 105.012 (1964) onwards."
+        },
+        {
+          "@language": "fr",
+          "@value": "Universal Genève Polerouter (années 1950) ; Omega Speedmaster à partir de la référence 105.012 (1964)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:lug-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Twisted lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes torsadées"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:lug-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

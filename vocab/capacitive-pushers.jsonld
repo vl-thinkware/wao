@@ -1,0 +1,146 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pusher-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:capacitive-pushers"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pusher types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de poussoirs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:capacitive-pushers",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 2714",
+        "Berner, éd. FH, entrée 3212",
+        "Berner, éd. FH, entrée 3315"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2714&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3212&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3315&lang=fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/EP1207439B1/fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US6868046B2/en"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "capacitive buttons"
+        },
+        {
+          "@language": "en",
+          "@value": "touch controls"
+        },
+        {
+          "@language": "en",
+          "@value": "touch keys"
+        },
+        {
+          "@language": "fr",
+          "@value": "commandes tactiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "poussoirs capacitifs"
+        },
+        {
+          "@language": "fr",
+          "@value": "touches à effleurement"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Sensors that do the work of pushers without anything moving. Each has its electrode behind the crystal or behind a part of the middle that does not conduct; a finger laid over it plays the part of the other electrode, and the sensor responds to the resulting change in electrical capacitance."
+        },
+        {
+          "@language": "fr",
+          "@value": "Capteurs qui font l'office de poussoirs sans que rien ne bouge. Chacun a son électrode derrière la glace ou derrière une partie de la carrure qui ne conduit pas ; le doigt qu'on pose en face joue le rôle de l'autre électrode, et le capteur réagit à la variation de capacité électrique qui en résulte."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Sensor (1980), whose functions are programmed by an electronic touch key, or capacitive sensor (Berner dictionary)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Sensor (1980), dont les fonctions se programment par une touche électronique à effleurement, ou capteur capacitif (Berner)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Capacitive keys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Touches capacitives"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

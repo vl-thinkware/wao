@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:keeper a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2480" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2480&lang=fr>,
+        <https://revolutionwatch.com/the-origin-story-of-the-nato-strap/>,
+        <https://www.fratellowatches.com/artem-sailcloth-loop-less-strap/> ;
+    iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "loop"@en,
+        "strap loop"@en ;
+    skos:definition "Small loop of leather, metal, plastic or fabric, fixed or sliding, that goes round the strap next to the buckle; the free end of the fastened strap slips into it and is held down."@en,
+        "Petit anneau de cuir, de métal, de plastique ou de tissu, fixe ou coulissant, qui entoure le bracelet à côté de la boucle ; le bout libre du bracelet fermé s'y glisse et y est retenu."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Keeper"@en,
+        "Passant"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-or-strap skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

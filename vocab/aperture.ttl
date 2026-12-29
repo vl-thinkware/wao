@@ -1,0 +1,76 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:day-disc skos:prefLabel "Day disc"@en,
+        "Disque des jours"@fr ;
+    skos:related wav:aperture .
+
+wav:mechanical-digital-display skos:prefLabel "Mechanical digital display"@en,
+        "Affichage numérique mécanique"@fr ;
+    skos:related wav:aperture .
+
+wav:month-disc skos:prefLabel "Month disc"@en,
+        "Disque des mois"@fr ;
+    skos:related wav:aperture .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:case-cover skos:prefLabel "Cover"@en,
+        "Couvercle"@fr .
+
+wav:caseback skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:date-disc skos:prefLabel "Date disc"@en,
+        "Disque des quantièmes"@fr ;
+    skos:related wav:aperture .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:disc skos:prefLabel "Disc"@en,
+        "Disque"@fr ;
+    skos:related wav:aperture .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:moon-phase-disc skos:prefLabel "Moon-phase disc"@en,
+        "Disque de phase de lune"@fr ;
+    skos:related wav:aperture .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:aperture a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1764" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1764&lang=fr> ;
+    iso-thes:broaderPartitive wav:external-parts ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "window"@en,
+        "fenêtre"@fr ;
+    skos:definition "Opening cut in the dial, or in the cover of a case, through which an indication is read: an item of the calendar (most commonly the date, at 3 o'clock, but also the day, the month or the year), jumping hours, the moon phase, the power reserve or, in the cover of a half-hunter, the hands."@en,
+        "Ouverture pratiquée dans le cadran, ou dans le couvercle d'une boîte, à travers laquelle on lit une indication : une donnée du calendrier (le plus couramment la date, à 3 h, mais aussi le jour, le mois ou le millésime), les heures sautantes, la phase de Lune, la réserve de marche ou, dans le couvercle d'une demi-savonnette, les aiguilles."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Aperture"@en,
+        "Guichet"@fr ;
+    skos:related wav:case-cover,
+        wav:caseback,
+        wav:date-disc,
+        wav:dial,
+        wav:disc,
+        wav:moon-phase-disc ;
+    skos:scopeNote "An opening of the dial, of a cover or, by extension, of a caseback: related to each of them, part of none."@en,
+        "Ouverture du cadran, d'un couvercle ou, par extension, d'un fond : reliée à chacun d'eux, partie d'aucun."@fr .
+

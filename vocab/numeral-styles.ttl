@@ -1,0 +1,67 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:numeralStyle rdfs:label "numeral style"@en,
+        "style de chiffres"@fr ;
+    wao:valueScheme wav:numeral-styles .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:arabic-3-6-9-numerals skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Arabic numerals at 3, 6 and 9"@en,
+        "Chiffres arabes à 3, 6 et 9 h"@fr .
+
+wav:breguet-numerals skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Breguet numerals"@en,
+        "Chiffres Breguet"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:arabic-numerals skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Arabic numerals"@en,
+        "Chiffres arabes"@fr ;
+    skos:topConceptOf wav:numeral-styles .
+
+wav:california-dial skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "California dial"@en,
+        "Cadran California"@fr ;
+    skos:topConceptOf wav:numeral-styles .
+
+wav:hour-markers skos:prefLabel "Hour markers and numerals"@en,
+        "Index et chiffres"@fr .
+
+wav:roman-numerals skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Roman numerals"@en,
+        "Chiffres romains"@fr ;
+    skos:topConceptOf wav:numeral-styles .
+
+wav:turkish-numerals skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Turkish numerals"@en,
+        "Chiffres turcs"@fr ;
+    skos:topConceptOf wav:numeral-styles .
+
+wav:numeral-styles a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:arabic-numerals,
+        wav:california-dial,
+        wav:roman-numerals,
+        wav:turkish-numerals ;
+    skos:prefLabel "Numeral styles"@en,
+        "Styles de chiffres"@fr ;
+    skos:scopeNote "Classifies the hour numerals of a dial by their system, design and arrangement: Arabic numerals, with two kinds, Breguet numerals (a design) and Arabic numerals at 3, 6 and 9 (an arrangement); Roman numerals; Turkish numerals; and the California dial, an arrangement that mixes Roman and Arabic numerals. The shape of the markers belongs to the 'Hour-marker types' scheme. The 'numeral style' property takes its values from this scheme. Alternative value: only one per dial, the most specific ('Breguet numerals' states 'Arabic numerals' too); a mixed arrangement has its own value."@en,
+        "Classe les chiffres des heures d'un cadran selon leur système, leur dessin et leur disposition : chiffres arabes, avec deux sortes, les chiffres Breguet (un dessin) et les chiffres arabes à 3, 6 et 9 h (une disposition) ; chiffres romains ; chiffres turcs ; et le cadran California, disposition qui mêle chiffres romains et arabes. La forme des index relève du schéma « Types d'index ». La propriété « style de chiffres » y prend ses valeurs. Valeur alternative : une seule par cadran, la plus précise (« Chiffres Breguet » dit aussi « Chiffres arabes ») ; une disposition mixte a sa propre valeur."@fr ;
+    wao:aboutPart wav:hour-markers .
+

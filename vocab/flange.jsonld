@@ -1,0 +1,150 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:scales-and-graduations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales and graduations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduations et échelles"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:flange"
+      }
+    },
+    {
+      "@id": "wav:bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flange",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2878",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2878&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2878&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "rehaut"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Part of the case that runs round the dial, between its edge, which it covers, and the seat of the crystal: the inner face of the bezel, or a separate ring. Straight, inclined or bevelled, it may carry a scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "Partie de la boîte qui fait le tour du cadran, entre le bord de celui-ci, qu'elle recouvre, et le cran de la glace : la face intérieure de la lunette, ou un anneau rapporté. Droit, couché ou carré, le réhaut peut porter une graduation."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flange"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réhaut"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bezel"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The three shapes are those of the Berner dictionary, which renders 'réhaut droit', 'réhaut couché' and 'réhaut carré' as straight, inclined and bevelled flange. Turned in the bezel or fitted as a separate ring under the crystal, it is part of the case and related to the bezel."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les trois formes sont celles du Berner, qui rend réhaut droit, réhaut couché et réhaut carré par « straight », « inclined » et « bevelled flange ». Tourné dans la lunette ou rapporté sous la glace, il est une partie de la boîte, reliée à la lunette."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

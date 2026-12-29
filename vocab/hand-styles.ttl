@@ -1,0 +1,149 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:handStyle rdfs:label "hand style"@en,
+        "style d'aiguilles"@fr ;
+    wao:valueScheme wav:hand-styles .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:cathedral-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Cathedral hands"@en,
+        "Aiguilles cathédrale"@fr .
+
+wav:double-pear-hand skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Double-pear hour hand"@en,
+        "Aiguille à double poire"@fr .
+
+wav:pencil-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Pencil hands"@en,
+        "Aiguilles crayon"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:alpha-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Alpha hands"@en,
+        "Aiguilles alpha"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:arrow-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Arrow hands"@en,
+        "Aiguilles flèche"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:baton-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Baton hands"@en,
+        "Aiguilles bâton"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:breguet-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Breguet hands"@en,
+        "Aiguilles Breguet"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:dauphine-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Dauphine hands"@en,
+        "Aiguilles dauphine"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:fleur-de-lys-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Fleur-de-lys hands"@en,
+        "Aiguilles fleur de lys"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:hand skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+
+wav:lance-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Lance hands"@en,
+        "Aiguilles lance"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:leaf-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Leaf hands"@en,
+        "Aiguilles feuille"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:lollipop-chronograph-seconds-hand skos:inScheme wav:hand-styles ;
+    skos:prefLabel "'Lollipop' chronograph seconds hand"@en,
+        "Trotteuse de chronographe « lollipop »"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:louis-xv-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Louis XV hands"@en,
+        "Aiguilles Louis XV"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:lozenge-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Lozenge hands"@en,
+        "Aiguilles losange"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:mercedes-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Mercedes hands"@en,
+        "Aiguilles Mercedes"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:pear-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Spade hands"@en,
+        "Aiguilles poire"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:plongeur-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Plongeur hands"@en,
+        "Aiguilles plongeur"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:skeleton-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Skeleton hands"@en,
+        "Aiguilles squelette"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:sword-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Sword hands"@en,
+        "Aiguilles glaive"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:syringe-hands skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Syringe hands"@en,
+        "Aiguilles seringue"@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:hand-styles a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:alpha-hands,
+        wav:arrow-hands,
+        wav:baton-hands,
+        wav:breguet-hands,
+        wav:dauphine-hands,
+        wav:fleur-de-lys-hands,
+        wav:lance-hands,
+        wav:leaf-hands,
+        wav:lollipop-chronograph-seconds-hand,
+        wav:louis-xv-hands,
+        wav:lozenge-hands,
+        wav:mercedes-hands,
+        wav:pear-hands,
+        wav:plongeur-hands,
+        wav:skeleton-hands,
+        wav:sword-hands,
+        wav:syringe-hands ;
+    skos:prefLabel "Hand styles"@en,
+        "Styles d'aiguilles"@fr ;
+    skos:scopeNote "Classifies hands by their design. Four kinds of values: a shape, which describes each hand (dauphine, sword, baton and its pencil kind, alpha, lance, leaf, Breguet, spade, syringe…); piercing (skeleton hands, including cathedral hands), which combines with a shape; a named set, which describes the hour and minute hands together, of different shapes (Mercedes hands, plongeur hands); the shape of a single hand (double-pear hour hand, 'lollipop' chronograph seconds hand). The material, colour and luminous material of the hands are outside this scheme. The 'hand style' property takes its values from this scheme: stated of a watch, it is read of the hour and minute hands, except for values specific to another hand. Cumulative values: the hands of one watch may be of different styles, and a shape may be pierced."@en,
+        "Classe les aiguilles selon leur dessin. Quatre sortes de valeurs : une forme, qui décrit chaque aiguille (dauphine, glaive, bâton et sa sorte crayon, alpha, lance, feuille, Breguet, poire, seringue…) ; l'ajourage (aiguilles squelette, dont les aiguilles cathédrale), qui se cumule avec une forme ; un jeu nommé, qui décrit ensemble les aiguilles des heures et des minutes, de formes différentes (aiguilles Mercedes, aiguilles plongeur) ; la forme d'une seule aiguille (aiguille des heures à double poire, trotteuse de chronographe « lollipop »). La matière, la couleur et la matière luminescente des aiguilles ne relèvent pas de ce schéma. La propriété « style d'aiguilles » y prend ses valeurs : dite d'une montre, elle se lit des aiguilles des heures et des minutes, sauf pour les valeurs propres à une autre aiguille. Valeurs cumulatives : les aiguilles d'une même montre peuvent être de styles différents, et une forme peut être ajourée."@fr ;
+    wao:aboutPart wav:hand .
+

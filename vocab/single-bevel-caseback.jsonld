@@ -1,0 +1,135 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:caseback-profiles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils du fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:single-bevel-caseback",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/first-series-omega-speedmaster-ck2998-1-absolute-grail-watch/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/speedy-tuesday-omega-speedmaster-professional-145-012-67-buyers-guide/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "single-step caseback"
+      },
+      "skos:broader": {
+        "@id": "wav:bevelled-caseback"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Back whose edge is cut into a single bevel between its face and the middle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond dont le bord est taillé en un seul biseau entre sa face et la carrure."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Speedmaster Professional 145.012."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Speedmaster Professional 145.012."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Single-bevel caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à simple biseau"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:bevelled-caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bevelled caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à biseau"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:exclusive-caseback-edges",
+      "skos:member": {
+        "@id": "wav:single-bevel-caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Edge of the caseback: single bevel or stepped bevels"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bord du fond : simple biseau ou biseaux en escalier"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-bezel-fittings skos:member wav:screw-down-bezel ;
+    skos:prefLabel "Fitting of a fixed bezel: exposed screws, or screwed onto the middle"@en,
+        "Tenue d'une lunette fixe : vis apparentes, ou vissée sur la carrure"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bezel-types skos:prefLabel "Bezel types"@en,
+        "Types de lunette"@fr .
+
+wav:exposed-screw-bezel skos:prefLabel "Bezel with exposed screws"@en,
+        "Lunette à vis apparentes"@fr ;
+    skos:related wav:screw-down-bezel .
+
+wav:fixed-bezel skos:prefLabel "Fixed bezel"@en,
+        "Lunette fixe"@fr .
+
+wav:fluted-bezel skos:prefLabel "Fluted bezel"@en,
+        "Lunette cannelée"@fr ;
+    skos:related wav:screw-down-bezel .
+
+wav:screw-down-bezel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 397" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr>,
+        <https://horopedia.org/fr/lunette/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/>,
+        <https://passion-horlogere.com/iwc-schaffhausen-devoile-lingenieur-automatic-35/>,
+        <https://passion-horlogere.com/la-saga-rolex-le-boitier-oyster/>,
+        <https://revolutionwatch.com/90-years-of-the-oyster-the-indomitable-crown/>,
+        <https://revolutionwatch.com/on-the-case/>,
+        <https://www.ablogtowatch.com/first-rolex-oyster-watch-1926/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:fixed-bezel ;
+    skos:definition "Threaded fixed bezel that itself screws onto the middle like the lid of a jar, with no separate screws."@en,
+        "Lunette fixe filetée, qui se visse elle-même sur la carrure à la manière d'un couvercle de bocal, sans vis rapportées."@fr ;
+    skos:example "Rolex Oyster case (1926), whose bezel, back and crown screw down; according to Revolution, the flutes of the bezel allowed it to be screwed onto the middle with a special tool, and Oyster bezels are no longer screwed on today."@en,
+        "Boîte Oyster de Rolex (1926), dont la lunette, le fond et la couronne se vissent ; selon Revolution, les cannelures de la lunette permettaient de la visser sur la carrure avec un outil spécial, et les lunettes Oyster ne sont plus vissées aujourd'hui."@fr ;
+    skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Screw-down bezel"@en,
+        "Lunette vissée"@fr ;
+    skos:related wav:exposed-screw-bezel,
+        wav:fluted-bezel ;
+    skos:scopeNote "The Berner dictionary counts screwing, with snapping and hinging, among the ways of fitting the bezel and the back of a case. Distinct from the bezel with exposed screws, held by screws whose heads show on its face; a bezel held by hidden screws, driven in from under the middle, falls under neither value. In French, « lunette vissée » is also said of a bezel held by screws: Passion Horlogère writes it of an IWC Ingenieur whose five screws are visible, which falls under 'Bezel with exposed screws'."@en,
+        "Le Berner compte le vissage, avec le cran et la charnière, parmi les manières d'ajuster la lunette et le fond d'une boîte. À distinguer de la lunette à vis apparentes, tenue par des vis dont les têtes se voient sur sa face ; une lunette tenue par des vis cachées, engagées par-dessous la carrure, ne relève d'aucune des deux valeurs. « Lunette vissée » se dit aussi d'une lunette tenue par des vis : Passion Horlogère l'écrit d'une IWC Ingenieur dont les cinq vis sont visibles, qui relève de « Lunette à vis apparentes »."@fr .
+

@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:roller-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:broader wav:mechanical-digital-display ;
+    skos:definition "A mechanical digital display whose numerals are carried on the circumference of rollers, cylinders that turn on their axis and are read on their side."@en,
+        "Affichage numérique mécanique dont les chiffres sont portés par le pourtour de rouleaux, des cylindres qui tournent sur leur axe et dont on lit le flanc."@fr ;
+    skos:example "Cabestan Winch Tourbillon, whose hours, minutes and seconds are read on rollers; Rebellion Weap-One; Hysek Colossal (WorldTempus)."@en,
+        "Cabestan Winch Tourbillon, dont les heures, les minutes et les secondes se lisent sur des rouleaux ; Rebellion Weap-One ; Hysek Colossal (WorldTempus)."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Roller display"@en,
+        "Affichage à rouleau"@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:display-types skos:prefLabel "Display types"@en,
+        "Types d'affichage"@fr .
+
+wav:mechanical-digital-display skos:prefLabel "Mechanical digital display"@en,
+        "Affichage numérique mécanique"@fr .
+

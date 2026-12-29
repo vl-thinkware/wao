@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shark-mesh-bracelet">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/mesh-bracelet"/>
+    <skos:definition xml:lang="en">Heavy mesh of large rings, which became popular in the 1970s on dive watches.</skos:definition>
+    <skos:definition xml:lang="fr">Maille épaisse à gros anneaux, répandue dans les années 1970 sur des montres de plongée.</skos:definition>
+    <skos:editorialNote xml:lang="en">The French label is composed on the English one: no French name of this mesh was read. The Berner dictionary (entry 2203) and the Horopedia page on metal bracelets, which name meshes, do not name this one.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé français est composé d'après l'anglais : aucun nom français de cette maille n'a été lu. Le Berner (entrée 2203) et la page d'Horopedia sur les bracelets métalliques, qui parlent des mailles, ne la nomment pas.</skos:editorialNote>
+    <skos:example xml:lang="en">Omega Seamaster Ploprof; Breitling Superocean.</skos:example>
+    <skos:example xml:lang="fr">Omega Seamaster Ploprof ; Breitling Superocean.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Shark mesh</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Maille requin</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-types">
+    <skos:prefLabel xml:lang="en">Bracelet and strap constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mesh-bracelet">
+    <skos:prefLabel xml:lang="en">Mesh bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maille</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

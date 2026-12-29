@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bumper-rotor a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1781" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1781&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1781&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://lenouveaureveil.com/rotor-central-micro-rotor-peripherique/>,
+        <https://monochrome-watches.com/how-mechanical-watches-are-wound-a-comprehensive-guide-to-self-winding-and-manual-movements/>,
+        <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html>,
+        <https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "bumper automatic"@en,
+        "bumper"@fr,
+        "système à marteau"@fr ;
+    skos:definition "An oscillating weight that does not turn a full circle: it swings through a limited arc between two buffer springs that bounce it back."@en,
+        "Masse oscillante qui ne fait pas un tour complet : elle bat sur un arc limité entre deux ressorts-butoirs qui la renvoient."@fr ;
+    skos:example "Bumper calibres by Omega, from the late 1930s through the 1950s, by Jaeger-LeCoultre and by Zenith (Fratello)."@en,
+        "Calibres à butées d'Omega, de la fin des années 1930 aux années 1950, de Jaeger-LeCoultre et de Zenith (Fratello)."@fr ;
+    skos:historyNote "John Harwood's system, patented in 1923 according to the Berner dictionary (entry 1781), in 1924 according to Fratello; common until the 1950s."@en,
+        "Système de John Harwood, breveté en 1923 selon le Berner (entrée 1781), en 1924 selon Fratello ; courant jusque dans les années 1950."@fr ;
+    skos:inScheme wav:rotor-types ;
+    skos:prefLabel "Bumper"@en,
+        "Masse oscillante à butées"@fr ;
+    skos:topConceptOf wav:rotor-types .
+
+wav:rotor-types skos:hasTopConcept wav:bumper-rotor ;
+    skos:prefLabel "Rotor types"@en,
+        "Types de masse oscillante"@fr .
+

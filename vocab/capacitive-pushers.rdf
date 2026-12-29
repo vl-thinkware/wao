@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/capacitive-pushers">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2714</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3212</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3315</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2714&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3212&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3315&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/EP1207439B1/fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US6868046B2/en"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">capacitive buttons</skos:altLabel>
+    <skos:altLabel xml:lang="en">touch controls</skos:altLabel>
+    <skos:altLabel xml:lang="en">touch keys</skos:altLabel>
+    <skos:altLabel xml:lang="fr">commandes tactiles</skos:altLabel>
+    <skos:altLabel xml:lang="fr">poussoirs capacitifs</skos:altLabel>
+    <skos:altLabel xml:lang="fr">touches à effleurement</skos:altLabel>
+    <skos:definition xml:lang="en">Sensors that do the work of pushers without anything moving. Each has its electrode behind the crystal or behind a part of the middle that does not conduct; a finger laid over it plays the part of the other electrode, and the sensor responds to the resulting change in electrical capacitance.</skos:definition>
+    <skos:definition xml:lang="fr">Capteurs qui font l'office de poussoirs sans que rien ne bouge. Chacun a son électrode derrière la glace ou derrière une partie de la carrure qui ne conduit pas ; le doigt qu'on pose en face joue le rôle de l'autre électrode, et le capteur réagit à la variation de capacité électrique qui en résulte.</skos:definition>
+    <skos:example xml:lang="en">Omega Sensor (1980), whose functions are programmed by an electronic touch key, or capacitive sensor (Berner dictionary).</skos:example>
+    <skos:example xml:lang="fr">Omega Sensor (1980), dont les fonctions se programment par une touche électronique à effleurement, ou capteur capacitif (Berner).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Capacitive keys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Touches capacitives</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pusher-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/capacitive-pushers"/>
+    <skos:prefLabel xml:lang="en">Pusher types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de poussoirs</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

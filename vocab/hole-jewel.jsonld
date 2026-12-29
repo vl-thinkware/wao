@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hole-jewel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2569",
+        "Berner, éd. FH, entrée 3006",
+        "Berner, éd. FH, entrée 905"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2454&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2569&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2569&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3006&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=905&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Jewel_bearing"
+        },
+        {
+          "@id": "https://patents.google.com/patent/CH716178A2/fr"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/watchjewels.php"
+        },
+        {
+          "@id": "https://www.henandmills.com/bench/what-the-jewels-actually-do"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bearing"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "hole jewel"
+        },
+        {
+          "@language": "en",
+          "@value": "jewel bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "coussinet pierre"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A bush made of stone, almost always synthetic ruby, drilled with a hole for a pivot: the pivot turns there with less wear and with steadier friction."
+        },
+        {
+          "@language": "fr",
+          "@value": "Coussinet en pierre, presque toujours en rubis synthétique, percé d'un trou pour un pivot : celui-ci y tourne avec moins d'usure et un frottement plus régulier."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jewel hole"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pierre percée"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:bearing",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

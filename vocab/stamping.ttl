@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:guilloche skos:prefLabel "Guilloché"@en,
+        "Guilloché"@fr ;
+    skos:related wav:stamping .
+
+wav:wave-pattern skos:prefLabel "Wave pattern"@en,
+        "Motif de vagues"@fr ;
+    skos:related wav:stamping .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:decoration-processes skos:hasTopConcept wav:stamping ;
+    skos:prefLabel "Decoration processes"@en,
+        "Procédés de décoration"@fr .
+
+wav:stamping a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1406",
+        "Berner, éd. FH, entrée 1408",
+        "Berner, éd. FH, entrée 1612",
+        "Berner, éd. FH, entrée 1613",
+        "Berner, éd. FH, entrée 1767" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1406&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1408&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1612&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1612&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1613&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=fr>,
+        <https://horopedia.org/fr/frapper/>,
+        <https://horopedia.org/fr/guillochage/>,
+        <https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "die stamping"@en,
+        "estampage"@fr,
+        "étampage"@fr ;
+    skos:definition "Process in which the decoration is impressed, sunk or raised, into the surface by an engraved die under the pressure of a press."@en,
+        "Procédé où le décor est imprimé en creux ou en relief dans la surface par une matrice gravée, sous la pression d'une presse."@fr ;
+    skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Stamping"@en,
+        "Frappe"@fr ;
+    skos:scopeNote "Repeats one design identically, whether a figured relief or a pattern that recalls guilloché work. The Berner dictionary distinguishes 'frappe' and 'estampage', which reproduce a design, from 'étampage', which cuts out and forms parts; common usage also says 'étampé' of a stamped decoration."@en,
+        "Répète un même dessin à l'identique, relief figuré ou motif qui rappelle un guillochis. Le Berner distingue la frappe et l'estampage, qui reproduisent un dessin, de l'étampage, qui découpe et forme les pièces ; l'usage courant dit aussi « étampé » d'un décor frappé."@fr ;
+    skos:topConceptOf wav:decoration-processes .
+

@@ -1,0 +1,153 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sapphire",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3024",
+        "Berner, éd. FH, entrée 851"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3024&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=851&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/sapphire-crystal/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2014/03/baselworld-2014-introducing-the-rolex-milgauss-with-an-electric-blue-dial-and-green-sapphire-crystal-with-specs-and-price.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Sapphire crystal"
+        },
+        {
+          "@language": "en",
+          "@value": "sapphire"
+        },
+        {
+          "@language": "fr",
+          "@value": "saphir"
+        },
+        {
+          "@language": "fr",
+          "@value": "verre saphir"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:crystal-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Synthetic corundum (monocrystalline aluminium oxide), colourless when pure, grown at very high temperature; with a hardness of 9 on the Mohs scale, it is the most scratch-resistant crystal material."
+        },
+        {
+          "@language": "fr",
+          "@value": "Corindon synthétique (oxyde d'aluminium monocristallin), incolore quand il est pur, obtenu à très haute température ; de dureté 9 sur l'échelle de Mohs, c'est le plus résistant aux rayures des matériaux de glace."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex Milgauss 116400GV, with a green-tinted sapphire crystal (SJX)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Rolex Milgauss 116400GV, à glace saphir teintée en vert (SJX)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Synthetic sapphire"
+        },
+        {
+          "@language": "fr",
+          "@value": "Saphir synthétique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Also used for exhibition casebacks and, rarely, for whole cases. A tinted sapphire crystal, green for example, is still synthetic sapphire: the tint does not change the material."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sert aussi à des fonds transparents et, rarement, à des boîtes entières. Une glace saphir teintée, verte par exemple, reste du saphir synthétique : la teinte ne change pas la matière."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crystal-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux de glace"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

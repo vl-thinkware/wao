@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:quick-release-spring-bars iso-thes:broaderGeneric wav:removable-spring-bars ;
+    skos:broader wav:removable-spring-bars ;
+    skos:prefLabel "Quick-release spring bars"@en,
+        "Barrettes à dégagement rapide"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:strap-attachments skos:prefLabel "Strap attachments"@en,
+        "Attaches du bracelet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:removable-spring-bars a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 314" ;
+    dcterms:source <https://data.epo.org/publication-server/rest/v1.2/patents/EP0109997NWA1/document.pdf>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=314&lang=fr>,
+        <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/> ;
+    iso-thes:broaderGeneric wav:strap-bars ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:strap-bars ;
+    skos:definition "Bars whose pivots, pushed out by an inner spring, enter holes in the lugs (positive bar) or take studs on the lugs (negative bar); they come out when the spring is compressed."@en,
+        "Barrettes dont les pivots, poussés par un ressort intérieur, entrent dans des trous des cornes (barrette positive) ou reçoivent des tétons des cornes (barrette négative) ; on les retire en comprimant le ressort."@fr ;
+    skos:inScheme wav:strap-attachments,
+        wav:watch-parts ;
+    skos:prefLabel "Spring bars"@en,
+        "Barrettes à ressort"@fr .
+
+wav:strap-bars skos:prefLabel "Strap bars"@en,
+        "Barrettes"@fr .
+

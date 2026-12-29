@@ -1,0 +1,115 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:caseback-fixings",
+      "skos:hasTopConcept": {
+        "@id": "wav:snap-on-caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback fixings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fixations du fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:snap-on-caseback",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 397",
+        "Berner, éd. FH, entrée 915"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=915&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/fond-de-boite/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"
+        },
+        {
+          "@id": "https://www.patek.com/fr/glossaire"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "press-fit caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "fond ajusté à cran"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Back pressed into a groove of the middle, where it is held by the springiness of one of the parts."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond emboîté de force dans une rainure de la carrure, où il tient par l'élasticité de l'une des pièces."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Snap-on caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à pression"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

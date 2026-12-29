@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:mechanical-digital-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:display-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Display types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'affichage"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:roller-display",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 762",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:broader": {
+        "@id": "wav:mechanical-digital-display"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A mechanical digital display whose numerals are carried on the circumference of rollers, cylinders that turn on their axis and are read on their side."
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique mécanique dont les chiffres sont portés par le pourtour de rouleaux, des cylindres qui tournent sur leur axe et dont on lit le flanc."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Cabestan Winch Tourbillon, whose hours, minutes and seconds are read on rollers; Rebellion Weap-One; Hysek Colossal (WorldTempus)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cabestan Winch Tourbillon, dont les heures, les minutes et les secondes se lisent sur des rouleaux ; Rebellion Weap-One ; Hysek Colossal (WorldTempus)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roller display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à rouleau"
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

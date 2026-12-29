@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dog-leg-lugs">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/first-look-omega-seamaster-37mm-milano-cortina-2026-winter-olympics-special-edition-18k-moonshine-gold-calibre-8807-metas-master-chronometer-specs-price-live-pics/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/omega-seamaster-37mm-milano-cortina-2026/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-omega-constellation-observatory-makes-watchmaking-history/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/hands-on-with-the-omega-seamaster-37mm-milano-cortina-2026/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2021/01/selection-de-montres-vintage-omega-joseph-bonnie/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Angular lugs with a sharp bend where they leave the middle, whose broken line recalls a dog's hind leg.</skos:definition>
+    <skos:definition xml:lang="fr">Cornes anguleuses, coudées net à leur départ de la carrure, dont la ligne brisée rappelle la patte arrière d'un chien.</skos:definition>
+    <skos:example xml:lang="en">Omega Seamaster XVI (1956) and Omega Constellation; Patek Philippe ref. 2523.</skos:example>
+    <skos:example xml:lang="fr">Omega Seamaster XVI (1956) et Omega Constellation ; Patek Philippe réf. 2523.</skos:example>
+    <skos:historyNote xml:lang="en">A collectors' nickname. Revolution has these lugs appear on the Seamaster XVI of the Melbourne Games (1956) and says they are most closely associated with the Constellation from the late 1950s onwards; Fratello dates their passing to that model to 1960.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Surnom de collectionneurs. Revolution fait apparaître ces cornes sur la Seamaster XVI des Jeux de Melbourne (1956) et les dit surtout associées à la Constellation à partir de la fin des années 1950 ; Fratello date de 1960 leur passage sur ce modèle.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/lug-shapes"/>
+    <skos:prefLabel xml:lang="en">Dog-leg lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cornes « dog-leg »</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/claw-lugs"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/lug-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/claw-lugs">
+    <skos:prefLabel xml:lang="en">Claw lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cornes en griffe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dog-leg-lugs"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lug-shapes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dog-leg-lugs"/>
+    <skos:prefLabel xml:lang="en">Lug shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des cornes</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

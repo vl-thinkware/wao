@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:medical-use skos:prefLabel "Medical care"@en,
+        "Soins médicaux"@fr ;
+    skos:related wav:pulsometer-scale .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:asthmometer-scale skos:prefLabel "Asthmometer scale"@en,
+        "Échelle asthmométrique"@fr ;
+    skos:related wav:pulsometer-scale .
+
+wav:scales skos:hasTopConcept wav:pulsometer-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:pulsometer-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "pulsometer"@en,
+        "pulsometric scale"@en,
+        "pulsomètre"@fr ;
+    skos:definition "Scale that gives the pulse in beats per minute: with the chronograph running, one counts the number of beats for which the scale is calculated, its base, and reads the rate against the stopped hand."@en,
+        "Échelle qui donne le pouls en pulsations par minute : chronographe lancé, on compte le nombre de battements pour lequel l'échelle est calculée, sa base, et on lit la fréquence en regard de l'aiguille arrêtée."@fr ;
+    skos:example "Pulsometer bezel offered as an option on the Omega Speedmaster CK 2998-2 and ST 105.003-65."@en,
+        "Lunette pulsométrique proposée en option sur les Omega Speedmaster CK 2998-2 et ST 105.003-65."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Pulsometer scale"@en,
+        "Échelle pulsométrique"@fr ;
+    skos:related wav:asthmometer-scale ;
+    skos:scopeNote "The number of pulsations to count, stated on the scale, is its base: 10, 15, 20 or 30 according to the Berner dictionary, most often 15 or 30. It is given by 'scale base'."@en,
+        "Le nombre de pulsations à compter, indiqué sur l'échelle, est sa base : 10, 15, 20 ou 30 selon le Berner, le plus souvent 15 ou 30. Il se dit par « base de l'échelle »."@fr ;
+    skos:topConceptOf wav:scales .
+

@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+wav:novodiac skos:prefLabel "Novodiac"@en,
+        "Novodiac"@fr ;
+    skos:related wav:incabloc .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:incabloc a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1839" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1839&lang=fr>,
+        <https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/>,
+        <https://www.fratellowatches.com/hands-on-with-the-yema-skin-diver-slim-cmm-20-limited-edition/>,
+        <https://www.incabloc.ch/amortisseurs-de-choc/>,
+        <https://www.incabloc.ch/historique/>,
+        <https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf> ;
+    iso-thes:broaderGeneric wav:shock-absorber ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:shock-absorber ;
+    skos:definition "A shock absorber in which the jewel setting and the endstone of the balance, guided by a double cone, are held by a lyre-shaped spring: under a shock they move, and the spring then re-centres them."@en,
+        "Amortisseur dont le chaton et le contre-pivot du balancier, guidés par un double cône, sont tenus par un ressort en forme de lyre : sous un choc ils se déplacent, puis le ressort les recentre."@fr ;
+    skos:example "Sellita SW200-1 calibre in its Elaborated, Top and Chronometer executions, according to its maker's technical documentation; calibre CMM.20 of the Yema Skin Diver Slim, according to Fratello."@en,
+        "Calibre Sellita SW200-1 dans ses exécutions Élaborée, Top et Chronomètre, selon la documentation technique de son fabricant ; calibre CMM.20 de la Yema Skin Diver Slim, selon Fratello."@fr ;
+    skos:historyNote "According to the Berner dictionary, Fritz Marti invented it in 1928 and Le Porte-Échappement Universel, which took the name Portescap in 1963, brought it out in 1933; the share of Swiss lever watches fitted with it is said to have reached 70%. The maker dates the first patent to 1929, the start of production and the registration of the name to 1933, the double-cone and lyre-spring form to 1938, and the creation of Incabloc SA, which took over this department of Portescap, to 1988. Monochrome places its debut in 1934."@en,
+        "Selon le Berner, Fritz Marti l'a inventé en 1928 et Le Porte-Échappement Universel, qui a pris en 1963 le nom de Portescap, l'a lancé en 1933 ; la part des montres à ancre suisses qui en étaient munies aurait atteint 70 %. Le fabricant date de 1929 le premier brevet, de 1933 le début de la production et le dépôt du nom, de 1938 la forme à double cône et ressort-lyre, et de 1988 la création d'Incabloc SA, qui a repris ce département de Portescap. Monochrome place les débuts en 1934."@fr ;
+    skos:inScheme wav:shock-protection-systems,
+        wav:watch-parts ;
+    skos:prefLabel "Incabloc"@en,
+        "Incabloc"@fr ;
+    wao:tradeName "Incabloc" ;
+    wao:tradeNameHolder "Incabloc SA" .
+
+wav:shock-protection-systems skos:prefLabel "Shock absorber systems"@en,
+        "Systèmes d'amortisseur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:shock-absorber skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+

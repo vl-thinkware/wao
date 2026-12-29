@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:fusee a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1632",
+        "Berner, éd. FH, entrée 601" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1632&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=601&lang=fr> ;
+    iso-thes:broaderPartitive wav:motor-organ ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A pulley, roughly cone-shaped, with a groove running round it in a spiral: the chain that comes from the barrel (formerly a gut line) pulls on it at a radius that changes with the state of winding of the spring, which makes the force reaching the train more even."@en,
+        "Poulie presque conique, creusée d'une rainure en hélice : la chaîne qui vient du barillet (auparavant une corde de boyau) y tire sur un rayon qui varie avec l'armage du ressort, ce qui rend plus égale la force reçue par le rouage."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Fusee"@en,
+        "Fusée"@fr ;
+    skos:scopeNote "The fusee chain (Berner dictionary, entry 601) has no concept of its own: it is described with the fusee. The fusee is placed in the motor organ, with the barrel to which the chain links it: it acts on the driving force before that force reaches the train (Berner dictionary, entry 1632)."@en,
+        "La chaîne de fusée (Berner, entrée 601) n'a pas de concept propre : elle se décrit avec la fusée. La fusée est rangée dans l'organe moteur, avec le barillet auquel la chaîne la relie : elle agit sur la force motrice avant que celle-ci n'atteigne le rouage (Berner, entrée 1632)."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:motor-organ skos:prefLabel "Motor organ"@en,
+        "Organe moteur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

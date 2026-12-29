@@ -1,0 +1,178 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:circular-satin-finish",
+      "skos:broader": {
+        "@id": "wav:satin-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Circular satin finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné circulaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:straight-satin-finish",
+      "skos:broader": {
+        "@id": "wav:satin-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Straight satin finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné droit"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sunburst-finish",
+      "skos:broader": {
+        "@id": "wav:satin-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sunburst finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné soleil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:satin-finish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3031",
+        "Berner, éd. FH, entrée 3032",
+        "Berner, éd. FH, entrée 468",
+        "Berner, éd. FH, entrée 494"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3032&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=468&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=494&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/satinage/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "brushed"
+        },
+        {
+          "@language": "fr",
+          "@value": "brossé"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "State of a surface covered with fine, close lines of the same direction or the same course, left by an abrasive; its sheen is soft, with no sharp reflection."
+        },
+        {
+          "@language": "fr",
+          "@value": "État d'une surface couverte de traits fins et serrés, de même sens ou de même tracé, laissés par un abrasif ; son éclat est doux, sans reflet net."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Satin finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Said of any part: case, bracelet, dial, hands, tops and flanks of movement parts. The lines are straight, circular or radiating: these are the three kinds of satin finish that the Berner dictionary distinguishes. The abrasive (emery cloth, brush, buff stick, stone) sets the look, more matt when its grain is coarse, brighter when it is fine. A satin or brushed surface is made of fine lines, a grained surface of minute grains."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se dit de toute pièce : boîte, bracelet, cadran, aiguilles, dessus et flancs des pièces du mouvement. Les traits sont droits, circulaires ou rayonnants : ce sont les trois sortes de satinage que distingue le Berner. L'abrasif (toile d'émeri, brosse, cabron, pierre) règle l'aspect, plus mat quand son grain est gros, plus vif quand il est fin. Une surface satinée ou brossée est faite de fines raies, une surface grenée de grains minuscules."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-finishes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:hasTopConcept": {
+        "@id": "wav:satin-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    }
+  ]
+}

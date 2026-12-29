@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cotes-de-geneve">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1024</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 870</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1024&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=870&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/cotes-de-geneve/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Geneva stripes</skos:altLabel>
+    <skos:altLabel xml:lang="en">Geneva waves</skos:altLabel>
+    <skos:altLabel xml:lang="fr">côtes droites</skos:altLabel>
+    <skos:altLabel xml:lang="fr">fausses côtes</skos:altLabel>
+    <skos:altLabel xml:lang="fr">vagues de Genève</skos:altLabel>
+    <skos:definition xml:lang="en">Decoration of parallel, more rarely concentric, bands traced with an abrasive and slightly overlapping: their curved lines recall waves.</skos:definition>
+    <skos:definition xml:lang="fr">Décor de bandes parallèles, plus rarement concentriques, tracées à l'abrasif et qui se chevauchent légèrement : leurs traits courbes rappellent des vagues.</skos:definition>
+    <skos:editorialNote xml:lang="en">'Fausses côtes' is kept as an alternative label as a term of French-language catalogues; the Berner dictionary does not give it.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">« Fausses côtes » est gardé en libellé alternatif comme terme de catalogues de langue française ; le Berner ne le donne pas.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Côtes de Genève</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Côtes de Genève</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Carried mostly by the bridges and plates of a movement, sometimes by an oscillating weight or a dial. Applied in Glashütte to German-silver plates, the same kind of decoration takes the name of Glashütte stripes or Glashütte ribbing: that name is not given here as an alternative label.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Porté surtout par les ponts et les platines d'un mouvement, parfois par une masse oscillante ou un cadran. Appliqué à Glashütte sur des platines de maillechort, le même genre de décor prend le nom de côtes de Glashütte (« Glashütte stripes », « Glashütte ribbing ») : ce nom n'est pas donné ici en libellé alternatif.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cotes-de-geneve"/>
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

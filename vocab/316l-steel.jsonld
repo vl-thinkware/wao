@@ -1,0 +1,118 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:stainless-steel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier inoxydable"
+        }
+      ]
+    },
+    {
+      "@id": "wav:316l-steel",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://horopedia.org/fr/bracelets-metalliques/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/richard-mille-rm-07-01/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-stainless-steel-grades-explained/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "316L steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "acier inoxydable 316L"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:stainless-steel"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The stainless-steel grade of the vast majority of watch cases and bracelets; after iron, its main elements are chromium, nickel and molybdenum."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nuance d'acier inoxydable dont sont faits la très grande majorité des boîtes et des bracelets ; après le fer, ses principaux éléments sont le chrome, le nickel et le molybdène."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "316L stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier 316L"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

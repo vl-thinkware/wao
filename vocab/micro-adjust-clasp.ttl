@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:micro-adjust-clasp a skos:Concept ;
+    dcterms:source <https://data.epo.org/publication-server/rest/v1.2/patents/EP0350785NWA1/document.pdf>,
+        <https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/>,
+        <https://passion-horlogere.com/les-rallonges-de-bracelets-rolex/>,
+        <https://www.fratellowatches.com/hands-on-rze-utd-8000-bk/>,
+        <https://www.grand-seiko.com/instructions/html/GS_9RB1_fr/BONDSYhfgluqnd.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "fermoir à micro-ajustement"@fr ;
+    skos:definition "Clasp or buckle fitted with a device that lengthens or shortens the bracelet in small steps, from a few millimetres to about twenty, with or without a tool, without removing links."@en,
+        "Fermoir ou boucle muni d'un dispositif qui allonge ou raccourcit le bracelet par petits pas, de quelques millimètres à une vingtaine, avec ou sans outil, sans retirer de maillon."@fr ;
+    skos:example "Rolex's Glidelock and Tudor's T-Fit systems."@en,
+        "Systèmes Glidelock de Rolex et T-Fit de Tudor."@fr ;
+    skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Micro-adjustable clasp"@en,
+        "Fermoir à réglage fin"@fr ;
+    skos:scopeNote "Fine adjustment comes on top of the clasp type: it is found on deployant clasps, butterfly clasps and pin buckles. A fold-out diver's extension is a part, not a clasp type."@en,
+        "Le réglage fin s'ajoute au type de fermoir : on le rencontre sur des boucles déployantes, des fermoirs papillon et des boucles à ardillon. Une rallonge de plongée dépliable est une pièce, non un type de fermoir."@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:clasp-types skos:hasTopConcept wav:micro-adjust-clasp ;
+    skos:prefLabel "Clasps and buckles"@en,
+        "Fermoirs et boucles"@fr .
+

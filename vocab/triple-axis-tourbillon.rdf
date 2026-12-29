@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/triple-axis-tourbillon">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/triple-axis-tourbillon/"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/EP1574916A2/fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-complete-story-of-the-multi-axis-tourbillon/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Tri-axial tourbillon</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Tourbillon tri-axial</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/multi-axis-tourbillon"/>
+    <skos:definition xml:lang="en">Multi-axis tourbillon with three nested carriages, each turning about its own axis and at its own speed.</skos:definition>
+    <skos:definition xml:lang="fr">Tourbillon multiaxial à trois cages emboîtées, qui tournent chacune autour de son axe et à sa vitesse.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Triple-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon à trois axes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/tourbillon-carriage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/multi-axis-tourbillon">
+    <skos:prefLabel xml:lang="en">Multi-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon multiaxial</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tourbillon-carriage">
+    <skos:prefLabel xml:lang="en">Tourbillon carriage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cage de tourbillon</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

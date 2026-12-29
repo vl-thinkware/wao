@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:full-calendar skos:prefLabel "Triple calendar"@en,
+        "Triple quantième"@fr ;
+    wao:aboutPart wav:month-disc .
+
+wav:month-indication skos:prefLabel "Month indication"@en,
+        "Indication du mois"@fr ;
+    wao:aboutPart wav:month-disc .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:aperture skos:prefLabel "Aperture"@en,
+        "Guichet"@fr .
+
+wav:calendar-mechanism skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+
+wav:disc skos:prefLabel "Disc"@en,
+        "Disque"@fr .
+
+wav:star-wheel skos:prefLabel "Star wheel"@en,
+        "Étoile"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:month-disc a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1172",
+        "Berner, éd. FH, entrée 1434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1434&lang=fr> ;
+    iso-thes:broaderGeneric wav:disc ;
+    iso-thes:broaderPartitive wav:calendar-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Disc bearing the names of the months, turning under the dial; it moves on one step a month and the current month is read through an aperture. It is usually carried by a star wheel."@en,
+        "Disque qui porte les noms des mois et tourne sous le cadran ; il avance d'un pas par mois et le mois courant se lit par un guichet. Il est d'ordinaire porté par une étoile."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Month disc"@en,
+        "Disque des mois"@fr ;
+    skos:related wav:aperture,
+        wav:star-wheel .
+

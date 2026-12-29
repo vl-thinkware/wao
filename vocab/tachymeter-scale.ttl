@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:base-1000-tachymeter-scale skos:broader wav:tachymeter-scale ;
+    skos:prefLabel "Tachymeter scale marked 'Base 1000'"@en,
+        "Échelle tachymétrique « Base 1000 »"@fr .
+
+wav:spiral-tachymeter-scale skos:broader wav:tachymeter-scale ;
+    skos:prefLabel "Spiral tachymeter scale"@en,
+        "Échelle tachymétrique en colimaçon"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:scales skos:hasTopConcept wav:tachymeter-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:tachymeter-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1250",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://angelus-watches.com/collections/la-fabrique/chronographe-tachymetre-steel-grey-0chcs-u01a-v1155s/>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/history-rolex-daytona-chronograph-1963-in-depth-review/>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "tachymeter"@en,
+        "tachymetre"@en,
+        "tachymètre"@fr ;
+    skos:definition "Scale that converts the time taken to cover a reference distance, usually 1,000 m (or 100 m, 200 m, a nautical mile), into an average speed in units per hour."@en,
+        "Échelle qui convertit en vitesse moyenne, en unités par heure, le temps mis à parcourir une distance de référence, 1 000 m le plus souvent (ou 100 m, 200 m, un mille marin)."@fr ;
+    skos:example "Bezel of most Rolex Cosmograph Daytona 6239 watches, graduated to 300 units per hour, then to 200 on subsequent models and to 400 on current models; bezel of the Omega Speedmaster from the CK 2998-3 onwards, graduated from 500 to 60."@en,
+        "Lunette de la plupart des Rolex Cosmograph Daytona 6239, graduée jusqu'à 300 unités par heure, puis jusqu'à 200 sur les modèles qui ont suivi et jusqu'à 400 sur les modèles actuels ; lunette des Omega Speedmaster à partir de la CK 2998-3, graduée de 500 à 60."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Tachymeter scale"@en,
+        "Échelle tachymétrique"@fr ;
+    skos:scopeNote "The scale has no unit of its own: it gives units per hour, kilometres or miles according to the distance timed. The word 'base' has two uses. In the Berner dictionary it is the distance on which the division is calculated (1,000 m, or another distance): it is given by 'scale base'. In the specialist press, a 'base 500' scale is one whose highest value is 500 units per hour, read after 3,600/500 seconds: it is given by 'highest value of the scale', always by a number. Two narrower concepts name kinds that do not depend on that value: the scale that bears the inscription 'Base 1000' and the scale drawn as a spiral."@en,
+        "L'échelle n'a pas d'unité propre : elle donne des unités par heure, kilomètres ou milles selon la distance chronométrée. Le mot « base » a deux emplois. Dans le Berner, c'est la distance sur laquelle la division est calculée (1 000 m, ou une autre distance) : elle se dit par « base de l'échelle ». Dans la presse spécialisée, une échelle « base 500 » est celle dont la valeur la plus haute est 500 unités par heure, lue après 3 600/500 secondes : elle se dit par « valeur la plus haute de l'échelle », toujours par un nombre. Deux concepts plus étroits nomment des sortes qui ne tiennent pas à cette valeur : l'échelle qui porte l'inscription « Base 1000 » et l'échelle tracée en spirale."@fr ;
+    skos:topConceptOf wav:scales .
+

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/skeleton-movement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3148</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 66</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 67</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3148&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=66&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=67&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/ajourage-squelettage/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2018/04/03/face-off-2018-santos-de-cartier-skeleton-vs-2010-cartier-santos-dumont-squelette/"/>
+    <dcterms:source rdf:resource="https://sellita.ch/images/documents/Catalogue2024_ENG.pdf"/>
+    <dcterms:source rdf:resource="https://sellita.ch/images/documents/Catalogue2024_FR.pdf"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-finishing-techniques/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/the-rare-1994-platinum-omega-speedmaster-skeleton-by-armin-strom/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">skeletonisation</skos:altLabel>
+    <skos:altLabel xml:lang="en">skeletonised movement</skos:altLabel>
+    <skos:altLabel xml:lang="en">skeletonization</skos:altLabel>
+    <skos:altLabel xml:lang="fr">mouvement squeletté</skos:altLabel>
+    <skos:altLabel xml:lang="fr">squelettage</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/openworked-movement"/>
+    <skos:definition xml:lang="en">A movement whose main plate and bridges are both cut away through their whole thickness and keep little more than the metal that holds the working parts, so that these can be seen.</skos:definition>
+    <skos:definition xml:lang="fr">Mouvement dont la platine et les ponts sont, l'une et les autres, ajourés sur toute leur épaisseur et ne gardent guère que le métal qui tient les organes fonctionnels, pour laisser voir ceux-ci.</skos:definition>
+    <skos:example xml:lang="en">Cartier 9611 MC, designed as a skeleton from the outset, whose bridges form the numerals (Quill &amp; Pad).</skos:example>
+    <skos:example xml:lang="en">Omega 867: the 861 skeletonised by Armin Strom (Fratello).</skos:example>
+    <skos:example xml:lang="fr">Cartier 9611 MC, conçu d'emblée comme un squelette, dont les ponts forment les chiffres (Quill &amp; Pad).</skos:example>
+    <skos:example xml:lang="fr">Omega 867 : le 861 squeletté par Armin Strom (Fratello).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-architectures"/>
+    <skos:prefLabel xml:lang="en">Skeleton movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement squelette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/openworked-dial"/>
+    <skos:scopeNote xml:lang="en">The value says what the movement is, not how it came to be so: a movement skeletonised after the fact, by its maker or by someone else, and a movement designed as a skeleton are both skeleton movements, whether they are cut by hand or by machine. It goes with any construction of the frame, and says nothing about the decoration of the metal that is left, often engraved or bevelled. A movement in which only the main plate, only the bridges or another single part of the frame is cut away, or whose main plate and bridges are opened at one place only, is openworked, even when it is sold as a skeleton. The Berner dictionary also calls skeleton a watch whose plate and bridges are made of a transparent material; here the transparent material is that of these parts, and does not by itself make a skeleton movement. Nor does a skeleton dial.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La valeur dit ce qu'est le mouvement, non comment il l'est devenu : un mouvement squeletté après coup, par son fabricant ou par un autre, et un mouvement conçu comme un squelette sont l'un et l'autre des mouvements squelettes, découpés à la main ou à la machine. Elle va avec toute construction du bâti, et ne dit rien du décor du métal qui reste, souvent gravé ou anglé. Un mouvement dont seule la platine, seuls les ponts ou une seule autre pièce du bâti sont ajourés, ou dont la platine et les ponts ne sont ouverts qu'à un endroit, est un mouvement ajouré, même quand il est vendu comme squelette. Le Berner appelle aussi squelette une montre dont la platine et les ponts sont faits en matière transparente ; ici, la matière transparente est celle de ces pièces, et ne fait pas à elle seule un mouvement squelette. Un cadran squelette non plus.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/openworked-dial">
+    <skos:prefLabel xml:lang="en">Skeleton dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran squelette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/skeleton-movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/openworked-movement">
+    <skos:prefLabel xml:lang="en">Openworked movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement ajouré</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-architectures">
+    <skos:prefLabel xml:lang="en">Movement architectures</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Architectures de mouvement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

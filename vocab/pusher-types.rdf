@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pusher-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/capacitive-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/inverted-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/magnetic-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mushroom-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/olive-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/onion-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pump-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/rectangular-pushers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/screw-down-pushers"/>
+    <skos:prefLabel xml:lang="en">Pusher types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de poussoirs</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the pushers of a case by their shape (pump, inverted, mushroom, olive, onion, rectangular) and by the way they work (screw-down, magnetic). Capacitive keys are also included: the Berner dictionary counts capacitive buttons, with magnetic ones, among the solutions other than mechanical or electrical; having no moving part, they lie under the crystal or in the middle of an electronic watch. The 'pusher type' property takes its values from this scheme. Cumulative values: a shape and a way of working may apply to the same pushers.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les poussoirs d'une boîte selon leur forme (à pompe, inversés, champignon, olive, oignon, rectangulaires) et selon leur fonctionnement (vissés, magnétiques). Les touches capacitives y figurent aussi : le Berner compte les poussoirs capacitifs, avec les poussoirs magnétiques, parmi les solutions autres que mécaniques ou électriques ; sans pièce mobile, elles sont placées sous la glace ou dans la carrure d'une montre électronique. La propriété « type de poussoirs » y prend ses valeurs. Valeurs cumulatives : une forme et un fonctionnement peuvent se dire des mêmes poussoirs.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/pusher"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/inverted-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Inverted pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs inversés</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mushroom-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Mushroom pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs champignon</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pump-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Pump pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs à pompe</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Screw-down pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs vissés</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pusher">
+    <skos:prefLabel xml:lang="en">Pusher</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoir</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/magnetic-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Magnetic pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs magnétiques</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/olive-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Olive pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs olive</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/capacitive-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Capacitive keys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Touches capacitives</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#pusherType">
+    <rdfs:label xml:lang="en">pusher type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de poussoirs</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/onion-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Onion pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs oignon</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rectangular-pushers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Rectangular pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs rectangulaires</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

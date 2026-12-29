@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bevelled-edge-dial skos:prefLabel "Dial with bevelled edges"@en,
+        "Cadran à bords biseautés"@fr ;
+    skos:related wav:pie-pan-dial .
+
+wav:dial-profiles skos:hasTopConcept wav:pie-pan-dial ;
+    skos:prefLabel "Dial profiles"@en,
+        "Profils de cadran"@fr .
+
+wav:pie-pan-dial a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 511" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr>,
+        <https://monochrome-watches.com/history-of-the-omega-constellation-in-depth/>,
+        <https://monochrome-watches.com/history-rolex-day-date-1956-present-president-watch-in-depth-review/>,
+        <https://www.lesrhabilleurs.com/2017/05/omega-constellation/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "pie pan dial"@en ;
+    skos:definition "Dial whose raised centre is surrounded by a rim sloping down to the edge, which carries the hour markers and is often cut into twelve facets."@en,
+        "Cadran dont le centre, surélevé, est entouré d'un pourtour incliné vers le bord qui porte les index, souvent taillé en douze pans."@fr ;
+    skos:editorialNote "No source read makes the pie-pan dial a kind of the dial with bevelled edges."@en,
+        "Aucune source lue ne fait du cadran pie-pan une sorte du cadran à bords biseautés."@fr ;
+    skos:example "Omega Constellation of the 1950s and 1960s; Rolex Day-Date 1803."@en,
+        "Omega Constellation des années 1950 et 1960 ; Rolex Day-Date 1803."@fr ;
+    skos:historyNote "Nicknamed 'pie-pan' because it recalls an upturned pie tin; the nickname, familiar for the Omega Constellation of the 1950s and 1960s, is also used for Rolex Day-Date dials."@en,
+        "Surnommé « pie-pan » parce qu'il rappelle un moule à tarte retourné ; le surnom, familier pour les Omega Constellation des années 1950 et 1960, se dit aussi de cadrans de Rolex Day-Date."@fr ;
+    skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Pie-pan dial"@en,
+        "Cadran pie-pan"@fr ;
+    skos:related wav:bevelled-edge-dial ;
+    skos:scopeNote "Close to the dial with bevelled edges, whose profile the Berner dictionary shows (entry 511, figure): a raised central part and a rim that slopes down from it. The press describes the pie-pan dial by the same two features, with a rim that carries the hour markers and is often cut into facets; it also calls it 'domed'. It is not placed here as a kind of the dial with bevelled edges, for want of a source that does so."@en,
+        "Proche du cadran à bords biseautés, dont le Berner (entrée 511, figure) montre le profil : une partie centrale surélevée et un pourtour qui descend en pente. La presse décrit le cadran pie-pan par ces deux mêmes traits, avec un pourtour qui porte les index et qui est souvent taillé à pans ; elle le dit aussi « bombé ». Il n'est pas rangé ici comme une sorte du cadran à bords biseautés, faute d'une source qui le fasse."@fr ;
+    skos:topConceptOf wav:dial-profiles .
+

@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:skeleton-movement",
+      "skos:broader": {
+        "@id": "wav:openworked-movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Skeleton movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement squelette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:openworked-movement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 66",
+        "Berner, éd. FH, entrée 67"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=66&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=67&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/ajourage-squelettage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/first-look-glashutte-original-panomaticcalendar-skeleton-blue-of-dawn-limited-edition-calibre-92-11-in-house-review-specs-price-live-pics/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/openworked-movements-case-study-vaucher-skeleton/"
+        },
+        {
+          "@id": "https://sellita.ch/images/documents/Catalogue2024_ENG.pdf"
+        },
+        {
+          "@id": "https://sellita.ch/images/documents/Catalogue2024_FR.pdf"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/the-difference-between-openworked-and-skeletonized-watches/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A movement whose main plate, or at least one bridge, is cut through its whole thickness with openings made so that what lies behind can be seen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement dont la platine, ou au moins un pont, est percé sur toute son épaisseur d'ouvertures faites pour laisser voir ce qui est derrière."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Glashütte Original 92-11, the openworked version of the 92-09: the top plate is cut away, the reverse side is not (Monochrome)."
+        },
+        {
+          "@language": "en",
+          "@value": "Sellita SW200-1 AJ, whose main plate is cut away to show the balance and the escapement from the dial side (Sellita)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Glashütte Original 92-11, version ajourée du 92-09 : la platine supérieure est ajourée, l'autre face ne l'est pas (Monochrome)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sellita SW200-1 AJ, dont la platine est ajourée pour rendre visibles le balancier et l'échappement du côté du cadran (Sellita)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Openworked movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement ajouré"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The generic value: it says neither how much of the metal is cut away nor which part is. An opening that the working or the assembly of the movement requires, for a wheel, a jewel or a screw, does not count. The names vary: some makers and magazines call skeleton movements 'openworked', others keep the word for a movement opened in part, which Sellita calls 'partially skeletonized', and it is also said of a watch whose dial alone is open or absent. Here, neither an opening in the dial alone nor an openworked oscillating weight makes an openworked movement."
+        },
+        {
+          "@language": "fr",
+          "@value": "La valeur générique : elle ne dit ni combien de métal est enlevé, ni de quelle pièce. Une ouverture que demande le fonctionnement ou l'assemblage du mouvement, pour une roue, un rubis ou une vis, ne compte pas. Les noms varient : des fabricants et des revues appellent « ajourés » des mouvements squelettes, d'autres gardent le mot pour un mouvement ouvert en partie, que Sellita dit « partiellement squeletté », et l'anglais « openworked » se dit aussi d'une montre dont seul le cadran est ouvert ou absent. Ici, ni une ouverture dans le seul cadran, ni une masse oscillante ajourée ne font un mouvement ajouré."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-architectures"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:movement-architectures",
+      "skos:hasTopConcept": {
+        "@id": "wav:openworked-movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement architectures"
+        },
+        {
+          "@language": "fr",
+          "@value": "Architectures de mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

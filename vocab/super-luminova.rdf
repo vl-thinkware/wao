@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/luminova">
+    <skos:prefLabel xml:lang="en">LumiNova</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">LumiNova</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/super-luminova"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/super-luminova">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3182</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3182&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-watch-face-lume/"/>
+    <dcterms:source rdf:resource="https://www.nemoto.co.jp/wp-content/uploads/2021/09/pamphlet_en.pdf"/>
+    <dcterms:source rdf:resource="https://www.rctritec.com/superluminova"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Super Luminova</skos:altLabel>
+    <skos:altLabel xml:lang="en">Swiss Super-LumiNova</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Swiss Super-LumiNova</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/photoluminescent-pigments"/>
+    <skos:definition xml:lang="en">A named kind of non-radioactive photoluminescent pigment based on strontium aluminate, derived from LumiNova and produced in Switzerland for watchmaking.</skos:definition>
+    <skos:definition xml:lang="fr">Sorte nommée de pigment photoluminescent à base d'aluminate de strontium, non radioactif, dérivée du LumiNova et produite en Suisse pour l'horlogerie.</skos:definition>
+    <skos:historyNote xml:lang="en">Derived from LumiNova, developed by Nemoto &amp; Co. in 1993; the Berner dictionary puts its commercial launch in 1997.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Dérive du LumiNova, mis au point par Nemoto &amp; Co. en 1993 ; le Berner situe le début de sa commercialisation en 1997.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Super-LumiNova</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Super-LumiNova</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary describes it as a further development of LumiNova, with increased brightness, which RC Tritec AG produces and distributes under licence; Nemoto names as its producer LumiNova AG Switzerland, its joint venture in Teufen. Distinct from LumiNova, Nemoto's own pigment.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner le décrit comme un développement du LumiNova, de luminosité accrue, que RC Tritec AG produit et distribue sous licence ; Nemoto nomme pour producteur LumiNova AG Switzerland, sa coentreprise de Teufen. Distinct du LumiNova, pigment de Nemoto lui-même.</skos:scopeNote>
+    <wao:tradeName>Super-LumiNova</wao:tradeName>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/photoluminescent-pigments">
+    <skos:prefLabel xml:lang="en">Photoluminescent pigments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pigments photoluminescents</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

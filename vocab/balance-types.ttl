@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:balanceType rdfs:label "balance type"@en,
+        "type de balancier"@fr ;
+    wao:valueScheme wav:balance-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:guillaume-balance skos:inScheme wav:balance-types ;
+    skos:prefLabel "Guillaume balance"@en,
+        "Balancier Guillaume"@fr .
+
+wav:monometallic-balance-with-screws skos:inScheme wav:balance-types ;
+    skos:prefLabel "Monometallic balance with screws"@en,
+        "Balancier monométallique à vis"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:adjustable-mass-balance skos:inScheme wav:balance-types ;
+    skos:prefLabel "Adjustable-mass balance"@en,
+        "Balancier à masselottes"@fr ;
+    skos:topConceptOf wav:balance-types .
+
+wav:balance skos:prefLabel "Balance"@en,
+        "Balancier"@fr .
+
+wav:bimetallic-balance skos:inScheme wav:balance-types ;
+    skos:prefLabel "Bimetallic compensation balance"@en,
+        "Balancier bimétallique"@fr ;
+    skos:topConceptOf wav:balance-types .
+
+wav:monometallic-balance skos:inScheme wav:balance-types ;
+    skos:prefLabel "Monometallic balance"@en,
+        "Balancier monométallique"@fr ;
+    skos:topConceptOf wav:balance-types .
+
+wav:balance-types a skos:ConceptScheme ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr>,
+        <https://static.patek.com/pdf/pressreleases/en/2011_PatekPhilippe_Ref_Oscillomax.pdf> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:adjustable-mass-balance,
+        wav:bimetallic-balance,
+        wav:monometallic-balance ;
+    skos:prefLabel "Balance types"@en,
+        "Types de balancier"@fr ;
+    skos:scopeNote "Classifies balances by two characters that combine: their construction (monometallic, with its screwed kind, or bimetallic compensation balance, including the Guillaume balance) and the presence of adjustable masses that regulate the rate. A balance of two materials without a bimetallic rim, such as Patek Philippe's GyromaxSi in silicon and gold, has no value here for its construction. The material of the balance is not the criterion: it is given by the 'balance material' property. The 'balance type' property takes its values from this scheme. Mixed values: monometallic and bimetallic, with their kinds, exclude each other; adjustable masses combine with either."@en,
+        "Classe les balanciers selon deux caractères qui se combinent : leur construction (monométallique, avec sa sorte à vis, ou bimétallique, dont le balancier Guillaume) et la présence de masselottes qui règlent la marche. Un balancier de deux matières sans serge bimétallique, comme le GyromaxSi de Patek Philippe en silicium et en or, n'a pas ici de valeur pour sa construction. La matière du balancier n'est pas le critère : elle se dit par la propriété « matière du balancier ». La propriété « type de balancier » y prend ses valeurs. Valeurs mixtes : monométallique et bimétallique, avec leurs sortes, s'excluent ; les masselottes se combinent avec l'un comme avec l'autre."@fr ;
+    wao:aboutPart wav:balance .
+

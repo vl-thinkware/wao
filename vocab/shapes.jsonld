@@ -1,0 +1,385 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:figural-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Figural shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "Forme figurative"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:caseShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme de la boîte"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:octagonal-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Octagonal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Octogonale"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:oval-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Oval"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ovale"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:shapes",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:cushion-shape"
+        },
+        {
+          "@id": "wav:dodecagonal-shape"
+        },
+        {
+          "@id": "wav:figural-shape"
+        },
+        {
+          "@id": "wav:octagonal-shape"
+        },
+        {
+          "@id": "wav:oval-shape"
+        },
+        {
+          "@id": "wav:rectangular-shape"
+        },
+        {
+          "@id": "wav:round-shape"
+        },
+        {
+          "@id": "wav:square-shape"
+        },
+        {
+          "@id": "wav:tonneau-shape"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the shapes of an external part, or of a movement, seen from the front, by its outline: round, oval, square, rectangular (including baguette), cushion, tonneau, octagonal, dodecagonal. One value applies to the case only: the figural shape. Three properties take their values from this scheme: 'case shape', 'bezel shape' and 'movement shape'. No value says only that a shape is not round: of a calibre called 'shaped', with nothing more, the outline cannot be stated. Alternative value for each: only one per part, the most specific."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les formes d'une pièce d'habillage, ou d'un mouvement, vus de face, par leur contour : ronde, ovale, carrée, rectangulaire (dont baguette), coussin, tonneau, octogonale, dodécagonale. Une valeur ne se dit que de la boîte : la forme figurative. Trois propriétés y prennent leurs valeurs : « forme de la boîte », « forme de la lunette » et « forme du mouvement ». Aucune valeur ne dit seulement qu'une forme n'est pas ronde : d'un calibre dit « de forme », sans plus, le contour ne peut pas se dire. Valeur alternative pour chacune : une seule par pièce, la plus précise."
+        }
+      ],
+      "wao:aboutPart": [
+        {
+          "@id": "wav:external-parts"
+        },
+        {
+          "@id": "wav:movement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cushion-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cushion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coussin"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:round-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Round"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ronde"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:dodecagonal-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dodecagonal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dodécagonale"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wao:movementShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme du mouvement"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:square-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Square"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carrée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:tonneau-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tonneau"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tonneau"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wao:bezelShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "bezel shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme de la lunette"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:rectangular-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rectangular"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rectangulaire"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      }
+    },
+    {
+      "@id": "wav:baguette-shape",
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Baguette"
+        },
+        {
+          "@language": "fr",
+          "@value": "Baguette"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

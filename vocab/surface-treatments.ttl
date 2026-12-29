@@ -1,0 +1,111 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:caseTreatment rdfs:label "case treatment"@en,
+        "traitement de la boîte"@fr ;
+    wao:valueScheme wav:surface-treatments .
+
+wao:dialTreatment rdfs:label "dial treatment"@en,
+        "traitement du cadran"@fr ;
+    wao:valueScheme wav:surface-treatments .
+
+wao:surfaceTreatment rdfs:label "surface treatment"@en,
+        "traitement de surface"@fr ;
+    wao:valueScheme wav:surface-treatments .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:fire-gilding skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Fire gilding"@en,
+        "Dorure au mercure"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:copper-plating skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Copper-plated"@en,
+        "Cuivré"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:dlc-coating skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "DLC coating"@en,
+        "Revêtement DLC"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:gilding skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Gilded"@en,
+        "Doré"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:heat-bluing skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Heat-blued"@en,
+        "Bleui"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:lacquering skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Lacquered"@en,
+        "Laqué"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:nickel-plating skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Nickel-plated"@en,
+        "Nickelé"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:pvd-coating skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "PVD coating"@en,
+        "Revêtement PVD"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:rhodium-plating skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Rhodium-plated"@en,
+        "Rhodié"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:ruthenium-plating skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Ruthenium-plated"@en,
+        "Ruthénié"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:silvering skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Silvered"@en,
+        "Argenté"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:surface-treatments a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:copper-plating,
+        wav:dlc-coating,
+        wav:gilding,
+        wav:heat-bluing,
+        wav:lacquering,
+        wav:nickel-plating,
+        wav:pvd-coating,
+        wav:rhodium-plating,
+        wav:ruthenium-plating,
+        wav:silvering ;
+    skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr ;
+    skos:scopeNote "Classifies the treatments that deposit a layer on a part or transform its surface: galvanic or chemical platings (gilded, silvered, nickel-plated, rhodium-plated, ruthenium-plated, copper-plated), fire gilding, vacuum coatings (PVD, DLC), lacquer, heat bluing of steel. They apply to the external parts as well as to the movement, and are added to the finish or the decoration the surface has received: a dial given a sunburst finish and then silvered, a bridge decorated with Côtes de Genève and then rhodium-plated. The surface state belongs to the 'Surface finishes' scheme, the pattern to the 'Surface decorations' scheme; the resulting colour is given by the 'colour' property or, for the dial of a watch, by its shortcut 'dial colour'. A plated metal, where the layer makes the part as it is named and sold (gold-plated case, gold-filled), is a material and belongs to the 'Materials' scheme, as does enamel, a vitrified material. The 'surface treatment', 'case treatment' and 'dial treatment' properties take their values from this scheme. Cumulative values: several treatments may be added on one part."@en,
+        "Classe les traitements qui déposent une couche sur une pièce ou en transforment la surface : dépôts galvaniques ou chimiques (doré, argenté, nickelé, rhodié, ruthénié, cuivré), dorure au mercure, revêtements sous vide (PVD, DLC), laque, bleuissage de l'acier à la chaleur. Ils valent pour l'habillage comme pour le mouvement, et s'ajoutent à la finition ou au décor que la surface a reçus : un cadran satiné soleil puis argenté, un pont décoré de Côtes de Genève puis rhodié. L'état de surface relève du schéma « Finitions de surface », le motif du schéma « Décors de surface » ; la couleur obtenue se dit par la propriété « couleur » ou, pour le cadran d'une montre, par son raccourci « couleur du cadran ». Un métal plaqué, où la couche fait la pièce telle qu'elle est nommée et vendue (boîte plaquée or, en plaqué laminé), est une matière et relève du schéma « Matériaux », comme l'émail, matière vitrifiée. Les propriétés « traitement de surface », « traitement de la boîte » et « traitement du cadran » y prennent leurs valeurs. Valeurs cumulatives : plusieurs traitements peuvent s'ajouter sur une même pièce."@fr ;
+    wao:aboutPart wav:external-parts,
+        wav:movement .
+

@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:function-indicator",
+      "skos:broader": {
+        "@id": "wav:watch-management-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Function indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de fonction"
+        }
+      ]
+    },
+    {
+      "@id": "wav:power-reserve-indicator",
+      "skos:broader": {
+        "@id": "wav:watch-management-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "skos:hasTopConcept": {
+        "@id": "wav:watch-management-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:striking-power-reserve-indicator",
+      "skos:broader": {
+        "@id": "wav:watch-management-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche de la sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-management-complications",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2913",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2913&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Complications that report on the state of the watch itself rather than on time: the power reserve, whether of the movement or of the striking work, and the function indication."
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications qui renseignent sur l'état de la montre elle-même plutôt que sur le temps : la réserve de marche, celle du mouvement comme celle de la sonnerie, et l'indication de fonction."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch management complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications de gestion de la montre"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

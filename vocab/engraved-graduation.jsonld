@@ -1,0 +1,182 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:engraved-graduation",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1741",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1741&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        },
+        {
+          "@id": "https://monochrome-watches.com/history-rolex-daytona-chronograph-1963-in-depth-review/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/rolex-daytona-116500ln-steel-cerachrom-black-bezel-live-photos-price/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/rolex-daytona-rolesium-126502-white-enamel-ultimate-cosmograph-steel-platinum-review-price/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US20240034691A1/en"
+        },
+        {
+          "@id": "https://revolutionwatch.com/rolexs-70-year-ceramic-coke-gmt-bezel/"
+        },
+        {
+          "@id": "https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Scale recessed in the material of its support, whether the recess is cut, etched, made by laser or moulded: for instance in a steel bezel or in a ceramic insert."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle en creux dans la matière de son support, que le creux soit taillé, attaqué à l'acide, fait au laser ou moulé : par exemple dans une lunette en acier ou dans un insert en céramique."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Steel bezel of the Rolex Cosmograph Daytona 6239, with an engraved tachymeter scale; steel bezel with engraved numerals of the Omega Speedmaster CK 2915, with its 'Base 1000' scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette d'acier de la Rolex Cosmograph Daytona 6239, à échelle tachymétrique gravée ; lunette d'acier à chiffres gravés de l'Omega Speedmaster CK 2915, à échelle « Base 1000 »."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:graduation-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Engraved scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduation gravée"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:engraved-marking"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A process value, named by the word of usage, which says 'engraved' even of the moulded recesses of a ceramic bezel: it holds for a one-piece bezel as for a bezel insert, where it is added to the value that states the insert. When the recesses are filled, its kind, 'Engraved and filled scale', states it. Engraving in the broad sense can also leave a pattern in relief; a scale in relief is not an engraved scale here."
+        },
+        {
+          "@language": "fr",
+          "@value": "Valeur de procédé, nommée par le mot de l'usage, qui dit « gravé » même des creux moulés d'une lunette en céramique : elle vaut pour une lunette d'une seule pièce comme pour un insert de lunette, où elle s'ajoute à la valeur qui dit l'insert. Quand les creux sont remplis, c'est sa sorte, « Graduation gravée et remplie », qui le dit. La gravure au sens large peut aussi laisser un motif en relief ; une échelle en relief n'est pas ici une graduation gravée."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:graduation-modes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:engraved-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Engraved"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-graduation-processes",
+      "skos:member": {
+        "@id": "wav:engraved-graduation"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Process of the graduation: printed or engraved"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédé de la graduation : imprimée ou gravée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:engraved-filled-graduation",
+      "skos:broader": {
+        "@id": "wav:engraved-graduation"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Engraved and filled scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduation gravée et remplie"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:graduation-modes",
+      "skos:hasTopConcept": {
+        "@id": "wav:engraved-graduation"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Graduation modes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Modes de graduation"
+        }
+      ]
+    }
+  ]
+}

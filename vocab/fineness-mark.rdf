@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fineness-mark">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2638</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2638&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2638&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://hallmarkingconvention.org/en/about-how-is-the-convention-working"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/early-passion-long-journey-the-search-for-a-1994-lange-1/"/>
+    <dcterms:source rdf:resource="https://www.bazg.admin.ch/fr/faq-controle-metaux-precieux"/>
+    <dcterms:source rdf:resource="https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary"/>
+    <dcterms:source rdf:resource="https://www.rmg.co.uk/collections/objects/rmgc-object-36374"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Fineness indication</skos:altLabel>
+    <skos:definition xml:lang="en">Mark that gives in figures the fineness of the precious metal of a case, in parts per thousand ('750') or in carats ('18K').</skos:definition>
+    <skos:definition xml:lang="fr">Marque qui donne en chiffres le titre du métal précieux d'une boîte, en millièmes (« 750 ») ou en carats (« 18K »).</skos:definition>
+    <skos:example xml:lang="en">'18K 750' inside the caseback of a Lange 1 of 1994.</skos:example>
+    <skos:example xml:lang="fr">« 18K 750 » à l'intérieur du fond d'une Lange 1 de 1994.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+    <skos:prefLabel xml:lang="en">Fineness mark</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de titre</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The value says that the fineness is marked, not the figure; 'case material' gives the fineness when a value has it ('18-carat gold', 'Sterling silver'), and the figure of another fineness, platinum of 950 thousandths for instance, has no property in this version. It does not say who applied the mark: in Switzerland it is already on the case when the case is submitted for hallmarking (Federal Office for Customs and Border Security); in the United Kingdom it is one of the marks of the hallmark (GOV.UK). A symbol without a figure, such as the traditional fineness symbol of the British assay offices, is not a fineness mark but belongs to the official hallmark. The common control mark that surrounds the figure with a pair of scales is both.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La valeur dit que le titre est marqué, non le chiffre ; « matériau de boîte » donne le titre quand une valeur le porte (« Or 18 carats », « Argent sterling »), et le chiffre d'un autre titre, le platine à 950 millièmes par exemple, n'a pas de propriété dans cette version. Elle ne dit pas qui a apposé la marque : en Suisse, elle est déjà sur la boîte quand celle-ci est présentée au poinçonnement (Office fédéral de la douane et de la sécurité des frontières) ; au Royaume-Uni, elle est l'une des marques du « hallmark » (GOV.UK). Un symbole sans chiffre, comme le symbole de titre traditionnel des bureaux britanniques, n'est pas une indication de titre : il relève du poinçon officiel. Le poinçon commun qui entoure le chiffre d'une balance est les deux à la fois.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-markings">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fineness-mark"/>
+    <skos:prefLabel xml:lang="en">Case markings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquages de la boîte</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

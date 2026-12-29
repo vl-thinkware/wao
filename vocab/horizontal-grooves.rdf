@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/horizontal-grooves">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3168</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 870</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3168&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=870&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://fr.worldtempus.com/article/lheure-du-savoir/la-saga-de-la-nautilus-de-patek-philippe-lacier-plus-fort-que-jamais-patek-philippe-81938.html"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/2021-tag-heuer-aquaracer-professional-300-calibre-5-automatic-collection-review-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/capturing-the-oceans-energy-with-six-watches-fitted-with-wavey-dials/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-patek-philippe-nautilus-part-1-nautilus-3700/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-history-of-the-patek-philippe-nautilus"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/dial-finishing-techniques/"/>
+    <dcterms:source rdf:resource="https://verygoodlord.com/histoire-nautilus-patek-philippe/"/>
+    <dcterms:source rdf:resource="https://www.patek.com/fr/collection/nautilus/5811-1G-001"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">horizontal stripes</skos:altLabel>
+    <skos:altLabel xml:lang="fr">cannelures horizontales</skos:altLabel>
+    <skos:altLabel xml:lang="fr">relief horizontal</skos:altLabel>
+    <skos:altLabel xml:lang="fr">stries horizontales</skos:altLabel>
+    <skos:definition xml:lang="en">Decoration of straight parallel grooves running horizontally across the surface, with raised ribs between them.</skos:definition>
+    <skos:definition xml:lang="fr">Décor de sillons droits et parallèles qui traversent la surface à l'horizontale et laissent entre eux des côtes en relief.</skos:definition>
+    <skos:example xml:lang="en">Patek Philippe Nautilus (1976); TAG Heuer Aquaracer.</skos:example>
+    <skos:example xml:lang="fr">Patek Philippe Nautilus (1976) ; TAG Heuer Aquaracer.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Horizontal grooves</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rainures horizontales</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A dial decoration: the grooves run from 9 to 3 o'clock; they may be cut, engraved or stamped. The English-language press speaks of a 'teak' pattern for engraved parallel lines, vertical or horizontal. Distinct from Côtes de Genève, also called 'côtes droites', a decoration of bands with curved lines.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Décor de cadran : les sillons vont de 9 h à 3 h ; ils peuvent être taillés, gravés ou frappés. La presse de langue anglaise parle de motif « teck » pour des lignes parallèles gravées, verticales ou horizontales. À distinguer des Côtes de Genève, dites aussi « côtes droites », décor de bandes aux traits courbes.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/horizontal-grooves"/>
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

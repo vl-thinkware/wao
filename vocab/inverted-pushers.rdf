@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/inverted-pushers">
+    <dcterms:source rdf:resource="https://italianwatchspotter.com/chronograph-pushers/?lang=en"/>
+    <dcterms:source rdf:resource="https://oracleoftime.com/a-beginners-guide-to-chronograph-pusher-design/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Chronograph pushers whose whole head, and not just the stem that carries it, sinks into the case when pressed; they look like pump pushers turned upside down.</skos:definition>
+    <skos:definition xml:lang="fr">Poussoirs de chronographe dont la tête entière, et non la seule tige qui la porte, s'enfonce dans la boîte quand on les presse ; ils ont l'aspect de poussoirs à pompe retournés.</skos:definition>
+    <skos:editorialNote xml:lang="en">The French label is composed on the English one: no French name of these pushers was read. The Berner dictionary (entry 2714) and the Horopedia page on pushers do not name them.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé français est composé d'après l'anglais : aucun nom français de ces poussoirs n'a été lu. Le Berner (entrée 2714) et la page d'Horopedia sur les poussoirs ne les nomment pas.</skos:editorialNote>
+    <skos:example xml:lang="en">Mulco Prima with the Valjoux 22 calibre; IWC Top Gun.</skos:example>
+    <skos:example xml:lang="fr">Mulco Prima à calibre Valjoux 22 ; IWC Top Gun.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Inverted pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs inversés</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pump-pushers"/>
+    <skos:scopeNote xml:lang="en">A rare shape, which guides hold to be a variant of pump pushers.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Forme rare, que les guides tiennent pour une variante des poussoirs à pompe.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pump-pushers">
+    <skos:prefLabel xml:lang="en">Pump pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs à pompe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/inverted-pushers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pusher-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/inverted-pushers"/>
+    <skos:prefLabel xml:lang="en">Pusher types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de poussoirs</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

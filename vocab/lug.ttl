@@ -1,0 +1,67 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:lugShape rdfs:label "lug shape"@en,
+        "forme des cornes"@fr ;
+    wao:aboutPart wav:lug .
+
+wao:lugToLugLengthMm rdfs:label "lug-to-lug length (mm)"@en,
+        "longueur de corne à corne (mm)"@fr ;
+    wao:aboutPart wav:lug .
+
+wav:flat-lugs iso-thes:broaderGeneric wav:lug ;
+    skos:prefLabel "Flat lugs"@en,
+        "Anses plates"@fr .
+
+wav:lug-shapes skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr ;
+    wao:aboutPart wav:lug .
+
+wav:strap-attachment skos:prefLabel "Strap attachment"@en,
+        "Attache du bracelet"@fr ;
+    skos:related wav:lug .
+
+wav:wire-lugs iso-thes:broaderGeneric wav:lug ;
+    skos:prefLabel "Wire lugs"@en,
+        "Anses à fil"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:middle-case skos:prefLabel "Middle case"@en,
+        "Carrure"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:lug a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 146",
+        "Berner, éd. FH, entrée 852" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=146&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=852&lang=fr> ;
+    iso-thes:broaderPartitive wav:middle-case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "horn"@en,
+        "anse"@fr ;
+    skos:definition "Projection of the case; the strap or bracelet is attached between two lugs, and a case usually has two at each end of the middle. It is made in one piece with the middle or soldered onto it."@en,
+        "Saillie de la boîte ; le bracelet s'attache entre deux cornes, et une boîte en a d'ordinaire deux à chaque extrémité de la carrure. Elle est faite d'une pièce avec la carrure ou soudée sur elle."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Lug"@en,
+        "Corne"@fr ;
+    skos:scopeNote "The Berner dictionary has two entries: 'corne' (horn), for the part whose outline matches that of the middle, and 'anse' (lug), for the part, of wire or flat, that is most often soldered on. Both words are used here for the same part."@en,
+        "Le Berner a deux entrées : « corne », pour la pièce dont le dessin suit celui de la carrure, et « anse », pour celle, à fil ou plate, que l'on rapporte le plus souvent par soudure. Les deux mots s'emploient ici pour la même pièce."@fr .
+

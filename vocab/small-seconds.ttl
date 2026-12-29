@@ -1,0 +1,64 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:exclusive-small-seconds-positions skos:member wav:small-seconds ;
+    skos:prefLabel "Position of the small seconds: at 3, at 6 or at 9 o'clock"@en,
+        "Place de la petite seconde : à 3 h, à 6 h ou à 9 h"@fr .
+
+wav:small-seconds-at-3 skos:broader wav:small-seconds ;
+    skos:prefLabel "Small seconds at 3 o'clock"@en,
+        "Petite seconde à 3 h"@fr .
+
+wav:small-seconds-at-6 skos:broader wav:small-seconds ;
+    skos:prefLabel "Small seconds at 6 o'clock"@en,
+        "Petite seconde à 6 h"@fr .
+
+wav:small-seconds-at-9 skos:broader wav:small-seconds ;
+    skos:prefLabel "Small seconds at 9 o'clock"@en,
+        "Petite seconde à 9 h"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:small-seconds-hand skos:prefLabel "Small seconds hand"@en,
+        "Aiguille de petite seconde"@fr .
+
+wav:subdial-layouts skos:hasTopConcept wav:small-seconds ;
+    skos:prefLabel "Sub-dial layouts"@en,
+        "Dispositions des compteurs"@fr .
+
+wav:small-seconds a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3059",
+        "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://monochrome-watches.com/glossary/sub-dial/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Running seconds"@en,
+        "Subsidiary seconds"@en ;
+    skos:definition "Permanent indication of the seconds by a small hand in a sub-dial rather than by a centre hand."@en,
+        "Indication permanente des secondes par une petite aiguille dans un cadran auxiliaire, et non par une aiguille au centre."@fr ;
+    skos:inScheme wav:subdial-layouts ;
+    skos:prefLabel "Small seconds"@en,
+        "Petite seconde"@fr ;
+    skos:scopeNote "Generic term for the positions of the small seconds (at 3, at 6, at 9 o'clock). On a chronograph, it is the running-seconds sub-dial: strictly it is not a chronograph counter, but usage counts it among the registers of a chronograph called two-register or three-register."@en,
+        "Terme générique des positions de la petite seconde (à 3 h, à 6 h, à 9 h). Sur un chronographe, c'est le cadran des secondes permanentes : ce n'est pas un compteur du chronographe au sens strict, mais l'usage le compte parmi les compteurs d'un chronographe dit à deux ou à trois compteurs."@fr ;
+    skos:topConceptOf wav:subdial-layouts ;
+    wao:aboutPart wav:small-seconds-hand .
+

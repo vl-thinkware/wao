@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:fkm skos:broader wav:rubber ;
+    skos:prefLabel "FKM rubber"@en,
+        "Caoutchouc FKM"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:elastomers skos:prefLabel "Elastomers"@en,
+        "Élastomères"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:rubber a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 545" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=545&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:elastomers ;
+    skos:definition "An elastomer, natural or synthetic, of which straps and gaskets are made. Natural rubber is the latex of certain plants, such as the rubber tree, once vulcanised; synthetic rubber is a polymer whose monomers come from fossil fuels."@en,
+        "Élastomère, naturel ou synthétique, dont on fait des bracelets et des joints. Le caoutchouc naturel est le latex de certaines plantes, comme l'hévéa, une fois vulcanisé ; le caoutchouc synthétique est un polymère dont les monomères proviennent de combustibles fossiles."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Rubber"@en,
+        "Caoutchouc"@fr ;
+    skos:scopeNote "Everyday English calls any elastomer strap a 'rubber strap', silicone included: the word alone does not tell the material."@en,
+        "L'anglais courant appelle « rubber strap » tout bracelet en élastomère, silicone compris : le mot ne suffit pas à dire la matière."@fr .
+

@@ -1,0 +1,219 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:stepped-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stepped caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à biseaux en escalier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback-profiles",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:bevelled-caseback"
+        },
+        {
+          "@id": "wav:domed-caseback"
+        },
+        {
+          "@id": "wav:flat-caseback"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils du fond"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies casebacks by their outer profile, seen from the side, by two criteria: the face of the back (flat, domed) and its edge (bevelled: single bevel, or stepped bevels). The fixing of the back is not the criterion: it belongs to the 'Caseback fixings' scheme. The 'caseback profile' property takes its values from this scheme. Mixed reading: one value for the face and one for the edge may apply to the same caseback (a flat back with a single bevel); two values for the face exclude each other, and the edge takes only one value, the most specific."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les fonds selon leur profil extérieur, vu de côté, par deux critères : la face du fond (plate, bombée) et son bord (à biseau : à simple biseau, ou à biseaux en escalier). La fixation du fond n'est pas le critère : elle relève du schéma « Fixations du fond ». La propriété « profil du fond » y prend ses valeurs. Lecture mixte : une valeur pour la face et une valeur pour le bord peuvent se dire du même fond (un fond plat à simple biseau) ; deux valeurs de la face s'excluent, et le bord ne reçoit qu'une valeur, la plus précise."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wav:flat-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flat caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond plat"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-profiles"
+      }
+    },
+    {
+      "@id": "wao:casebackProfile",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "caseback profile"
+        },
+        {
+          "@language": "fr",
+          "@value": "profil du fond"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:caseback-profiles"
+      }
+    },
+    {
+      "@id": "wav:single-bevel-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Single-bevel caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à simple biseau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bevelled-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bevelled caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à biseau"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-profiles"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:domed-caseback",
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Domed caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond bombé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-profiles"
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lug-shapes">
+    <skos:prefLabel xml:lang="en">Lug shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des cornes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/lug"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#lugShape">
+    <rdfs:label xml:lang="en">lug shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme des cornes</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/lug"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/wire-lugs">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/lug"/>
+    <skos:prefLabel xml:lang="en">Wire lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anses à fil</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lug">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 146</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 852</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=146&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=852&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/middle-case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">horn</skos:altLabel>
+    <skos:altLabel xml:lang="fr">anse</skos:altLabel>
+    <skos:definition xml:lang="en">Projection of the case; the strap or bracelet is attached between two lugs, and a case usually has two at each end of the middle. It is made in one piece with the middle or soldered onto it.</skos:definition>
+    <skos:definition xml:lang="fr">Saillie de la boîte ; le bracelet s'attache entre deux cornes, et une boîte en a d'ordinaire deux à chaque extrémité de la carrure. Elle est faite d'une pièce avec la carrure ou soudée sur elle.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Lug</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Corne</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary has two entries: 'corne' (horn), for the part whose outline matches that of the middle, and 'anse' (lug), for the part, of wire or flat, that is most often soldered on. Both words are used here for the same part.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner a deux entrées : « corne », pour la pièce dont le dessin suit celui de la carrure, et « anse », pour celle, à fil ou plate, que l'on rapporte le plus souvent par soudure. Les deux mots s'emploient ici pour la même pièce.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachment">
+    <skos:prefLabel xml:lang="en">Strap attachment</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attache du bracelet</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/lug"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#lugToLugLengthMm">
+    <rdfs:label xml:lang="en">lug-to-lug length (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">longueur de corne à corne (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/lug"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/middle-case">
+    <skos:prefLabel xml:lang="en">Middle case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carrure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flat-lugs">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/lug"/>
+    <skos:prefLabel xml:lang="en">Flat lugs</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anses plates</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

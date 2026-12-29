@@ -1,0 +1,274 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-cover",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cover"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couvercle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-digital-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique mécanique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      }
+    },
+    {
+      "@id": "wav:disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      }
+    },
+    {
+      "@id": "wav:day-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des jours"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      }
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:aperture",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1764",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1764&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:external-parts"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "window"
+        },
+        {
+          "@language": "fr",
+          "@value": "fenêtre"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Opening cut in the dial, or in the cover of a case, through which an indication is read: an item of the calendar (most commonly the date, at 3 o'clock, but also the day, the month or the year), jumping hours, the moon phase, the power reserve or, in the cover of a half-hunter, the hands."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ouverture pratiquée dans le cadran, ou dans le couvercle d'une boîte, à travers laquelle on lit une indication : une donnée du calendrier (le plus couramment la date, à 3 h, mais aussi le jour, le mois ou le millésime), les heures sautantes, la phase de Lune, la réserve de marche ou, dans le couvercle d'une demi-savonnette, les aiguilles."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aperture"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guichet"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:case-cover"
+        },
+        {
+          "@id": "wav:caseback"
+        },
+        {
+          "@id": "wav:date-disc"
+        },
+        {
+          "@id": "wav:dial"
+        },
+        {
+          "@id": "wav:disc"
+        },
+        {
+          "@id": "wav:moon-phase-disc"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "An opening of the dial, of a cover or, by extension, of a caseback: related to each of them, part of none."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ouverture du cadran, d'un couvercle ou, par extension, d'un fond : reliée à chacun d'eux, partie d'aucun."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:date-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des quantièmes"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      }
+    },
+    {
+      "@id": "wav:moon-phase-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moon-phase disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque de phase de lune"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      }
+    },
+    {
+      "@id": "wav:month-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des mois"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      }
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#numeralStyle">
+    <rdfs:label xml:lang="en">numeral style</rdfs:label>
+    <rdfs:label xml:lang="fr">style de chiffres</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hour-markers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/marker-types">
+    <skos:prefLabel xml:lang="en">Hour-marker types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'index</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hour-markers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-markers">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1799</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 657</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1799&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=657&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/dial"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">hour symbols</skos:altLabel>
+    <skos:altLabel xml:lang="en">indices</skos:altLabel>
+    <skos:altLabel xml:lang="fr">heures index</skos:altLabel>
+    <skos:definition xml:lang="en">The signs marking the hours on the dial: numerals (Arabic, Roman, etc.) or markers of various shapes (batons, triangles, dots, arrows), printed, painted or applied.</skos:definition>
+    <skos:definition xml:lang="fr">Signes qui marquent les heures sur le cadran : chiffres (arabes, romains…) ou index de formes diverses (bâtons, triangles, points, flèches), imprimés, peints ou appliqués.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Hour markers and numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index et chiffres</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/applique"/>
+    <skos:scopeNote xml:lang="en">The shape of the markers, the style of the numerals and the way they are put on (applied, printed) are stated separately. An applied marker or numeral is also an applique: the two concepts overlap, and neither is a kind of the other. The part type of such a component, whether it is one marker or the whole set, is 'Hour markers and numerals', which says what the thing is; the application mode says that it is applied.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La forme des index, le style des chiffres et le mode de pose (appliqué, imprimé) se disent à part. Un index ou un chiffre appliqué est aussi une applique : les deux concepts se recoupent, sans que l'un soit une sorte de l'autre. Le type d'un tel composant, qu'il s'agisse d'un seul index ou du jeu entier, est « Index et chiffres », qui dit ce qu'est la chose ; le mode d'application dit qu'elle est appliquée.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/numeral-styles">
+    <skos:prefLabel xml:lang="en">Numeral styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles de chiffres</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hour-markers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/applique">
+    <skos:prefLabel xml:lang="en">Applique</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Applique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#markerType">
+    <rdfs:label xml:lang="en">hour-marker type</rdfs:label>
+    <rdfs:label xml:lang="fr">type d'index</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hour-markers"/>
+  </rdf:Description>
+</rdf:RDF>

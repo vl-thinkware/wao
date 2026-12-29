@@ -1,0 +1,35 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:smartwatch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre intelligente"@fr ;
+    skos:broader wav:wristwatch ;
+    skos:definition "Electronic wristwatch that has a wireless link to a phone and that, besides the time, offers functions for communication, measuring and health tracking. Its screen is usually a touch screen."@en,
+        "Montre-bracelet électronique qu'une liaison sans fil rattache à un téléphone et qui, outre l'heure, offre des fonctions de communication, de mesure et de suivi de santé. Son écran est en général tactile."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Smartwatch"@en,
+        "Montre connectée"@fr ;
+    skos:scopeNote "Its connected functions are not complications in the horological sense."@en,
+        "Ses fonctions connectées ne sont pas des complications au sens horloger."@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:watch-formats skos:prefLabel "Watch formats"@en,
+        "Formats de montre"@fr .
+
+wav:wristwatch skos:prefLabel "Wristwatch"@en,
+        "Montre-bracelet"@fr .
+

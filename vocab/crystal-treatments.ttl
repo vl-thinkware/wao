@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:crystalTreatment rdfs:label "crystal treatment"@en,
+        "traitement de la glace"@fr ;
+    wao:valueScheme wav:crystal-treatments .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:double-sided-anti-reflective-coating skos:inScheme wav:crystal-treatments ;
+    skos:prefLabel "Double-sided anti-reflective coating"@en,
+        "Antireflet sur les deux faces"@fr .
+
+wav:inner-anti-reflective-coating skos:inScheme wav:crystal-treatments ;
+    skos:prefLabel "Inner-surface anti-reflective coating"@en,
+        "Antireflet sur la face intérieure"@fr .
+
+wav:outer-anti-reflective-coating skos:inScheme wav:crystal-treatments ;
+    skos:prefLabel "Outer-surface anti-reflective coating"@en,
+        "Antireflet sur la face extérieure"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:anti-reflective-coating skos:inScheme wav:crystal-treatments ;
+    skos:prefLabel "Anti-reflective coating"@en,
+        "Traitement antireflet"@fr ;
+    skos:topConceptOf wav:crystal-treatments .
+
+wav:crystal skos:prefLabel "Crystal"@en,
+        "Glace"@fr .
+
+wav:hardened-glass skos:inScheme wav:crystal-treatments ;
+    skos:prefLabel "Hardened glass"@en,
+        "Verre durci"@fr ;
+    skos:topConceptOf wav:crystal-treatments .
+
+wav:crystal-treatments a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:anti-reflective-coating,
+        wav:hardened-glass ;
+    skos:prefLabel "Crystal treatments"@en,
+        "Traitements de glace"@fr ;
+    skos:scopeNote "Classifies the treatments applied to a crystal: anti-reflective coating (on the inner surface, the outer surface or both) and hardening of mineral glass. The treatment does not change the material, which is given by the 'crystal material' property. The 'crystal treatment' property takes its values from this scheme. Cumulative values: several treatments may be added; for anti-reflective coating, the most specific value states the generic one too."@en,
+        "Classe les traitements appliqués à une glace : antireflet (sur la face intérieure, la face extérieure ou les deux) et durcissement du verre minéral. Le traitement ne change pas la matière, qui se dit par la propriété « matière de la glace ». La propriété « traitement de la glace » y prend ses valeurs. Valeurs cumulatives : plusieurs traitements peuvent s'ajouter ; pour l'antireflet, la valeur la plus précise dit aussi la valeur générique."@fr ;
+    wao:aboutPart wav:crystal .
+

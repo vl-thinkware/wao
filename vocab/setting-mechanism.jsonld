@@ -1,0 +1,146 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:stop-seconds-mechanism",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:setting-mechanism"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stop-seconds mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Stop-seconde"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:keyless-works",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keyless works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontoir et de mise à l'heure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:setting-mechanism",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2223",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2223&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/watch-movement/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "time setting"
+        },
+        {
+          "@language": "fr",
+          "@value": "mise à l'heure"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The mechanism by which the hands are moved to the right time, today almost always with the stem pulled out: the sliding pinion is then in mesh with the setting wheel, which drives the motion works."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme par lequel on amène les aiguilles à l'heure juste, aujourd'hui presque toujours une fois la tige tirée : le pignon coulant est alors en prise avec le renvoi, qui entraîne la minuterie."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand-setting mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de mise à l'heure"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:setting-wheel",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:setting-mechanism"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Setting wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Renvoi"
+        }
+      ]
+    }
+  ]
+}

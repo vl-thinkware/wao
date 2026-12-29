@@ -1,0 +1,180 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:jumping-hour",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jumping hour"
+        },
+        {
+          "@language": "fr",
+          "@value": "Heure sautante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-digital-display",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "montre sans aiguilles"
+      },
+      "skos:broader": {
+        "@id": "wav:digital-display"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Digital display obtained mechanically: the numerals, carried by discs, flaps or rollers, are most often read through apertures in the dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique obtenu mécaniquement : les chiffres, portés par des disques, des palettes ou des rouleaux, se lisent le plus souvent dans des guichets du cadran."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary, the 'handless' watch, whose hours and minutes appear in apertures, was already being made in the seventeenth century."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner, la montre « sans aiguilles », où heures et minutes paraissent dans des guichets, se fabriquait déjà au XVIIe siècle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique mécanique"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:aperture"
+        },
+        {
+          "@id": "wav:jumping-hour"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:roller-display",
+      "skos:broader": {
+        "@id": "wav:mechanical-digital-display"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roller display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à rouleau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:digital-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:aperture",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aperture"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guichet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:display-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Display types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'affichage"
+        }
+      ]
+    }
+  ]
+}

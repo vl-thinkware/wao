@@ -1,0 +1,52 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:case-cover iso-thes:broaderPartitive wav:hunter-case ;
+    skos:prefLabel "Cover"@en,
+        "Couvercle"@fr .
+
+wav:half-hunter-case iso-thes:broaderGeneric wav:hunter-case ;
+    skos:prefLabel "Half-hunter case"@en,
+        "Boîte demi-savonnette"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pocket-watch-case skos:prefLabel "Pocket-watch case"@en,
+        "Boîte de montre de poche"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:case-openings skos:hasTopConcept wav:hunter-case ;
+    skos:prefLabel "Case openings"@en,
+        "Ouvertures de boîte"@fr .
+
+wav:hunter-case a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3043",
+        "Berner, éd. FH, entrée 397" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr> ;
+    iso-thes:broaderGeneric wav:pocket-watch-case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "full hunter case"@en ;
+    skos:definition "A pocket-watch case with a hinged cover that protects the dial; a push-piece in the crown releases it. The crown is usually at 3 o'clock, whereas an open-face (Lépine) case has it at 12."@en,
+        "Boîte de montre de poche munie d'un couvercle à charnière qui protège le cadran et qu'un poussoir, dans la couronne, libère. La couronne est d'ordinaire à 3 h, alors qu'une lépine la porte à 12 h."@fr ;
+    skos:inScheme wav:case-openings,
+        wav:watch-parts ;
+    skos:prefLabel "Hunter case"@en,
+        "Boîte savonnette"@fr ;
+    skos:scopeNote "Said of the case as a part, because it adds a cover, and of the way the case opens."@en,
+        "Se dit de la boîte comme pièce, parce qu'elle ajoute un couvercle, et de la manière dont la boîte s'ouvre."@fr ;
+    skos:topConceptOf wav:case-openings .
+

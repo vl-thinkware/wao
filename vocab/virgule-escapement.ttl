@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapement skos:prefLabel "Escapement"@en,
+        "Échappement"@fr .
+
+wav:virgule-escapement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 1986",
+        "Berner, éd. FH, entrée 3457",
+        "Britten, Old Clocks and Watches and their Makers, 1899, p. viii, 349 et 419",
+        "Moinet, Nouveau traité général d'horlogerie, 1848, t. I, § 171 et 172, p. 208 et 209",
+        "Saunier, A Treatise on Modern Horology, trad. Tripplin et Rigg, 1887, § 580 à 586, p. 346 à 350",
+        "Saunier, Traité d'horlogerie moderne, 1887, § 580 à 586, p. 346 à 350" ;
+    dcterms:source <https://archive.org/details/frick-31072003413285>,
+        <https://archive.org/details/in.ernet.dli.2015.220719>,
+        <https://archive.org/details/nouveautraitgnr00moingoog>,
+        <https://archive.org/details/traitdhorlogeri00saungoog>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1986&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3457&lang=fr> ;
+    iso-thes:broaderGeneric wav:escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "hook escapement"@en ;
+    skos:definition "A frictional-rest escapement without a lever: the upright pins at the ends of the escape-wheel teeth rest on the outside, then in the hollow, of a single comma-shaped piece carried by the balance staff. They give it an impulse at every swing, a small one on its lip, then a large one along its arm."@en,
+        "Échappement à repos frottant, sans ancre : les chevilles dressées au bout des dents de la roue reposent sur l'extérieur, puis dans le creux, d'une pièce unique en forme de virgule portée par l'axe du balancier. Elles lui donnent une impulsion à chaque alternance, petite sur sa lèvre, puis grande le long de son bras."@fr ;
+    skos:historyNote "Its inventor and its date are not settled. The Berner dictionary dates it to 1750, attributes it to Jean-André Lepaute and Jean-Antoine Lépine, and says elsewhere that Lépine claimed it. Moinet (1848) has it originate at the same time as the double virgule; quoted by Saunier, he says that Lépine is believed to be its author and that others name Lepaute. Britten (1899) is alone in giving it to the abbé Hautefeuille, about 1660; the same book has Hautefeuille born in 1647. According to Saunier, it was given up for the cylinder escapement because it wore quickly, for want of oil, and its rate became irregular."@en,
+        "Son inventeur et sa date ne sont pas établis. Le Berner le date de 1750, l'attribue à Jean-André Lepaute et à Jean-Antoine Lépine, et dit ailleurs que Lépine le revendiqua. Moinet (1848) lui donne la même époque d'origine qu'à la double virgule ; cité par Saunier, il dit qu'on en croit Lépine l'auteur et que d'autres nomment Lepaute. Britten (1899) est seul à le donner à l'abbé Hautefeuille, vers 1660 ; le même livre fait naître Hautefeuille en 1647. Selon Saunier, il fut abandonné pour l'échappement à cylindre parce qu'il s'usait vite, faute d'huile, et que sa marche devenait irrégulière."@fr ;
+    skos:inScheme wav:escapements,
+        wav:watch-parts ;
+    skos:prefLabel "Virgule escapement"@en,
+        "Échappement à virgule"@fr ;
+    skos:scopeNote "One tooth gives both impulses: it leaves the outside of the piece by the lip, falls into the hollow, and leaves the hollow by the arm. Saunier gives a lift of 10° on the lip and of 30° on the arm. The double virgule escapement has two such pieces and pins on both faces of the wheel. 'Hook escapement' is the name used in the English translation of Saunier (1887)."@en,
+        "Une même dent donne les deux impulsions : elle quitte l'extérieur de la pièce par la lèvre, tombe dans le creux, et quitte le creux par le bras. Saunier donne une levée de 10° sur la lèvre et de 30° sur le bras. L'échappement à double virgule a deux de ces pièces et des chevilles sur les deux faces de la roue. En anglais, « hook escapement » est le nom employé par la traduction de Saunier (1887)."@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:escapements skos:hasTopConcept wav:virgule-escapement ;
+    skos:prefLabel "Escapements"@en,
+        "Échappements"@fr .
+

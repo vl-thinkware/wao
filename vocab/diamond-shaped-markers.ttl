@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:diamond-shaped-markers a skos:Concept ;
+    dcterms:source <https://indiewatch.com/fr/hydra>,
+        <https://watchesbysjx.com/2023/11/rexhep-rexhepi-chronometre-contemporain-ii-diamonds.html>,
+        <https://wornandwound.com/review/hands-on-with-the-iridium-torpedo/>,
+        <https://www.fratellowatches.com/hands-on-longines-spirit-chronograph-review/>,
+        <https://www.fratellowatches.com/omega-constellation-watches/>,
+        <https://www.lesrhabilleurs.com/2020/10/longines-spirit/>,
+        <https://www.welovewatches.fr/quand-la-collection-longines-spirit-sessaye-au-titane.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "lozenge markers"@en,
+        "index en losange"@fr,
+        "index losanges"@fr ;
+    skos:definition "Markers shaped as a lozenge."@en,
+        "Index en forme de losange."@fr ;
+    skos:example "First Omega Constellation models, from 1952, and Longines Spirit (Fratello); Iridium Torpedo (Worn & Wound); Indiewatch Hydra, where they are applied (Indiewatch)."@en,
+        "Premiers modèles de l'Omega Constellation, à partir de 1952, et Longines Spirit (Fratello) ; Iridium Torpedo (Worn & Wound) ; Indiewatch Hydra, où ils sont appliqués (Indiewatch)."@fr ;
+    skos:inScheme wav:marker-types ;
+    skos:prefLabel "Diamond-shaped markers"@en,
+        "Index losange"@fr ;
+    skos:scopeNote "The shape alone is meant. In English 'diamond markers' is said of this shape and also of markers set with the stone, which are not concerned here."@en,
+        "Seule la forme est visée. En anglais, « diamond markers » se dit de cette forme et aussi des index sertis de la pierre, qui ne sont pas concernés ici."@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:marker-types skos:hasTopConcept wav:diamond-shaped-markers ;
+    skos:prefLabel "Hour-marker types"@en,
+        "Types d'index"@fr .
+

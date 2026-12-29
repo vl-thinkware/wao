@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:solar-quartz-movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 3114" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3114&lang=fr>,
+        <https://timeandtidewatches.com/how-solar-watches-work-watch-education/>,
+        <https://www.europastar.com/watch-knowledge/1004082406-light-powered-watches.html>,
+        <https://www.tissotwatches.com/en-us/magazine-news-prc-100-solar.html>,
+        <https://www.tissotwatches.com/fr-fr/magazine-news-prc-100-solar.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "quartz solar movement"@en,
+        "solar movement"@en,
+        "mouvement solaire à quartz"@fr ;
+    skos:broader wav:quartz-movement ;
+    skos:definition "A quartz movement whose accumulator is recharged by a solar cell, which converts natural or artificial light into current."@en,
+        "Mouvement à quartz dont l'accumulateur est rechargé par une cellule solaire, qui convertit en courant la lumière naturelle ou artificielle."@fr ;
+    skos:example "Citizen Eco-Drive; Tissot Lightmaster Solar."@en,
+        "Citizen Eco-Drive ; Tissot Lightmaster Solar."@fr ;
+    skos:inScheme wav:movement-types ;
+    skos:prefLabel "Solar quartz movement"@en,
+        "Mouvement à quartz solaire"@fr ;
+    wao:definingValue wav:battery,
+        wav:quartz-resonator,
+        wav:solar-cell .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:battery skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr .
+
+wav:movement-types skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr .
+
+wav:quartz-movement skos:prefLabel "Quartz movement"@en,
+        "Mouvement à quartz"@fr .
+
+wav:quartz-resonator skos:prefLabel "Quartz resonator"@en,
+        "Résonateur à quartz"@fr .
+
+wav:solar-cell skos:prefLabel "Solar cell"@en,
+        "Cellule solaire"@fr .
+

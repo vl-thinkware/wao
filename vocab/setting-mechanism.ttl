@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:setting-wheel iso-thes:broaderPartitive wav:setting-mechanism ;
+    skos:prefLabel "Setting wheel"@en,
+        "Renvoi"@fr .
+
+wav:stop-seconds-mechanism iso-thes:broaderPartitive wav:setting-mechanism ;
+    skos:prefLabel "Stop-seconds mechanism"@en,
+        "Stop-seconde"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:keyless-works skos:prefLabel "Keyless works"@en,
+        "Mécanisme de remontoir et de mise à l'heure"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:setting-mechanism a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2223" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2223&lang=fr>,
+        <https://horopedia.org/watch-movement/> ;
+    iso-thes:broaderPartitive wav:keyless-works ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "time setting"@en,
+        "mise à l'heure"@fr ;
+    skos:definition "The mechanism by which the hands are moved to the right time, today almost always with the stem pulled out: the sliding pinion is then in mesh with the setting wheel, which drives the motion works."@en,
+        "Mécanisme par lequel on amène les aiguilles à l'heure juste, aujourd'hui presque toujours une fois la tige tirée : le pignon coulant est alors en prise avec le renvoi, qui entraîne la minuterie."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hand-setting mechanism"@en,
+        "Mécanisme de mise à l'heure"@fr .
+

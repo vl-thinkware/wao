@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tact-strike">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3211</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3211&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3211&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/sound-complications"/>
+    <skos:definition xml:lang="en">Device for counting the blows of a striking watch by touch, discreetly: the finger holds down a pin set in the rim of the case, and the hammers strike on that pin.</skos:definition>
+    <skos:definition xml:lang="fr">Dispositif qui permet de compter au toucher, discrètement, les coups d'une montre à sonnerie : le doigt tient enfoncée une goupille logée dans le pourtour de la boîte, et c'est sur elle que frappent les marteaux.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Tact</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tact</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Distinct from the tact watch, in which an arrow outside the case lets the time be read by touch: it does not strike, and is a matter of display, not a sound complication.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">À distinguer de la montre à tact, dont une flèche extérieure à la boîte permet de lire l'heure au toucher : celle-ci ne sonne pas, et relève de l'affichage, non des complications sonores.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-hammer"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sound-complications">
+    <skos:prefLabel xml:lang="en">Sound complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications sonores</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-mechanism">
+    <skos:prefLabel xml:lang="en">Striking mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-hammer">
+    <skos:prefLabel xml:lang="en">Striking hammer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marteau de sonnerie</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

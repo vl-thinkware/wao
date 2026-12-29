@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-movement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1872</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2282</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 52</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1872&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2282&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2282&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=52&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/what-is-the-difference-between-mechanical-and-quartz-watches-horology-101-the-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://www.europastar.com/watch-knowledge/1004082406-light-powered-watches.html"/>
+    <dcterms:source rdf:resource="https://www.longines.com/fr/universe/blog/understanding-automatic-and-quartz-movements"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">An electronic movement whose time base is a quartz resonator and which is powered by a battery or an accumulator.</skos:definition>
+    <skos:definition xml:lang="fr">Mouvement électronique dont la base de temps est un résonateur à quartz et qu'alimente une pile ou un accumulateur.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The display is no part of the criterion: the Berner dictionary distinguishes the electronic movement with analogue display, in which a stepping motor drives the hands, from the movement with digital display, all of whose organs are electronic; both are quartz movements. The primary cell and the accumulator, kinds of 'Battery or accumulator', both satisfy the criterion; the accumulator is sometimes a capacitor, which is stated by the value 'Accumulator'. A spring-driven movement regulated by a quartz crystal, with neither battery nor accumulator, does not receive this type.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">L'affichage n'entre pas dans le critère : le Berner distingue le mouvement électronique à affichage analogique, où un moteur pas à pas entraîne les aiguilles, et le mouvement à affichage numérique, dont tous les organes sont électroniques ; l'un et l'autre sont des mouvements à quartz. La pile et l'accumulateur, sortes de « Pile ou accumulateur », satisfont l'une et l'autre au critère ; l'accumulateur est parfois un condensateur, qui se dit par la valeur « Accumulateur ». Un mouvement à ressort régulé par un quartz, sans pile ni accumulateur, ne reçoit pas ce type.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-quartz-movement">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/quartz-movement"/>
+    <skos:prefLabel xml:lang="en">Automatic quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique à quartz</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/quartz-movement"/>
+    <skos:prefLabel xml:lang="en">Movement types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/solar-quartz-movement">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/quartz-movement"/>
+    <skos:prefLabel xml:lang="en">Solar quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz solaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-resonator">
+    <skos:prefLabel xml:lang="en">Quartz resonator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonateur à quartz</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/battery">
+    <skos:prefLabel xml:lang="en">Battery or accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile ou accumulateur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

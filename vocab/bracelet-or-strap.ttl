@@ -1,0 +1,76 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:braceletType rdfs:label "bracelet or strap construction"@en,
+        "construction du bracelet"@fr ;
+    wao:aboutPart wav:bracelet-or-strap .
+
+wav:bracelet-types skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr ;
+    wao:aboutPart wav:bracelet-or-strap .
+
+wav:buckle iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    skos:prefLabel "Buckle"@en,
+        "Boucle"@fr .
+
+wav:clasp iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    skos:prefLabel "Clasp"@en,
+        "Fermoir"@fr .
+
+wav:end-link iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    skos:prefLabel "End link"@en,
+        "Embout"@fr .
+
+wav:keeper iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    skos:prefLabel "Keeper"@en,
+        "Passant"@fr .
+
+wav:link iso-thes:broaderPartitive wav:bracelet-or-strap ;
+    skos:prefLabel "Link"@en,
+        "Maillon"@fr .
+
+wav:strap-attachment skos:prefLabel "Strap attachment"@en,
+        "Attache du bracelet"@fr ;
+    skos:related wav:bracelet-or-strap .
+
+wav:strap-bars skos:prefLabel "Strap bars"@en,
+        "Barrettes"@fr ;
+    skos:related wav:bracelet-or-strap .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:bracelet-or-strap a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr> ;
+    iso-thes:broaderPartitive wav:external-parts ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "strap"@en,
+        "wristlet"@en,
+        "bracelet de montre"@fr ;
+    skos:definition "The flexible or articulated band that holds the watch on the wrist, attached to the lugs or other fittings of the case: a bracelet made of links, most often of metal, or a leather, fabric, rubber, silicone or plastic strap closed by a buckle or a clasp."@en,
+        "Bande souple ou articulée qui tient la montre au poignet, fixée aux cornes ou aux attaches de la boîte : bracelet à maillons, le plus souvent de métal, ou bracelet de cuir, de tissu, de caoutchouc, de silicone ou de plastique fermé par une boucle ou un fermoir."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+

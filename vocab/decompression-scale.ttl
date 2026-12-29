@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:decompression-scale a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/ollech-wajs-ow-ocean-graph-review-price/>,
+        <https://patents.google.com/patent/US3505808A/en>,
+        <https://www.chronotempus.com/test-de-la-vulcain-cricket-natical/>,
+        <https://www.fratellowatches.com/new-christopher-ward-c65-super-compressor-elite/>,
+        <https://www.welovewatches.fr/mido-ocean-star-decompression-timer-1961-le-retour-dune-plongeuse-de-legende.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "no-decompression scale"@en,
+        "échelle de plongée sans palier"@fr ;
+    skos:definition "Scale that sets depths against the times a diver may stay without decompression stops, or against the stops to be made; it usually shares its zero with a minute scale."@en,
+        "Échelle qui met en regard des profondeurs et les durées de plongée permises sans palier, ou les paliers de décompression à faire ; elle partage d'ordinaire son zéro avec une échelle des minutes."@fr ;
+    skos:example "No-decompression scale of the Doxa SUB (patent applied for in Switzerland in 1967); decompression scales of the Aquastar Deepstar and the Ollech & Wajs Ocean Graph."@en,
+        "Échelle sans palier des Doxa SUB (brevet demandé en Suisse en 1967) ; échelles de décompression de l'Aquastar Deepstar et de l'Ollech & Wajs Ocean Graph."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Decompression scale"@en,
+        "Échelle de décompression"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:scales skos:hasTopConcept wav:decompression-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+

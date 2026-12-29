@@ -1,0 +1,51 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wav:luminova skos:prefLabel "LumiNova"@en,
+        "LumiNova"@fr ;
+    skos:related wav:super-luminova .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:photoluminescent-pigments skos:prefLabel "Photoluminescent pigments"@en,
+        "Pigments photoluminescents"@fr .
+
+wav:super-luminova a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3182" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3182&lang=fr>,
+        <https://revolutionwatch.com/the-watch-face-lume/>,
+        <https://www.nemoto.co.jp/wp-content/uploads/2021/09/pamphlet_en.pdf>,
+        <https://www.rctritec.com/superluminova> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Super Luminova"@en,
+        "Swiss Super-LumiNova"@en,
+        "Swiss Super-LumiNova"@fr ;
+    skos:broader wav:photoluminescent-pigments ;
+    skos:definition "A named kind of non-radioactive photoluminescent pigment based on strontium aluminate, derived from LumiNova and produced in Switzerland for watchmaking."@en,
+        "Sorte nommée de pigment photoluminescent à base d'aluminate de strontium, non radioactif, dérivée du LumiNova et produite en Suisse pour l'horlogerie."@fr ;
+    skos:historyNote "Derived from LumiNova, developed by Nemoto & Co. in 1993; the Berner dictionary puts its commercial launch in 1997."@en,
+        "Dérive du LumiNova, mis au point par Nemoto & Co. en 1993 ; le Berner situe le début de sa commercialisation en 1997."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Super-LumiNova"@en,
+        "Super-LumiNova"@fr ;
+    skos:scopeNote "The Berner dictionary describes it as a further development of LumiNova, with increased brightness, which RC Tritec AG produces and distributes under licence; Nemoto names as its producer LumiNova AG Switzerland, its joint venture in Teufen. Distinct from LumiNova, Nemoto's own pigment."@en,
+        "Le Berner le décrit comme un développement du LumiNova, de luminosité accrue, que RC Tritec AG produit et distribue sous licence ; Nemoto nomme pour producteur LumiNova AG Switzerland, sa coentreprise de Teufen. Distinct du LumiNova, pigment de Nemoto lui-même."@fr ;
+    wao:tradeName "Super-LumiNova" .
+

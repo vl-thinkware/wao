@@ -1,0 +1,64 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:automatic-movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 269",
+        "Berner, éd. FH, entrée 2889" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=269&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=269&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr>,
+        <https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/>,
+        <https://monochrome-watches.com/how-mechanical-watches-are-wound-a-comprehensive-guide-to-self-winding-and-manual-movements/>,
+        <https://www.hamiltonwatch.com/fr-fr/watch-movement-guide>,
+        <https://www.longines.com/fr/universe/blog/understanding-automatic-and-quartz-movements>,
+        <https://www.longines.com/universe/blog/exploring-the-varied-movements-of-watches>,
+        <https://www.wcoomd.org/-/media/wco/public/global/pdf/topics/nomenclature/instruments-and-tools/hs-nomenclature-2022/2022/1891_2022e.pdf> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "self-winding movement"@en,
+        "mouvement mécanique automatique"@fr,
+        "mouvement à remontage automatique"@fr ;
+    skos:broader wav:mechanical-movement ;
+    skos:definition "A mechanical movement whose mainspring winds itself, through an automatic winding device set in motion by the wearer's movements."@en,
+        "Mouvement mécanique dont le ressort moteur s'arme de lui-même, par un dispositif de remontage automatique que les gestes du porteur mettent en action."@fr ;
+    skos:inScheme wav:movement-types ;
+    skos:prefLabel "Automatic movement"@en,
+        "Mouvement automatique"@fr ;
+    skos:scopeNote "Names the mechanical movement only. A quartz movement whose accumulator is recharged by an oscillating weight is an 'Automatic quartz movement'."@en,
+        "Désigne le seul mouvement mécanique. Un mouvement à quartz dont une masse oscillante recharge l'accumulateur est un « Mouvement automatique à quartz »."@fr ;
+    wao:definingValue wav:automatic-winding,
+        wav:barrel,
+        wav:mechanical-oscillator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:automatic-winding skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr .
+
+wav:barrel skos:prefLabel "Barrel"@en,
+        "Barillet"@fr .
+
+wav:mechanical-movement skos:prefLabel "Mechanical movement"@en,
+        "Mouvement mécanique"@fr .
+
+wav:mechanical-oscillator skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr .
+
+wav:movement-types skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr .
+

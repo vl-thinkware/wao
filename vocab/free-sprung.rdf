@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/free-sprung">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2114</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2114&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2114&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Gyromax"/>
+    <dcterms:source rdf:resource="https://fr.worldtempus.com/article/omega-sur-le-chemin-des-etoiles-7192.html"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-rolex-regulator-or-how-the-crown-makes-its-watches-superlative-chronometers/"/>
+    <dcterms:source rdf:resource="https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9s25th/chapter14/index"/>
+    <dcterms:source rdf:resource="https://www.montres-passion.fr/emera-sentinel-sv1-titane/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">free-sprung balance</skos:altLabel>
+    <skos:altLabel xml:lang="fr">balancier sans raquette</skos:altLabel>
+    <skos:altLabel xml:lang="fr">spiral libre</skos:altLabel>
+    <skos:definition xml:lang="en">Regulation of the rate without an index: the active length of the balance spring never changes, and the rate is adjusted through the moment of inertia of the balance, by masses or screws on its rim.</skos:definition>
+    <skos:definition xml:lang="fr">Réglage de la marche sans raquette : la longueur active du spiral ne change pas, et la marche se règle par le moment d'inertie du balancier, au moyen de masselottes ou de vis portées par sa serge.</skos:definition>
+    <skos:editorialNote xml:lang="en">The French label is composed, as the counterpart of « Réglage par raquette »: the French pages read name the balance or the spring rather than the regulation, « balancier sans raquette » (Grand Seiko) and « spiral libre sans raquette » (Montres Passion). The Berner dictionary gives no term.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé français est composé, en pendant de « Réglage par raquette » : les pages françaises lues nomment le balancier ou le spiral plutôt que le réglage, « balancier sans raquette » (Grand Seiko) et « spiral libre sans raquette » (Montres Passion). Le Berner ne donne pas de terme.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+    <skos:prefLabel xml:lang="en">Free-sprung</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réglage sans raquette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/adjustable-mass-balance"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/free-sprung"/>
+    <skos:prefLabel xml:lang="en">Regulating systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes de réglage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/adjustable-mass-balance">
+    <skos:prefLabel xml:lang="en">Adjustable-mass balance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier à masselottes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/free-sprung"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:use-by-blind-people skos:prefLabel "Use by blind people"@en,
+        "Usage par les personnes aveugles"@fr ;
+    skos:related wav:tactile-display .
+
+wav:display-types skos:hasTopConcept wav:tactile-display ;
+    skos:prefLabel "Display types"@en,
+        "Types d'affichage"@fr .
+
+wav:tactile-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Display in which the time is read by touch, from raised marks on the dial or from an arrow outside the case."@en,
+        "Affichage où l'heure se lit au toucher, par des repères en relief sur le cadran ou par une flèche extérieure à la boîte."@fr ;
+    skos:example "Breguet's tact watch (montre à tact), invented in 1798 according to the Berner dictionary; watch for the blind."@en,
+        "Montre à tact de Breguet, inventée en 1798 selon le Berner ; montre pour aveugle."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Tactile display"@en,
+        "Affichage à lecture tactile"@fr ;
+    skos:related wav:use-by-blind-people ;
+    skos:scopeNote "The touch-controlled watch (French 'montre tactile') is another thing: there, a finger on a key or on the screen operates the functions, whereas this value concerns the reading of the time, not the operation of the watch. A watch with hands made to be read by touch is classed here, not under 'Analogue display': the Berner dictionary places watches for the blind among the displays read by touch. For whom the watch is intended is stated by the use."@en,
+        "La montre dite tactile est autre chose : le doigt, sur une touche ou sur l'écran, y commande les fonctions, alors qu'il s'agit ici de la lecture de l'heure, non de la commande de la montre. Une montre à aiguilles faite pour être lue au toucher se range ici, non sous « Affichage analogique » : le Berner range les montres pour aveugles parmi les affichages à lecture tactile. À qui la montre est destinée se dit par l'usage."@fr ;
+    skos:topConceptOf wav:display-types .
+

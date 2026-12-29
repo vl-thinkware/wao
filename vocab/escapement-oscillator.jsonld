@@ -1,0 +1,241 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:carrousel-carriage",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carrousel carriage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cage de carrousel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulating-organ",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe réglant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tri-synchro-regulator",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tri-synchro regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Régulateur Tri-synchro"
+        }
+      ]
+    },
+    {
+      "@id": "wav:distributing-organ",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power distribution organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe distributeur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:tourbillon-carriage",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tourbillon carriage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cage de tourbillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulator-index",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulator index"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 2414",
+        "Berner, éd. FH, entrée 2875",
+        "Berner, éd. FH, entrée 3317",
+        "Berner, éd. FH, entrée 686"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=686&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=686&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "escapement and balance assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "ensemble échappement-balancier"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Grouping of the power distribution organ and the regulating organ, which together divide time: escapement and mechanical oscillator in a mechanical watch, integrated circuit and quartz resonator in a quartz watch. In a tourbillon or a carrousel, a moving carriage carries the escapement and the balance and balance spring."
+        },
+        {
+          "@language": "fr",
+          "@value": "Regroupement de l'organe distributeur et de l'organe réglant, qui ensemble divisent le temps : échappement et oscillateur mécanique dans une montre mécanique, circuit intégré et résonateur à quartz dans une montre à quartz. Dans un tourbillon ou un carrousel, une cage mobile porte l'échappement et le balancier-spiral."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A grouping node: its label is descriptive. The regulator index is placed here too: it acts on the balance spring and belongs to neither organ. The Berner dictionary names this assembly for the mechanical movement only, in two ways: 'regulator (escapement, oscillator)', among the functional sub-assemblies of a movement (entry 686), and 'escapement and balance assembly' (entry 3317), kept as an alternative label. 'Regulator' is not taken up as a label: the word also names a precision clock, a display and any device that regulates the working of something (entry 2875). Its entry 'organ' (2414) gives the two organs separately, integrated circuit and quartz included."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nœud de regroupement : son libellé est descriptif. La raquette y est rangée aussi : elle agit sur le spiral et n'appartient à aucun des deux organes. Le Berner nomme cet ensemble pour le seul mouvement mécanique, de deux façons : « régulateur (échappement, oscillateur) », parmi les sous-ensembles fonctionnels d'un mouvement (entrée 686), et « ensemble échappement-balancier » (entrée 3317), gardé en libellé alternatif. « Régulateur » n'est pas repris en libellé : le mot désigne aussi une horloge de précision, un affichage et tout dispositif qui régularise un fonctionnement (entrée 2875). L'entrée « organe » (2414) donne les deux organes séparément, circuit intégré et quartz compris."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

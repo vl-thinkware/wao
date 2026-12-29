@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:luxury-sports-watch a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/>,
+        <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/>,
+        <https://revolutionwatch.com/were-all-one-the-integrated-bracelet-sports-watch-story/>,
+        <https://thewatchobserver.ouest-france.fr/actualites-montres/iwc-ingenieur-50th-anniversary-lingenieur-sl-de-gerald-genta-celebree-avec-deux-magnifiques-series-limitees/>,
+        <https://www.lesrhabilleurs.com/2026/10/montres-dessinees-par-gerald-genta/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre sport de luxe"@fr ;
+    skos:broader wav:sports-watch ;
+    skos:definition "Highly finished sports watch in steel or precious metal, often with a bracelet integrated into the case, sold at the price of a luxury watch: luxury counts for more than use."@en,
+        "Montre de sport de finition soignée, en acier ou en métal précieux, souvent à bracelet intégré à la boîte, vendue au prix d'une montre de luxe : le luxe y compte plus que l'usage."@fr ;
+    skos:example "Audemars Piguet Royal Oak (1972), designed by Gérald Genta, which set the genre; Patek Philippe Nautilus (1976)."@en,
+        "Audemars Piguet Royal Oak (1972), dessinée par Gérald Genta, qui a fixé le genre ; Patek Philippe Nautilus (1976)."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Luxury sports watch"@en,
+        "Montre sportive de luxe"@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:sports-watch skos:prefLabel "Sports watch"@en,
+        "Montre sport"@fr .
+
+wav:watch-styles skos:prefLabel "Watch styles"@en,
+        "Styles de montre"@fr .
+

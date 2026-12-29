@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tri-synchro-regulator">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 317</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://cdn.ocp.richemont.com/api/public/content/pdf__ldgPlOy47dvLCHnfky1jnYh6GdY85Y75"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=317&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-technical-perspective-defining-and-understanding-hybrid-watches/"/>
+    <dcterms:source rdf:resource="https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_sihh-and-basel/1467286"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/sbge201-baroudeuse-grand-seiko/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/?p=22454"/>
+    <dcterms:source rdf:resource="https://thewatchobserver.ouest-france.fr/dossiers-montres/acheter-une-montre-de-luxe-grand-seiko-part-2-des-mouvements-robustes-et-precis-live-from-japan-6-87/"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2015/12/pre-sihh-2016-piaget-introduces-hybrid-mechanical-watch-with-quartz-regulator.html"/>
+    <dcterms:source rdf:resource="https://www.europastar.com/magazine/features/1002116453-with-the-spring-drive-44-seiko-launches-an.html"/>
+    <dcterms:source rdf:resource="https://www.europastar.com/magazine/features/1004088440-sihh-innovation-piaget-s-mechanical-quartz-hybrid.html"/>
+    <dcterms:source rdf:resource="https://www.grand-seiko.com/fr-fr/about/movement/springdrive"/>
+    <dcterms:source rdf:resource="https://www.grand-seiko.com/uk-en/about/movement/springdrive"/>
+    <dcterms:source rdf:resource="https://www.my-watchsite.fr/blog/sihh-2016-piaget-emperador-coussin-xl-700p-n1823/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Spring Drive regulator</skos:altLabel>
+    <skos:altLabel xml:lang="fr">régulateur Spring Drive</skos:altLabel>
+    <skos:definition xml:lang="en">A regulating device that takes the place of escapement and balance in a spring-driven movement: the last wheel of the train, called the glide wheel, turns continuously and generates in a coil the current that powers a quartz crystal and an integrated circuit; the circuit compares the speed of the wheel with the frequency of the quartz and brakes it electromagnetically.</skos:definition>
+    <skos:definition xml:lang="fr">Dispositif de régulation qui tient lieu d'échappement et de balancier dans un mouvement à ressort : la dernière roue du rouage, dite roue glissante, tourne en continu et produit dans une bobine le courant qui alimente un quartz et un circuit intégré ; le circuit compare la vitesse de la roue à la fréquence du quartz et la freine par voie électromagnétique.</skos:definition>
+    <skos:editorialNote xml:lang="en">For the regulating device of the Piaget calibre 700P, the sources read have several names and none in common: 'electromechanical regulator' (SJX), 'quartz regulator' (Quill &amp; Pad), 'quartz generator escapement' (Piaget). Openers names the rotor of its generator, at the end of the going train; 'glide wheel' was read only of the Seiko construction.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Pour le dispositif réglant du calibre 700P de Piaget, les sources lues ont plusieurs noms et aucun en commun : « electromechanical regulator » (SJX), « quartz regulator » (Quill &amp; Pad), « échappement quartz » (Piaget). Openers nomme le rotor de sa génératrice, au bout du rouage ; « roue glissante » n'a été lu que de la construction de Seiko.</skos:editorialNote>
+    <skos:historyNote xml:lang="en">According to Europa Star, the idea came from the engineer Yoshikazu Akahane, of Seiko Epson, whose first sketches date from 1977 and first prototype from 1982; a hand-wound prototype was shown in Basel in 1998.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon Europa Star, l'idée revient à l'ingénieur Yoshikazu Akahane, de Seiko Epson, dont les premiers croquis datent de 1977 et le premier prototype de 1982 ; un prototype à remontage manuel a été montré à Bâle en 1998.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Tri-synchro regulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Régulateur Tri-synchro</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/integrated-circuit"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+    <skos:scopeNote xml:lang="en">A principle of construction designated by its trade name, which is Seiko's. The Piaget calibre 700P (2016) works on a similar principle: its going train drives a generator whose speed a quartz controls through a braking system. The sources read do not give it this name. The time base of a movement regulated in this way is its quartz resonator, and its energy source the barrel: the regulator is not itself a time base.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Principe de construction désigné par son nom commercial, qui est celui de Seiko. Le calibre 700P de Piaget (2016) fonctionne selon un principe semblable : son rouage entraîne une génératrice dont un quartz commande la vitesse par un système de freinage. Les sources lues ne lui donnent pas ce nom. La base de temps d'un mouvement ainsi régulé est son résonateur à quartz, et sa source d'énergie le barillet : le régulateur n'est pas lui-même une base de temps.</skos:scopeNote>
+    <wao:tradeName>Spring Drive</wao:tradeName>
+    <wao:tradeName>Tri-synchro Regulator</wao:tradeName>
+    <wao:tradeNameHolder>Seiko</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-resonator">
+    <skos:prefLabel xml:lang="en">Quartz resonator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonateur à quartz</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
+    <rdfs:label xml:lang="en">trade name holder</rdfs:label>
+    <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/integrated-circuit">
+    <skos:prefLabel xml:lang="en">Integrated circuit</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Circuit intégré</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement-oscillator">
+    <skos:prefLabel xml:lang="en">Escapement and oscillator assembly</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ensemble échappement-oscillateur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:diving-use skos:prefLabel "Diving"@en,
+        "Plongée"@fr ;
+    skos:related wav:dive-60-minute-scale .
+
+wav:first-15-minutes-dive-scale skos:broader wav:dive-60-minute-scale ;
+    skos:prefLabel "Dive scale graduated minute by minute over the first 15 minutes"@en,
+        "Échelle de plongée graduée minute par minute sur les 15 premières minutes"@fr .
+
+wav:fully-graduated-dive-scale skos:broader wav:dive-60-minute-scale ;
+    skos:prefLabel "Dive scale graduated minute by minute over 60 minutes"@en,
+        "Échelle de plongée graduée minute par minute sur 60 minutes"@fr .
+
+wav:unidirectional-bezel skos:prefLabel "Unidirectional rotating bezel"@en,
+        "Lunette tournante unidirectionnelle"@fr ;
+    skos:related wav:dive-60-minute-scale .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:minute-scale skos:prefLabel "Minute scale"@en,
+        "Échelle des minutes"@fr .
+
+wav:scales skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:dive-60-minute-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2047",
+        "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2047&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2047&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:minute-scale ;
+    skos:definition "Minute scale from 0 to 60 whose zero, shown by a reference mark, is set against the minute hand to read the time elapsed since the start of a dive; the first minutes are often marked one by one."@en,
+        "Échelle des minutes de 0 à 60 dont le zéro, marqué d'un repère, s'amène sur l'aiguille des minutes pour lire le temps écoulé depuis le début d'une plongée ; les premières minutes sont souvent graduées une à une."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "60-minute dive scale"@en,
+        "Échelle de plongée 60 minutes"@fr ;
+    skos:scopeNote "Carried by a rotating bezel, external or internal. According to the Berner dictionary, the ISO 6425 standard requires such a time-preselecting device on a dive watch."@en,
+        "Portée par une lunette tournante, extérieure ou intérieure. Selon le Berner, la norme ISO 6425 exige d'une montre de plongée un tel dispositif de présélection du temps."@fr .
+

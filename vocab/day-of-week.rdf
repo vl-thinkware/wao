@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-mechanism">
+    <skos:prefLabel xml:lang="en">Calendar mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-complications">
+    <skos:prefLabel xml:lang="en">Calendar complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications calendaires</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-of-week">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2789</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2789&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/day-date/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-complications-watch-education/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:definition xml:lang="en">Indication of the day of the week, usually next to the date (day-date).</skos:definition>
+    <skos:definition xml:lang="fr">Indication du jour de la semaine, le plus souvent à côté du quantième (quantième jour-date).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Day of the week</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Jour de la semaine</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/day-disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-disc">
+    <skos:prefLabel xml:lang="en">Day disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des jours</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,271 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:applicationMode",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "application mode"
+        },
+        {
+          "@language": "fr",
+          "@value": "mode d'application"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:application-modes"
+      }
+    },
+    {
+      "@id": "wav:applied-marking",
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applied"
+        },
+        {
+          "@language": "fr",
+          "@value": "Appliqué"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:painted-marking",
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Painted"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peint"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      }
+    },
+    {
+      "@id": "wav:printed-marking",
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Printed"
+        },
+        {
+          "@language": "fr",
+          "@value": "Imprimé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      }
+    },
+    {
+      "@id": "wav:engraved-marking",
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Engraved"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:embossed-marking",
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Embossed"
+        },
+        {
+          "@language": "fr",
+          "@value": "Étampé en relief"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      }
+    },
+    {
+      "@id": "wav:applique",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applique"
+        },
+        {
+          "@language": "fr",
+          "@value": "Applique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cut-out-marking",
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cut out"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ajouré"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      }
+    },
+    {
+      "@id": "wav:application-modes",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:applied-marking"
+        },
+        {
+          "@id": "wav:cut-out-marking"
+        },
+        {
+          "@id": "wav:embossed-marking"
+        },
+        {
+          "@id": "wav:engraved-marking"
+        },
+        {
+          "@id": "wav:painted-marking"
+        },
+        {
+          "@id": "wav:printed-marking"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Application modes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Modes d'application"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the ways in which hour markers, numerals, the logo or inscriptions are put on a dial: applied, printed, painted, engraved, embossed, cut out. The criterion is how the marking is made, not its shape: the shape of the markers belongs to the 'Hour-marker types' scheme, the precise printing process to the 'Printing processes' scheme. The 'application mode' property takes its values from this scheme. Cumulative values: one dial may combine applied markers and printed text."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les manières dont les index, les chiffres, le logo ou les inscriptions sont portés sur un cadran : appliqués, imprimés, peints, gravés, étampés en relief, ajourés. Le critère est le mode de réalisation, non la forme : la forme des index relève du schéma « Types d'index », le procédé d'impression précis du schéma « Procédés d'impression ». La propriété « mode d'application » y prend ses valeurs. Valeurs cumulatives : un même cadran peut réunir des index appliqués et un texte imprimé."
+        }
+      ],
+      "wao:aboutPart": [
+        {
+          "@id": "wav:applique"
+        },
+        {
+          "@id": "wav:dial"
+        }
+      ]
+    }
+  ]
+}

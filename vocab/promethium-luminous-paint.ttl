@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:promethium-luminous-paint a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2750",
+        "ISO 17514:2024, Instruments de mesure du temps — Dépôts photoluminescents — Méthodes d'essais et exigences, aperçu public, introduction",
+        "ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, aperçu public, § 2, 3.3 et 3.7" ;
+    dcterms:source <https://cdn.standards.iteh.ai/samples/78645/d3c47672ed764832a22e9dd6774e943e/ISO-17514-2024.pdf>,
+        <https://cdn.standards.iteh.ai/samples/8330/b6c9072311874d95b22af387b827ce4c/ISO-3157-1991.pdf>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2750&lang=fr>,
+        <https://revolutionwatch.com/the-watch-face-lume/>,
+        <https://www.bfs.de/EN/topics/ion/daily-life/watches/watches_node.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "promethium paint"@en,
+        "peinture au prométhium"@fr ;
+    skos:broader wav:radioluminescent-materials ;
+    skos:definition "Luminous paint whose luminescent powder is excited by promethium-147, a radionuclide with a short half-life (about 2.6 years); one of the successors of radium."@en,
+        "Peinture lumineuse dont la poudre luminescente est excitée par le prométhium 147, radioélément de courte demi-vie (environ 2,6 ans) ; l'un des successeurs du radium."@fr ;
+    skos:example "Hands and dials of the US Navy's Tornek-Rayville Blancpains (Revolution)."@en,
+        "Aiguilles et cadrans des Blancpain Tornek-Rayville de la marine américaine (Revolution)."@fr ;
+    skos:hiddenLabel "promethium"@en,
+        "prométhium"@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Promethium luminous paint"@en,
+        "Peinture lumineuse au prométhium"@fr ;
+    skos:scopeNote "ISO 3157:1991, since withdrawn (according to the introduction of ISO 17514:2024), authorised only tritium and promethium-147 for the radioluminescent deposits of time-measuring instruments; it designated the latter by the marking Pm."@en,
+        "La norme ISO 3157:1991, retirée depuis (selon l'introduction de l'ISO 17514:2024), n'autorisait, pour les dépôts radioluminescents des instruments horaires, que le tritium et le prométhium 147 ; elle désignait ce dernier par le marquage Pm."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:radioluminescent-materials skos:prefLabel "Radioluminescent materials"@en,
+        "Matières radioluminescentes"@fr .
+

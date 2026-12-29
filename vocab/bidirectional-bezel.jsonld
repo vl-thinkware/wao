@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bidirectional-bezel",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://businessmontres.com/article/archives-25-le-petit-dictionnaire-illustre-de-lhorlogerie-lettres-i-j-k-l"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        },
+        {
+          "@id": "https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"
+        },
+        {
+          "@id": "https://passion-horlogere.com/yacht-master-40/"
+        },
+        {
+          "@id": "https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:rotating-bezel"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Rotating bezel that turns in both directions."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante qui tourne dans les deux sens."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Bezel of the first Rolex Submariner watches, when that of the Blancpain Fifty Fathoms was already unidirectional; inner bezel of the so-called 'compressor' dive watches, such as the Longines Legend Diver; countdown bezel of the Rolex Yacht-Master II."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette des premières Rolex Submariner, quand celle de la Blancpain Fifty Fathoms était déjà unidirectionnelle ; lunette intérieure des montres de plongée dites « compressor », comme la Longines Legend Diver ; lunette de compte à rebours de la Rolex Yacht-Master II."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante bidirectionnelle"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "It is used to read a second time zone, to make a calculation or to follow a countdown. Dive watches carried one before the unidirectional bezel became the rule, and the inner bezel operated by a crown usually turns in both directions; it does not meet what the ISO 6425 standard requires of a divers' watch."
+        },
+        {
+          "@language": "fr",
+          "@value": "Elle sert à lire un second fuseau, à faire un calcul ou à suivre un compte à rebours. Des montres de plongée en ont porté une avant que la lunette unidirectionnelle ne s'impose, et la lunette intérieure commandée par une couronne tourne d'ordinaire dans les deux sens ; elle ne répond pas à ce que la norme ISO 6425 demande d'une montre de plongée."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:exclusive-bezel-mobilities",
+      "skos:member": {
+        "@id": "wav:bidirectional-bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mobility of the bezel: fixed, or rotating in one direction or in both"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mobilité de la lunette : fixe, ou tournante dans un sens ou dans les deux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:rotating-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

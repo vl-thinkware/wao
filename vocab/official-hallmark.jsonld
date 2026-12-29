@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:official-hallmark",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2638",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2638&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2638&lang=fr"
+        },
+        {
+          "@id": "https://hallmarkingconvention.org/en/about-how-is-the-convention-working"
+        },
+        {
+          "@id": "https://revolutionwatch.com/early-passion-long-journey-the-search-for-a-1994-lange-1/"
+        },
+        {
+          "@id": "https://www.bazg.admin.ch/en/precious-metal-control-watch-cases"
+        },
+        {
+          "@id": "https://www.bazg.admin.ch/fr/faq-controle-metaux-precieux"
+        },
+        {
+          "@id": "https://www.douane.gouv.fr/fiche/regles-de-marque-pour-la-garantie-des-metaux-precieux"
+        },
+        {
+          "@id": "https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary"
+        },
+        {
+          "@id": "https://www.rmg.co.uk/collections/objects/rmgc-object-36374"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Assay office mark"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poinçon de garantie"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Mark applied to a case made wholly or partly of precious metal by the authority that controls such metals, an assay office for instance, or under its supervision, to certify that the fineness of the metal has been checked."
+        },
+        {
+          "@language": "fr",
+          "@value": "Marque apposée sur une boîte faite en tout ou en partie de métal précieux par l'autorité qui contrôle ces métaux, un bureau de garantie par exemple, ou sous sa surveillance, pour certifier que le titre du métal a été vérifié."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "The Helvetia head for 18-carat gold inside the caseback of a Lange 1 of 1994, whose case was made in Geneva; the London hallmark of 1825-1826 on the gold case of a pocket watch by John Cross."
+        },
+        {
+          "@language": "fr",
+          "@value": "La tête d'Helvetia pour l'or 18 carats à l'intérieur du fond d'une Lange 1 de 1994, dont la boîte a été faite à Genève ; le poinçon de Londres de 1825-1826 sur la boîte en or d'une montre de poche de John Cross."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:case-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Official hallmark"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poinçon officiel"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The value says that the case bears such a mark, not which one. In Switzerland an official hallmark is compulsory on every watch case of gold, silver, platinum or palladium sold there, wherever it was made, except those that bear an Italian identification mark, and optional on a case that combines precious and other metals (Federal Office for Customs and Border Security). British usage calls 'hallmark' the whole set of marks, of which the sponsor's mark and the fineness mark are part (GOV.UK); here, of these marks, only that of the assay office is meant, and the two others are values of their own. French customs call it « poinçon de garantie »; the Berner dictionary uses that name more widely, for marks official or not. The design of some official hallmarks answers to one metal and one fineness, as in the former Swiss hallmarks (Berner): such a mark is an official hallmark, and not a fineness mark as well unless the figure is part of it. The hallmarks that certify the quality of a movement, such as the Poinçon de Genève, are quality labels."
+        },
+        {
+          "@language": "fr",
+          "@value": "La valeur dit que la boîte porte un tel poinçon, non lequel. En Suisse, le poinçonnement officiel est obligatoire pour toute boîte de montre en or, en argent, en platine ou en palladium qui y est vendue, où qu'elle ait été faite, sauf celles qui portent une marque d'identification italienne, et facultatif pour une boîte qui réunit métaux précieux et métaux communs (Office fédéral de la douane et de la sécurité des frontières). L'usage britannique appelle « hallmark » l'ensemble des marques, dont le poinçon de maître et l'indication de titre font partie (GOV.UK) ; ici, de ces marques, seule celle du bureau de contrôle est visée, et les deux autres sont des valeurs à part. La douane française l'appelle « poinçon de garantie » ; le Berner emploie ce nom plus largement, pour des poinçons officiels ou non. Le dessin de certains poinçons officiels répond à un métal et à un titre, comme dans les anciens poinçons suisses (Berner) : une telle marque est un poinçon officiel, et n'est pas en plus une indication de titre, sauf si le chiffre en fait partie. Les poinçons qui attestent la qualité d'un mouvement, comme le Poinçon de Genève, sont des labels de qualité."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-markings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:case-markings",
+      "skos:hasTopConcept": {
+        "@id": "wav:official-hallmark"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case markings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquages de la boîte"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

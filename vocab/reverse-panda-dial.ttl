@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-panda-contrasts skos:member wav:reverse-panda-dial ;
+    skos:prefLabel "Panda or reverse panda"@en,
+        "Panda ou panda inversé"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:colour-schemes skos:hasTopConcept wav:reverse-panda-dial ;
+    skos:prefLabel "Colour schemes"@en,
+        "Combinaisons de couleurs"@fr .
+
+wav:reverse-panda-dial a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-heuer-and-tag-heuer-carrera-chronograph-evergreen-in-depth/>,
+        <https://thewatchobserver.ouest-france.fr/actualites-montres/herbelin-newport-heritage-chronographe-un-superbe-chrono-pour-une-rentree-sur-les-chapeaux-de-roue/>,
+        <https://wornandwound.com/chronography-6-panda-dials-pt-1/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "inverse panda"@en ;
+    skos:definition "Inverse of the panda: dark dial, usually black, with light sub-dials."@en,
+        "Inverse du panda : cadran sombre, le plus souvent noir, à cadrans auxiliaires clairs."@fr ;
+    skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Reverse panda"@en,
+        "Panda inversé"@fr ;
+    skos:scopeNote "Some sources also call this inverse combination a 'panda'."@en,
+        "Certaines sources appellent aussi « panda » cette combinaison inverse."@fr ;
+    skos:topConceptOf wav:colour-schemes .
+

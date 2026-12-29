@@ -1,0 +1,160 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-snail",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2003",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2003&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2003&lang=fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/CH714380A2/fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:striking-snail"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "limaçon de minutes"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Snail with four arms of fourteen notches each, that controls the number of blows struck for the minutes after the quarter."
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon à quatre bras de quatorze entailles chacun, qui règle le nombre de coups des minutes sonnées après le quart."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon des minutes"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:surprise-piece"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:surprise-piece",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surprise piece"
+        },
+        {
+          "@language": "fr",
+          "@value": "Surprise"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:minute-snail"
+      }
+    },
+    {
+      "@id": "wav:minute-repeater",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition à minutes"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:minute-snail"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:striking-snail",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon de sonnerie"
+        }
+      ]
+    }
+  ]
+}

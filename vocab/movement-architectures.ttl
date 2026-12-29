@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:movementArchitecture rdfs:label "movement architecture"@en,
+        "architecture du mouvement"@fr ;
+    wao:valueScheme wav:movement-architectures .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:skeleton-movement skos:inScheme wav:movement-architectures ;
+    skos:prefLabel "Skeleton movement"@en,
+        "Mouvement squelette"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bridge-calibre skos:inScheme wav:movement-architectures ;
+    skos:prefLabel "Bridge movement"@en,
+        "Calibre à ponts"@fr ;
+    skos:topConceptOf wav:movement-architectures .
+
+wav:frame skos:prefLabel "Frame"@en,
+        "Bâti"@fr .
+
+wav:full-plate skos:inScheme wav:movement-architectures ;
+    skos:prefLabel "Full plate"@en,
+        "Pleine platine"@fr ;
+    skos:topConceptOf wav:movement-architectures .
+
+wav:openworked-movement skos:inScheme wav:movement-architectures ;
+    skos:prefLabel "Openworked movement"@en,
+        "Mouvement ajouré"@fr ;
+    skos:topConceptOf wav:movement-architectures .
+
+wav:three-quarter-plate skos:inScheme wav:movement-architectures ;
+    skos:prefLabel "Three-quarter plate"@en,
+        "Platine trois-quarts"@fr ;
+    skos:topConceptOf wav:movement-architectures .
+
+wav:movement-architectures a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bridge-calibre,
+        wav:full-plate,
+        wav:openworked-movement,
+        wav:three-quarter-plate ;
+    skos:prefLabel "Movement architectures"@en,
+        "Architectures de mouvement"@fr ;
+    skos:scopeNote "Classifies calibres by their frame, under two questions. The first is its construction, that is, the way the wheels are held on the bridge side: full plate, three-quarter plate, bridge movement. The second is whether the frame is cut away: openworked movement and its kind, the skeleton movement, which are added to one of the three constructions and do not change it. A calibre in which one bridge holds several wheels of the train (a shared train bridge), without covering three quarters of the movement, comes under 'Bridge movement'. The three-quarter plate is also a member of the 'Watch parts' thesaurus, where it names the part. Several sources present skeletonisation as a technique of decoration; here a decoration is what a surface carries ('Surface decorations' scheme), and a frame that is cut away is not one. The 'movement architecture' property takes its values from this scheme. Mixed reading: alternative value for the construction, only one of the three per calibre; the openworked movement and the skeleton movement are the only values that may be added to it."@en,
+        "Classe les calibres selon leur bâti, sous deux questions. La première est sa construction, c'est-à-dire la manière dont les mobiles sont tenus du côté des ponts : pleine platine, platine trois-quarts, calibre à ponts. La seconde est de savoir si le bâti est ajouré : mouvement ajouré et sa sorte, le mouvement squelette, qui s'ajoutent à l'une des trois constructions et ne la changent pas. Un calibre dont un même pont tient plusieurs mobiles du rouage (pont de rouage commun), sans couvrir les trois quarts du mouvement, se range sous « Calibre à ponts ». La platine trois-quarts est aussi un membre du thésaurus « Composants de la montre », où elle désigne la pièce. Plusieurs sources présentent le squelettage comme une technique de décoration ; ici, un décor est ce que porte une surface (schéma « Décors de surface »), et un bâti ajouré n'en est pas un. La propriété « architecture du mouvement » y prend ses valeurs. Lecture mixte : valeur alternative pour la construction, une seule des trois par calibre ; le mouvement ajouré et le mouvement squelette sont les seules valeurs qui peuvent s'y ajouter."@fr ;
+    wao:aboutPart wav:frame .
+

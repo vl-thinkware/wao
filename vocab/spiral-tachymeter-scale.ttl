@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:spiral-tachymeter-scale a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/2021-omega-speedmaster-chronoscope-collection-hands-on-review-price/>,
+        <https://passion-horlogere.com/montblanc-presente-deux-nouveaux-modeles-de-la-collection-montblanc-1858/>,
+        <https://revolutionwatch.com/the-watch-face-gilt-dials/>,
+        <https://thewatchobserver.ouest-france.fr/actualites-montres/une-nouvelle-speedmaster-chronoscope-pour-lancer-le-compte-a-rebours-des-100-jours-avant-paris-2024/>,
+        <https://timeandtidewatches.com/the-most-hypnotising-snail-dials-you-can-buy-now/>,
+        <https://www.omegawatches.com/en-us/watches/speedmaster/two-counters/chronoscope/product> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "snail tachymeter scale"@en,
+        "spiral tachymetre"@en,
+        "tachymètre en colimaçon"@fr,
+        "échelle tachymétrique en spirale"@fr ;
+    skos:broader wav:tachymeter-scale ;
+    skos:definition "Tachymeter scale drawn as a spiral or as several concentric circles, most often at the centre of the dial, which extends the reading beyond the first turn of the chronograph hand, and so towards speeds below 60 units per hour."@en,
+        "Échelle tachymétrique tracée en spirale ou en plusieurs cercles concentriques, le plus souvent au centre du cadran, qui prolonge la lecture au-delà du premier tour de l'aiguille de chronographe, donc vers les vitesses inférieures à 60 unités par heure."@fr ;
+    skos:example "Central scale on two levels of the Omega Speedmaster Chronoscope, from 60 to 20 units per hour, for a journey of up to three minutes."@en,
+        "Échelle centrale sur deux niveaux de l'Omega Speedmaster Chronoscope, de 60 à 20 unités par heure, pour un trajet de trois minutes au plus."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Spiral tachymeter scale"@en,
+        "Échelle tachymétrique en colimaçon"@fr ;
+    skos:scopeNote "A criterion of layout, which depends neither on the highest value nor on the inscription."@en,
+        "Critère de tracé, qui ne dépend ni de la valeur la plus haute ni de l'inscription."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:scales skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:tachymeter-scale skos:prefLabel "Tachymeter scale"@en,
+        "Échelle tachymétrique"@fr .
+

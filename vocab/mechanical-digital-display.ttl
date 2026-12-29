@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:roller-display skos:broader wav:mechanical-digital-display ;
+    skos:prefLabel "Roller display"@en,
+        "Affichage à rouleau"@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:aperture skos:prefLabel "Aperture"@en,
+        "Guichet"@fr .
+
+wav:digital-display skos:prefLabel "Digital display"@en,
+        "Affichage numérique"@fr .
+
+wav:display-types skos:prefLabel "Display types"@en,
+        "Types d'affichage"@fr .
+
+wav:jumping-hour skos:prefLabel "Jumping hour"@en,
+        "Heure sautante"@fr .
+
+wav:mechanical-digital-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre sans aiguilles"@fr ;
+    skos:broader wav:digital-display ;
+    skos:definition "Digital display obtained mechanically: the numerals, carried by discs, flaps or rollers, are most often read through apertures in the dial."@en,
+        "Affichage numérique obtenu mécaniquement : les chiffres, portés par des disques, des palettes ou des rouleaux, se lisent le plus souvent dans des guichets du cadran."@fr ;
+    skos:historyNote "According to the Berner dictionary, the 'handless' watch, whose hours and minutes appear in apertures, was already being made in the seventeenth century."@en,
+        "Selon le Berner, la montre « sans aiguilles », où heures et minutes paraissent dans des guichets, se fabriquait déjà au XVIIe siècle."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Mechanical digital display"@en,
+        "Affichage numérique mécanique"@fr ;
+    skos:related wav:aperture,
+        wav:jumping-hour .
+

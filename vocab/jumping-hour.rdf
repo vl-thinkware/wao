@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/jumping-hour">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1799</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3038</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1799&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3038&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/jumping-hour/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Jumping hours</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Heures sautantes</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/time-measurement-and-display-complications"/>
+    <skos:definition xml:lang="en">Hour shown by a disc, read through an aperture, or by a hand, that moves one step, abruptly, on the hour, every hour.</skos:definition>
+    <skos:definition xml:lang="fr">Heure indiquée par un disque, lu dans un guichet, ou par une aiguille, qui avance d'un pas, brusquement, à chaque heure pleine.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Jumping hour</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Heure sautante</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/star-wheel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/star-wheel">
+    <skos:prefLabel xml:lang="en">Star wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Étoile</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-digital-display">
+    <skos:prefLabel xml:lang="en">Mechanical digital display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage numérique mécanique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/jumping-hour"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-measurement-and-display-complications">
+    <skos:prefLabel xml:lang="en">Complications measuring and displaying time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications de mesure et d'affichage du temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/disc">
+    <skos:prefLabel xml:lang="en">Disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bead-blasted-finish">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1745</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2178</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1745&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2178&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/sablage-microbillage/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">bead-blasted</skos:altLabel>
+    <skos:altLabel xml:lang="fr">microbillage</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/grained-finish"/>
+    <skos:definition xml:lang="en">Fine, even grained finish with a soft, satin-like look, left by a jet of micro-beads, most often of glass or ceramic.</skos:definition>
+    <skos:definition xml:lang="fr">Grené fin et uniforme, d'aspect doux et satiné, laissé par un jet de microbilles, de verre ou de céramique le plus souvent.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+    <skos:prefLabel xml:lang="en">Bead-blasted finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Microbillé</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Said of any part, from the case and the bracelet to the bridges of a movement. The Berner dictionary describes bead blasting as a process akin to sandblasting; its result is finer and more satin-like.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Se dit de toute pièce, de la boîte et du bracelet aux ponts d'un mouvement. Le Berner décrit le microbillage comme un procédé voisin du sablage ; son rendu est plus fin et plus satiné.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/grained-finish">
+    <skos:prefLabel xml:lang="en">Grained finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Grené</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-finishes">
+    <skos:prefLabel xml:lang="en">Surface finishes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Finitions de surface</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

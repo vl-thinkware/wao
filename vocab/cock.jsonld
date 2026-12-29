@@ -1,0 +1,130 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bridge",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bridge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pont"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cock",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 845",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=845&lang=fr"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-movement-parts-watch-education/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:bridge"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A bridge fixed to the plate at one end only, usually by a single screw, so that it carries a pivot as a cantilever; the balance cock is the commonest example."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pont fixé à la platine d'un seul côté, en général par une seule vis, et qui porte un pivot en porte-à-faux ; le coq de balancier en est l'exemple le plus courant."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coq"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary (entry 845) gives the French « coq » for the balance cock only, as a synonym of « pont de balancier ». The broad sense kept here, any bridge held on one side only, is that of the English 'cock' (Time+Tide)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner (entrée 845) ne donne « coq » que pour le pont de balancier, dont il fait son synonyme. Le sens large retenu ici, celui de tout pont tenu d'un seul côté, est celui de l'anglais « cock » (Time+Tide)."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:balance-cock",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:cock"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance cock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coq de balancier"
+        }
+      ]
+    }
+  ]
+}

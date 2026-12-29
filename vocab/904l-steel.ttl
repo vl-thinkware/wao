@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:904l-steel a skos:Concept ;
+    dcterms:source <https://horopedia.org/fr/bracelets-metalliques/>,
+        <https://monochrome-watches.com/rolex-daytona-116500ln-steel-cerachrom-black-bezel-live-photos-price/>,
+        <https://timeandtidewatches.com/watch-stainless-steel-grades-explained/>,
+        <https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "904L steel"@en,
+        "acier inoxydable 904L"@fr ;
+    skos:broader wav:stainless-steel ;
+    skos:definition "A stainless-steel grade richer than 316L in chromium, nickel and molybdenum, with a little copper added; it resists corrosion better but is costlier to produce and harder to machine."@en,
+        "Nuance d'acier inoxydable plus riche que le 316L en chrome, en nickel et en molybdène, additionnée d'un peu de cuivre ; elle résiste mieux à la corrosion, mais coûte plus cher à produire et s'usine plus difficilement."@fr ;
+    skos:example "Rolex's Oystersteel belongs to the 904L family of steels (Fratello)."@en,
+        "L'Oystersteel de Rolex appartient à la famille des aciers 904L (Fratello)."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "904L stainless steel"@en,
+        "Acier 904L"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:stainless-steel skos:prefLabel "Stainless steel"@en,
+        "Acier inoxydable"@fr .
+

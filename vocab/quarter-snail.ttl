@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:half-quarter-repeater skos:prefLabel "Half-quarter repeater"@en,
+        "Répétition à demi-quarts"@fr ;
+    wao:aboutPart wav:quarter-snail .
+
+wav:minute-repeater skos:prefLabel "Minute repeater"@en,
+        "Répétition à minutes"@fr ;
+    wao:aboutPart wav:quarter-snail .
+
+wav:quarter-repeater skos:prefLabel "Quarter repeater"@en,
+        "Répétition à quarts"@fr ;
+    wao:aboutPart wav:quarter-snail .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:striking-snail skos:prefLabel "Striking snail"@en,
+        "Limaçon de sonnerie"@fr .
+
+wav:surprise-piece skos:prefLabel "Surprise piece"@en,
+        "Surprise"@fr ;
+    skos:related wav:quarter-snail .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:quarter-snail a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2003",
+        "Berner, éd. FH, entrée 3191" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2003&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2003&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3191&lang=fr> ;
+    iso-thes:broaderGeneric wav:striking-snail ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Snail with four notches, more rarely eight for the half-quarters, that controls the number of blows struck for the quarters."@en,
+        "Limaçon à quatre entailles, plus rarement huit pour les demi-quarts, qui règle le nombre de coups des quarts."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Quarter snail"@en,
+        "Limaçon des quarts"@fr ;
+    skos:related wav:surprise-piece ;
+    skos:scopeNote "According to the Berner dictionary, the surprise piece of a repeater is mounted on this snail; a safety piece, it guards against a wrong count of blows when the hour changes."@en,
+        "Selon le Berner, la surprise d'une répétition est montée sur ce limaçon ; pièce de sûreté, elle prévient un compte de coups erroné quand l'heure change."@fr .
+

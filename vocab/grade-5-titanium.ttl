@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:grade-5-titanium a skos:Concept ;
+    dcterms:source <https://fratellowatches.com/back-to-basics-watch-case-materials-explained-from-aluminum-to-zirconium-dioxide>,
+        <https://horopedia.org/fr/polissage/>,
+        <https://lenouveaureveil.com/micromilspec-milgraph-t5-gmt-swiss-made/>,
+        <https://lenouveaureveil.com/singer-reimagined-caballero-titanium/>,
+        <https://monochrome-watches.com/unusual-materials-used-for-watch-cases-beyond-steel-gold-titanium-the-abcs-of-time>,
+        <https://passion-horlogere.com/richard-mille-rm-07-01/>,
+        <https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Ti-6Al-4V"@en,
+        "Ti-6Al-4V"@fr,
+        "titane grade 5"@fr ;
+    skos:broader wav:titanium ;
+    skos:definition "A titanium alloy with 6% aluminium and 4% vanadium (Ti-6Al-4V), the commonest titanium alloy; brighter than grade 2 titanium, which is practically pure and a dull grey, it takes a polish well."@en,
+        "Alliage de titane à 6 % d'aluminium et 4 % de vanadium (Ti-6Al-4V), le plus courant des alliages de titane ; plus brillant que le titane de grade 2, pratiquement pur et d'un gris terne, il prend bien le poli."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Grade 5 titanium"@en,
+        "Titane de grade 5"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:titanium skos:prefLabel "Titanium"@en,
+        "Titane"@fr .
+

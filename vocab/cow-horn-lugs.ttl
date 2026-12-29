@@ -1,0 +1,35 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:cow-horn-lugs a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/>,
+        <https://passion-horlogere.com/vacheron-constantin-historiques-cornes-de-vache-1955/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "cornes de vache lugs"@en ;
+    skos:definition "Lugs broad at the base that curve and taper towards their tips like the horns of cattle; a shape close to teardrop lugs."@en,
+        "Cornes larges à la base, qui s'incurvent et s'effilent vers leur extrémité comme des cornes de bovin ; forme voisine des cornes en goutte."@fr ;
+    skos:example "Vacheron Constantin Historiques Cornes de Vache 1955; Furlan Marri 2116-A."@en,
+        "Vacheron Constantin Historiques Cornes de vache 1955 ; Furlan Marri 2116-A."@fr ;
+    skos:historyNote "The name is that of a Vacheron Constantin chronograph, the Historiques Cornes de Vache 1955; the press also gives it to similar lugs from other makers."@en,
+        "Le nom est celui que porte un chronographe de Vacheron Constantin, l'Historiques Cornes de vache 1955 ; la presse le donne aussi à des cornes semblables d'autres maisons."@fr ;
+    skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Cow-horn lugs"@en,
+        "Cornes de vache"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug-shapes skos:hasTopConcept wav:cow-horn-lugs ;
+    skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr .
+

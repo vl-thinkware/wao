@@ -1,0 +1,890 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:hasPartOfType rdfs:label "has part of type"@en,
+        "comporte une pièce de type"@fr ;
+    wao:valueScheme wav:watch-parts .
+
+wao:partType rdfs:label "part type"@en,
+        "type de composant"@fr ;
+    wao:valueScheme wav:watch-parts .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:24-hour-disc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "24-hour disc"@en,
+        "Disque des 24 heures"@fr .
+
+wav:24-hour-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "24-hour hand"@en,
+        "Aiguille des 24 heures"@fr .
+
+wav:accumulator skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Accumulator"@en,
+        "Accumulateur"@fr .
+
+wav:alarm-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Alarm hand"@en,
+        "Aiguille de sonnerie"@fr .
+
+wav:alarm-mechanism skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Alarm mechanism"@en,
+        "Mécanisme de réveil"@fr .
+
+wav:all-or-nothing-piece skos:inScheme wav:watch-parts ;
+    skos:prefLabel "All-or-nothing piece"@en,
+        "Tout-ou-rien"@fr .
+
+wav:aperture skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Aperture"@en,
+        "Guichet"@fr .
+
+wav:applique skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Applique"@en,
+        "Applique"@fr .
+
+wav:automatic-module skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Automatic winding module"@en,
+        "Module automatique"@fr .
+
+wav:automatic-winding skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr .
+
+wav:balance skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Balance"@en,
+        "Balancier"@fr .
+
+wav:balance-cock skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Balance cock"@en,
+        "Coq de balancier"@fr .
+
+wav:balance-spring-oscillator skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Balance and balance spring"@en,
+        "Balancier-spiral"@fr .
+
+wav:ball-bearing skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Ball bearing"@en,
+        "Palier à billes"@fr .
+
+wav:barrel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Barrel"@en,
+        "Barillet"@fr .
+
+wav:barrel-arbor skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Barrel arbor"@en,
+        "Arbre de barillet"@fr .
+
+wav:barrel-cover skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Barrel cover"@en,
+        "Couvercle de barillet"@fr .
+
+wav:battery skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr .
+
+wav:bearing skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bearing"@en,
+        "Palier"@fr .
+
+wav:bezel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bezel"@en,
+        "Lunette"@fr .
+
+wav:bezel-insert skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bezel insert"@en,
+        "Insert de lunette"@fr .
+
+wav:bezel-screw skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bezel screw"@en,
+        "Vis de lunette"@fr .
+
+wav:bow skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bow"@en,
+        "Bélière"@fr .
+
+wav:bracelet-or-strap skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:bridge skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bridge"@en,
+        "Pont"@fr .
+
+wav:buckle skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Buckle"@en,
+        "Boucle"@fr .
+
+wav:calendar-mechanism skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+
+wav:calendar-module skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Calendar module"@en,
+        "Module de calendrier"@fr .
+
+wav:cam skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cam"@en,
+        "Came"@fr .
+
+wav:cam-lever skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cam-and-lever system"@en,
+        "Navette"@fr .
+
+wav:cannon-pinion skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cannon pinion"@en,
+        "Chaussée"@fr .
+
+wav:cap-jewel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Endstone"@en,
+        "Contre-pivot"@fr .
+
+wav:carrousel-carriage skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Carrousel carriage"@en,
+        "Cage de carrousel"@fr .
+
+wav:case skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:case-cover skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cover"@en,
+        "Couvercle"@fr .
+
+wav:caseback skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:caseback-crystal skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Caseback crystal"@en,
+        "Glace de fond"@fr .
+
+wav:caseback-medallion skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Caseback medallion"@en,
+        "Médaillon de fond"@fr .
+
+wav:casing-ring skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Casing ring"@en,
+        "Cercle d'emboîtage"@fr .
+
+wav:centre-seconds-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Centre seconds hand"@en,
+        "Aiguille de seconde au centre"@fr .
+
+wav:centre-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Centre wheel"@en,
+        "Roue de centre"@fr .
+
+wav:chaton skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chaton"@en,
+        "Chaton"@fr .
+
+wav:chronograph-control skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph control"@en,
+        "Commande du chronographe"@fr .
+
+wav:chronograph-counter skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph counter"@en,
+        "Compteur de chronographe"@fr .
+
+wav:chronograph-counter-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph counter hand"@en,
+        "Aiguille de compteur"@fr .
+
+wav:chronograph-coupling skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph coupling"@en,
+        "Embrayage du chronographe"@fr .
+
+wav:chronograph-mechanism skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:chronograph-module skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph module"@en,
+        "Module chronographe"@fr .
+
+wav:chronograph-seconds-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph seconds hand"@en,
+        "Aiguille de seconde de chronographe"@fr .
+
+wav:chronograph-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph wheel"@en,
+        "Roue de chronographe"@fr .
+
+wav:city-disc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "City disc"@en,
+        "Disque des villes"@fr .
+
+wav:clasp skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Clasp"@en,
+        "Fermoir"@fr .
+
+wav:click skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Click"@en,
+        "Cliquet"@fr .
+
+wav:co-axial-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Co-axial escapement"@en,
+        "Échappement co-axial"@fr .
+
+wav:cock skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cock"@en,
+        "Coq"@fr .
+
+wav:coil skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Coil"@en,
+        "Bobine"@fr .
+
+wav:collet skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Collet"@en,
+        "Virole"@fr .
+
+wav:column-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Column wheel"@en,
+        "Roue à colonnes"@fr .
+
+wav:complication-mechanisms skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Complication mechanisms"@en,
+        "Mécanismes de complication"@fr .
+
+wav:compressor-caseback skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Super Compressor caseback"@en,
+        "Fond Super Compressor"@fr .
+
+wav:constant-force-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Constant-force escapement"@en,
+        "Échappement à force constante"@fr .
+
+wav:control-device skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Control device"@en,
+        "Organe de commande"@fr .
+
+wav:corrector skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Corrector"@en,
+        "Correcteur"@fr .
+
+wav:crown skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crown"@en,
+        "Couronne"@fr .
+
+wav:crown-guard skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crown guard"@en,
+        "Épaulement"@fr .
+
+wav:crown-tube skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crown tube"@en,
+        "Tube de couronne"@fr .
+
+wav:crown-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crown wheel"@en,
+        "Roue de couronne"@fr .
+
+wav:crystal skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crystal"@en,
+        "Glace"@fr .
+
+wav:cuvette skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cuvette"@en,
+        "Cuvette"@fr .
+
+wav:cylinder skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cylinder"@en,
+        "Cylindre"@fr .
+
+wav:cylinder-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cylinder escapement"@en,
+        "Échappement à cylindre"@fr .
+
+wav:date-disc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Date disc"@en,
+        "Disque des quantièmes"@fr .
+
+wav:date-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Date hand"@en,
+        "Aiguille de quantième"@fr .
+
+wav:date-magnifier skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Date magnifier"@en,
+        "Loupe de date"@fr .
+
+wav:day-disc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Day disc"@en,
+        "Disque des jours"@fr .
+
+wav:detent skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Detent"@en,
+        "Détente"@fr .
+
+wav:detent-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Detent escapement"@en,
+        "Échappement à détente"@fr .
+
+wav:dial skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:dial-logo skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Logo"@en,
+        "Logo"@fr .
+
+wav:dial-plate skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Dial plate"@en,
+        "Plaque de cadran"@fr .
+
+wav:diashock skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Diashock"@en,
+        "Diashock"@fr .
+
+wav:disc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Disc"@en,
+        "Disque"@fr .
+
+wav:distributing-organ skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Power distribution organ"@en,
+        "Organe distributeur"@fr .
+
+wav:diver-extension skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Diver's extension"@en,
+        "Rallonge plongeur"@fr .
+
+wav:double-virgule-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Double virgule escapement"@en,
+        "Échappement à double virgule"@fr .
+
+wav:duplex-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Duplex escapement"@en,
+        "Échappement duplex"@fr .
+
+wav:electromechanical-transducer skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Electromechanical transducer"@en,
+        "Transducteur électromécanique"@fr .
+
+wav:electronic-display skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Electronic display"@en,
+        "Affichage électronique"@fr .
+
+wav:end-link skos:inScheme wav:watch-parts ;
+    skos:prefLabel "End link"@en,
+        "Embout"@fr .
+
+wav:english-lever-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "English lever escapement"@en,
+        "Échappement à ancre anglaise"@fr .
+
+wav:equation-cam skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Equation cam"@en,
+        "Came d'équation"@fr .
+
+wav:escape-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Escape wheel"@en,
+        "Roue d'échappement"@fr .
+
+wav:escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Escapement"@en,
+        "Échappement"@fr .
+
+wav:escapement-oscillator skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Escapement and oscillator assembly"@en,
+        "Ensemble échappement-oscillateur"@fr .
+
+wav:etachoc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Etachoc"@en,
+        "Etachoc"@fr .
+
+wav:external-parts skos:inScheme wav:watch-parts ;
+    skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:fixed-bars skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Fixed bars"@en,
+        "Barrettes fixes"@fr .
+
+wav:flange skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Flange"@en,
+        "Réhaut"@fr .
+
+wav:flat-lugs skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Flat lugs"@en,
+        "Anses plates"@fr .
+
+wav:fourth-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Fourth wheel"@en,
+        "Roue de seconde"@fr .
+
+wav:frame skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Frame"@en,
+        "Bâti"@fr .
+
+wav:full-balance-bridge skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Full balance bridge"@en,
+        "Pont de balancier traversant"@fr .
+
+wav:fusee skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Fusee"@en,
+        "Fusée"@fr .
+
+wav:gasket skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Gasket"@en,
+        "Joint"@fr .
+
+wav:generator skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Generator"@en,
+        "Génératrice"@fr .
+
+wav:going-train skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Going train"@en,
+        "Rouage de finissage"@fr .
+
+wav:gong skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Gong"@en,
+        "Timbre"@fr .
+
+wav:hairspring skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Balance spring"@en,
+        "Spiral"@fr .
+
+wav:half-hunter-case skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Half-hunter case"@en,
+        "Boîte demi-savonnette"@fr .
+
+wav:hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+
+wav:heart-cam skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Heart cam"@en,
+        "Cœur"@fr .
+
+wav:helium-escape-valve skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Helium escape valve"@en,
+        "Valve à hélium"@fr .
+
+wav:hinge skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hinge"@en,
+        "Charnière"@fr .
+
+wav:hole-jewel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Jewel hole"@en,
+        "Pierre percée"@fr .
+
+wav:horizontal-clutch skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Horizontal clutch"@en,
+        "Embrayage horizontal"@fr .
+
+wav:hour-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hour hand"@en,
+        "Aiguille des heures"@fr .
+
+wav:hour-markers skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hour markers and numerals"@en,
+        "Index et chiffres"@fr .
+
+wav:hour-snail skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hour snail"@en,
+        "Limaçon des heures"@fr .
+
+wav:hour-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hour wheel"@en,
+        "Roue des heures"@fr .
+
+wav:hunter-case skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hunter case"@en,
+        "Boîte savonnette"@fr .
+
+wav:impulse-pin skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Impulse pin"@en,
+        "Cheville de plateau"@fr .
+
+wav:incabloc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Incabloc"@en,
+        "Incabloc"@fr .
+
+wav:integrated-circuit skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Integrated circuit"@en,
+        "Circuit intégré"@fr .
+
+wav:internal-rotating-bezel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Internal rotating bezel"@en,
+        "Lunette tournante intérieure"@fr .
+
+wav:jaquemart skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Jaquemart"@en,
+        "Jaquemart"@fr .
+
+wav:keeper skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Keeper"@en,
+        "Passant"@fr .
+
+wav:keyless-works skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Keyless works"@en,
+        "Mécanisme de remontoir et de mise à l'heure"@fr .
+
+wav:kif skos:inScheme wav:watch-parts ;
+    skos:prefLabel "KIF"@en,
+        "KIF"@fr .
+
+wav:lever-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Lever escapement"@en,
+        "Échappement à ancre"@fr .
+
+wav:link skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Link"@en,
+        "Maillon"@fr .
+
+wav:lug skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Lug"@en,
+        "Corne"@fr .
+
+wav:lume-plot skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Lume plot"@en,
+        "Pastille luminescente"@fr .
+
+wav:main-plate skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Main plate"@en,
+        "Platine (pièce du mouvement)"@fr .
+
+wav:mainspring skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Mainspring"@en,
+        "Ressort de barillet"@fr .
+
+wav:mechanical-oscillator skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr .
+
+wav:middle-case skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Middle case"@en,
+        "Carrure"@fr .
+
+wav:minute-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Minute hand"@en,
+        "Aiguille des minutes"@fr .
+
+wav:minute-snail skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Minute snail"@en,
+        "Limaçon des minutes"@fr .
+
+wav:minute-track skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Minute track"@en,
+        "Minuterie (graduation)"@fr .
+
+wav:minute-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Minute wheel"@en,
+        "Roue de minuterie"@fr .
+
+wav:month-disc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Month disc"@en,
+        "Disque des mois"@fr .
+
+wav:moon-phase-disc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Moon-phase disc"@en,
+        "Disque de phase de lune"@fr .
+
+wav:motion-works skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Motion works"@en,
+        "Minuterie (rouage)"@fr .
+
+wav:motor-organ skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Motor organ"@en,
+        "Organe moteur"@fr .
+
+wav:movement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:movement-module skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Module"@en,
+        "Module"@fr .
+
+wav:nivachoc skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Nivachoc"@en,
+        "Nivachoc"@fr .
+
+wav:novodiac skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Novodiac"@en,
+        "Novodiac"@fr .
+
+wav:open-face-case skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Open-face case"@en,
+        "Boîte lépine"@fr .
+
+wav:oscillating-pinion skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Oscillating pinion"@en,
+        "Pignon oscillant"@fr .
+
+wav:pallet-fork skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pallet fork"@en,
+        "Ancre"@fr .
+
+wav:pallet-pin skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pallet pin"@en,
+        "Cheville d'ancre"@fr .
+
+wav:pallet-stone skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pallet stone"@en,
+        "Palette"@fr .
+
+wav:parashock skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Parashock"@en,
+        "Parashock"@fr .
+
+wav:pare-chute skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pare-chute"@en,
+        "Pare-chute"@fr .
+
+wav:pendant skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pendant"@en,
+        "Pendant"@fr .
+
+wav:perpetual-calendar-cam skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Perpetual calendar cam"@en,
+        "Came de quantième perpétuel"@fr .
+
+wav:pin-pallet-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pin-pallet escapement"@en,
+        "Échappement à chevilles"@fr .
+
+wav:pocket-watch-case skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pocket-watch case"@en,
+        "Boîte de montre de poche"@fr .
+
+wav:power-reserve-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Power reserve hand"@en,
+        "Aiguille de réserve de marche"@fr .
+
+wav:primary-cell skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Primary cell"@en,
+        "Pile"@fr .
+
+wav:pusher skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pusher"@en,
+        "Poussoir"@fr .
+
+wav:quarter-snail skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Quarter snail"@en,
+        "Limaçon des quarts"@fr .
+
+wav:quartz-resonator skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Quartz resonator"@en,
+        "Résonateur à quartz"@fr .
+
+wav:quick-release-spring-bars skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Quick-release spring bars"@en,
+        "Barrettes à dégagement rapide"@fr .
+
+wav:ratchet-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Ratchet wheel"@en,
+        "Rochet"@fr .
+
+wav:regulating-organ skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Regulating organ"@en,
+        "Organe réglant"@fr .
+
+wav:regulator-index skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Regulator index"@en,
+        "Raquette"@fr .
+
+wav:removable-spring-bars skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Spring bars"@en,
+        "Barrettes à ressort"@fr .
+
+wav:reset-hammer skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Reset hammer"@en,
+        "Marteau de remise à zéro"@fr .
+
+wav:reverser skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Reverser"@en,
+        "Inverseur"@fr .
+
+wav:roller skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Roller"@en,
+        "Plateau"@fr .
+
+wav:rotor skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Oscillating weight"@en,
+        "Masse oscillante"@fr .
+
+wav:scales-and-graduations skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr .
+
+wav:second-time-zone-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Second time zone hand"@en,
+        "Aiguille de second fuseau"@fr .
+
+wav:setting-lever skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Setting lever"@en,
+        "Tirette"@fr .
+
+wav:setting-mechanism skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hand-setting mechanism"@en,
+        "Mécanisme de mise à l'heure"@fr .
+
+wav:setting-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Setting wheel"@en,
+        "Renvoi"@fr .
+
+wav:shock-absorber skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+
+wav:sliding-pinion skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Sliding pinion"@en,
+        "Pignon coulant"@fr .
+
+wav:slipping-bridle skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Slipping spring"@en,
+        "Bride glissante"@fr .
+
+wav:small-seconds-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Small seconds hand"@en,
+        "Aiguille de petite seconde"@fr .
+
+wav:soft-iron-cage skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Soft-iron inner case"@en,
+        "Calotte antimagnétique"@fr .
+
+wav:solar-cell skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Solar cell"@en,
+        "Cellule solaire"@fr .
+
+wav:split-seconds-hand skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Split-seconds hand"@en,
+        "Aiguille de rattrapante"@fr .
+
+wav:star-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Star wheel"@en,
+        "Étoile"@fr .
+
+wav:stepping-motor skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Stepping motor"@en,
+        "Moteur pas à pas"@fr .
+
+wav:stop-seconds-mechanism skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Stop-seconds mechanism"@en,
+        "Stop-seconde"@fr .
+
+wav:strap-attachment skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Strap attachment"@en,
+        "Attache du bracelet"@fr .
+
+wav:strap-bars skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Strap bars"@en,
+        "Barrettes"@fr .
+
+wav:striking-hammer skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Striking hammer"@en,
+        "Marteau de sonnerie"@fr .
+
+wav:striking-mechanism skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Striking mechanism"@en,
+        "Mécanisme de sonnerie"@fr .
+
+wav:striking-rack skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Striking rack"@en,
+        "Râteau de sonnerie"@fr .
+
+wav:striking-snail skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Striking snail"@en,
+        "Limaçon de sonnerie"@fr .
+
+wav:stud skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Stud"@en,
+        "Piton"@fr .
+
+wav:subdial skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Sub-dial"@en,
+        "Cadran auxiliaire"@fr .
+
+wav:surprise-piece skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Surprise piece"@en,
+        "Surprise"@fr .
+
+wav:swiss-lever-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Swiss lever escapement"@en,
+        "Échappement à ancre suisse"@fr .
+
+wav:third-wheel skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Third wheel"@en,
+        "Roue moyenne"@fr .
+
+wav:three-quarter-plate skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Three-quarter plate"@en,
+        "Platine trois-quarts"@fr .
+
+wav:tourbillon-bridge skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Tourbillon bridge"@en,
+        "Pont de tourbillon"@fr .
+
+wav:tourbillon-carriage skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Tourbillon carriage"@en,
+        "Cage de tourbillon"@fr .
+
+wav:tri-synchro-regulator skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Tri-synchro regulator"@en,
+        "Régulateur Tri-synchro"@fr .
+
+wav:tuning-fork skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Tuning fork"@en,
+        "Diapason"@fr .
+
+wav:verge skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Verge"@en,
+        "Verge"@fr .
+
+wav:verge-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Verge escapement"@en,
+        "Échappement à verge"@fr .
+
+wav:vertical-clutch skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Vertical clutch"@en,
+        "Embrayage vertical"@fr .
+
+wav:virgule-escapement skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Virgule escapement"@en,
+        "Échappement à virgule"@fr .
+
+wav:winding-mechanism skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Winding mechanism"@en,
+        "Mécanisme de remontage"@fr .
+
+wav:winding-pinion skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Winding pinion"@en,
+        "Pignon de remontoir"@fr .
+
+wav:winding-stem skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Winding stem"@en,
+        "Tige de remontoir"@fr .
+
+wav:wire-lugs skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Wire lugs"@en,
+        "Anses à fil"@fr .
+
+wav:yoke skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Yoke"@en,
+        "Bascule"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:watch skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Watch"@en,
+        "Montre"@fr ;
+    skos:topConceptOf wav:watch-parts .
+
+wav:watch-parts a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:watch ;
+    skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr ;
+    skos:scopeNote "Thesaurus of the parts and organs of the watch, from the external parts to the movement. It starts from the watch and descends by two relations: the part (the bezel is a part of the case) and the kind (the lever escapement is a kind of escapement). It names kinds of parts, not particular parts. A part enters it when three conditions are met: it has an attested name; it is generic, that is, found in the watches of several independent houses or given by the Berner dictionary as a term of its own; and something is stated of it: a facet or a complication is about it, it distinguishes two concepts of the vocabulary, the definition or the note of its whole, or of the complication it serves, names it as a constituent part, descriptions of watches record its presence, or a reuser has asked for it. Fixing parts and return parts (screws, pins, return springs) enter only for one of the first two of these reasons. The thesaurus therefore stops at the parts and mechanisms that a dictionary of horology names: it goes down neither to supplies that have no use in the vocabulary, nor to the dimensions of a part, nor to parts peculiar to one calibre. Two properties take their values from this scheme: 'part type', to state what kind of part a component is (alternative value: only one per component, the most specific), and 'has part of type', to state that a type of watch, a calibre or a component includes a part of that kind, without describing it (cumulative values). The 'about part' annotation also points to it, to tie a class, a property, a scheme or a concept to the part it describes. Some concepts also belong to a facet scheme (escapements, energy sources, time bases, chronograph couplings…): the same value then names the part and characterises the calibre or the case fitted with it."@en,
+        "Thésaurus des pièces et des organes de la montre, de l'habillage au mouvement. Il part de la montre et descend par deux relations : la partie (la lunette est une partie de la boîte) et la sorte (l'échappement à ancre est une sorte d'échappement). Il nomme des sortes de pièces, non des pièces particulières. Une pièce y entre quand trois conditions sont réunies : elle a un nom attesté ; elle est générique, c'est-à-dire qu'on la rencontre dans les montres de plusieurs maisons indépendantes ou que le Berner en fait un terme à part entière ; et quelque chose se dit d'elle : une facette ou une complication porte sur elle, elle distingue deux concepts du vocabulaire, la définition ou la note de son tout, ou de la complication qu'elle sert, la nomme comme partie constitutive, des descriptions de montres relèvent sa présence, ou un réutilisateur l'a demandée. Les pièces de fixation et de rappel (vis, goupilles, ressorts de rappel) n'y entrent que pour l'une des deux premières de ces raisons. Le thésaurus s'arrête donc aux pièces et aux mécanismes qu'un dictionnaire d'horlogerie nomme : il ne descend ni aux fournitures sans emploi dans le vocabulaire, ni aux cotes d'une pièce, ni aux pièces propres à un calibre. Deux propriétés y prennent leurs valeurs : « type de composant », pour dire quelle sorte de pièce est un composant (valeur alternative : une seule par composant, la plus précise), et « comporte une pièce de type », pour dire qu'un type de montre, un calibre ou un composant comporte une pièce de cette sorte, sans la décrire (valeurs cumulatives). L'annotation « porte sur la pièce » y renvoie aussi, pour relier une classe, une propriété, un schéma ou un concept à la pièce qu'il décrit. Certains concepts appartiennent en outre à un schéma de facette (échappements, sources d'énergie, bases de temps, embrayages de chronographe…) : la même valeur nomme alors la pièce et caractérise le calibre ou la boîte qui en est équipé."@fr .
+

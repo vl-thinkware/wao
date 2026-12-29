@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:alpha-hands",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alpha hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles alpha"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:lance-hands"
+      }
+    },
+    {
+      "@id": "wav:lance-hands",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/glashutte-original-senator-excellence-perpetual-calendar-bucherer-blue-editions-price/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/hands-time-guide-names-used-watch-hands"
+        },
+        {
+          "@id": "https://monochrome-watches.com/moritz-grossmann-corner-stone-jade-dial-green-stainless-steel-introducing-price/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/tutima-patria-steel-blue-enamel-dial-hands-on-review-price/"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V4_N9_A_Show_of_Hands.pdf"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-hand-style-guide-watch-education/"
+        },
+        {
+          "@id": "https://www.chronotempus.com/4-nouvelles-marques-a-decouvrir-a-gwd-2025/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-with-the-revamped-tissot-chemin-des-tourelles-collection/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/styles-of-watch-hands-and-who-does-them-best-part-one/"
+        },
+        {
+          "@id": "https://www.gphg.org/en/watches/hamatic-vintage-gold-hands"
+        },
+        {
+          "@id": "https://www.themodestman.com/types-of-watch-hands"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Hands whose body, borne by a narrow stem, tapers to the tip like the head of a lance."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles dont le corps, porté par une tige étroite, s'effile jusqu'à la pointe comme un fer de lance."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "No source read gives a difference from alpha hands that can be read on a watch; whether they are two shapes is not settled."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aucune source lue ne donne avec les aiguilles alpha une différence qui se lise sur une montre ; qu'il s'agisse de deux formes n'est pas établi."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lance hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles lance"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:alpha-hands"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The sources disagree: two give 'lance' as another name for alpha hands; one says that lance hands are thinner, another that their width is more even. The name is given to hands that also meet the definition of alpha hands (Glashütte Original Senator Excellence, Tissot Chemin des Tourelles) and to hands whose body begins only after a long stem, towards the middle of the hand (Tutima Patria, Moritz Grossmann Corner Stone)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les sources ne s'accordent pas : deux donnent « lance » pour un autre nom des aiguilles alpha ; une dit les aiguilles lance plus minces, une autre de largeur plus égale. Le nom est donné à des aiguilles qui répondent aussi à la définition des aiguilles alpha (Glashütte Original Senator Excellence, Tissot Chemin des Tourelles) et à d'autres dont le corps ne commence qu'après une longue tige, vers le milieu de l'aiguille (Tutima Patria, Moritz Grossmann Corner Stone)."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:hand-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:lance-hands"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles d'aiguilles"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

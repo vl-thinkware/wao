@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:colourScheme rdfs:label "colour scheme"@en,
+        "combinaison de couleurs"@fr ;
+    wao:valueScheme wav:colour-schemes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:black-and-gold-dial skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Black and gold"@en,
+        "Noir et or"@fr ;
+    skos:topConceptOf wav:colour-schemes .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:gradient-dial skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Gradient"@en,
+        "Dégradé"@fr ;
+    skos:topConceptOf wav:colour-schemes .
+
+wav:panda-dial skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Panda"@en,
+        "Panda"@fr ;
+    skos:topConceptOf wav:colour-schemes .
+
+wav:reverse-panda-dial skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Reverse panda"@en,
+        "Panda inversé"@fr ;
+    skos:topConceptOf wav:colour-schemes .
+
+wav:colour-schemes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:black-and-gold-dial,
+        wav:gradient-dial,
+        wav:panda-dial,
+        wav:reverse-panda-dial ;
+    skos:prefLabel "Colour schemes"@en,
+        "Combinaisons de couleurs"@fr ;
+    skos:scopeNote "Classifies the colour combinations of a dial that have a name: panda, reverse panda, black and gold, gradient. A named combination states of the whole dial what would otherwise be described zone by zone (sub-dials, minute track), on components of their own. A single colour belongs to the 'Colours' scheme. The 'colour scheme' property takes its values from this scheme. Mixed reading: a gradient, which states the variation of the background, may combine with a value that states the contrast between the background and its zones (panda, reverse panda, black and gold); panda, whose background is light, excludes reverse panda, its inverse, and black and gold, whose background is black."@en,
+        "Classe les combinaisons de couleurs d'un cadran qui ont un nom : panda, panda inversé, noir et or, dégradé. Une combinaison nommée dit du cadran entier ce qui se décrirait autrement zone par zone (cadrans auxiliaires, minuterie), sur des composants à part. Une couleur simple relève du schéma « Couleurs ». La propriété « combinaison de couleurs » y prend ses valeurs. Lecture mixte : un dégradé, qui dit la variation du fond, peut se combiner avec une valeur qui dit le contraste entre le fond et ses zones (panda, panda inversé, noir et or) ; panda, dont le fond est clair, exclut panda inversé, son inverse, et noir et or, dont le fond est noir."@fr ;
+    wao:aboutPart wav:dial .
+

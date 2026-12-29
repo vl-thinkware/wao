@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-caseback-edges">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Collection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/bevelled-caseback"/>
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/single-bevel-caseback"/>
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/stepped-caseback"/>
+    <skos:prefLabel xml:lang="en">Edge of the caseback: single bevel or stepped bevels</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bord du fond : simple biseau ou biseaux en escalier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stepped-caseback">
+    <skos:prefLabel xml:lang="en">Stepped caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond à biseaux en escalier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#casebackProfile">
+    <rdfs:label xml:lang="en">caseback profile</rdfs:label>
+    <rdfs:label xml:lang="fr">profil du fond</rdfs:label>
+    <wao:exclusiveValues rdf:resource="https://w3id.org/wao/vocab/exclusive-caseback-edges"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#exclusiveValues">
+    <rdfs:label xml:lang="en">mutually exclusive values</rdfs:label>
+    <rdfs:label xml:lang="fr">valeurs qui s'excluent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/single-bevel-caseback">
+    <skos:prefLabel xml:lang="en">Single-bevel caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond à simple biseau</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bevelled-caseback">
+    <skos:prefLabel xml:lang="en">Bevelled caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond à biseau</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

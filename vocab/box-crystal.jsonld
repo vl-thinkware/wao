@@ -1,0 +1,178 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crystal-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:box-crystal"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes de glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cheve-crystal",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chevé crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace chevée"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:box-crystal"
+      }
+    },
+    {
+      "@id": "wav:box-crystal",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://diywatch.club/en/blog/what-is-top-hat-sapphire-crystal"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/innovation-and-technology/glass-box-crystals-crystals-have-it-covered-26024.html"
+        },
+        {
+          "@id": "https://fr.worldtempus.com/article/montres/innovation-et-technique/verre-glassbox-sous-un-petit-dome-26024.html"
+        },
+        {
+          "@id": "https://horopedia.org/fr/glaces/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/elka-watch-co-launches-a-vintage-looking-series-with-the-tour-des-chavannes/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"
+        },
+        {
+          "@id": "https://passion-horlogere.com/raymond-weil-presente-une-montre-millesime-en-edition-limitee-largo-winch/"
+        },
+        {
+          "@id": "https://www.gphg.org/en/watches/elka-x-02"
+        },
+        {
+          "@id": "https://www.watchgecko.com/blogs/magazine/watch-crystals-clearly-an-interesting-subject-1"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "box-shaped crystal"
+        },
+        {
+          "@language": "en",
+          "@value": "glass box"
+        },
+        {
+          "@language": "en",
+          "@value": "top-hat crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "glassbox"
+        },
+        {
+          "@language": "fr",
+          "@value": "verre cheminée"
+        },
+        {
+          "@language": "fr",
+          "@value": "verre glassbox"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crystal whose side, often straight, stands above the bezel as a wall, like the lid of a box; its top may be domed and its upper edge rounded."
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace dont le flanc, souvent droit, se dresse au-dessus de la lunette comme le couvercle d'une boîte ; le dessus peut être bombé et l'arête supérieure arrondie."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Whether the box crystal and the chevé crystal are two shapes is not settled. 'Verre cheminée' was read in one source only, WorldTempus, which also writes 'verres cheminée, ou chevés'; its English text has 'top-hat or concave profiles' there."
+        },
+        {
+          "@language": "fr",
+          "@value": "Que la glace « glassbox » et la glace chevée soient deux formes n'est pas établi. « Verre cheminée » n'a été lu que dans une source, WorldTempus, qui écrit aussi « verres cheminée, ou chevés » ; son texte anglais porte à cet endroit « top-hat or concave profiles »."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Box crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace « glassbox »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:cheve-crystal"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The curve of a domed crystal runs down to the bezel; the box crystal has a wall there. The chevé crystal is defined by its rounded edge; the upper edge of a box crystal may be rounded too, and both names are given to the crystals of the Elka watches. No source read says how the two differ."
+        },
+        {
+          "@language": "fr",
+          "@value": "La courbe d'une glace bombée descend jusqu'à la lunette ; la glace « glassbox » y présente un flanc dressé. La glace chevée se définit par son bord arrondi ; l'arête supérieure d'une glace « glassbox » peut l'être aussi, et les deux noms sont donnés aux glaces des montres Elka. Aucune source lue ne dit en quoi les deux diffèrent."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-bezel-makes skos:member wav:smooth-bezel ;
+    skos:prefLabel "Make of the bezel: smooth or fluted"@en,
+        "Façon de la lunette : lisse ou cannelée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bezel-types skos:hasTopConcept wav:smooth-bezel ;
+    skos:prefLabel "Bezel types"@en,
+        "Types de lunette"@fr .
+
+wav:smooth-bezel a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-rolex-day-date-1956-present-president-watch-in-depth-review/>,
+        <https://passion-horlogere.com/rolex-day-date-40/>,
+        <https://www.lesrhabilleurs.com/2018/11/lunettes-rolex-datejust/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "domed bezel"@en ;
+    skos:definition "Plain bezel with neither decoration nor scale, simply framing the crystal."@en,
+        "Lunette sans décor ni graduation, qui encadre simplement la glace."@fr ;
+    skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Smooth bezel"@en,
+        "Lunette lisse"@fr ;
+    skos:scopeNote "Includes the smooth bezel with a domed profile, which one maker's catalogue names separately ('domed bezel'): the doming does not make it another kind."@en,
+        "Comprend la lunette lisse au profil bombé, que le catalogue d'une maison nomme à part (« domed bezel ») : le bombé n'en fait pas une autre sorte."@fr ;
+    skos:topConceptOf wav:bezel-types .
+

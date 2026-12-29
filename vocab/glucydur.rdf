@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/glucydur">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 351</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 464</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 956</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://deployant.com/review-iwc-da-vinci-perpetual-calendar-chronograph/"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=351&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=464&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=956&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/balancier/"/>
+    <dcterms:source rdf:resource="https://vintagewatchstraps.com/blogglucydurbalances.php"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Glucidur</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Glucidur</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>
+    <skos:definition xml:lang="en">A named kind of beryllium copper (beryllium bronze), hardened by heat treatment, hard and non-magnetic, used for monometallic balances.</skos:definition>
+    <skos:definition xml:lang="fr">Sorte nommée de cuproberyllium (bronze au béryllium), durci par traitement thermique, dur et amagnétique, dont on fait des balanciers monométalliques.</skos:definition>
+    <skos:historyNote xml:lang="en">The name comes from 'glucinium', an old name for beryllium, and 'dur', for durable. According to D. Boettcher (VintageWatchstraps), beryllium copper was invented in the 1920s by the metallurgists Georg Masing and Otto Dahl at Siemens &amp; Halske.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le nom vient de « glucinium », ancien nom du béryllium, et de « dur », pour durable. Selon D. Boettcher (VintageWatchstraps), le cuproberyllium a été inventé dans les années 1920 par les métallurgistes Georg Masing et Otto Dahl, chez Siemens &amp; Halske.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Glucydur</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glucydur</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/bronze"/>
+    <skos:scopeNote xml:lang="en">The Berner dictionary spells it 'Glucidur'. A Glucydur balance is ordinarily paired with a self-compensating balance spring.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner écrit « Glucidur ». Le balancier en Glucydur s'associe d'ordinaire à un spiral autocompensateur.</skos:scopeNote>
+    <wao:tradeName>Glucydur</wao:tradeName>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-materials">
+    <skos:prefLabel xml:lang="en">Movement alloys and materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages et matériaux du mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bronze">
+    <skos:prefLabel xml:lang="en">Bronze</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bronze</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/glucydur"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

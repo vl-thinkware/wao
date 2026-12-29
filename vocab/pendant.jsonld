@@ -1,0 +1,127 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-tube",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown tube"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tube de couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pocket-watch-case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pocket-watch case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pendant",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2505",
+        "Berner, éd. FH, entrée 3043",
+        "Berner, éd. FH, entrée 397"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2505&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:pocket-watch-case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "On a pocket-watch case, the part made up of a pipe, a neck and a head and soldered to the middle at twelve or three o'clock: the winding stem is housed in it with its crown, and the bow is attached to it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sur une boîte de montre de poche, pièce formée d'un tube, d'un col et d'une tête, soudée à la carrure à midi ou à trois heures : la tige de remontoir y est logée avec sa couronne, et la bélière s'y accroche."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pendant"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pendant"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crown-tube"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

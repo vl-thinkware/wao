@@ -1,0 +1,171 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:straight-satin-finish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1024",
+        "Berner, éd. FH, entrée 1433",
+        "Berner, éd. FH, entrée 3031",
+        "Berner, éd. FH, entrée 3336"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1024&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1433&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3336&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/innovation-and-technology/satin-finishing-brushing-up-on-the-satin-finish-18846.html"
+        },
+        {
+          "@id": "https://horopedia.org/fr/satinage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/richard-mille-rm-63-02-world-timer-automatic-price/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/introducing-bucherers-masterworks/"
+        },
+        {
+          "@id": "https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"
+        },
+        {
+          "@id": "https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing"
+        },
+        {
+          "@id": "https://www.patek.com/fr/manufacture/artisans-du-temps/finitions-manuelles"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "linear brushing"
+        },
+        {
+          "@language": "en",
+          "@value": "straight graining"
+        },
+        {
+          "@language": "fr",
+          "@value": "adouci droit"
+        },
+        {
+          "@language": "fr",
+          "@value": "satinage droit"
+        },
+        {
+          "@language": "fr",
+          "@value": "traits tirés"
+        },
+        {
+          "@language": "fr",
+          "@value": "étirage"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:satin-finish"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Satin finish whose lines are straight and parallel, drawn in a single direction, often along the length of the part."
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné dont les traits sont droits et parallèles, tirés dans une même direction, souvent celle de la longueur de la pièce."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Straight satin finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné droit"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "On the tops and flanks of the steel parts of the movement (springs, levers, jumpers) and on the outline of bridges, the French speaks of drawing the lines or the flanks; on a case, a bracelet or a dial, of a vertical or horizontal satin or brushed finish."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sur le dessus et les flancs des pièces d'acier du mouvement (ressorts, bascules, sautoirs) et sur le contour des ponts, on parle d'étirer les traits ou les flancs ; sur une boîte, un bracelet ou un cadran, de satiné ou de brossé vertical ou horizontal."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:satin-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Satin finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné"
+        }
+      ]
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

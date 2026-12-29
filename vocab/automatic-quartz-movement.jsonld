@@ -1,0 +1,206 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:quartz-resonator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz resonator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Résonateur à quartz"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz"
+        }
+      ]
+    },
+    {
+      "@id": "wav:automatic-quartz-movement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2181",
+        "Berner, éd. FH, entrée 273",
+        "Berner, éd. FH, entrée 52"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=273&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=273&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=fr"
+        },
+        {
+          "@id": "https://mensflair.com/best-kinetic-watches/"
+        },
+        {
+          "@id": "https://www.seikowatches.com/us-en/customerservice/faq/general-information-5"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:quartz-movement"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A quartz movement whose accumulator is recharged by a generator, driven by an oscillating weight that the wearer's movements set in motion."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz dont l'accumulateur est rechargé par une génératrice, qu'entraîne une masse oscillante mue par les gestes du porteur."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary: Seiko AGS (1988), later Kinetic; ETA Autoquartz (1996)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner : Seiko AGS (1988), devenu Kinetic ; ETA Autoquartz (1996)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique à quartz"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The criterion lies in the generator combined with the accumulator; the Berner dictionary calls such a calibre a hybrid. It is not an 'Automatic movement', which names the mechanical movement only."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le critère tient à la génératrice jointe à l'accumulateur ; le Berner qualifie un tel calibre d'hybride. Ce n'est pas un « Mouvement automatique », nom du seul mouvement mécanique."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:definingValue": [
+        {
+          "@id": "wav:battery"
+        },
+        {
+          "@id": "wav:generator"
+        },
+        {
+          "@id": "wav:quartz-resonator"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:generator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Generator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Génératrice"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:battery",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Battery or accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile ou accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:lug"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wao:lugShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "lug shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme des cornes"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:lug"
+      }
+    },
+    {
+      "@id": "wav:strap-attachment",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachment"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attache du bracelet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:lug"
+      }
+    },
+    {
+      "@id": "wav:flat-lugs",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lug"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flat lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anses plates"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lug",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 146",
+        "Berner, éd. FH, entrée 852"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=146&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=852&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:middle-case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "horn"
+        },
+        {
+          "@language": "fr",
+          "@value": "anse"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Projection of the case; the strap or bracelet is attached between two lugs, and a case usually has two at each end of the middle. It is made in one piece with the middle or soldered onto it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Saillie de la boîte ; le bracelet s'attache entre deux cornes, et une boîte en a d'ordinaire deux à chaque extrémité de la carrure. Elle est faite d'une pièce avec la carrure ou soudée sur elle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug"
+        },
+        {
+          "@language": "fr",
+          "@value": "Corne"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary has two entries: 'corne' (horn), for the part whose outline matches that of the middle, and 'anse' (lug), for the part, of wire or flat, that is most often soldered on. Both words are used here for the same part."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner a deux entrées : « corne », pour la pièce dont le dessin suit celui de la carrure, et « anse », pour celle, à fil ou plate, que l'on rapporte le plus souvent par soudure. Les deux mots s'emploient ici pour la même pièce."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:wire-lugs",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lug"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wire lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anses à fil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:middle-case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Middle case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carrure"
+        }
+      ]
+    },
+    {
+      "@id": "wao:lugToLugLengthMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "lug-to-lug length (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "longueur de corne à corne (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:lug"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

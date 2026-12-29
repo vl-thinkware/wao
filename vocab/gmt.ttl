@@ -1,0 +1,58 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:24-hour-scale skos:prefLabel "24-hour scale"@en,
+        "Échelle de 24 heures"@fr ;
+    skos:related wav:gmt .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:geographic-complications skos:prefLabel "Geographic complications"@en,
+        "Complications géographiques"@fr .
+
+wav:gmt a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1631",
+        "Berner, éd. FH, entrée 1689" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1631&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1689&lang=fr>,
+        <https://monochrome-watches.com/glossary/dual-time/>,
+        <https://monochrome-watches.com/glossary/gmt/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Dual time"@en,
+        "GMT"@en,
+        "Second time zone"@en,
+        "Time zone function"@en,
+        "UTC"@en,
+        "Fonction fuseau horaire"@fr,
+        "GMT"@fr,
+        "Second fuseau horaire"@fr ;
+    skos:broader wav:geographic-complications ;
+    skos:definition "Indication of the time in a second time zone, usually by an additional hand; watchmaking usage calls it the ‘GMT function’, sometimes ‘UTC’, whatever zone is shown."@en,
+        "Indication de l'heure d'un second fuseau horaire, le plus souvent par une aiguille supplémentaire ; l'usage horloger la nomme « fonction GMT », parfois « UTC », quel que soit le fuseau affiché."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "GMT function"@en,
+        "Fonction GMT"@fr ;
+    skos:scopeNote "The Berner dictionary calls ‘time zone function’ the device that shows the time on another meridian and ‘GMT function’ the function of a second time zone; GMT properly denotes Greenwich Mean Time, not the zone shown. The time in all zones at once is stated by world time."@en,
+        "Le Berner nomme « fonction fuseau horaire » le dispositif qui affiche l'heure d'un autre méridien et « fonction GMT » la fonction d'un second fuseau ; GMT désigne en propre le temps moyen de Greenwich, non le fuseau affiché. L'heure de tous les fuseaux à la fois se dit par l'heure universelle."@fr ;
+    wao:aboutPart wav:second-time-zone-hand .
+
+wav:second-time-zone-hand skos:prefLabel "Second time zone hand"@en,
+        "Aiguille de second fuseau"@fr .
+

@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:arabic-3-6-9-numerals",
+      "skos:broader": {
+        "@id": "wav:arabic-numerals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Arabic numerals at 3, 6 and 9"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres arabes à 3, 6 et 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:arabic-numerals",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 657",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=657&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/tbt-glycine-airman-special/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/the-very-first-watch-for-astronauts-lecoultre-24-hours/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Hours marked with the everyday numerals (0 to 9), whether the dial runs through twelve or twenty-four hours, and whether every hour is numbered or only some of them."
+        },
+        {
+          "@language": "fr",
+          "@value": "Heures marquées avec les chiffres de la numération courante (0 à 9), que le cadran fasse le tour de douze ou de vingt-quatre heures, et que toutes les heures soient chiffrées ou une partie seulement."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "LeCoultre 24 Hours of the Mercury astronauts: 24-hour dial with white painted Arabic numerals at the even hours (Fratello)."
+        },
+        {
+          "@language": "fr",
+          "@value": "LeCoultre 24 Hours des astronautes du programme Mercury : cadran de 24 heures à chiffres arabes peints en blanc aux heures paires (Fratello)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Arabic numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres arabes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:numeral-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:numeral-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:arabic-numerals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Numeral styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de chiffres"
+        }
+      ]
+    },
+    {
+      "@id": "wav:breguet-numerals",
+      "skos:broader": {
+        "@id": "wav:arabic-numerals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Breguet numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres Breguet"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

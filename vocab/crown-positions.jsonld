@@ -1,0 +1,339 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-on-the-left",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown on the left"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à gauche"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wav:crown-at-6",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 6 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 6 h"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-at-2",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 2 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 2 h"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wav:crown-at-11",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 11 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 11 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-positions",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:crown-at-1"
+        },
+        {
+          "@id": "wav:crown-at-12"
+        },
+        {
+          "@id": "wav:crown-at-2"
+        },
+        {
+          "@id": "wav:crown-at-3"
+        },
+        {
+          "@id": "wav:crown-at-4"
+        },
+        {
+          "@id": "wav:crown-at-6"
+        },
+        {
+          "@id": "wav:crown-on-the-left"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Positions de la couronne"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the positions of the crown on the case, given by the hour: at 1, 2, 3, 4, 6, 8, 9, 10, 11 or 12 o'clock. The hours are counted on the case seen from the front, as on a twelve-hour dial, whatever the numerals of the dial: twelve o'clock is the top of the case, three o'clock its right-hand side, six o'clock the bottom, nine o'clock its left-hand side. On a wristwatch, the top is one of the two ends where the strap or the bracelet is attached, the one nearer to the top of the dial; when the dial is turned by exactly a quarter, it is the end that leaves the top of the dial on the right. On a watch without a strap, such as a pocket watch, the top is that of the dial: the crown is at 12 o'clock on an open-face watch and at 3 on a hunter. The top of the dial is where the minute hand points at the full hour or, without a minute hand, the top of the dial as it is read. On most watches the case and the dial have the same top, and the position is the hour of the dial opposite. On a driver's watch whose dial is turned in the case they have not: a crown in the upper right-hand corner of the case is at 1 o'clock, even if the twelve of the dial faces it. The position is that of the nearest hour; exactly half-way between two hours, it is that of the hour nearer to twelve. The positions at 8, 9, 10 and 11 o'clock are the kinds of 'Crown on the left', which states the left-hand side of the case without the hour; no value states the right-hand side in the same way. The list is open and is not completed by symmetry: a position enters it when a source shows, unambiguously, a watch that has it; a position not yet listed (for example 5 or 7 o'clock) is not ruled out. The 'crown position' property takes its values from this scheme. Alternative value: only one per crown, the most specific; on a watch with several crowns, each has its own."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les positions de la couronne sur la boîte, données par l'heure : à 1 h, 2 h, 3 h, 4 h, 6 h, 8 h, 9 h, 10 h, 11 h ou 12 h. Les heures se comptent sur la boîte vue de face, comme sur un cadran de douze heures, quels que soient les chiffres du cadran : 12 h est le haut de la boîte, 3 h son côté droit, 6 h le bas, 9 h son côté gauche. Sur une montre-bracelet, le haut est l'une des deux extrémités où s'attache le bracelet, la plus proche du haut du cadran ; quand le cadran est tourné d'un quart de tour exactement, c'est celle qui laisse le haut du cadran à droite. Sur une montre sans bracelet, comme la montre de poche, le haut est celui du cadran : la couronne est à 12 h sur une lépine et à 3 h sur une savonnette. Le haut du cadran est la direction où pointe l'aiguille des minutes à l'heure pleine ou, sans aiguille des minutes, le haut du cadran tel qu'il se lit. Sur la plupart des montres, la boîte et le cadran ont le même haut, et la position est l'heure du cadran en regard. Sur une montre de conducteur dont le cadran est tourné dans la boîte, ce n'est pas le cas : une couronne placée dans l'angle supérieur droit de la boîte est à 1 h, même si le midi du cadran est en face d'elle. La position est celle de l'heure la plus proche ; exactement à mi-chemin entre deux heures, c'est celle de l'heure la plus proche de midi. Les positions à 8 h, 9 h, 10 h et 11 h sont les sortes de « Couronne à gauche », qui dit le côté gauche de la boîte sans l'heure ; aucune valeur ne dit de même le côté droit. La liste est ouverte et ne se complète pas par symétrie : une position y entre quand une source montre, sans équivoque, une montre qui la porte ; une position qui n'y figure pas encore (par exemple 5 h ou 7 h) n'est pas exclue. La propriété « position de la couronne » y prend ses valeurs. Valeur alternative : une seule par couronne, la plus précise ; sur une montre à plusieurs couronnes, chacune a la sienne."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:crown"
+      }
+    },
+    {
+      "@id": "wav:crown-at-4",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 4 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 4 h"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wav:crown-at-12",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 12 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 12 h"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wav:crown",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wao:crownPosition",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "crown position"
+        },
+        {
+          "@language": "fr",
+          "@value": "position de la couronne"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wav:crown-at-1",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 1 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 1 h"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wav:crown-at-10",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 10 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 10 h"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-at-8",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 8 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 8 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-at-3",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 3 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 3 h"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      }
+    },
+    {
+      "@id": "wav:crown-at-9",
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

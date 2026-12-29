@@ -1,0 +1,121 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:dial-profiles",
+      "skos:hasTopConcept": {
+        "@id": "wav:sandwich-dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sandwich-dial",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://www.chronotempus.com/quest-ce-quun-cadran-sandwich-dans-une-montre/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/watches-pencils-8-sandwich-dial-in-depth/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Dial made of two stacked discs: the lower one carries the luminous compound, the upper one is cut out in the shape of the numerals and markers, which show it in recess."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran fait de deux disques superposés : celui du dessous porte la matière luminescente, celui du dessus est découpé à la forme des chiffres et des index, qui la laissent voir en creux."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Panerai Radiomir."
+        },
+        {
+          "@language": "fr",
+          "@value": "Panerai Radiomir."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sandwich dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran sandwich"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:cut-out-marking"
+      },
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:cut-out-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cut out"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ajouré"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:sandwich-dial"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

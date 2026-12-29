@@ -1,0 +1,257 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:time-bases",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Time bases"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bases de temps"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:regulating-organ"
+      }
+    },
+    {
+      "@id": "wav:regulating-organ",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2414",
+        "Berner, éd. FH, entrée 2875",
+        "Berner, éd. FH, entrée 2919"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2919&lang=fr"
+        },
+        {
+          "@id": "https://www.montres-passion.fr/emera-sentinel-sv1-titane/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "time base"
+        },
+        {
+          "@language": "fr",
+          "@value": "base de temps"
+        },
+        {
+          "@language": "fr",
+          "@value": "organe régulateur"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The organ whose oscillations, of stable period, divide time and set the rate of the watch: a mechanical oscillator (most often the balance and balance spring; the pendulum in a clock), a tuning fork or a quartz resonator."
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe dont les oscillations, de période stable, divisent le temps et fixent la marche de la montre : oscillateur mécanique (le balancier-spiral le plus souvent ; le pendule dans une horloge), diapason ou résonateur à quartz."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe réglant"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:quartz-resonator",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:regulating-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz resonator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Résonateur à quartz"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-oscillator",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:regulating-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical oscillator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Oscillateur mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wao:frequencyHz",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "oscillator frequency (Hz)"
+        },
+        {
+          "@language": "fr",
+          "@value": "fréquence de l'oscillateur (Hz)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:regulating-organ"
+      }
+    },
+    {
+      "@id": "wav:tuning-fork",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:regulating-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tuning fork"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diapason"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:timeBase",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "time base"
+        },
+        {
+          "@language": "fr",
+          "@value": "base de temps"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:regulating-organ"
+      }
+    },
+    {
+      "@id": "wao:frequencyVph",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "frequency (vph)"
+        },
+        {
+          "@language": "fr",
+          "@value": "fréquence (alt/h)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:regulating-organ"
+      }
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pink-gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pink gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or rose"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:14k-gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:14k-pink-gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2405",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr"
+        },
+        {
+          "@id": "https://magmontres.fr/histoire-quantieme-complet/"
+        },
+        {
+          "@id": "https://www.europastar.com/the-watch-files/watch-collectors/1004093669-what-is-your-horological-golden-age.html"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/public-service-announcement-save-the-vintage-gold-watches/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "14K rose gold"
+      },
+      "skos:broader": [
+        {
+          "@id": "wav:14k-gold"
+        },
+        {
+          "@id": "wav:pink-gold"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A 14-carat gold alloy (585 parts per thousand) of pink to red colour."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage d'or à 14 carats (585 millièmes), d'une couleur qui va du rose au rouge."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The English label is composed on those of '14-carat gold' and 'Pink gold': the sources read say '14k rose gold'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé anglais est composé sur ceux de « 14-carat gold » et de « Pink gold » : les sources lues disent « 14k rose gold »."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat pink gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or rose 14 carats"
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

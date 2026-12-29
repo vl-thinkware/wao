@@ -1,0 +1,222 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:foudroyante",
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Foudroyante"
+        },
+        {
+          "@language": "fr",
+          "@value": "Seconde foudroyante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:retrograde-display",
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Retrograde display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage rétrograde"
+        }
+      ]
+    },
+    {
+      "@id": "wav:countdown-timer",
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Countdown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compte à rebours"
+        }
+      ]
+    },
+    {
+      "@id": "wav:jumping-hour",
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jumping hour"
+        },
+        {
+          "@language": "fr",
+          "@value": "Heure sautante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-indicator",
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:time-measurement-and-display-complications",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 762",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Complication_(horology)"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "Time measurement and display complications"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Complications that measure a duration or that lie in the way time is displayed: the chronograph and its variants (split-seconds, flyback), countdown, foudroyante, dead-beat seconds, jumping hour, retrograde display."
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications qui mesurent une durée ou qui tiennent à la manière d'afficher le temps : chronographe et ses variantes (rattrapante, retour en vol), compte à rebours, seconde foudroyante, seconde morte, heure sautante, affichage rétrograde."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications measuring and displaying time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications de mesure et d'affichage du temps"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary also places here the hour, minute and seconds counters, which are parts of the chronograph, and display modes (digital, disc, roller, tape, linear, fluid), which are described by the display type and not by a complication. The 24-hour indicator, which the Berner dictionary does not list, is placed here."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner y range aussi les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe, et des modes d'affichage (numérique, à disque, à rouleau, à ruban, linéaire, fluidique), qui se décrivent par le type d'affichage et non par une complication. L'indicateur 24 heures, que le Berner ne cite pas, est rangé ici."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:chronograph",
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "skos:hasTopConcept": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dead-beat-seconds",
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dead-beat seconds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Seconde morte"
+        }
+      ]
+    }
+  ]
+}

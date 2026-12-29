@@ -1,0 +1,107 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-uses",
+      "skos:hasTopConcept": {
+        "@id": "wav:sailing-use"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch uses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Usages de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sailing-use",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2256",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "regatta timer"
+        },
+        {
+          "@language": "en",
+          "@value": "regatta watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "montre-régate"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Watch for sailing races: a countdown of the last minutes (up to ten) lets the crew cross the line at the starting signal."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre destinée aux courses de voiliers : un compte à rebours des dernières minutes (jusqu'à dix) permet de couper la ligne au signal du départ."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sailing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Voile"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

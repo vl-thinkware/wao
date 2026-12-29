@@ -1,0 +1,140 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:onion-crown",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Onion crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne oignon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:onion-pushers",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/chronoswiss-opus-chronograph-flag-skeleton-introducing-specs-price/"
+        },
+        {
+          "@id": "https://swisswatches-magazine.com/breitling-40-years-of-the-chronomat/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "onion-shaped pushers"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Chronograph pushers with a swollen, bulb-shaped head, matching an onion crown."
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs de chronographe à tête renflée en forme de bulbe, assortis à une couronne oignon."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Both preferred labels are composed on the name of the matching crown, 'onion crown' and « couronne oignon », which are attested. For these pushers, Swisswatches Magazine has 'onion-shaped pushers'; no French name was read. The Berner dictionary (entry 2714) and the Horopedia page on pushers do not name them."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les deux libellés préférés sont composés sur le nom de la couronne assortie, « onion crown » et « couronne oignon », qui sont attestés. Pour ces poussoirs, Swisswatches Magazine a « onion-shaped pushers » ; aucun nom français n'a été lu. Le Berner (entrée 2714) et la page d'Horopedia sur les poussoirs ne les nomment pas."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Breitling Chronomat of 1984 (ref. 81950), which Swisswatches Magazine describes with onion-shaped pushers and crown."
+        },
+        {
+          "@language": "en",
+          "@value": "Chronoswiss Opus Chronograph, whose two pushers Monochrome describes as ending in a flattened onion shape, matching the crown."
+        },
+        {
+          "@language": "fr",
+          "@value": "Breitling Chronomat de 1984 (réf. 81950), que Swisswatches Magazine décrit avec des poussoirs et une couronne en forme d'oignon."
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronoswiss Opus Chronograph, dont Monochrome décrit les deux poussoirs comme terminés en oignon aplati, assortis à la couronne."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:pusher-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Onion pushers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoirs oignon"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:onion-crown"
+      },
+      "skos:topConceptOf": {
+        "@id": "wav:pusher-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:pusher-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:onion-pushers"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pusher types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de poussoirs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

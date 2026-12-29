@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/star-wheel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1434</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1434&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1434&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/complication-mechanisms"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">day-star</skos:altLabel>
+    <skos:altLabel xml:lang="en">hour-star</skos:altLabel>
+    <skos:altLabel xml:lang="en">month-star</skos:altLabel>
+    <skos:altLabel xml:lang="en">star</skos:altLabel>
+    <skos:altLabel xml:lang="fr">étoile des heures</skos:altLabel>
+    <skos:altLabel xml:lang="fr">étoile des jours</skos:altLabel>
+    <skos:altLabel xml:lang="fr">étoile des mois</skos:altLabel>
+    <skos:definition xml:lang="en">Wheel that stands still between two jumps: a jumper with its spring holds it by its pointed teeth until a finger or a pin moves it on by one tooth. Its main use is in calendar mechanisms, where it carries the discs of the date, the day, the month or the moon phase; jumping-hour watches use it too.</skos:definition>
+    <skos:definition xml:lang="fr">Roue qui reste immobile entre deux sauts : un sautoir à ressort la retient par ses dents pointues jusqu'à ce qu'un doigt ou une goupille la fasse avancer d'une dent. On la trouve avant tout dans les quantièmes, où elle porte les disques de la date, du jour, du mois ou de la phase de lune, mais aussi dans les montres à heures sautantes.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Star wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Étoile</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-disc">
+    <skos:prefLabel xml:lang="en">Day disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des jours</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/star-wheel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/jumping-hour">
+    <skos:prefLabel xml:lang="en">Jumping hour</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Heure sautante</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/star-wheel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complication-mechanisms">
+    <skos:prefLabel xml:lang="en">Complication mechanisms</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanismes de complication</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-disc">
+    <skos:prefLabel xml:lang="en">Month disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des mois</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/star-wheel"/>
+  </rdf:Description>
+</rdf:RDF>

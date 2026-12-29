@@ -1,0 +1,83 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:dialProfile rdfs:label "dial profile"@en,
+        "profil du cadran"@fr ;
+    wao:valueScheme wav:dial-profiles .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bevelled-edge-dial skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Dial with bevelled edges"@en,
+        "Cadran à bords biseautés"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:curved-dial skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Curved dial"@en,
+        "Cadran cylindrique"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:domed-dial skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Domed dial"@en,
+        "Cadran bombé"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:flat-dial skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Flat dial"@en,
+        "Cadran plat"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:pie-pan-dial skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Pie-pan dial"@en,
+        "Cadran pie-pan"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:sandwich-dial skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Sandwich dial"@en,
+        "Cadran sandwich"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:stepped-dial skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Stepped dial"@en,
+        "Cadran à trottoir"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:sunken-subdials skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Sunken sub-dials"@en,
+        "Cadrans auxiliaires creusés"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:dial-profiles a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bevelled-edge-dial,
+        wav:curved-dial,
+        wav:domed-dial,
+        wav:flat-dial,
+        wav:pie-pan-dial,
+        wav:sandwich-dial,
+        wav:stepped-dial,
+        wav:sunken-subdials ;
+    skos:prefLabel "Dial profiles"@en,
+        "Profils de cadran"@fr ;
+    skos:scopeNote "Classifies dials by their relief: overall profile (flat, domed, curved, stepped, with bevelled edges, with raised centre and sloping rim, known as pie-pan) and local relief or construction (sunken sub-dials, sandwich dial). The design of the layout belongs to the 'Dial styles' scheme, the decoration of the surface to the 'Surface decorations' scheme. The 'dial profile' property takes its values from this scheme. Cumulative values: an overall profile and a local relief combine."@en,
+        "Classe les cadrans selon leur relief : profil d'ensemble (plat, bombé, cylindrique, à trottoir, à bords biseautés, à centre surélevé et pourtour incliné, dit « pie-pan ») et relief local ou construction (cadrans auxiliaires creusés, cadran sandwich). Le dessin du tracé relève du schéma « Styles de cadran », le décor de la surface du schéma « Décors de surface ». La propriété « profil du cadran » y prend ses valeurs. Valeurs cumulatives : un profil d'ensemble et un relief local se combinent."@fr ;
+    wao:aboutPart wav:dial .
+

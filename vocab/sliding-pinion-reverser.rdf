@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sliding-pinion-reverser">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1889</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://archive.horlogerie-suisse.com/Complications/Chap3.htm"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/CH281802A/fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/CH456459A/fr"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">wig-wag reverser</skos:altLabel>
+    <skos:altLabel xml:lang="fr">inverseur monté</skos:altLabel>
+    <skos:altLabel xml:lang="fr">inverseur à pignon baladeur</skos:altLabel>
+    <skos:definition xml:lang="en">A reverser with a shifting member: when the weight changes direction, a pinion or a wheel leaves one wheel to engage another, moving along its arbor, in an opening, about a fixed post or with the rocker that carries it; the winding thus always goes the same way.</skos:definition>
+    <skos:definition xml:lang="fr">Inverseur à mobile déplaçable : quand la masse change de sens, un pignon ou une roue quitte une roue pour venir en prise avec une autre, en se déplaçant le long de son axe, dans une ouverture, autour d'un tenon fixe ou avec la bascule qui le porte ; le remontage garde ainsi toujours le même sens.</skos:definition>
+    <skos:editorialNote xml:lang="en">The English label is composed. The English names read are those of a part or of a neighbour: 'mounted reverser', in the Berner dictionary (entry 1889), only of the form whose pinion or wheel sits on a rocker; 'wig-wag pinion', in a United States patent (US2707371), of a pinion of the automatic winding that shifts in two slots, there to uncouple and not to reverse. 'Sliding pinion' alone is, in Horopedia, the pinion driven by the square of the winding stem.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé anglais est composé. Les noms anglais lus sont ceux d'une partie ou d'un voisin : « mounted reverser », dans le Berner (entrée 1889), de la seule forme dont le pignon ou la roue est porté par une bascule ; « wig-wag pinion », dans un brevet des États-Unis (US2707371), d'un pignon du remontage automatique qui se déplace dans deux fentes, là pour désaccoupler et non pour inverser. « Sliding pinion » seul est, chez Horopedia, le pignon qu'entraîne le carré de la tige de remontoir.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/reverser-types"/>
+    <skos:prefLabel xml:lang="en">Sliding-pinion reverser</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Inverseur à translation</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/reverser-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reverser-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sliding-pinion-reverser"/>
+    <skos:prefLabel xml:lang="en">Reverser types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'inverseur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

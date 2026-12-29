@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:luxury-sports-watch skos:broader wav:sports-watch ;
+    skos:prefLabel "Luxury sports watch"@en,
+        "Montre sportive de luxe"@fr .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:sports-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/>,
+        <https://www.chronotempus.com/gphg-2026-palmares/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Robust, water-resistant watch meant for an active life and the outdoors rather than for one specific task."@en,
+        "Montre robuste et étanche, pensée pour une vie active et le plein air plutôt que pour une tâche précise."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Sports watch"@en,
+        "Montre sport"@fr ;
+    skos:scopeNote "The Berner dictionary refers « montre de sport » (sports watch) to the sports timer, an instrument that measures intervals without showing the time of day: that is not the sense meant here."@en,
+        "Le Berner renvoie « montre de sport » au compteur de sport, instrument qui mesure des durées sans donner l'heure : ce n'est pas le sens retenu ici."@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:watch-styles skos:hasTopConcept wav:sports-watch ;
+    skos:prefLabel "Watch styles"@en,
+        "Styles de montre"@fr .
+

@@ -1,0 +1,166 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:bezel-insert",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel insert"
+        },
+        {
+          "@language": "fr",
+          "@value": "Insert de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lume-plot",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2808",
+        "Berner, éd. FH, entrée 3065",
+        "Berner, éd. FH, entrée 511"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2808&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3065&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/yema-superman-tourbillon-cmm-31/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/collectors-corner-omega-seamaster-professional-diver-smp-300-bond-watch/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "luminous dot"
+        },
+        {
+          "@language": "fr",
+          "@value": "point luminescent"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Dot or small patch of luminous material laid on the dial, beside an hour marker or in its place, so that the time can be read in the dark."
+        },
+        {
+          "@language": "fr",
+          "@value": "Point ou petite plage de matière luminescente déposé sur le cadran, à côté d'un index ou à sa place, pour lire l'heure dans l'obscurité."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The French label is composed for the dial: « pastille luminescente » was read only of the dot of a diving bezel (Le Nouveau Réveil). The Montres Passion page on luminous materials names the material, not the dot."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé français est composé pour le cadran : « pastille luminescente » n'a été lu que pour le repère d'une lunette de plongée (Le Nouveau Réveil). La page de Montres Passion sur les matières lumineuses nomme la matière, et non le point."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary gives three dates: around 1909, the first luminous dials, with radium salts; 1959, the start, in Switzerland, of a gradual change from radium to tritium; 1997, the start of the change from tritium to photoluminescent materials free of radioactivity, such as Super-LumiNova. The specialist press dates the patent for tritium as a luminous material to 1953 and its arrival on dials about ten years later."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner donne trois dates : vers 1909, les premiers cadrans lumineux, aux sels de radium ; 1959, le début, en Suisse, d'un passage graduel du radium au tritium ; 1997, le début du passage du tritium à des matières photoluminescentes sans radioactivité, comme le Super-LumiNova. La presse spécialisée date de 1953 le brevet du tritium comme matière lumineuse et d'une dizaine d'années plus tard son arrivée sur les cadrans."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lume plot"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pastille luminescente"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bezel-insert"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

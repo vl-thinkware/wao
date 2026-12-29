@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:automaton skos:broader wav:technical-complications ;
+    skos:prefLabel "Automaton"@en,
+        "Automate"@fr .
+
+wav:carrousel skos:broader wav:technical-complications ;
+    skos:prefLabel "Carrousel"@en,
+        "Carrousel"@fr .
+
+wav:remontoire skos:broader wav:technical-complications ;
+    skos:prefLabel "Remontoire"@en,
+        "Remontoir d'égalité"@fr .
+
+wav:resonance skos:broader wav:technical-complications ;
+    skos:prefLabel "Resonance"@en,
+        "Résonance"@fr .
+
+wav:tourbillon skos:broader wav:technical-complications ;
+    skos:prefLabel "Tourbillon"@en,
+        "Tourbillon"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:hasTopConcept wav:technical-complications ;
+    skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:technical-complications a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Devices that usage counts among the complications although they give no indication: they act on the regularity of rate (tourbillon, carrousel, remontoire) or set figures in motion (automaton)."@en,
+        "Dispositifs que l'usage compte parmi les complications bien qu'ils ne donnent aucune indication : ils agissent sur la régularité de marche (tourbillon, carrousel, remontoir d'égalité) ou animent des figures (automate)."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Technical complications"@en,
+        "Complications techniques"@fr ;
+    skos:scopeNote "The Berner dictionary places here the tourbillon and the carrousel, admitted as exceptions, the remontoire and the automaton. Resonance, which the Berner dictionary does not list among the complications, is added by analogy. The power reserve indicator belongs to the watch management complications."@en,
+        "Le Berner y range le tourbillon et le carrousel, admis par exception, le remontoir d'égalité et l'automate. La résonance, que le Berner ne cite pas parmi les complications, y est jointe par analogie. L'indicateur de réserve de marche relève des complications de gestion de la montre."@fr ;
+    skos:topConceptOf wav:complications .
+

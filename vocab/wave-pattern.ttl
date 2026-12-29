@@ -1,0 +1,52 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:guilloche skos:prefLabel "Guilloché"@en,
+        "Guilloché"@fr .
+
+wav:laser-engraving skos:prefLabel "Laser engraving"@en,
+        "Gravure au laser"@fr .
+
+wav:stamping skos:prefLabel "Stamping"@en,
+        "Frappe"@fr .
+
+wav:wave-pattern a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 870" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=870&lang=fr>,
+        <https://horopedia.org/fr/guillochage/>,
+        <https://monochrome-watches.com/capturing-the-oceans-energy-with-six-watches-fitted-with-wavey-dials/>,
+        <https://monochrome-watches.com/collectors-corner-omega-seamaster-professional-diver-smp-300-bond-watch/>,
+        <https://www.welovewatches.fr/omega-seamaster-diver-300m-chronograph-007-first-light-du-jeu-video-au-poignet.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "wave dial"@en,
+        "cadran à vagues"@fr ;
+    skos:definition "Decoration of wavy lines, sunk or raised, covering the surface like a swell."@en,
+        "Décor de lignes ondulées, en creux ou en relief, qui couvrent la surface comme une houle."@fr ;
+    skos:example "Omega Seamaster Professional Diver 300M (stamped waves, later laser-engraved); Breguet Marine (engine-turned waves); Grand Seiko SLGA007 (embossed waves)."@en,
+        "Omega Seamaster Professional Diver 300M (vagues étampées, plus tard gravées au laser) ; Breguet Marine (vagues guillochées) ; Grand Seiko SLGA007 (vagues en relief)."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Wave pattern"@en,
+        "Motif de vagues"@fr ;
+    skos:related wav:guilloche,
+        wav:laser-engraving,
+        wav:stamping ;
+    skos:scopeNote "Common on the dials of dive and marine watches; it may be stamped, laser-engraved or engine-turned. Distinct from Côtes de Genève, also called 'vagues de Genève'."@en,
+        "Fréquent sur les cadrans des montres de plongée et de marine ; il peut être frappé, gravé au laser ou guilloché. À distinguer des Côtes de Genève, dites aussi « vagues de Genève »."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:surface-decorations skos:hasTopConcept wav:wave-pattern ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+

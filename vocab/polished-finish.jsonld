@@ -1,0 +1,159 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mirror-polish",
+      "skos:broader": {
+        "@id": "wav:polished-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mirror polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli miroir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:polished-finish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2659",
+        "Berner, éd. FH, entrée 2660",
+        "Berner, éd. FH, entrée 2661",
+        "Berner, éd. FH, entrée 3434"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2659&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2660&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2661&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3434&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/cadrans-laques/"
+        },
+        {
+          "@id": "https://horopedia.org/fr/polissage/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-with-the-certina-ds-super-ph1000m-stc-a-dive-tool-done-right/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "polish"
+        },
+        {
+          "@language": "en",
+          "@value": "polished"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:gloss-finish"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "State of a surface whose roughness has been removed until it shines and returns light without scattering it."
+        },
+        {
+          "@language": "fr",
+          "@value": "État d'une surface dont les aspérités ont été effacées jusqu'à ce qu'elle brille et renvoie la lumière sans la diffuser."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polished finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Said of any part: case, bracelet, hands, hour markers, screws and steel parts of the movement. The polish is usually obtained by rubbing, with ever finer abrasives or with a burnisher, sometimes by electrolysis; a polished lacquer shows the same state. The shine given by a varnish or a deposit alone, without polishing, is a gloss without being a polish."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se dit de toute pièce : boîte, bracelet, aiguilles, index, vis et pièces d'acier du mouvement. Le poli s'obtient d'ordinaire par frottement, avec des abrasifs de plus en plus fins ou au brunissoir, parfois par électrolyse ; une laque polie présente le même état. L'éclat que donne à lui seul un vernis ou un dépôt, sans polissage, est un brillant sans être un poli."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:gloss-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gloss finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Brillant"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

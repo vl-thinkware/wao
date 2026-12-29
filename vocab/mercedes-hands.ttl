@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:mercedes-hands a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/hands-time-guide-names-used-watch-hands>,
+        <https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V4_N9_A_Show_of_Hands.pdf>,
+        <https://timeandtidewatches.com/watch-hand-style-guide-watch-education/>,
+        <https://wornandwound.com/review/affordable-vintage-citizen-52-0110/>,
+        <https://www.lesrhabilleurs.com/2016/07/montres-proportions-rolex-patek-audemars/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Mercedes hand"@en,
+        "Aiguille Mercedes"@fr ;
+    skos:definition "Handset whose hour hand carries, near its tip, a large open circle divided in three by spokes forming a star, and whose minute hand is straight; usually filled with luminous material."@en,
+        "Jeu d'aiguilles dont l'aiguille des heures porte, près de la pointe, un grand cercle ajouré partagé en trois par des branches en étoile, et dont l'aiguille des minutes est droite ; le plus souvent garnies de matière luminescente."@fr ;
+    skos:example "Rolex Explorer; Citizen 52-0110."@en,
+        "Rolex Explorer ; Citizen 52-0110."@fr ;
+    skos:historyNote "The name comes from the likeness of the three-pointed star to the Mercedes-Benz emblem; the origin of the shape itself is not established."@en,
+        "Le nom vient de la ressemblance de l'étoile à trois branches avec l'emblème de Mercedes-Benz ; l'origine de la forme elle-même n'est pas établie."@fr ;
+    skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Mercedes hands"@en,
+        "Aiguilles Mercedes"@fr ;
+    skos:scopeNote "Names the set formed by the hour and minute hands, not the shape of one hand; the seconds hand is not part of it."@en,
+        "Désigne le jeu que forment les aiguilles des heures et des minutes, non la forme d'une aiguille ; la trotteuse n'en fait pas partie."@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:hand-styles skos:hasTopConcept wav:mercedes-hands ;
+    skos:prefLabel "Hand styles"@en,
+        "Styles d'aiguilles"@fr .
+

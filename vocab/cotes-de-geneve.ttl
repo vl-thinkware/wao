@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:cotes-de-geneve a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1024",
+        "Berner, éd. FH, entrée 870" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1024&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=870&lang=fr>,
+        <https://horopedia.org/fr/cotes-de-geneve/>,
+        <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
+        <https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Geneva stripes"@en,
+        "Geneva waves"@en,
+        "côtes droites"@fr,
+        "fausses côtes"@fr,
+        "vagues de Genève"@fr ;
+    skos:definition "Decoration of parallel, more rarely concentric, bands traced with an abrasive and slightly overlapping: their curved lines recall waves."@en,
+        "Décor de bandes parallèles, plus rarement concentriques, tracées à l'abrasif et qui se chevauchent légèrement : leurs traits courbes rappellent des vagues."@fr ;
+    skos:editorialNote "'Fausses côtes' is kept as an alternative label as a term of French-language catalogues; the Berner dictionary does not give it."@en,
+        "« Fausses côtes » est gardé en libellé alternatif comme terme de catalogues de langue française ; le Berner ne le donne pas."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Côtes de Genève"@en,
+        "Côtes de Genève"@fr ;
+    skos:scopeNote "Carried mostly by the bridges and plates of a movement, sometimes by an oscillating weight or a dial. Applied in Glashütte to German-silver plates, the same kind of decoration takes the name of Glashütte stripes or Glashütte ribbing: that name is not given here as an alternative label."@en,
+        "Porté surtout par les ponts et les platines d'un mouvement, parfois par une masse oscillante ou un cadran. Appliqué à Glashütte sur des platines de maillechort, le même genre de décor prend le nom de côtes de Glashütte (« Glashütte stripes », « Glashütte ribbing ») : ce nom n'est pas donné ici en libellé alternatif."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:surface-decorations skos:hasTopConcept wav:cotes-de-geneve ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+

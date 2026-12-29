@@ -1,0 +1,579 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:decimal-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decimal scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle décimale"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:productometer-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Productometer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Productomètre"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wao:scale",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "échelle"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:compass-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Compass scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de boussole"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:telemeter-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Telemeter scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle télémétrique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:pulsometer-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pulsometer scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle pulsométrique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tachymeter-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tachymeter scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle tachymétrique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:spiral-tachymeter-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spiral tachymeter scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle tachymétrique en colimaçon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hour-angle-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour-angle scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle d'angle horaire"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:scales",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:asthmometer-scale"
+        },
+        {
+          "@id": "wav:compass-scale"
+        },
+        {
+          "@id": "wav:countdown-scale"
+        },
+        {
+          "@id": "wav:decimal-scale"
+        },
+        {
+          "@id": "wav:decompression-scale"
+        },
+        {
+          "@id": "wav:hour-angle-scale"
+        },
+        {
+          "@id": "wav:hour-scale"
+        },
+        {
+          "@id": "wav:logarithmic-scale"
+        },
+        {
+          "@id": "wav:minute-scale"
+        },
+        {
+          "@id": "wav:productometer-scale"
+        },
+        {
+          "@id": "wav:pulsometer-scale"
+        },
+        {
+          "@id": "wav:seconds-scale"
+        },
+        {
+          "@id": "wav:tachymeter-scale"
+        },
+        {
+          "@id": "wav:telemeter-scale"
+        },
+        {
+          "@id": "wav:world-time-city-ring"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the scales carried by a dial, a flange, a bezel, an insert, a disc or a cover, by what they allow to be read or calculated: the hours, the minutes and the seconds (hour scale, of 12 or 24 hours, minute scale, dive scale, seconds scale), a speed (tachymeter scale), a distance (telemeter scale), the pulse (pulsometer scale), a time remaining (countdown scale), the time in the time zones (city ring), a calculation (logarithmic scale)… The criterion is what the scale allows to be read, whatever its support: the part that carries it is described separately, and the way it is put on that part belongs to the 'Graduation modes' scheme. The minute track, which the 'Watch parts' thesaurus describes as a part with its forms (dots, strokes, railway track), carries a minute scale: the part is stated by the thesaurus, what it gives to read by this scheme. The two kinds of tachymeter scale depend one on the inscription, the other on the layout: these criteria are not exclusive. Three properties complete the concept: 'scale base', the quantity for which the scale is calculated, 'highest value of the scale', and 'scale unit', the unit in which it is read. The 'scale' property takes its values from this scheme. Cumulative values: one support, and all the more one watch, may carry several scales."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les échelles que portent un cadran, un réhaut, une lunette, un insert, un disque ou un couvercle, selon ce qu'elles donnent à lire ou à calculer : les heures, les minutes et les secondes (échelle des heures, de 12 ou de 24 heures, échelle des minutes, échelle de plongée, échelle des secondes), une vitesse (échelle tachymétrique), une distance (échelle télémétrique), le pouls (échelle pulsométrique), un temps restant (échelle de compte à rebours), l'heure des fuseaux horaires (anneau des villes), un calcul (échelle logarithmique)… Le critère est ce que l'échelle donne à lire, quel que soit son support : la pièce qui la porte se décrit à part, et la manière dont elle y est portée relève du schéma « Modes de graduation ». La minuterie, que le thésaurus « Composants de la montre » décrit comme une pièce avec ses formes (points, traits, chemin de fer), porte une échelle des minutes : la pièce se dit par le thésaurus, ce qu'elle donne à lire par ce schéma. Les deux sortes d'échelle tachymétrique tiennent l'une à l'inscription, l'autre au tracé : ces critères ne s'excluent pas. Trois propriétés complètent le concept : « base de l'échelle », la grandeur pour laquelle l'échelle est calculée, « valeur la plus haute de l'échelle », et « unité de l'échelle », l'unité dans laquelle elle se lit. La propriété « échelle » prend ses valeurs dans ce schéma. Valeurs cumulatives : un même support, et plus encore une même montre, peut porter plusieurs échelles."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "wav:fully-graduated-dive-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dive scale graduated minute by minute over 60 minutes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de plongée graduée minute par minute sur 60 minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:seconds-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Seconds scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des secondes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:hour-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des heures"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:first-15-minutes-dive-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dive scale graduated minute by minute over the first 15 minutes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de plongée graduée minute par minute sur les 15 premières minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regatta-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regatta scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de régate"
+        }
+      ]
+    },
+    {
+      "@id": "wav:12-hour-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "12-hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de 12 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:countdown-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Countdown scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de compte à rebours"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:world-time-city-ring",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "City ring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anneau des villes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:scales-and-graduations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales and graduations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduations et échelles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:logarithmic-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Logarithmic scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle logarithmique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:decompression-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decompression scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de décompression"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:minute-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des minutes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:asthmometer-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Asthmometer scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle asthmométrique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      }
+    },
+    {
+      "@id": "wav:base-1000-tachymeter-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tachymeter scale marked 'Base 1000'"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle tachymétrique « Base 1000 »"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dive-60-minute-scale",
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "60-minute dive scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de plongée 60 minutes"
+        }
+      ]
+    }
+  ]
+}

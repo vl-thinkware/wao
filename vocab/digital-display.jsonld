@@ -1,0 +1,183 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:led-display",
+      "skos:broader": {
+        "@id": "wav:digital-display"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "LED display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à LED"
+        }
+      ]
+    },
+    {
+      "@id": "wav:oled-display",
+      "skos:broader": {
+        "@id": "wav:digital-display"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "OLED display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage OLED"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lcd-display",
+      "skos:broader": {
+        "@id": "wav:digital-display"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Liquid-crystal display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à cristaux liquides"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-digital-display",
+      "skos:broader": {
+        "@id": "wav:digital-display"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:digital-display",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/digital/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "affichage digital"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Display that gives the time in numerals, without hands. In a mechanical one they are carried by discs, flaps or rollers and most often appear in apertures; in an electronic one they are formed on a liquid-crystal or light-emitting-diode screen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage qui donne l'heure en chiffres, sans aiguilles. Mécanique, il les porte sur des disques, des palettes ou des rouleaux et les montre le plus souvent dans des guichets ; électronique, il les forme sur un écran à cristaux liquides ou à diodes électroluminescentes."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A particular way of advancing the indication (jumping hour, retrograde hand) is a complication, not a display type."
+        },
+        {
+          "@language": "fr",
+          "@value": "Une manière particulière de faire avancer l'indication (heure sautante, aiguille rétrograde) est une complication, pas un type d'affichage."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:display-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:display-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:digital-display"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Display types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'affichage"
+        }
+      ]
+    }
+  ]
+}

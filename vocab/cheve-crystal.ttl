@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:box-crystal skos:prefLabel "Box crystal"@en,
+        "Glace « glassbox »"@fr ;
+    skos:related wav:cheve-crystal .
+
+wav:cheve-crystal a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1679",
+        "Berner, éd. FH, entrée 652" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=652&lang=fr>,
+        <https://monochrome-watches.com/elka-watch-co-launches-a-vintage-looking-series-with-the-tour-des-chavannes/>,
+        <https://www.gphg.org/fr/watches/clifton-1830> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "rounded-edge crystal"@en ;
+    skos:definition "Crystal with a rounded edge, whatever the degree of the rounding (square or flattened chevé)."@en,
+        "Glace à bord arrondi, quel que soit le degré de l'arrondi (chevé carré ou chevé couché)."@fr ;
+    skos:editorialNote "No source read says how the chevé crystal and the box crystal differ; whether they are two shapes is not settled."@en,
+        "Aucune source lue ne dit en quoi la glace chevée et la glace « glassbox » diffèrent ; qu'il s'agisse de deux formes n'est pas établi."@fr ;
+    skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Chevé crystal"@en,
+        "Glace chevée"@fr ;
+    skos:related wav:box-crystal ;
+    skos:scopeNote "The Berner dictionary names the square chevé, Paris style, and the flattened chevé, punaise style, without describing them in its text; its figure shows a flat top with a broad rounded shoulder for the first, and one continuous curve down to a thin rim for the second. In the figure of entry 1679, the edge of the round chevé crystal curves down to the rim, without an upright side."@en,
+        "Le Berner nomme le chevé carré, dit genre Paris, et le chevé couché, dit genre punaise, sans les décrire dans son texte ; sa figure montre pour le premier un dessus plat à large épaulement arrondi, pour le second une courbe continue jusqu'à un bord mince. Dans la figure de l'entrée 1679, le bord de la glace ronde chevée descend en courbe jusqu'en bas, sans flanc dressé."@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+
+wav:crystal-shapes skos:hasTopConcept wav:cheve-crystal ;
+    skos:prefLabel "Crystal shapes"@en,
+        "Formes de glace"@fr .
+

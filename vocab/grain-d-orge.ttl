@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:grain-d-orge a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1716" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1716&lang=fr>,
+        <https://horopedia.org/fr/guillochage/>,
+        <https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials>,
+        <https://watchesbysjx.com/2021/08/parmigiani-tonda-pf-collection.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "grain d'orge"@en ;
+    skos:broader wav:guilloche ;
+    skos:definition "Pattern of small elongated, pointed grains repeated in close rows."@en,
+        "Motif de petits grains allongés, en ogive, répétés en rangs serrés."@fr ;
+    skos:example "Dial of the Parmigiani Fleurier Tonda PF; dial of the Breguet Classique 7337."@en,
+        "Cadran des Parmigiani Fleurier Tonda PF ; cadran de la Breguet Classique 7337."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Barleycorn"@en,
+        "Grain d'orge"@fr ;
+    skos:scopeNote "A pattern, not a process: according to the Berner dictionary, engine turning is not the only way of making it."@en,
+        "Un motif, non un procédé : selon le Berner, le guillochage n'est pas le seul moyen de l'obtenir."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:guilloche skos:prefLabel "Guilloché"@en,
+        "Guilloché"@fr .
+
+wav:surface-decorations skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+

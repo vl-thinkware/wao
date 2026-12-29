@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aftermarket-part">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Aftermarket part</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pièce aftermarket</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/undetermined-originality">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Undetermined</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Non déterminé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#originality">
+    <rdfs:label xml:lang="en">originality status</rdfs:label>
+    <rdfs:label xml:lang="fr">statut d'originalité</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/originality-statuses">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/aftermarket-part"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/original-to-the-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/period-replacement"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/service-part"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/undetermined-originality"/>
+    <skos:prefLabel xml:lang="en">Originality statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Statuts d'originalité</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Where a part fitted to an individual watch comes from, with regard to what the watch was when it left the factory: the part it had then, a part fitted since (period-correct replacement, service part, aftermarket part), or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component), which is common to all the watches of that type. The 'originality status' property takes its values from this scheme. Alternative values: a part comes from one place only. An intervention on the part (repainted dial, renewed luminous compound, repolished case) belongs to the 'Intervention statuses' scheme. Stated gap: that a part is not the original one, without its being known which kind of replacement it is, has no value; nor has a genuine part of the right period that is not correct for the model.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">D'où vient une pièce montée sur un exemplaire, au regard de ce qu'il était à sa sortie de fabrique : la pièce qu'il avait alors, une pièce montée depuis (remplacement d'époque, pièce de service, pièce aftermarket), ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant), commun à tous les exemplaires de ce type. La propriété « statut d'originalité » y prend ses valeurs. Valeurs alternatives : une pièce n'a qu'une provenance. Une intervention sur la pièce (cadran repeint, matière luminescente refaite, boîte repolie) relève du schéma « Interventions subies ». Manque reconnu : qu'une pièce n'est pas celle d'origine, sans que l'on sache de quelle sorte de remplacement il s'agit, n'a pas de valeur ; une pièce authentique, de la bonne époque mais non conforme au modèle, n'en a pas non plus.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/original-to-the-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Original to the watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Monté d'origine</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/period-replacement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Period-correct replacement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remplacement d'époque</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/service-part">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Service part</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pièce de service</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

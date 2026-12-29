@@ -1,0 +1,152 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:white-gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2405",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/white-gold/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "Or blanc"
+      },
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A gold alloy whitened by one or more white metals (palladium, silver, formerly nickel); a substitute for platinum, it is sometimes rhodium-plated to brighten its white."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage d'or blanchi par un ou plusieurs métaux blancs (palladium, argent, autrefois nickel) ; substitut du platine, il est parfois rhodié pour en aviver le blanc."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "White gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Colour says nothing of the fineness, which stays unspecified when the colour is stated alone. '18-carat white gold' and '14-carat white gold', which give both, are kinds of it."
+        },
+        {
+          "@language": "fr",
+          "@value": "La couleur ne dit rien du titre, qui reste non précisé quand la couleur est dite seule. « Or gris 18 carats » et « Or gris 14 carats », qui donnent les deux, en sont des sortes."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:14k-white-gold",
+      "skos:broader": {
+        "@id": "wav:white-gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat white gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or"
+        }
+      ]
+    },
+    {
+      "@id": "wav:18k-white-gold",
+      "skos:broader": {
+        "@id": "wav:white-gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat white gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or gris 18 carats"
+        }
+      ]
+    }
+  ]
+}

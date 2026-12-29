@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Mechanical movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement mécanique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-wound-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Hand-wound movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à remontage manuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-quartz-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Automatic quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique à quartz</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-types">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 273</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=273&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-technical-perspective-defining-and-understanding-hybrid-watches/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/electric-movement"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mechanical-movement"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/quartz-movement"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tuning-fork-movement"/>
+    <skos:prefLabel xml:lang="en">Movement types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de mouvement</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies movements by the combination of their time base, their energy source and their winding system: mechanical movement (hand-wound, automatic), quartz movement (solar quartz, automatic quartz), tuning fork movement, electric movement. It is a derived classification: each type is defined by values of the 'Time bases', 'Energy sources' and 'Winding systems' schemes, given by the 'defining value' annotation; the type of a calibre is computed from its 'time base', 'energy source' and 'winding system' facets. The criteria are positive: a calibre whose facets are not sufficient for any type receives none, and this absence denies nothing. The display, analogue or digital, is no part of the type. The spring-driven movement regulated by a quartz crystal has no type here: apart from its house names, the press calls it a 'hybrid', a word also said of other constructions, and by the Berner dictionary of the automatic quartz movement. The 'movement type' property takes its values from this scheme. Cumulative values: a calibre may receive two kinds of one type, such as a quartz movement that has a solar cell and a generator.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les mouvements selon la combinaison de leur base de temps, de leur source d'énergie et de leur remontage : mouvement mécanique (à remontage manuel, automatique), mouvement à quartz (à quartz solaire, automatique à quartz), mouvement à diapason, mouvement électrique. C'est une classification dérivée : chaque type est défini par des valeurs des schémas « Bases de temps », « Sources d'énergie » et « Remontages », que donne l'annotation « valeur qui définit » ; le type d'un calibre se calcule à partir de ses facettes « base de temps », « source d'énergie » et « remontage ». Les critères sont positifs : un calibre dont les facettes ne suffisent pour aucun type n'en reçoit pas, et cette absence ne nie rien. L'affichage, analogique ou numérique, n'entre pas dans le type. Le mouvement à ressort régulé par un quartz n'y a pas de type : hors ses noms de maison, la presse le dit « hybride », mot qui se dit aussi d'autres constructions, et dans le Berner du mouvement automatique à quartz. La propriété « type de mouvement » y prend ses valeurs. Valeurs cumulatives : un calibre peut recevoir deux sortes d'un même type, comme un mouvement à quartz qui a une cellule solaire et une génératrice.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <wao:definingFacet rdf:resource="https://w3id.org/wao/ont#energySource"/>
+    <wao:definingFacet rdf:resource="https://w3id.org/wao/ont#timeBase"/>
+    <wao:definingFacet rdf:resource="https://w3id.org/wao/ont#windingSystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Automatic movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/electric-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Electric movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement électrique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tuning-fork-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Tuning fork movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à diapason</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/solar-quartz-movement">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Solar quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz solaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#timeBase">
+    <rdfs:label xml:lang="en">time base</rdfs:label>
+    <rdfs:label xml:lang="fr">base de temps</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingFacet">
+    <rdfs:label xml:lang="en">defining facet</rdfs:label>
+    <rdfs:label xml:lang="fr">facette qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementType">
+    <rdfs:label xml:lang="en">movement type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de mouvement</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#energySource">
+    <rdfs:label xml:lang="en">energy source</rdfs:label>
+    <rdfs:label xml:lang="fr">source d'énergie</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#windingSystem">
+    <rdfs:label xml:lang="en">winding system</rdfs:label>
+    <rdfs:label xml:lang="fr">remontage</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

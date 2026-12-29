@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:stop-seconds-mechanism a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1595",
+        "Berner, éd. FH, entrée 2104",
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 2885",
+        "Sellita Watch Co SA, Documentation technique SW 200-1, 02.09.2024" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1595&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1595&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2104&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2885&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2885&lang=fr>,
+        <https://monochrome-watches.com/1960s-inspired-seiko-5-sports-srpl91-and-srpl93-review-price/>,
+        <https://monochrome-watches.com/schwarz-etienne-1902-gmt-micro-rotor-price-review/>,
+        <https://patents.google.com/patent/CH713811A1/fr>,
+        <https://patents.google.com/patent/US4351040A/en>,
+        <https://patents.google.com/patent/US5621704A/en>,
+        <https://vauchermanufacture.ch/wp-content/uploads/2022/07/SEED_VMF_6710.pdf>,
+        <https://www.beco-technic.com/media/a3/22/cb/1619813520/eta_G10.712_fr_de_en.pdf>,
+        <https://www.montres-passion.fr/?p=14762>,
+        <https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf> ;
+    iso-thes:broaderPartitive wav:setting-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "hacking seconds"@en,
+        "stop-second"@en,
+        "stop-seconds"@en ;
+    skos:definition "Mechanism that stops the seconds hand while the hands are being set, so that the watch can be set to the second; it is usually worked by pulling out the crown, and pushing the crown back restarts the watch. In a mechanical watch, a lever bears on the balance or, sometimes, on a wheel of the train; in a quartz watch, a lever blocks a wheel of the train, or a contact stops the output of the motor's drive circuit, or both."@en,
+        "Mécanisme qui arrête l'aiguille des secondes pendant la mise à l'heure, pour régler la montre à la seconde près ; c'est d'ordinaire la couronne tirée qui le commande, et la couronne repoussée fait repartir la montre. Dans une montre mécanique, un levier appuie sur le balancier ou, parfois, sur une roue du rouage ; dans une montre à quartz, un levier bloque une roue du rouage, ou un contact interrompt la commande du moteur, ou les deux."@fr ;
+    skos:example "Sellita SW200-1, whose parts list has a 'stop lever'; Schwarz Etienne ASE 320.00; Seiko 4R36; ETA G10.712, a quartz calibre."@en,
+        "Sellita SW200-1, dont la nomenclature porte un « levier stop » ; Schwarz Etienne ASE 320.00 ; Seiko 4R36 ; ETA G10.712, calibre à quartz."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Stop-seconds mechanism"@en,
+        "Stop-seconde"@fr ;
+    skos:scopeNote "Calibre sheets use 'stop-second' and 'hacking seconds' for the function that the mechanism performs. The Berner dictionary describes one form of it, the balance flirt or whip, a small flexible lever that flicks against the balance while the hands are being set, of its own accord or at the press of a push-piece. Its 'stop seconds watch' (entry 2256) covers two things: a watch whose seconds hand can be held until a time signal is given, and a simplified chronograph with flyback; the latter is not meant here. The stopping of a chronograph hand and that of an independent dead-beat seconds hand are other functions. Some mechanisms also return the seconds hand to zero when they stop it: a stop-seconds mechanism does not imply it, although the Berner dictionary calls the watches so equipped 'stop seconds watches' (entry 2885)."@en,
+        "Les fiches de calibres emploient « stop-seconde », comme l'anglais « hacking seconds », pour la fonction que le mécanisme remplit. Le Berner en décrit une forme, le fouet de balancier, petit levier flexible qui vient d'un coup toucher le balancier pendant qu'on règle les aiguilles, de lui-même ou sur la pression d'un poussoir. Sa « montre stop-seconde » (entrée 2256) recouvre deux choses : une montre dont on peut retenir l'aiguille des secondes jusqu'à un signal horaire, et un chronographe simplifié à retour en vol ; ce dernier n'est pas visé ici. L'arrêt de l'aiguille d'un chronographe et celui d'une seconde morte indépendante sont d'autres fonctions. Certains mécanismes remettent aussi l'aiguille des secondes à zéro en l'arrêtant : un stop-seconde ne le suppose pas, bien que le Berner dise « avec stop-seconde » les montres qui en sont équipées (entrée 2885)."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:setting-mechanism skos:prefLabel "Hand-setting mechanism"@en,
+        "Mécanisme de mise à l'heure"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

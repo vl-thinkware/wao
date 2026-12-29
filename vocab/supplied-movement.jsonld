@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:supplied-movement",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://ablogtowatch.com/truth-watch-movement-advertising-defining-watch-caliber-origins"
+        },
+        {
+          "@id": "https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A derivation in which the derived calibre is the source calibre itself, supplied complete to a brand that gives it its own calibre number, with no technical change."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dérivation dans laquelle le calibre dérivé est le calibre source lui-même, livré complet à une marque qui lui donne son propre numéro de calibre, sans changement technique."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "No example is given: no source read says of a given calibre that it was supplied complete and left without technical change. The nearest case read is the ETA 2824 used by TAG Heuer under the name Calibre 5 (Monochrome); the source does not say in what state the movement was delivered."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aucun exemple n'est donné : aucune source lue ne dit d'un calibre précis qu'il a été livré complet et laissé sans changement technique. Le cas lu le plus proche est l'ETA 2824 employé par TAG Heuer sous le nom Calibre 5 (Monochrome) ; la source ne dit pas dans quel état le mouvement était livré."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:derivation-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Supplied movement under the brand's own number"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement fourni sous numéro de la marque"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:finished-ebauche"
+        },
+        {
+          "@id": "wav:unbranded-calibre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Neither the decoration, nor the engraving of the brand's name, nor the level of adjustment is a technical change. If the brand receives the movement incomplete and finishes it, it is an ébauche finished by the brand. If the function changes or if parts are changed, by the brand or for it, it is a modification. The source is the calibre as its own maker designates it, in the version or execution supplied; the derived calibre is the same one under the brand's number, whichever came first."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ni la décoration, ni la gravure de la marque, ni le niveau de réglage ne sont des changements techniques. Si la marque reçoit le mouvement incomplet et le termine, c'est une ébauche finie par la marque. Si la fonction change ou si des organes sont changés, par la marque ou pour elle, c'est une modification. La source est le calibre tel que son propre fabricant le désigne, dans la version ou l'exécution livrée ; le calibre dérivé est le même sous le numéro de la marque, quel que soit le premier apparu."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:derivation-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:derivation-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:supplied-movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Derivation types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de dérivation"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:unbranded-calibre",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Unbranded version sold to other brands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Version sans marque vendue à d'autres marques"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:supplied-movement"
+      }
+    },
+    {
+      "@id": "wav:finished-ebauche",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ébauche finished by the brand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ébauche finie par la marque"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:supplied-movement"
+      }
+    }
+  ]
+}

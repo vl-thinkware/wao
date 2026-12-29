@@ -1,0 +1,252 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:foudroyante",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Foudroyante"
+        },
+        {
+          "@language": "fr",
+          "@value": "Seconde foudroyante"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:subdial"
+      }
+    },
+    {
+      "@id": "wao:subdialLayout",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "sub-dial layout"
+        },
+        {
+          "@language": "fr",
+          "@value": "disposition des compteurs"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:subdial"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur 24 heures"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:subdial"
+      }
+    },
+    {
+      "@id": "wav:chronograph-counter",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph counter"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteur de chronographe"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:subdial"
+      }
+    },
+    {
+      "@id": "wav:subdial-layouts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions des compteurs"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:subdial"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdial",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3059",
+        "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 768"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/sub-dial/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/quai-des-bergues-no-33bis/"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V3_N7_Dial_Factory.pdf"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/ppmagazine/fr/PP_Magazine_V5_N1_Patents.pdf"
+        },
+        {
+          "@id": "https://verygoodlord.com/lexique-horlogerie/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "register"
+        },
+        {
+          "@language": "en",
+          "@value": "subsidiary dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "compteur"
+        },
+        {
+          "@language": "fr",
+          "@value": "petit cadran"
+        },
+        {
+          "@language": "fr",
+          "@value": "sous-cadran"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Small dial set within the main dial, with its own scale and hand, which gives an indication other than that of the central hands: small seconds, minutes or hours of a chronograph, second time zone, power reserve, date."
+        },
+        {
+          "@language": "fr",
+          "@value": "Petit cadran inscrit dans le cadran principal, avec sa graduation et son aiguille, qui donne une indication autre que celle des aiguilles du centre : petite seconde, minutes ou heures d'un chronographe, second fuseau, réserve de marche, quantième."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran auxiliaire"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "For the Berner dictionary, the 'compteur' of a chronograph is a mechanism, the one that counts the turns of the chronograph hand and displays them on a dial: it has its own concept, 'Chronograph counter'. The word 'compteur' is given here only as an alternative label for the sub-dial that displays it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pour le Berner, le compteur d'un chronographe est un mécanisme, celui qui compte les tours de l'aiguille de chronographe et les affiche sur un cadran : il a son concept, « Compteur de chronographe ». Le mot « compteur » n'est donné ici qu'en libellé alternatif, pour le cadran auxiliaire qui l'affiche."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

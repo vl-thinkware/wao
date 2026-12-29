@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-movement">
+    <skos:prefLabel xml:lang="en">Quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/battery"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-quartz-movement">
+    <skos:prefLabel xml:lang="en">Automatic quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique à quartz</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/battery"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/electric-movement">
+    <skos:prefLabel xml:lang="en">Electric movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement électrique</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/battery"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/battery">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 14</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2578</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 328</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 52</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=14&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2578&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=328&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=52&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/motor-organ"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">battery</skos:altLabel>
+    <skos:altLabel xml:lang="fr">batterie</skos:altLabel>
+    <skos:definition xml:lang="en">The electrical power source of an electric or electronic watch, without stating whether it can be recharged. The concept brings together its two kinds: the cell, a chemical producer of current that cannot be recharged, and the accumulator, which can be recharged and is sometimes a capacitor.</skos:definition>
+    <skos:definition xml:lang="fr">Source d'énergie électrique d'une montre électrique ou électronique, sans préciser si elle se recharge. Le concept réunit ses deux sortes : la pile, productrice chimique de courant et non rechargeable, et l'accumulateur, rechargeable, qui est parfois un condensateur.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Battery or accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile ou accumulateur</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary keeps the two apart: 'a cell is not the same thing as a battery' (entry 14); in its terms, the cell makes current by chemical means, and the battery that can be recharged is the accumulator (entries 328 and 2578). Each has its own value, 'Primary cell' and 'Accumulator', which are kinds of this one. The generic value states that one of the two powers the movement, without saying which, and it is the one a rule names when it holds for either: it defines the electronic movement types, which a cell or an accumulator satisfies equally. Given beside one of its kinds, it does not state a second organ.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner sépare les deux : « la pile n'est pas une batterie » (entrée 14) ; pour lui, la pile fait du courant par voie chimique, et la batterie qui se recharge est l'accumulateur (entrées 328 et 2578). Chacune a sa valeur, « Pile » et « Accumulateur », sortes de celle-ci. La valeur générique dit que l'une des deux alimente le mouvement, sans dire laquelle, et c'est elle que nomme une règle qui vaut pour l'une comme pour l'autre : elle définit les types de mouvement électroniques, auxquels une pile ou un accumulateur satisfait également. Donnée à côté de l'une de ses sortes, elle ne dit pas un second organe.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/primary-cell">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:prefLabel xml:lang="en">Primary cell</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/accumulator">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:prefLabel xml:lang="en">Accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Accumulateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/solar-quartz-movement">
+    <skos:prefLabel xml:lang="en">Solar quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz solaire</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/battery"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/energy-sources">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:prefLabel xml:lang="en">Energy sources</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sources d'énergie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tuning-fork-movement">
+    <skos:prefLabel xml:lang="en">Tuning fork movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à diapason</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/battery"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/motor-organ">
+    <skos:prefLabel xml:lang="en">Motor organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe moteur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

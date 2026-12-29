@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pare-chute">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">parachute</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:definition xml:lang="en">An early shock absorber: the conical balance pivots run in bearings carried by small leaf springs.</skos:definition>
+    <skos:definition xml:lang="fr">Amortisseur ancien : les pivots du balancier, de forme conique, reposent dans des paliers portés par de petits ressorts à lame.</skos:definition>
+    <skos:historyNote xml:lang="en">The Berner dictionary makes it the first of the axial shock absorbers and dates its construction by Abraham-Louis Breguet to 1790. According to Monochrome, Breguet at first reserved it for his perpétuelle watches (1792) and gave it its final form in 1806.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le Berner en fait le premier des amortisseurs axiaux et date de 1790 sa construction par Abraham-Louis Breguet. Selon Monochrome, Breguet l'a d'abord réservé à ses montres perpétuelles (1792) et lui a donné sa forme définitive en 1806.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Pare-chute</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pare-chute</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-absorber">
+    <skos:prefLabel xml:lang="en">Shock absorber</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Amortisseur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-protection-systems">
+    <skos:prefLabel xml:lang="en">Shock absorber systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes d'amortisseur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

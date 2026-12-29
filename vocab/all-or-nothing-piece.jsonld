@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:all-or-nothing-piece",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 3330",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3330&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3330&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Repeater_(horology)"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:striking-mechanism"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "unhooking lever"
+        },
+        {
+          "@language": "fr",
+          "@value": "bascule de décrochement"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Safety piece in repeater watches: it lets the strike go only if the rack has travelled its full course, so that the watch strikes the complete time or does not strike at all."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sûreté des montres à répétition : elle ne laisse partir la sonnerie que si la crémaillère est allée au bout de sa course, de sorte que la montre sonne l'heure entière ou ne sonne pas."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "All-or-nothing piece"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tout-ou-rien"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:repeater",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:all-or-nothing-piece"
+      }
+    },
+    {
+      "@id": "wav:striking-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de sonnerie"
+        }
+      ]
+    }
+  ]
+}

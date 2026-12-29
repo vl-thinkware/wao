@@ -1,0 +1,62 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:hand-wound-movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2232",
+        "Berner, éd. FH, entrée 2889" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr>,
+        <https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/>,
+        <https://monochrome-watches.com/a-technical-perspective-defining-and-understanding-hybrid-watches/>,
+        <https://monochrome-watches.com/grand-seiko-elegance-manual-sbgw301-ivory-cream-dial-hand-wound-calibre-9s64-specs-price/>,
+        <https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/>,
+        <https://www.hamiltonwatch.com/en-us/watch-movement-guide>,
+        <https://www.hamiltonwatch.com/fr-fr/watch-movement-guide>,
+        <https://www.longines.com/fr/universe/blog/understanding-automatic-and-quartz-movements>,
+        <https://www.longines.com/universe/blog/exploring-the-varied-movements-of-watches> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "manually wound movement"@en,
+        "mouvement mécanique à remontage manuel"@fr ;
+    skos:broader wav:mechanical-movement ;
+    skos:definition "A mechanical movement whose mainspring is wound by hand, through the crown or, on old watches, with a key."@en,
+        "Mouvement mécanique dont le ressort moteur s'arme à la main, par la couronne ou, sur les montres anciennes, par une clé."@fr ;
+    skos:inScheme wav:movement-types ;
+    skos:prefLabel "Hand-wound movement"@en,
+        "Mouvement à remontage manuel"@fr ;
+    skos:scopeNote "Key winding and pendant winding, kinds of manual winding, give this same type. An automatic calibre that can also be wound by hand is an 'Automatic movement'."@en,
+        "Le remontage à clé et le remontoir au pendant, sortes du remontage manuel, donnent ce même type. Un calibre automatique que l'on peut aussi remonter à la main est un « Mouvement automatique »."@fr ;
+    wao:definingValue wav:barrel,
+        wav:manual-winding,
+        wav:mechanical-oscillator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:barrel skos:prefLabel "Barrel"@en,
+        "Barillet"@fr .
+
+wav:manual-winding skos:prefLabel "Manual winding"@en,
+        "Remontage manuel"@fr .
+
+wav:mechanical-movement skos:prefLabel "Mechanical movement"@en,
+        "Mouvement mécanique"@fr .
+
+wav:mechanical-oscillator skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr .
+
+wav:movement-types skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr .
+

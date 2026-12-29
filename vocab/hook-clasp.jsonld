@@ -1,0 +1,107 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:clasp-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:hook-clasp"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasps and buckles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoirs et boucles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hook-clasp",
+      "@type": "skos:Concept",
+      "dcterms:source": {
+        "@id": "https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Clasp made of a hook that engages between two rungs of the bracelet at any point."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir fait d'un crochet qui s'engage entre deux barreaux du bracelet, à n'importe quel point."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The French label is composed: no French name of this clasp was read. The Berner dictionary (entry 419) and the Horopedia pages on clasps do not name it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé français est composé : aucun nom français de ce fermoir n'a été lu. Le Berner (entrée 419) et les pages d'Horopedia sur les fermoirs ne le nomment pas."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Bonklip bracelet, whose T-shaped hook catches between two tube links."
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet Bonklip, dont le crochet en T se prend entre deux maillons tubulaires."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hook clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir à crochet"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

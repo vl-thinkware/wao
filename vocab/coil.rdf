@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/coil">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1872</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2181</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2273</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 391</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1872&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2181&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2273&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=391&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.europastar.com/1004114115.html"/>
+    <dcterms:source rdf:resource="https://www.grand-seiko.com/uk-en/about/movement/springdrive"/>
+    <dcterms:source rdf:resource="https://www.watchonista.com/articles/depth/bulova-accutron-tuning-fork-revolution"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Part formed of turns of fine insulated wire, usually around a soft magnetic core. The magnetic field that a current creates in it turns a stepping motor or keeps a balance or a tuning fork oscillating; conversely, a magnet turning near it induces in it the current of a generator.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce formée de tours d'un fil fin et isolé, le plus souvent autour d'un noyau magnétique doux. Le champ magnétique qu'un courant y crée fait tourner un moteur pas à pas ou entretient les oscillations d'un balancier ou d'un diapason ; à l'inverse, un aimant qui tourne près d'elle y induit le courant d'une génératrice.</skos:definition>
+    <skos:example xml:lang="en">Motor coil of a quartz watch; generator coil of an automatic quartz movement (Seiko Kinetic, ETA Autoquartz); stator coil of the Seiko Spring Drive; coils that sustain the tuning fork of the Bulova Accutron.</skos:example>
+    <skos:example xml:lang="fr">Bobine-moteur d'une montre à quartz ; bobine de la génératrice d'un mouvement automatique à quartz (Seiko Kinetic, ETA Autoquartz) ; bobine du stator du Spring Drive de Seiko ; bobines qui entretiennent le diapason de l'Accutron de Bulova.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Coil</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bobine</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/electromechanical-transducer"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/generator"/>
+    <skos:scopeNote xml:lang="en">Wound part of a stepping motor, of a generator, or of the device that sustains the balance of an electric watch or the tuning fork of a tuning fork watch: a part of the movement, and of none of these in particular.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Pièce bobinée d'un moteur pas à pas, d'une génératrice, ou du dispositif qui entretient le balancier d'une montre électrique ou le diapason d'une montre à diapason : une partie du mouvement, et d'aucun de ces organes en particulier.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/generator">
+    <skos:prefLabel xml:lang="en">Generator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Génératrice</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/electromechanical-transducer">
+    <skos:prefLabel xml:lang="en">Electromechanical transducer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Transducteur électromécanique</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

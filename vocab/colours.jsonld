@@ -1,0 +1,471 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:colour-red",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Red"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rouge"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-gold",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold (colour)"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or (couleur)"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:colour-green",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Green"
+        },
+        {
+          "@language": "fr",
+          "@value": "Vert"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-cream",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cream"
+        },
+        {
+          "@language": "fr",
+          "@value": "Crème"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-blue",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Blue"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bleu"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:colour-white",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "White"
+        },
+        {
+          "@language": "fr",
+          "@value": "Blanc"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colours",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:colour-black"
+        },
+        {
+          "@id": "wav:colour-blue"
+        },
+        {
+          "@id": "wav:colour-brown"
+        },
+        {
+          "@id": "wav:colour-cream"
+        },
+        {
+          "@id": "wav:colour-gold"
+        },
+        {
+          "@id": "wav:colour-green"
+        },
+        {
+          "@id": "wav:colour-grey"
+        },
+        {
+          "@id": "wav:colour-orange"
+        },
+        {
+          "@id": "wav:colour-red"
+        },
+        {
+          "@id": "wav:colour-salmon"
+        },
+        {
+          "@id": "wav:colour-silver"
+        },
+        {
+          "@id": "wav:colour-white"
+        },
+        {
+          "@id": "wav:colour-yellow"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Colours"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couleurs"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies single colours by their usual name in watchmaking: black, white, blue, silver, champagne, salmon… Three properties take their values from this scheme: 'colour', for the main or background colour of a part (alternative value: only one per part), its shortcut 'dial colour', for the dial of a watch, and 'print colour', for that of printed markers, text and scales (cumulative values). A named combination (panda, black and gold) belongs to the 'Colour schemes' scheme. The scheme names the colour of a part as it is produced; a shade acquired with age (tropical brown, yellowed white) is a fact about an individual watch, not a colour of the type."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les couleurs simples par leur nom usuel en horlogerie : noir, blanc, bleu, argent, champagne, saumon… Trois propriétés y prennent leurs valeurs : « couleur », pour la couleur principale ou la couleur de fond d'une pièce (valeur alternative : une seule par pièce), son raccourci « couleur du cadran », pour le cadran d'une montre, et « couleur des impressions », pour celle des index, des textes et des échelles imprimés (valeurs cumulatives). Une combinaison nommée (panda, noir et or) relève du schéma « Combinaisons de couleurs ». Le schéma nomme la couleur d'une pièce telle qu'elle est produite ; une teinte acquise avec l'âge (brun tropical, blanc jauni) est un fait sur un exemplaire, non une couleur du type."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:external-parts"
+      }
+    },
+    {
+      "@id": "wav:colour-silver",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silver (colour)"
+        },
+        {
+          "@language": "fr",
+          "@value": "Argent (couleur)"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wao:colour",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "colour"
+        },
+        {
+          "@language": "fr",
+          "@value": "couleur"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wao:dialColour",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial colour"
+        },
+        {
+          "@language": "fr",
+          "@value": "couleur du cadran"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-grey",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Grey"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gris"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-yellow",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Yellow"
+        },
+        {
+          "@language": "fr",
+          "@value": "Jaune"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-black",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Black"
+        },
+        {
+          "@language": "fr",
+          "@value": "Noir"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-champagne",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Champagne"
+        },
+        {
+          "@language": "fr",
+          "@value": "Champagne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:colour-orange",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Orange"
+        },
+        {
+          "@language": "fr",
+          "@value": "Orange"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wao:printColour",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "print colour"
+        },
+        {
+          "@language": "fr",
+          "@value": "couleur des impressions"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-slate",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Slate grey"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gris ardoise"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:colour-salmon",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Salmon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Saumon"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    },
+    {
+      "@id": "wav:colour-brown",
+      "skos:inScheme": {
+        "@id": "wav:colours"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Brown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Brun"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colours"
+      }
+    }
+  ]
+}

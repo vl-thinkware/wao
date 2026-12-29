@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sliding-pinion">
+    <skos:prefLabel xml:lang="en">Sliding pinion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pignon coulant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-pinion">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1350</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2223</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2575</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2889</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 900</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1350&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1350&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2223&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2223&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2575&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2575&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=900&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=900&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-movement-parts-watch-education/"/>
+    <dcterms:source rdf:resource="https://vintagewatchstraps.com/keylesswork.php"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/winding-mechanism"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A pinion of the winding mechanism, mounted free on the round part of the winding stem: the sliding pinion drives it through teeth cut on its end, and its second set of teeth meshes at right angles with the crown wheel, through which the turning of the crown reaches the ratchet wheel.</skos:definition>
+    <skos:definition xml:lang="fr">Pignon du mécanisme de remontage, monté libre sur la partie ronde de la tige de remontoir : le pignon coulant l'entraîne par une denture taillée en bout, et sa seconde denture engrène à angle droit avec la roue de couronne, par laquelle la rotation de la couronne gagne le rochet.</skos:definition>
+    <skos:editorialNote xml:lang="en">The usage followed, 'winding pinion' for this part and 'crown wheel' for the wheel that meshes with the ratchet wheel, is that of the press pages read.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">L'usage suivi, « winding pinion » pour cette pièce et « crown wheel » pour la roue qui engrène avec le rochet, est celui des pages de presse lues.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Winding pinion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pignon de remontoir</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/crown-wheel"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/sliding-pinion"/>
+    <skos:scopeNote xml:lang="en">The English text of the Berner dictionary calls this part the 'crown wheel' under 'pinion', 'winding mechanism' and 'gear', where the crown wheel proper becomes the 'transmission wheel'; under 'time setting' it writes 'crown wheel (US: winding pinion)' and so gives 'winding pinion' as American usage; under 'crown' it says 'winding pinion' itself and keeps 'crown wheel' for the wheel that meshes with the ratchet wheel. This last usage is the one followed here.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">L'anglais du Berner appelle cette pièce « crown wheel » aux entrées « pignon », « remontoir » et « engrenage », et nomme alors la roue de couronne « transmission wheel » ; à l'entrée « mise à l'heure », il écrit « crown wheel (US: winding pinion) » et donne donc « winding pinion » pour l'usage américain ; à l'entrée « couronne », il dit lui-même « winding pinion » et garde « crown wheel » pour la roue qui engrène avec le rochet. C'est ce dernier usage qui est suivi ici.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-mechanism">
+    <skos:prefLabel xml:lang="en">Winding mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de remontage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-wheel">
+    <skos:prefLabel xml:lang="en">Crown wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de couronne</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/winding-pinion"/>
+  </rdf:Description>
+</rdf:RDF>

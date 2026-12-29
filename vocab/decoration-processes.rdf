@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-engraving">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Hand engraving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravure à la main</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decoration-processes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hand-engine-turning"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hand-engraving"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/laser-engraving"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mechanical-engine-turning"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mechanical-engraving"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/stamping"/>
+    <skos:prefLabel xml:lang="en">Decoration processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés de décoration</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the processes by which a decoration is obtained, when they tell apart two parts of the same appearance: hand engine turning, mechanical engine turning, stamping, hand engraving, mechanical engraving, laser engraving. The process is an optional refinement of the decoration: the latter states what is seen ('Surface decorations' scheme), the process how it was obtained. Trades, gestures and tools are not described for their own sake. The printing processes of the inscriptions of a dial belong to the 'Printing processes' scheme, the way hour markers and numerals are put on it to the 'Application modes' scheme; enamelling and gem-setting are not covered. The 'decoration process' property takes its values from this scheme. Cumulative values: one decoration may be stamped and then finished by hand.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les procédés par lesquels un décor est obtenu, quand ils distinguent deux pièces de même aspect : guillochage main, guillochage mécanique, frappe, gravure à la main, gravure mécanique, gravure au laser. Le procédé est une précision facultative du décor : celui-ci dit ce que l'on voit (schéma « Décors de surface »), le procédé dit comment il a été obtenu. Les métiers, les gestes et les outils ne sont pas décrits pour eux-mêmes. Les procédés d'impression des inscriptions d'un cadran relèvent du schéma « Procédés d'impression », la manière dont les index et les chiffres y sont portés du schéma « Modes d'application » ; l'émaillage et le sertissage ne sont pas couverts. La propriété « procédé de décoration » y prend ses valeurs. Valeurs cumulatives : un même décor peut être frappé puis repris à la main.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-engine-turning">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Mechanical engine turning</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guillochage mécanique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-engine-turning">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Hand engine turning</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guillochage main</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stamping">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Stamping</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Frappe</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-engraving">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Mechanical engraving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravure mécanique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#decorationProcess">
+    <rdfs:label xml:lang="en">decoration process</rdfs:label>
+    <rdfs:label xml:lang="fr">procédé de décoration</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/laser-engraving">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Laser engraving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravure au laser</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+</rdf:RDF>

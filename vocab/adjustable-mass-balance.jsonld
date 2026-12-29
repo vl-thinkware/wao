@@ -1,0 +1,170 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:free-sprung",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Free-sprung"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réglage sans raquette"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:adjustable-mass-balance"
+      }
+    },
+    {
+      "@id": "wav:balance-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:adjustable-mass-balance"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:adjustable-mass-balance",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2114",
+        "Berner, éd. FH, entrée 298",
+        "Britten, The Watch & Clock Makers' Handbook, 1896, p. 92 et 143"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://archive.org/details/watchclockmaker01britgoog"
+        },
+        {
+          "@id": "https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2114&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Gyromax"
+        },
+        {
+          "@id": "https://horopedia.org/fr/balancier/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/rolex-datejust-complete-history/"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/pressreleases/en/2011_PatekPhilippe_Ref_Oscillomax.pdf"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2025/03/rate-regulators-mechanical-movement.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "variable-inertia balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "balancier à inertie réglable"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A balance on whose rim masses are turned in place to regulate the rate, so that no index is needed (free-sprung): as they turn, they change the moment of inertia, on which the rate depends."
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier sur la serge duquel des masselottes se tournent sur place pour régler la marche, ce qui dispense de raquette (réglage sans raquette) : en tournant, elles changent le moment d'inertie, dont la marche dépend."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Patek Philippe's Gyromax balance, with C-shaped masses; Rolex's Microstella balance, with timing nuts set inside the rim (Watches by SJX)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier Gyromax de Patek Philippe, à masselottes en C ; balancier Microstella de Rolex, à écrous de réglage logés à l'intérieur de la serge (Watches by SJX)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Adjustable-mass balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier à masselottes"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:free-sprung"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "It says nothing of the metal of the balance or of its compensation: such masses are found on balances of a single alloy, such as that of Rolex's calibre 3135, in Glucydur, and on the cut compensation balance of marine chronometers, whose rate is regulated by nuts, without an index (Britten, 1896). A nut or a screw is such a mass when it is turned in place to regulate the rate instead of an index. The mean-time screws of a balance whose watch has an index are not, nor are the weights shifted along a cut rim to adjust the temperature compensation. The Berner dictionary gives 'balancier à inertie variable' to a compensation balance whose rim opens and closes with temperature (entry 298): that French label is therefore not used here."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ne dit rien du métal du balancier ni de sa compensation : de telles masselottes se trouvent sur des balanciers d'un seul alliage, comme celui du calibre 3135 de Rolex, en Glucydur, et sur le balancier compensateur coupé des chronomètres de marine, dont la marche se règle par des écrous, sans raquette (Britten, 1896). Un écrou ou une vis est une telle masselotte quand on le tourne sur place pour régler la marche, au lieu d'une raquette. Les vis de réglage d'un balancier dont la montre a une raquette n'en sont pas, non plus que les masses déplacées le long d'une serge coupée pour régler la compensation thermique. Le Berner appelle « balancier à inertie variable » un balancier compensateur dont la serge s'ouvre et se ferme avec la température (entrée 298) : ce libellé n'est donc pas repris ici en français."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:balance-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

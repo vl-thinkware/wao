@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-module">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/movement-module"/>
+    <skos:prefLabel xml:lang="en">Calendar module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module de calendrier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-module">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2232</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2232&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A group of parts assembled as a unit and fixed to a base calibre, to which it brings one or more functions that the calibre lacked: automatic winding, calendar, chronograph.</skos:definition>
+    <skos:definition xml:lang="fr">Groupe de pièces assemblées en une unité et fixé à un calibre de base, auquel il apporte une ou plusieurs fonctions dont celui-ci était dépourvu : remontage automatique, calendrier, chronographe.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-module">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/movement-module"/>
+    <skos:prefLabel xml:lang="en">Chronograph module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-module">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/movement-module"/>
+    <skos:prefLabel xml:lang="en">Automatic winding module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module automatique</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

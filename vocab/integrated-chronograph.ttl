@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:integrated-chronograph a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2232" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr>,
+        <https://horopedia.org/fr/mesure-temps-courts/>,
+        <https://monochrome-watches.com/valjoux-7750-chronograph-history-50-years-technical-explanation-evolution-clones-in-depth-review/>,
+        <https://sellita.ch/images/documents/Catalogue2024_ENG.pdf>,
+        <https://sellita.ch/images/documents/Catalogue2024_FR.pdf>,
+        <https://wornandwound.com/watchmakers-bench-are-all-chronographs-created-equal-integrated-versus-modular-chronographs/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A calibre designed as a chronograph from the start: the chronograph mechanism is part of the movement instead of a module added to a base calibre."@en,
+        "Calibre conçu dès l'origine comme chronographe : le mécanisme du chronographe fait partie du mouvement, au lieu d'être un module ajouté à un calibre de base."@fr ;
+    skos:example "Valjoux 72, Valjoux 7750, Zenith El Primero (Worn & Wound)."@en,
+        "Valjoux 72, Valjoux 7750, Zenith El Primero (Worn & Wound)."@fr ;
+    skos:inScheme wav:chronograph-architectures ;
+    skos:prefLabel "Integrated chronograph"@en,
+        "Chronographe intégré"@fr ;
+    skos:topConceptOf wav:chronograph-architectures .
+
+wav:chronograph-architectures skos:hasTopConcept wav:integrated-chronograph ;
+    skos:prefLabel "Chronograph architectures"@en,
+        "Architectures de chronographe"@fr .
+

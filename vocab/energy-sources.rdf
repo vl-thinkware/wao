@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/energy-sources">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/barrel"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/generator"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/solar-cell"/>
+    <skos:prefLabel xml:lang="en">Energy sources</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sources d'énergie</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the organs that supply or store the energy of a movement: barrel, battery or accumulator, generator, solar cell; 'Battery or accumulator' has two kinds, the primary cell and the accumulator. All these concepts are also members of the 'Watch parts' thesaurus. The way the mainspring of the barrel is wound belongs to the 'Winding systems' scheme. The 'energy source' property takes its values from this scheme. Cumulative values: each organ that supplies or stores the energy on which the movement runs is stated; a solar quartz movement combines a cell and an accumulator, an automatic quartz movement a generator and an accumulator; a movement recharged only by a charger outside the watch carries its accumulator alone. Each of the two kinds of 'Battery or accumulator' states the generic value too: the generic value and one of its kinds, given together, state a single organ. The battery or the generator of an auxiliary module, which does not power the running of the movement (lighting, measurement, connected functions), is not an energy source of the movement. The movement type, which belongs to the 'Movement types' scheme, is computed from the values so given.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les organes qui fournissent ou emmagasinent l'énergie d'un mouvement : barillet, pile ou accumulateur, génératrice, cellule solaire ; « Pile ou accumulateur » a deux sortes, la pile et l'accumulateur. Tous ces concepts sont aussi des membres du thésaurus « Composants de la montre ». La manière d'armer le ressort du barillet relève du schéma « Remontages ». La propriété « source d'énergie » y prend ses valeurs. Valeurs cumulatives : chaque organe qui fournit ou garde l'énergie de la marche se dit ; un mouvement à quartz solaire réunit une cellule et un accumulateur, un mouvement automatique à quartz une génératrice et un accumulateur ; un mouvement que l'on ne recharge que par un chargeur extérieur à la montre ne porte que son accumulateur. Chacune des deux sortes de « Pile ou accumulateur » dit aussi la valeur générique : la valeur générique et l'une de ses sortes, données ensemble, ne disent qu'un organe. La pile ou la génératrice d'un module annexe, qui n'alimente pas la marche (éclairage, mesure, fonctions connectées), n'est pas une source d'énergie du mouvement. Le type de mouvement, qui relève du schéma « Types de mouvement », se calcule sur les valeurs ainsi données.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/motor-organ"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/generator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:prefLabel xml:lang="en">Generator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Génératrice</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/solar-cell">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:prefLabel xml:lang="en">Solar cell</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cellule solaire</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/barrel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:prefLabel xml:lang="en">Barrel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Barillet</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/battery">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:prefLabel xml:lang="en">Battery or accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile ou accumulateur</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#energySource">
+    <rdfs:label xml:lang="en">energy source</rdfs:label>
+    <rdfs:label xml:lang="fr">source d'énergie</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/accumulator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:prefLabel xml:lang="en">Accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Accumulateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/motor-organ">
+    <skos:prefLabel xml:lang="en">Motor organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe moteur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/primary-cell">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:prefLabel xml:lang="en">Primary cell</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:plongeur-hands a skos:Concept ;
+    dcterms:source <https://archive.nerdist.com/watch-nerdist-review-artego-diver-300m/>,
+        <https://monochrome-watches.com/hands-time-guide-names-used-watch-hands>,
+        <https://oracleoftime.com/watch-hands-explained/>,
+        <https://timeandtidewatches.com/watch-hand-style-guide-watch-education/>,
+        <https://wornandwound.com/review/hands-on-spinnaker-dumas/>,
+        <https://www.fratellowatches.com/styles-of-watch-hands-and-who-does-them-best-part-two-from-mercedes-to-sword-with-rolex-cartier-kikuchi-nakagawa-and-more/>,
+        <https://www.mainspring.watch/review/draken-tugela->,
+        <https://www.thewatchresource.com/reviews/circula-divesport-titanium-petrol-in-depth-review/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Dive-watch handset in which the minute hand, the most useful underwater, is oversized and highly visible next to a reduced hour hand."@en,
+        "Jeu d'aiguilles de montre de plongée où l'aiguille des minutes, la plus utile sous l'eau, est surdimensionnée et très visible face à une aiguille des heures réduite."@fr ;
+    skos:editorialNote "The French label takes up the name given by the English-language sources. No French source that uses it for these hands was read: neither the guide to hands of Ocarat, nor the lexicon of Verygoodlord, nor the article of the Patek Philippe magazine on the shapes of hands has it."@en,
+        "Le libellé français reprend le nom que donnent les sources de langue anglaise. Aucune source française qui l'emploie pour ces aiguilles n'a été lue : ni le guide des aiguilles d'Ocarat, ni le lexique de Verygoodlord, ni l'article du magazine Patek Philippe sur les formes d'aiguilles ne le donnent."@fr ;
+    skos:example "Omega Seamaster Ploprof; Circula DiveSport; Draken Tugela."@en,
+        "Omega Seamaster Ploprof ; Circula DiveSport ; Draken Tugela."@fr ;
+    skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Plongeur hands"@en,
+        "Aiguilles plongeur"@fr ;
+    skos:scopeNote "The name, French for diver, is attached above all to the Omega Ploprof; one source says that it is used specifically for Omega. Others use it for the hands of watches by several other houses (Artego, Circula, Draken, Spinnaker) and for replacement hands fitted to Seiko watches."@en,
+        "Le nom, qui veut dire plongeur, est surtout attaché à l'Omega Ploprof ; une source le dit employé spécialement pour Omega. D'autres l'emploient pour les aiguilles de montres de plusieurs autres maisons (Artego, Circula, Draken, Spinnaker) et pour des aiguilles de remplacement posées sur des montres Seiko."@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:hand-styles skos:hasTopConcept wav:plongeur-hands ;
+    skos:prefLabel "Hand styles"@en,
+        "Styles d'aiguilles"@fr .
+

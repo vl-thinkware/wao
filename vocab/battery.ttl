@@ -1,0 +1,83 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:accumulator iso-thes:broaderGeneric wav:battery ;
+    skos:broader wav:battery ;
+    skos:prefLabel "Accumulator"@en,
+        "Accumulateur"@fr .
+
+wav:automatic-quartz-movement skos:prefLabel "Automatic quartz movement"@en,
+        "Mouvement automatique à quartz"@fr ;
+    wao:definingValue wav:battery .
+
+wav:electric-movement skos:prefLabel "Electric movement"@en,
+        "Mouvement électrique"@fr ;
+    wao:definingValue wav:battery .
+
+wav:primary-cell iso-thes:broaderGeneric wav:battery ;
+    skos:broader wav:battery ;
+    skos:prefLabel "Primary cell"@en,
+        "Pile"@fr .
+
+wav:quartz-movement skos:prefLabel "Quartz movement"@en,
+        "Mouvement à quartz"@fr ;
+    wao:definingValue wav:battery .
+
+wav:solar-quartz-movement skos:prefLabel "Solar quartz movement"@en,
+        "Mouvement à quartz solaire"@fr ;
+    wao:definingValue wav:battery .
+
+wav:tuning-fork-movement skos:prefLabel "Tuning fork movement"@en,
+        "Mouvement à diapason"@fr ;
+    wao:definingValue wav:battery .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:motor-organ skos:prefLabel "Motor organ"@en,
+        "Organe moteur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:energy-sources skos:hasTopConcept wav:battery ;
+    skos:prefLabel "Energy sources"@en,
+        "Sources d'énergie"@fr .
+
+wav:battery a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 14",
+        "Berner, éd. FH, entrée 2578",
+        "Berner, éd. FH, entrée 328",
+        "Berner, éd. FH, entrée 52" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=fr> ;
+    iso-thes:broaderPartitive wav:motor-organ ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "battery"@en,
+        "batterie"@fr ;
+    skos:definition "The electrical power source of an electric or electronic watch, without stating whether it can be recharged. The concept brings together its two kinds: the cell, a chemical producer of current that cannot be recharged, and the accumulator, which can be recharged and is sometimes a capacitor."@en,
+        "Source d'énergie électrique d'une montre électrique ou électronique, sans préciser si elle se recharge. Le concept réunit ses deux sortes : la pile, productrice chimique de courant et non rechargeable, et l'accumulateur, rechargeable, qui est parfois un condensateur."@fr ;
+    skos:inScheme wav:energy-sources,
+        wav:watch-parts ;
+    skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr ;
+    skos:scopeNote "The Berner dictionary keeps the two apart: 'a cell is not the same thing as a battery' (entry 14); in its terms, the cell makes current by chemical means, and the battery that can be recharged is the accumulator (entries 328 and 2578). Each has its own value, 'Primary cell' and 'Accumulator', which are kinds of this one. The generic value states that one of the two powers the movement, without saying which, and it is the one a rule names when it holds for either: it defines the electronic movement types, which a cell or an accumulator satisfies equally. Given beside one of its kinds, it does not state a second organ."@en,
+        "Le Berner sépare les deux : « la pile n'est pas une batterie » (entrée 14) ; pour lui, la pile fait du courant par voie chimique, et la batterie qui se recharge est l'accumulateur (entrées 328 et 2578). Chacune a sa valeur, « Pile » et « Accumulateur », sortes de celle-ci. La valeur générique dit que l'une des deux alimente le mouvement, sans dire laquelle, et c'est elle que nomme une règle qui vaut pour l'une comme pour l'autre : elle définit les types de mouvement électroniques, auxquels une pile ou un accumulateur satisfait également. Donnée à côté de l'une de ses sortes, elle ne dit pas un second organe."@fr ;
+    skos:topConceptOf wav:energy-sources .
+

@@ -1,0 +1,151 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exclusive-bezel-mobilities",
+      "skos:member": {
+        "@id": "wav:unidirectional-bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mobility of the bezel: fixed, or rotating in one direction or in both"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mobilité de la lunette : fixe, ou tournante dans un sens ou dans les deux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:unidirectional-bezel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 3398"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3398&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:rotating-bezel"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Rotating bezel that turns anticlockwise only: if moved by accident, it can only lengthen the dive time read, never shorten it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante qui ne tourne que dans le sens inverse des aiguilles d'une montre : déplacée par mégarde, elle ne peut qu'allonger le temps de plongée lu, jamais le raccourcir."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Unidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante unidirectionnelle"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:dive-60-minute-scale"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "When graduated, it is one of the two time-preselection systems that the Berner dictionary, following ISO 6425, accepts for a dive watch, which must have one; the other is a digital display."
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduée, elle est l'un des deux systèmes de présélection du temps que le Berner, à la suite de la norme ISO 6425, admet pour une montre de plongée, laquelle doit en avoir un ; l'autre est l'affichage numérique."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:rotating-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dive-60-minute-scale",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "60-minute dive scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de plongée 60 minutes"
+        }
+      ]
+    }
+  ]
+}

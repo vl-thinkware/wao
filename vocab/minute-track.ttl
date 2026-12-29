@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:minute-scale skos:prefLabel "Minute scale"@en,
+        "Échelle des minutes"@fr ;
+    skos:related wav:minute-track .
+
+wav:minute-track a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2218" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2218&lang=fr>,
+        <https://www.fratellowatches.com/hands-on-with-the-revamped-tissot-chemin-des-tourelles-collection/> ;
+    iso-thes:broaderGeneric wav:scales-and-graduations ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "minute circle"@en,
+        "railroad track"@en,
+        "chemin de fer"@fr,
+        "minuterie du cadran"@fr ;
+    skos:definition "Graduation of the sixty minutes, usually around the edge of the dial, made of dots, of strokes or of a closed 'railway track' between two circles; it is also found on the flange, the bezel or the cover of a half-hunter."@en,
+        "Graduation des soixante minutes, le plus souvent au bord du cadran, faite de points, de traits ou d'un « chemin de fer » fermé entre deux cercles ; on la trouve aussi sur le réhaut, la lunette ou le couvercle d'une demi-savonnette."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Minute track"@en,
+        "Minuterie (graduation)"@fr ;
+    skos:related wav:minute-scale ;
+    skos:scopeNote "In French 'minuterie' also names the motion works, the gear train under the dial that drives the hour hand; the two are separate concepts. The minute track is described here as a part, with its form, whatever support carries it; what it gives to read, the minute scale, is stated by the 'Scales' scheme."@en,
+        "En français, « minuterie » est aussi le nom d'un rouage, celui qui mène l'aiguille des heures sous le cadran ; ce sont deux concepts distincts. La minuterie est décrite ici comme une pièce, avec sa forme, quel que soit le support qui la porte ; ce qu'elle donne à lire, l'échelle des minutes, se dit par le schéma « Échelles »."@fr .
+
+wav:scales-and-graduations skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

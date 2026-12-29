@@ -1,0 +1,221 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:intervention-statuses",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:reworked"
+        },
+        {
+          "@id": "wav:undetermined-intervention"
+        },
+        {
+          "@id": "wav:untouched"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Intervention statuses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Interventions subies"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "What was done to a part fitted to an individual watch after the part was made: refinished, restored or modified, untouched, or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component). The 'intervention status' property takes its values from this scheme. Mixed reading: several interventions on one part combine; 'Untouched', 'Intervention undetermined' and 'Refinished, restored or modified', with the kinds of the latter, exclude one another. No value says where the part comes from, which belongs to the 'Originality statuses' scheme, nor who carried out the work, the maker or a third party. Replacing a part is not an intervention on it: the part fitted in its place has its own originality status, and its own intervention status. Stated gaps: that one kind of intervention only is ruled out or in doubt (a case said to be unpolished, a luminous compound said to be the original one) has no value; whether a cleaning is an intervention is not settled. The effects of age and use belong to the 'Conditions' scheme."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ce qu'a subi une pièce montée sur un exemplaire depuis qu'elle a été fabriquée : refaite, restaurée ou modifiée, non retravaillée, ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant). La propriété « intervention subie » y prend ses valeurs. Lecture mixte : plusieurs interventions sur une même pièce se combinent ; « Non retravaillé », « Intervention non déterminée » et « Refait, restauré ou modifié », avec les sortes de ce dernier, s'excluent. Aucune valeur ne dit d'où vient la pièce, ce qui relève du schéma « Statuts d'originalité », ni qui a fait le travail, le fabricant ou un tiers. Remplacer une pièce n'est pas une intervention sur elle : celle qui est montée à sa place a son propre statut d'originalité et ses propres interventions. Manques reconnus : qu'une seule sorte d'intervention soit exclue ou mise en doute (une boîte dite non polie, une matière luminescente dite d'origine) n'a pas de valeur ; savoir si un nettoyage est une intervention n'est pas tranché. Les effets du temps et de l'usage relèvent du schéma « États »."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:aboutPart": {
+        "@id": "wav:watch"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:relumed",
+      "skos:inScheme": {
+        "@id": "wav:intervention-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Relumed"
+        },
+        {
+          "@language": "fr",
+          "@value": "Relumé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:redial",
+      "skos:inScheme": {
+        "@id": "wav:intervention-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Redial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran repeint"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:reworked",
+      "skos:inScheme": {
+        "@id": "wav:intervention-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Refinished, restored or modified"
+        },
+        {
+          "@language": "fr",
+          "@value": "Refait, restauré ou modifié"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:intervention-statuses"
+      }
+    },
+    {
+      "@id": "wav:undetermined-intervention",
+      "skos:inScheme": {
+        "@id": "wav:intervention-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Intervention undetermined"
+        },
+        {
+          "@language": "fr",
+          "@value": "Intervention non déterminée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:intervention-statuses"
+      }
+    },
+    {
+      "@id": "wao:intervention",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "intervention status"
+        },
+        {
+          "@language": "fr",
+          "@value": "intervention subie"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:intervention-statuses"
+      }
+    },
+    {
+      "@id": "wav:untouched",
+      "skos:inScheme": {
+        "@id": "wav:intervention-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Untouched"
+        },
+        {
+          "@language": "fr",
+          "@value": "Non retravaillé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:intervention-statuses"
+      }
+    }
+  ]
+}

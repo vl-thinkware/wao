@@ -1,0 +1,171 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:black-polish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2659",
+        "Berner, éd. FH, entrée 383"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2659&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2659&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=383&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-technical-perspective-all-you-want-to-know-about-finishing-in-haute-horlogerie"
+        },
+        {
+          "@id": "https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"
+        },
+        {
+          "@id": "https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"
+        },
+        {
+          "@id": "https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing"
+        },
+        {
+          "@id": "https://www.patek.com/fr/manufacture/artisans-du-temps/finitions-manuelles"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "block polish"
+        },
+        {
+          "@language": "en",
+          "@value": "specular polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "poli bloqué"
+        },
+        {
+          "@language": "fr",
+          "@value": "poli spéculaire"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:mirror-polish"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Mirror polish of a flat surface, so perfectly flat and free of marks that it reflects light in one direction only: it looks black from other angles."
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli miroir d'une surface plane, si parfaitement plane et sans trace qu'elle renvoie la lumière dans une seule direction : elle paraît noire sous les autres angles."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Black polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli noir"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:zaratsu-polish"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Found mostly on steel parts of the movement (screw heads, bridges, levers, swan-neck regulators), where it is given by hand on a metal block, traditionally of tin or zinc, charged with an ever finer abrasive paste. The Berner dictionary (entry 2659), some makers and part of the press give it as an equivalent of mirror polish; others keep it for the flat surface that looks black, and it is by this visible feature that it is distinguished here. The press likens to it the Zaratsu polishing of cases."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se rencontre surtout sur des pièces d'acier du mouvement (têtes de vis, ponts, bascules, cols de cygne), où il est donné à la main sur un bloc de métal, traditionnellement d'étain ou de zinc, chargé d'une pâte abrasive de plus en plus fine. Le Berner (entrée 2659), des fabricants et une partie de la presse le donnent pour un équivalent du poli miroir ; d'autres le réservent à la surface plane qui paraît noire, et c'est par ce caractère visible qu'il en est distingué ici. La presse en rapproche le polissage Zaratsu des boîtes."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:zaratsu-polish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Zaratsu polishing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polissage Zaratsu"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:black-polish"
+      }
+    },
+    {
+      "@id": "wav:mirror-polish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mirror polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli miroir"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:pallet-pin a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 124",
+        "Berner, éd. FH, entrée 653" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=124&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=653&lang=fr>,
+        <https://patents.google.com/patent/CH211976A/fr>,
+        <https://patents.google.com/patent/US3738101A/en> ;
+    iso-thes:broaderPartitive wav:pallet-fork ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A small steel pin fixed at right angles to the plane of the pallet fork, which does the work of a pallet stone in the pin-pallet escapement; the fork carries two."@en,
+        "Petite tige d'acier fixée perpendiculairement au plan de l'ancre, qui tient lieu de palette dans l'échappement à chevilles ; l'ancre en porte deux."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Pallet pin"@en,
+        "Cheville d'ancre"@fr ;
+    skos:related wav:pallet-stone,
+        wav:pin-pallet-escapement .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pallet-fork skos:prefLabel "Pallet fork"@en,
+        "Ancre"@fr .
+
+wav:pallet-stone skos:prefLabel "Pallet stone"@en,
+        "Palette"@fr .
+
+wav:pin-pallet-escapement skos:prefLabel "Pin-pallet escapement"@en,
+        "Échappement à chevilles"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

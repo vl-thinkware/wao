@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachments">
+    <skos:prefLabel xml:lang="en">Strap attachments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attaches du bracelet</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/strap-attachment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#strapAttachment">
+    <rdfs:label xml:lang="en">strap attachment</rdfs:label>
+    <rdfs:label xml:lang="fr">attache du bracelet</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/strap-attachment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachment">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 252</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 434</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=252&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=434&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">attache</skos:altLabel>
+    <skos:definition xml:lang="en">The means by which the strap or bracelet is joined to the case: lugs taking spring bars, wire lugs, fixed bars, or attachments integrated into the middle.</skos:definition>
+    <skos:definition xml:lang="fr">Moyen par lequel le bracelet est relié à la boîte : cornes recevant des barrettes à ressort, anses à fil, barrettes fixes, ou attaches intégrées à la carrure.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Strap attachment</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attache du bracelet</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/bracelet-or-strap"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/lug"/>
+    <skos:scopeNote xml:lang="en">The attachment is placed under the case, not under the middle: the bars, placed under it, are added parts, which can mostly be removed and are no part of the middle. The lugs, to which the Berner dictionary refers for the attachment, stay under the middle, with which they are one; an associative link relates them to the attachment. The ways of attaching the strap are stated by the 'Strap attachments' scheme.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">L'attache est rangée sous la boîte, non sous la carrure : les barrettes, rangées sous elle, sont des pièces rapportées, qui se retirent pour la plupart et ne font pas partie de la carrure. Les cornes et les anses, auxquelles le Berner renvoie pour l'attache, restent rangées sous la carrure, avec laquelle elles font corps ; un lien associatif les relie à l'attache. Les manières d'attacher le bracelet se disent par le schéma « Attaches du bracelet ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-bars">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/strap-attachment"/>
+    <skos:prefLabel xml:lang="en">Strap bars</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Barrettes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lug">
+    <skos:prefLabel xml:lang="en">Lug</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Corne</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-or-strap">
+    <skos:prefLabel xml:lang="en">Bracelet or strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#lugWidthMm">
+    <rdfs:label xml:lang="en">strap attachment width (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">largeur d'attache du bracelet (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/strap-attachment"/>
+  </rdf:Description>
+</rdf:RDF>

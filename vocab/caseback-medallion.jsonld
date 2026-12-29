@@ -1,0 +1,119 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback-medallion",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://passion-horlogere.com/grand-seiko-tribute-to-44-gs/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/omega-constellation-watches/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/top-5-vintage-watch-case-backs-styles/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2017/05/omega-constellation/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:caseback"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Separate ornamental piece, of metal or enamel, set into the outside of the caseback or fixed on it, which bears an emblem of the maker or of the model line."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce d'ornement rapportée, en métal ou en émail, incrustée dans l'extérieur du fond ou fixée sur lui, qui porte un emblème de la maison ou de la ligne."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Gold observatory medallion of some Omega Constellation; medallions of Grand Seiko and King Seiko; enamel medallions of the Longines Conquest and Flagship of the 1950s."
+        },
+        {
+          "@language": "fr",
+          "@value": "Médaillon d'or à l'observatoire de certaines Omega Constellation ; médaillons des Grand Seiko et King Seiko ; médaillons émaillés des Longines Conquest et Flagship des années 1950."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback medallion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Médaillon de fond"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

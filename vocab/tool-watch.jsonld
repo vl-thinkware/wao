@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:tool-watch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tool-watch",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://passion-horlogere.com/doxa-et-gioielleria-grande-presentent-la-doxa-sub-200-grande-roma/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/the-tool-watch-to-the-rescue/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Watch designed to help with a specific task (diving, flying, timing, exploring): function, robustness and legibility come before ornament."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre conçue pour aider à une tâche précise (plonger, piloter, chronométrer, explorer) : fonction, robustesse et lisibilité y priment sur l'ornement."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tool watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre outil"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The task itself is a matter of the watch's use (diving, aviation, exploration…), not of its style."
+        },
+        {
+          "@language": "fr",
+          "@value": "La tâche elle-même relève de l'usage de la montre (plongée, aviation, exploration…), non de son style."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#balanceSupport">
+    <rdfs:label xml:lang="en">balance support</rdfs:label>
+    <rdfs:label xml:lang="fr">support du balancier</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+    <skos:prefLabel xml:lang="en">Balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+    <skos:prefLabel xml:lang="en">Balance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-bases">
+    <skos:prefLabel xml:lang="en">Time bases</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bases de temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-spring-oscillator">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 298</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=298&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.vintagewatchstraps.com/temperatureeffects.php"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">sprung balance</skos:altLabel>
+    <skos:altLabel xml:lang="fr">balancier spiral</skos:altLabel>
+    <skos:definition xml:lang="en">The pair formed by the balance and its balance spring, which serves as the regulating organ of mechanical watches, and of electric watches, in which it is kept oscillating by electrical means: the restoring force of the spring makes the balance oscillate at a frequency of its own.</skos:definition>
+    <skos:definition xml:lang="fr">Couple formé du balancier et de son spiral, qui sert d'organe réglant aux montres mécaniques, et aux montres électriques, où des moyens électriques l'entretiennent : la force de rappel du spiral fait osciller le balancier à une fréquence qui lui est propre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Balance and balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier-spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/electric-movement">
+    <skos:prefLabel xml:lang="en">Electric movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement électrique</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-supports">
+    <skos:prefLabel xml:lang="en">Balance supports</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Supports du balancier</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-oscillator">
+    <skos:prefLabel xml:lang="en">Mechanical oscillator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Oscillateur mécanique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/resonance">
+    <skos:prefLabel xml:lang="en">Resonance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonance</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+  </rdf:Description>
+</rdf:RDF>

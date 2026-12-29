@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-scale">
+    <skos:prefLabel xml:lang="en">Minute scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle des minutes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/minute-track"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-track">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2218</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2218&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/hands-on-with-the-revamped-tissot-chemin-des-tourelles-collection/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/scales-and-graduations"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">minute circle</skos:altLabel>
+    <skos:altLabel xml:lang="en">railroad track</skos:altLabel>
+    <skos:altLabel xml:lang="fr">chemin de fer</skos:altLabel>
+    <skos:altLabel xml:lang="fr">minuterie du cadran</skos:altLabel>
+    <skos:definition xml:lang="en">Graduation of the sixty minutes, usually around the edge of the dial, made of dots, of strokes or of a closed 'railway track' between two circles; it is also found on the flange, the bezel or the cover of a half-hunter.</skos:definition>
+    <skos:definition xml:lang="fr">Graduation des soixante minutes, le plus souvent au bord du cadran, faite de points, de traits ou d'un « chemin de fer » fermé entre deux cercles ; on la trouve aussi sur le réhaut, la lunette ou le couvercle d'une demi-savonnette.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Minute track</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Minuterie (graduation)</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/minute-scale"/>
+    <skos:scopeNote xml:lang="en">In French 'minuterie' also names the motion works, the gear train under the dial that drives the hour hand; the two are separate concepts. The minute track is described here as a part, with its form, whatever support carries it; what it gives to read, the minute scale, is stated by the 'Scales' scheme.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">En français, « minuterie » est aussi le nom d'un rouage, celui qui mène l'aiguille des heures sous le cadran ; ce sont deux concepts distincts. La minuterie est décrite ici comme une pièce, avec sa forme, quel que soit le support qui la porte ; ce qu'elle donne à lire, l'échelle des minutes, se dit par le schéma « Échelles ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales-and-graduations">
+    <skos:prefLabel xml:lang="en">Scales and graduations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduations et échelles</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

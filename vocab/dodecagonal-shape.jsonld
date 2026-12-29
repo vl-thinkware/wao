@@ -1,0 +1,118 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:dodecagonal-shape",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://businessmontres.com/article/septjugements-critiques-septpropositions-jacquespons-businessmontres-gregorypons-century-davidcandaux-hamilton-rolex-seiko-swatch-tagheuer"
+        },
+        {
+          "@id": "https://monochrome-watches.com/2021-tag-heuer-aquaracer-professional-300-calibre-5-automatic-collection-review-price/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/lvmh-watch-week-introducing-the-zenith-defy-skyline/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2017/05/omega-constellation/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "12-sided"
+        },
+        {
+          "@language": "fr",
+          "@value": "à douze pans"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Twelve-sided outline."
+        },
+        {
+          "@language": "fr",
+          "@value": "Contour à douze côtés."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Bezel of the TAG Heuer Aquaracer; bezel of the Zenith Defy Skyline."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette de la TAG Heuer Aquaracer ; lunette de la Zenith Defy Skyline."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dodecagonal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dodécagonale"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:dodecagonal-shape"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

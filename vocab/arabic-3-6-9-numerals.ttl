@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:arabic-3-6-9-numerals a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/>,
+        <https://monochrome-watches.com/rolex-submariner-history-part-2-the-55xx-1680references/>,
+        <https://timeandtidewatches.com/go-modern-vintage-with-the-nivada-grenchen-super-antarctic-3-6-9/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "3-6-9 dial"@en,
+        "Explorer dial"@en,
+        "cadran 3-6-9"@fr,
+        "cadran Explorer"@fr ;
+    skos:broader wav:arabic-numerals ;
+    skos:definition "Hour circle on which only 3, 6 and 9 carry an Arabic numeral, the other hours being marked by indices, usually a triangle at 12 and batons."@en,
+        "Tour d'heures où seules les heures 3, 6 et 9 portent un chiffre arabe, les autres étant marquées par des index, le plus souvent un triangle à 12 h et des bâtons."@fr ;
+    skos:example "Rolex Explorer; Rolex Submariner 5513 with 'Explorer' dial (1962–1965); Nivada Grenchen Super Antarctic 3/6/9."@en,
+        "Rolex Explorer ; Rolex Submariner 5513 à cadran « Explorer » (1962-1965) ; Nivada Grenchen Super Antarctic 3/6/9."@fr ;
+    skos:historyNote "Nicknamed the 'Explorer dial' after the Rolex Explorer, launched in 1953, whose layout it is; the nickname is also given to the Rolex Submariners that carry it."@en,
+        "Surnommée « cadran Explorer » d'après la Rolex Explorer, lancée en 1953, dont c'est la disposition ; le surnom se dit aussi des Rolex Submariner qui la portent."@fr ;
+    skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Arabic numerals at 3, 6 and 9"@en,
+        "Chiffres arabes à 3, 6 et 9 h"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:arabic-numerals skos:prefLabel "Arabic numerals"@en,
+        "Chiffres arabes"@fr .
+
+wav:numeral-styles skos:prefLabel "Numeral styles"@en,
+        "Styles de chiffres"@fr .
+

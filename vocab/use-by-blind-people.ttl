@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:tactile-display skos:prefLabel "Tactile display"@en,
+        "Affichage à lecture tactile"@fr ;
+    skos:related wav:use-by-blind-people .
+
+wav:use-by-blind-people a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://fr.worldtempus.com/article/encyclopedie-montres-pour-aveugles-13266.html>,
+        <https://patents.google.com/patent/US360641A/en> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "blind man's watch"@en,
+        "watch for the blind"@en,
+        "montre pour aveugle"@fr ;
+    skos:definition "Watch made for blind people, who read the time on it by touch."@en,
+        "Montre faite pour les personnes aveugles, qui y lisent l'heure au toucher."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Use by blind people"@en,
+        "Usage par les personnes aveugles"@fr ;
+    skos:related wav:tactile-display ;
+    skos:scopeNote "The use states for whom the watch is intended; the device (a dial marked in relief, with no crystal over it, and hands that withstand the finger) is stated by the display type 'Tactile display'."@en,
+        "L'usage dit à qui la montre est destinée ; le dispositif (cadran marqué en relief, qu'aucune glace ne couvre, et aiguilles qui supportent le doigt) se dit par le type d'affichage « Affichage à lecture tactile »."@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:watch-uses skos:hasTopConcept wav:use-by-blind-people ;
+    skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr .
+

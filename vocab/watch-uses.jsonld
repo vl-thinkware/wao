@@ -1,0 +1,341 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-uses",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:aviation-use"
+        },
+        {
+          "@id": "wav:diving-use"
+        },
+        {
+          "@id": "wav:exploration-use"
+        },
+        {
+          "@id": "wav:marine-navigation-use"
+        },
+        {
+          "@id": "wav:medical-use"
+        },
+        {
+          "@id": "wav:motor-racing-use"
+        },
+        {
+          "@id": "wav:railway-use"
+        },
+        {
+          "@id": "wav:sailing-use"
+        },
+        {
+          "@id": "wav:space-use"
+        },
+        {
+          "@id": "wav:use-by-blind-people"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch uses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Usages de la montre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Use the watch is designed for, distinct from its style. The value names the use (diving, aviation, sailing); its definition describes the watch made for it, and its alternative labels, where it has any, name that watch. The use states what or whom the watch is intended for, not the device that answers it: that is stated by another facet (a scale, a complication, a display type). 'Military' is not a use: it is a matter of who commissioned the watch. 'Racing chronograph' is expressed by the complication (chronograph) and by the use (motor racing). The 'watch use' property takes its values from this scheme. Cumulative values: a watch may be designed for several uses."
+        },
+        {
+          "@language": "fr",
+          "@value": "Usage pour lequel la montre est conçue, distinct de son style. La valeur nomme l'usage (plongée, aviation, voile) ; sa définition décrit la montre faite pour lui, et ses libellés alternatifs, quand elle en a, nomment cette montre. L'usage dit à quoi ou à qui la montre est destinée, non le dispositif qui y répond : celui-ci se dit par une autre facette (une échelle, une complication, un type d'affichage). « Militaire » n'est pas un usage : c'est le fait d'un commanditaire. « Chronographe de course » se dit par la complication (chronographe) et par l'usage (course automobile). La propriété « usage de la montre » y prend ses valeurs. Valeurs cumulatives : une montre peut être conçue pour plusieurs usages."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:watch"
+      }
+    },
+    {
+      "@id": "wao:watchUse",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "watch use"
+        },
+        {
+          "@language": "fr",
+          "@value": "usage de la montre"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:sailing-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sailing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Voile"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:motor-racing-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motor racing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Course automobile"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:aviation-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aviation"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aviation"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:use-by-blind-people",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Use by blind people"
+        },
+        {
+          "@language": "fr",
+          "@value": "Usage par les personnes aveugles"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:marine-navigation-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Marine navigation"
+        },
+        {
+          "@language": "fr",
+          "@value": "Navigation maritime"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:exploration-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Exploration"
+        },
+        {
+          "@language": "fr",
+          "@value": "Exploration"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:diving-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plongée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:railway-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Railway service"
+        },
+        {
+          "@language": "fr",
+          "@value": "Service ferroviaire"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:medical-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Medical care"
+        },
+        {
+          "@language": "fr",
+          "@value": "Soins médicaux"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
+      "@id": "wav:space-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spaceflight"
+        },
+        {
+          "@language": "fr",
+          "@value": "Vol spatial"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    }
+  ]
+}

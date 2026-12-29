@@ -1,0 +1,377 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wao:scale",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "échelle"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "wav:graduation-modes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Graduation modes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Modes de graduation"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-cover",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cover"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couvercle"
+        }
+      ]
+    },
+    {
+      "@id": "wao:scaleHighestValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "highest value of the scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur la plus haute de l'échelle"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "wav:flange",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flange"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réhaut"
+        }
+      ]
+    },
+    {
+      "@id": "wav:scales",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "wav:internal-rotating-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Internal rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante intérieure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-insert",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel insert"
+        },
+        {
+          "@language": "fr",
+          "@value": "Insert de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wao:scaleUnit",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "scale unit"
+        },
+        {
+          "@language": "fr",
+          "@value": "unité de l'échelle"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "wao:scaleBase",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "scale base"
+        },
+        {
+          "@language": "fr",
+          "@value": "base de l'échelle"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "wav:minute-track",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:scales-and-graduations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute track"
+        },
+        {
+          "@language": "fr",
+          "@value": "Minuterie (graduation)"
+        }
+      ]
+    },
+    {
+      "@id": "wav:scales-and-graduations",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1250",
+        "Berner, éd. FH, entrée 768"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:external-parts"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "graduations"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Marks drawn on a part of the watch, against which a quantity is read from a hand or a reference mark: the time (hours, minutes, seconds) or another quantity, a speed, a distance or a pulse rate for instance; they are printed or engraved on the dial, the flange, the bezel, its insert, a disc or a cover."
+        },
+        {
+          "@language": "fr",
+          "@value": "Marques tracées sur une pièce de la montre pour y lire une grandeur en regard d'une aiguille ou d'un repère : le temps (heures, minutes, secondes) ou une autre grandeur, vitesse, distance ou pouls par exemple ; elles sont imprimées ou gravées sur le cadran, le réhaut, la lunette, son insert, un disque ou un couvercle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales and graduations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduations et échelles"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:bezel"
+        },
+        {
+          "@id": "wav:bezel-insert"
+        },
+        {
+          "@id": "wav:case-cover"
+        },
+        {
+          "@id": "wav:dial"
+        },
+        {
+          "@id": "wav:disc"
+        },
+        {
+          "@id": "wav:flange"
+        },
+        {
+          "@id": "wav:internal-rotating-bezel"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Carried by several supports (dial, flange, bezel, bezel insert, inner rotating bezel, disc, cover): related to these supports, part of none."
+        },
+        {
+          "@language": "fr",
+          "@value": "Portées par plusieurs supports (cadran, réhaut, lunette, insert de lunette, lunette tournante intérieure, disque, couvercle) : reliées à ces supports, partie d'aucun."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque"
+        }
+      ]
+    },
+    {
+      "@id": "wao:graduationMode",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "graduation mode"
+        },
+        {
+          "@language": "fr",
+          "@value": "mode de graduation"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:scales-and-graduations"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    }
+  ]
+}

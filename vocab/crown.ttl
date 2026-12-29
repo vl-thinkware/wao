@@ -1,0 +1,64 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:crownPosition rdfs:label "crown position"@en,
+        "position de la couronne"@fr ;
+    wao:aboutPart wav:crown .
+
+wao:crownType rdfs:label "crown type"@en,
+        "type de couronne"@fr ;
+    wao:aboutPart wav:crown .
+
+wav:crown-positions skos:prefLabel "Crown positions"@en,
+        "Positions de la couronne"@fr ;
+    wao:aboutPart wav:crown .
+
+wav:crown-tube skos:prefLabel "Crown tube"@en,
+        "Tube de couronne"@fr ;
+    skos:related wav:crown .
+
+wav:crown-types skos:prefLabel "Crown types"@en,
+        "Types de couronne"@fr ;
+    wao:aboutPart wav:crown .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:control-device skos:prefLabel "Control device"@en,
+        "Organe de commande"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:crown a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 900" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=900&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/>,
+        <https://monochrome-watches.com/jaeger-lecoultre-master-control-memovox-2020-hands-on-review-price/>,
+        <https://monochrome-watches.com/revisiting-an-icon-the-omega-flightmaster/> ;
+    iso-thes:broaderGeneric wav:control-device ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "winding crown"@en,
+        "couronne de remontoir"@fr ;
+    skos:definition "Knob on the outside of the case, usually knurled or fluted, that is turned to act on the movement, on an indication or on a bezel. The crown at the end of the winding stem winds a mechanical movement and, when pulled out, sets the time; an additional crown may set an inner bezel, a second time zone hand or an alarm. A crown may screw down onto its tube for water resistance or contain a push-piece."@en,
+        "Bouton placé à l'extérieur de la boîte, d'ordinaire moleté ou cannelé, que l'on tourne pour agir sur le mouvement, sur une indication ou sur une lunette. La couronne fixée au bout de la tige de remontoir remonte un mouvement mécanique et, tirée, met la montre à l'heure ; une couronne de plus peut régler une lunette intérieure, une aiguille de second fuseau ou un réveil. Une couronne peut se visser sur son tube pour l'étanchéité ou abriter un poussoir."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crown"@en,
+        "Couronne"@fr ;
+    skos:scopeNote "The Berner dictionary defines the crown that winds the watch, « couronne de remontoir », in English 'winding crown'. Strictly, these two alternative labels name that crown only, which has no concept of its own. The knob of a helium escape valve, which the press also calls 'crown', is not one: it acts neither on the movement, nor on an indication, nor on a bezel."@en,
+        "Le Berner définit la couronne qui remonte la montre, « couronne de remontoir », en anglais « winding crown ». Au sens strict, ces deux libellés alternatifs ne nomment que cette couronne-là, qui n'a pas de concept à elle. Le bouton d'une valve à hélium, que la presse appelle aussi « couronne », n'en est pas une : il n'agit ni sur le mouvement, ni sur une indication, ni sur une lunette."@fr .
+

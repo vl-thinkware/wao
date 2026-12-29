@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-winding">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+    <skos:prefLabel xml:lang="en">Automatic winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage automatique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-systems">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/manual-winding"/>
+    <skos:prefLabel xml:lang="en">Winding systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontages</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the ways of winding the mainspring of a movement: manual winding (by key, or by the crown, known as pendant winding) and automatic winding. Automatic winding is also a member of the 'Watch parts' thesaurus, where it names the mechanism. The 'winding system' property takes its values from this scheme. Alternative value: only one per calibre. A kind of manual winding states manual winding too; an automatic calibre that can also be wound by hand is classed under 'Automatic winding' alone. This second rule separates, in the 'Movement types' scheme, the automatic movement from the hand-wound movement.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les manières d'armer le ressort de barillet d'un mouvement : remontage manuel (à clé, ou par la couronne, dit remontoir au pendant) et remontage automatique. Le remontage automatique est aussi un membre du thésaurus « Composants de la montre », où il désigne le mécanisme. La propriété « remontage » y prend ses valeurs. Valeur alternative : une seule par calibre. Une sorte du remontage manuel dit aussi le remontage manuel ; un calibre automatique que l'on peut aussi remonter à la main se range sous « Remontage automatique » seul. Cette seconde règle sépare, dans le schéma « Types de mouvement », le mouvement automatique du mouvement à remontage manuel.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/keyless-works"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/key-winding">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+    <skos:prefLabel xml:lang="en">Key winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage à clé</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/manual-winding">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+    <skos:prefLabel xml:lang="en">Manual winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage manuel</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#windingSystem">
+    <rdfs:label xml:lang="en">winding system</rdfs:label>
+    <rdfs:label xml:lang="fr">remontage</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pendant-winding">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+    <skos:prefLabel xml:lang="en">Pendant winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontoir au pendant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/keyless-works">
+    <skos:prefLabel xml:lang="en">Keyless works</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de remontoir et de mise à l'heure</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

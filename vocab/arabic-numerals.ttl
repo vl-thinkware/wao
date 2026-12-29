@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:arabic-3-6-9-numerals skos:broader wav:arabic-numerals ;
+    skos:prefLabel "Arabic numerals at 3, 6 and 9"@en,
+        "Chiffres arabes à 3, 6 et 9 h"@fr .
+
+wav:breguet-numerals skos:broader wav:arabic-numerals ;
+    skos:prefLabel "Breguet numerals"@en,
+        "Chiffres Breguet"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:numeral-styles skos:hasTopConcept wav:arabic-numerals ;
+    skos:prefLabel "Numeral styles"@en,
+        "Styles de chiffres"@fr .
+
+wav:arabic-numerals a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 657" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=657&lang=fr>,
+        <https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time>,
+        <https://www.fratellowatches.com/tbt-glycine-airman-special/>,
+        <https://www.fratellowatches.com/the-very-first-watch-for-astronauts-lecoultre-24-hours/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Hours marked with the everyday numerals (0 to 9), whether the dial runs through twelve or twenty-four hours, and whether every hour is numbered or only some of them."@en,
+        "Heures marquées avec les chiffres de la numération courante (0 à 9), que le cadran fasse le tour de douze ou de vingt-quatre heures, et que toutes les heures soient chiffrées ou une partie seulement."@fr ;
+    skos:example "LeCoultre 24 Hours of the Mercury astronauts: 24-hour dial with white painted Arabic numerals at the even hours (Fratello)."@en,
+        "LeCoultre 24 Hours des astronautes du programme Mercury : cadran de 24 heures à chiffres arabes peints en blanc aux heures paires (Fratello)."@fr ;
+    skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Arabic numerals"@en,
+        "Chiffres arabes"@fr ;
+    skos:topConceptOf wav:numeral-styles .
+

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gradient-dial">
+    <dcterms:source rdf:resource="https://quillandpad.com/2022/01/15/5-of-the-coolest-gray-dials-from-breguet-iwc-chopard-glashutte-original-and-tutima-to-celebrate-ultimate-gray-as-a-pantone-2021-color-of-the-year-reprise/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/dial-finishing-techniques/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">fumé</skos:altLabel>
+    <skos:altLabel xml:lang="en">smoked</skos:altLabel>
+    <skos:altLabel xml:lang="fr">fumé</skos:altLabel>
+    <skos:definition xml:lang="en">Colour that changes gradually across the dial, usually darkening towards the edge.</skos:definition>
+    <skos:definition xml:lang="fr">Couleur qui varie progressivement sur le fond du cadran, le plus souvent en fonçant vers le bord.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colour-schemes"/>
+    <skos:prefLabel xml:lang="en">Gradient</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dégradé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colour-schemes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-schemes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gradient-dial"/>
+    <skos:prefLabel xml:lang="en">Colour schemes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Combinaisons de couleurs</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

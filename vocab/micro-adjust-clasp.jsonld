@@ -1,0 +1,125 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:micro-adjust-clasp",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://data.epo.org/publication-server/rest/v1.2/patents/EP0350785NWA1/document.pdf"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/les-rallonges-de-bracelets-rolex/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-rze-utd-8000-bk/"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/instructions/html/GS_9RB1_fr/BONDSYhfgluqnd.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "fermoir à micro-ajustement"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Clasp or buckle fitted with a device that lengthens or shortens the bracelet in small steps, from a few millimetres to about twenty, with or without a tool, without removing links."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir ou boucle muni d'un dispositif qui allonge ou raccourcit le bracelet par petits pas, de quelques millimètres à une vingtaine, avec ou sans outil, sans retirer de maillon."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex's Glidelock and Tudor's T-Fit systems."
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes Glidelock de Rolex et T-Fit de Tudor."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Micro-adjustable clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoir à réglage fin"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Fine adjustment comes on top of the clasp type: it is found on deployant clasps, butterfly clasps and pin buckles. A fold-out diver's extension is a part, not a clasp type."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le réglage fin s'ajoute au type de fermoir : on le rencontre sur des boucles déployantes, des fermoirs papillon et des boucles à ardillon. Une rallonge de plongée dépliable est une pièce, non un type de fermoir."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:clasp-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:clasp-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:micro-adjust-clasp"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasps and buckles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoirs et boucles"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

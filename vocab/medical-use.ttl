@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:medical-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://watchesbysjx.com/2020/08/history-pulsations-pulsometer-chronograph-watch.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "doctor's watch"@en,
+        "montre de médecin"@fr ;
+    skos:definition "Watch for doctors and nurses, used to take a pulse and to time care: a chronograph or timer with a pulsometer scale, or a watch with a large, easily read seconds display."@en,
+        "Montre destinée aux médecins et aux soignants pour prendre le pouls et minuter des soins : chronographe ou compteur à échelle pulsométrique, ou montre à grande seconde bien lisible."@fr ;
+    skos:example "Rolex Prince and Gruen Techni-Quadron, with an enlarged seconds dial, which SJX counts among doctors' watches without a chronograph."@en,
+        "Rolex Prince et Gruen Techni-Quadron, à grand cadran des secondes, que SJX range parmi les montres de médecin sans chronographe."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Medical care"@en,
+        "Soins médicaux"@fr ;
+    skos:related wav:pulsometer-scale ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:pulsometer-scale skos:prefLabel "Pulsometer scale"@en,
+        "Échelle pulsométrique"@fr .
+
+wav:watch-uses skos:hasTopConcept wav:medical-use ;
+    skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr .
+

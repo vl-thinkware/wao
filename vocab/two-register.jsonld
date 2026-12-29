@@ -1,0 +1,203 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:subdials-3-9",
+      "skos:broader": {
+        "@id": "wav:two-register"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 3 and 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 3 et 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:two-register",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 768"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/bi-compax/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/patek-philippe-5270-perpetual-calendar-chronograph-blue-hands-live-photos-specs-price/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-abcs-of-time-beyond-telling-time-the-important-additional-hands-on-a-mechanical-watch/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/best-bicompax-chronographs/"
+        },
+        {
+          "@id": "https://wornandwound.com/chronography-3-counting-registers/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-bi-compax-vs-tri-compax/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/panda-dial-omega-zenith-rolex-seiko/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "bi-compax"
+        },
+        {
+          "@language": "en",
+          "@value": "bicompax"
+        },
+        {
+          "@language": "fr",
+          "@value": "bi-compax"
+        },
+        {
+          "@language": "fr",
+          "@value": "bicompax"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Chronograph with two sub-dials, usually the small seconds and a minute counter, often of 30 minutes."
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à deux cadrans auxiliaires, d'ordinaire la petite seconde et un compteur des minutes, souvent de 30 minutes."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "'Bi-compax' is a modern formation on Compax, the name of a Universal Genève chronograph of 1936; it was never the name of a model of that maker. Strictly, 'compax' counts complications and not sub-dials; common usage, which counts the sub-dials, is followed here."
+        },
+        {
+          "@language": "fr",
+          "@value": "« Bi-compax » est une formation moderne sur Compax, nom d'un chronographe d'Universal Genève de 1936 ; ce n'a jamais été le nom d'un modèle de cette maison. Au sens strict, « compax » compte les complications et non les cadrans auxiliaires ; on suit ici l'usage courant, qui compte les cadrans."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Two-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à deux compteurs"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The name counts the sub-dials, whatever each of them shows: usually the small seconds and a minute counter, but also a minute counter and an hour counter, without small seconds; one of the two may also show the hour on a 24-hour basis. The press also says bi-compax of a chronograph that has, beside the minute counter and the small seconds, a third sub-dial for the date: by the count of the sub-dials, followed here, that is a three-register chronograph. Strictly, a chronograph counter totals the minutes or the hours of the time measured; the small-seconds sub-dial, which runs permanently, is not one."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le nom compte les cadrans auxiliaires, quoi que montre chacun d'eux : d'ordinaire la petite seconde et un compteur des minutes, mais aussi un compteur des minutes et un compteur des heures, sans petite seconde ; l'un des deux peut aussi montrer l'heure sur 24 heures. La presse dit aussi bi-compax d'un chronographe qui a, outre le compteur des minutes et la petite seconde, un troisième cadran auxiliaire pour la date : selon le compte des cadrans auxiliaires, suivi ici, c'est un chronographe à trois compteurs. Au sens strict, un compteur de chronographe totalise les minutes ou les heures du temps mesuré ; le cadran de la petite seconde, qui marche en permanence, n'en est pas un."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:subdial-layouts"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:single-register",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Single-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à un compteur"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:two-register"
+      }
+    },
+    {
+      "@id": "wav:exclusive-register-layouts",
+      "skos:member": {
+        "@id": "wav:two-register"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Layout of the registers: their number and their positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disposition des compteurs : leur nombre et leurs places"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdial-layouts",
+      "skos:hasTopConcept": {
+        "@id": "wav:two-register"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions des compteurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:metals",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:steel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 20",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=20&lang=fr"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-stainless-steel-grades-explained/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An alloy of iron with a little carbon, whose grades differ in what is added to them and in how they are treated. Those of cases and bracelets are essentially stainless; in the movement, steel is used for screws, pinions and springs."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage de fer et d'un peu de carbone, dont les nuances diffèrent par ce qu'on y ajoute et par la façon de les traiter. Celles des boîtes et des bracelets sont pour l'essentiel inoxydables ; dans le mouvement, on fait en acier des vis, des pignons et des ressorts."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:stainless-steel",
+      "skos:broader": {
+        "@id": "wav:steel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier inoxydable"
+        }
+      ]
+    }
+  ]
+}

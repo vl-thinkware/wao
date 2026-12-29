@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title xml:lang="en">Watch Anatomy Ontology</dcterms:title>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">The whole of the Watch Anatomy Ontology: this file only imports the others. The SHACL shapes are apart.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">L'ensemble de la Watch Anatomy Ontology : ce fichier ne fait qu'importer les autres. Les formes SHACL sont à part.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
+    <owl:imports rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:imports rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+</rdf:RDF>

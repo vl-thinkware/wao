@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:intervention rdfs:label "intervention status"@en,
+        "intervention subie"@fr ;
+    wao:valueScheme wav:intervention-statuses .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:redial skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Redial"@en,
+        "Cadran repeint"@fr .
+
+wav:relumed skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Relumed"@en,
+        "Relumé"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:reworked skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Refinished, restored or modified"@en,
+        "Refait, restauré ou modifié"@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+
+wav:undetermined-intervention skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Intervention undetermined"@en,
+        "Intervention non déterminée"@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+
+wav:untouched skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Untouched"@en,
+        "Non retravaillé"@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:intervention-statuses a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:hasTopConcept wav:reworked,
+        wav:undetermined-intervention,
+        wav:untouched ;
+    skos:prefLabel "Intervention statuses"@en,
+        "Interventions subies"@fr ;
+    skos:scopeNote "What was done to a part fitted to an individual watch after the part was made: refinished, restored or modified, untouched, or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component). The 'intervention status' property takes its values from this scheme. Mixed reading: several interventions on one part combine; 'Untouched', 'Intervention undetermined' and 'Refinished, restored or modified', with the kinds of the latter, exclude one another. No value says where the part comes from, which belongs to the 'Originality statuses' scheme, nor who carried out the work, the maker or a third party. Replacing a part is not an intervention on it: the part fitted in its place has its own originality status, and its own intervention status. Stated gaps: that one kind of intervention only is ruled out or in doubt (a case said to be unpolished, a luminous compound said to be the original one) has no value; whether a cleaning is an intervention is not settled. The effects of age and use belong to the 'Conditions' scheme."@en,
+        "Ce qu'a subi une pièce montée sur un exemplaire depuis qu'elle a été fabriquée : refaite, restaurée ou modifiée, non retravaillée, ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant). La propriété « intervention subie » y prend ses valeurs. Lecture mixte : plusieurs interventions sur une même pièce se combinent ; « Non retravaillé », « Intervention non déterminée » et « Refait, restauré ou modifié », avec les sortes de ce dernier, s'excluent. Aucune valeur ne dit d'où vient la pièce, ce qui relève du schéma « Statuts d'originalité », ni qui a fait le travail, le fabricant ou un tiers. Remplacer une pièce n'est pas une intervention sur elle : celle qui est montée à sa place a son propre statut d'originalité et ses propres interventions. Manques reconnus : qu'une seule sorte d'intervention soit exclue ou mise en doute (une boîte dite non polie, une matière luminescente dite d'origine) n'a pas de valeur ; savoir si un nettoyage est une intervention n'est pas tranché. Les effets du temps et de l'usage relèvent du schéma « États »."@fr ;
+    wao:aboutPart wav:watch .
+

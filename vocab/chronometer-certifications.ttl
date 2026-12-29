@@ -1,0 +1,34 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronometer-certifications a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 594",
+        "Berner, éd. FH, entrée 666" ;
+    dcterms:source <https://committee.iso.org/standard/54804.html>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=594&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=666&lang=fr>,
+        <https://monochrome-watches.com/glossary/chronometer/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Certifications that a movement or a watch has passed the precision tests of an official, neutral body and may be called a chronometer; ISO 3159 lays down the definition of the term and the test programme for wrist-chronometers with a spring balance oscillator."@en,
+        "Certifications attestant qu'un mouvement ou une montre a subi avec succès les épreuves de précision d'un organisme officiel et neutre, et peut porter le titre de chronomètre ; la norme ISO 3159 fixe la définition du terme et le programme d'épreuves des chronomètres-bracelets à balancier-spiral."@fr ;
+    skos:inScheme wav:certification-kinds ;
+    skos:prefLabel "Chronometer certifications"@en,
+        "Certifications de chronomètre"@fr ;
+    skos:topConceptOf wav:certification-kinds .
+
+wav:certification-kinds skos:hasTopConcept wav:chronometer-certifications ;
+    skos:prefLabel "Certification kinds"@en,
+        "Sortes de certification"@fr .
+

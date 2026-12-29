@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-movement">
+    <skos:prefLabel xml:lang="en">Mechanical movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement mécanique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-wound-movement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2232</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2889</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2232&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-technical-perspective-defining-and-understanding-hybrid-watches/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/grand-seiko-elegance-manual-sbgw301-ivory-cream-dial-hand-wound-calibre-9s64-specs-price/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/"/>
+    <dcterms:source rdf:resource="https://www.hamiltonwatch.com/en-us/watch-movement-guide"/>
+    <dcterms:source rdf:resource="https://www.hamiltonwatch.com/fr-fr/watch-movement-guide"/>
+    <dcterms:source rdf:resource="https://www.longines.com/fr/universe/blog/understanding-automatic-and-quartz-movements"/>
+    <dcterms:source rdf:resource="https://www.longines.com/universe/blog/exploring-the-varied-movements-of-watches"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">manually wound movement</skos:altLabel>
+    <skos:altLabel xml:lang="fr">mouvement mécanique à remontage manuel</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/mechanical-movement"/>
+    <skos:definition xml:lang="en">A mechanical movement whose mainspring is wound by hand, through the crown or, on old watches, with a key.</skos:definition>
+    <skos:definition xml:lang="fr">Mouvement mécanique dont le ressort moteur s'arme à la main, par la couronne ou, sur les montres anciennes, par une clé.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Hand-wound movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à remontage manuel</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Key winding and pendant winding, kinds of manual winding, give this same type. An automatic calibre that can also be wound by hand is an 'Automatic movement'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le remontage à clé et le remontoir au pendant, sortes du remontage manuel, donnent ce même type. Un calibre automatique que l'on peut aussi remonter à la main est un « Mouvement automatique ».</skos:scopeNote>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/barrel"/>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/manual-winding"/>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/barrel">
+    <skos:prefLabel xml:lang="en">Barrel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Barillet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-types">
+    <skos:prefLabel xml:lang="en">Movement types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-oscillator">
+    <skos:prefLabel xml:lang="en">Mechanical oscillator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Oscillateur mécanique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/manual-winding">
+    <skos:prefLabel xml:lang="en">Manual winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage manuel</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

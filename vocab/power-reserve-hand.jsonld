@@ -1,0 +1,149 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hand",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:power-reserve-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:power-reserve-hand"
+      }
+    },
+    {
+      "@id": "wav:power-reserve-hand",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2913",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2913&lang=fr"
+      },
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "power reserve indicator hand"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The hand of the power-reserve indicator, showing on a graduated sector for how many more hours or days the watch can run without a fresh supply of energy."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de l'indicateur de réserve de marche, qui montre sur un secteur gradué pendant combien d'heures ou de jours la montre peut encore marcher sans nouvel apport d'énergie."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power reserve hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de réserve de marche"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:striking-power-reserve-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking power reserve indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de réserve de marche de la sonnerie"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:power-reserve-hand"
+      }
+    }
+  ]
+}

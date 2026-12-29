@@ -1,0 +1,105 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:bezelShape rdfs:label "bezel shape"@en,
+        "forme de la lunette"@fr ;
+    wao:valueScheme wav:shapes .
+
+wao:caseShape rdfs:label "case shape"@en,
+        "forme de la boîte"@fr ;
+    wao:valueScheme wav:shapes .
+
+wao:movementShape rdfs:label "movement shape"@en,
+        "forme du mouvement"@fr ;
+    wao:valueScheme wav:shapes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:baguette-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Baguette"@en,
+        "Baguette"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:cushion-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Cushion"@en,
+        "Coussin"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:dodecagonal-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Dodecagonal"@en,
+        "Dodécagonale"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:figural-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Figural shape"@en,
+        "Forme figurative"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:octagonal-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Octagonal"@en,
+        "Octogonale"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:oval-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Oval"@en,
+        "Ovale"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:rectangular-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Rectangular"@en,
+        "Rectangulaire"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:round-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Round"@en,
+        "Ronde"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:square-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Square"@en,
+        "Carrée"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:tonneau-shape skos:inScheme wav:shapes ;
+    skos:prefLabel "Tonneau"@en,
+        "Tonneau"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:shapes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:cushion-shape,
+        wav:dodecagonal-shape,
+        wav:figural-shape,
+        wav:octagonal-shape,
+        wav:oval-shape,
+        wav:rectangular-shape,
+        wav:round-shape,
+        wav:square-shape,
+        wav:tonneau-shape ;
+    skos:prefLabel "Shapes"@en,
+        "Formes"@fr ;
+    skos:scopeNote "Classifies the shapes of an external part, or of a movement, seen from the front, by its outline: round, oval, square, rectangular (including baguette), cushion, tonneau, octagonal, dodecagonal. One value applies to the case only: the figural shape. Three properties take their values from this scheme: 'case shape', 'bezel shape' and 'movement shape'. No value says only that a shape is not round: of a calibre called 'shaped', with nothing more, the outline cannot be stated. Alternative value for each: only one per part, the most specific."@en,
+        "Classe les formes d'une pièce d'habillage, ou d'un mouvement, vus de face, par leur contour : ronde, ovale, carrée, rectangulaire (dont baguette), coussin, tonneau, octogonale, dodécagonale. Une valeur ne se dit que de la boîte : la forme figurative. Trois propriétés y prennent leurs valeurs : « forme de la boîte », « forme de la lunette » et « forme du mouvement ». Aucune valeur ne dit seulement qu'une forme n'est pas ronde : d'un calibre dit « de forme », sans plus, le contour ne peut pas se dire. Valeur alternative pour chacune : une seule par pièce, la plus précise."@fr ;
+    wao:aboutPart wav:external-parts,
+        wav:movement .
+

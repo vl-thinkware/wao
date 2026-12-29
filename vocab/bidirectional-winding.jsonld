@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bidirectional-winding",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1889",
+        "Berner, éd. FH, entrée 2990",
+        "Berner, éd. FH, entrée 3398"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1889&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2990&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3398&lang=fr"
+        },
+        {
+          "@id": "https://passion-horlogere.com/richard-mille-rm-07-01/"
+        },
+        {
+          "@id": "https://portal.eta.ch/en/mecaline/2824-2-2824-2-5.html"
+        },
+        {
+          "@id": "https://revolutionwatch.com/a-guide-to-the-automatic-winding-system/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "bi-directional winding"
+        },
+        {
+          "@language": "en",
+          "@value": "bidirectional self-winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontage automatique bidirectionnel"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontage dans les deux sens"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding in which the oscillating weight winds the mainspring whichever way it turns: a reverser brings both directions of rotation back to the single winding direction."
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage automatique dans lequel la masse oscillante arme le ressort de barillet quel que soit son sens de rotation : un inverseur ramène les deux sens de rotation au seul sens de l'armage."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "ETA 2824-2: bidirectional self-winding (ETA technical data)."
+        },
+        {
+          "@language": "fr",
+          "@value": "ETA 2824-2 : remontage automatique bidirectionnel (fiche technique d'ETA)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:winding-directions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bidirectional winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage bidirectionnel"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:winding-directions"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:winding-directions",
+      "skos:hasTopConcept": {
+        "@id": "wav:bidirectional-winding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding directions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sens du remontage"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

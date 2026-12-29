@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/radium-luminous-paint">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2808</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2808&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/radium/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-watch-face-lume/"/>
+    <dcterms:source rdf:resource="https://www.bag.admin.ch/dam/fr/sd-web/k7P-SMZiAg8O/Fiche-dinformation-Montres-contenant-du-radium.pdf"/>
+    <dcterms:source rdf:resource="https://www.bfs.de/EN/topics/ion/daily-life/watches/watches_node.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">radium paint</skos:altLabel>
+    <skos:altLabel xml:lang="fr">matière lumineuse au radium</skos:altLabel>
+    <skos:altLabel xml:lang="fr">peinture au radium</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/radioluminescent-materials"/>
+    <skos:definition xml:lang="en">Luminous paint in which zinc sulphide glows permanently under the radiation of a radium salt; it was laid as a paste on hands and hour markers, and was given up because of its radioactivity.</skos:definition>
+    <skos:definition xml:lang="fr">Peinture lumineuse dont le sulfure de zinc luit en permanence sous le rayonnement d'un sel de radium ; on en garnissait, à l'état de pâte, les aiguilles et les repères des heures, et sa radioactivité l'a fait abandonner.</skos:definition>
+    <skos:hiddenLabel xml:lang="en">radium</skos:hiddenLabel>
+    <skos:hiddenLabel xml:lang="fr">radium</skos:hiddenLabel>
+    <skos:historyNote xml:lang="en">According to Revolution, radium luminous paint was invented in 1902 by William J. Hammer and used in the United States from 1914. According to the Berner dictionary, tritium replaced it gradually in Switzerland from 1959, decisively from 1963, and it was given up there in 1968.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon Revolution, la peinture lumineuse au radium est inventée en 1902 par William J. Hammer et employée aux États-Unis à partir de 1914. Selon le Berner, le tritium la remplace progressivement en Suisse à partir de 1959, résolument à partir de 1963, et elle y est abandonnée en 1968.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Radium luminous paint</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Peinture lumineuse au radium</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/radioluminescent-materials">
+    <skos:prefLabel xml:lang="en">Radioluminescent materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matières radioluminescentes</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

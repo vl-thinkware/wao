@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gilt-dial-process">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1649</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1649&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-watch-face-gilt-dials/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/dial-finishing-techniques/"/>
+    <dcterms:source rdf:resource="https://verygoodlord.com/lexique-horlogerie/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">gilt dial</skos:altLabel>
+    <skos:altLabel xml:lang="fr">cadran gilt</skos:altLabel>
+    <skos:definition xml:lang="en">Process in which the inscriptions are not printed but left in reserve: on a polished brass plate, the text and minute track are protected by a mask or a soluble lacquer and the rest receives a dark galvanic deposit; once the resist is removed, the metal shows gold against the black ground, and the whole is then lacquered.</skos:definition>
+    <skos:definition xml:lang="fr">Procédé où les inscriptions ne sont pas imprimées mais réservées : sur une plaque de laiton polie, le texte et la minuterie sont protégés par un masque ou un vernis soluble et le reste reçoit un dépôt galvanique sombre ; la réserve ôtée, le métal apparaît en doré sur le fond noir, puis le tout est verni.</skos:definition>
+    <skos:historyNote xml:lang="en">So-called 'gilt' dials appeared in the 1930s and spread in the 1940s; in the late 1960s and the 1970s conventional printing methods replaced them.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Les cadrans dits « gilt » apparaissent dans les années 1930 et se répandent dans les années 1940 ; à la fin des années 1960 et dans les années 1970, des méthodes d'impression classiques les remplacent.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+    <skos:prefLabel xml:lang="en">Gilt (dial process)</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gilt (procédé de cadran)</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Gold-coloured text printed in ink by pad printing does not belong to this process: it is printing in a gold colour. 'Gilt' is here the collectors' word; in the Berner dictionary, English 'gilt' translates 'doré' and means gilded.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Une inscription dorée imprimée à l'encre, en tampographie, ne relève pas de ce procédé : c'est une impression de couleur or. « Gilt » est ici le mot des collectionneurs ; dans le Berner, l'anglais « gilt » traduit « doré » et désigne la dorure.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/printing-processes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gilt-dial-process"/>
+    <skos:prefLabel xml:lang="en">Printing processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés d'impression</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

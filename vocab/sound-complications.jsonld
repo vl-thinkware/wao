@@ -1,0 +1,208 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:sound-complications",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3122",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3122&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Complication_(horology)"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Repeater_(horology)"
+        },
+        {
+          "@id": "https://www.patek.com/fr/glossaire"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sonneries"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Complications that sound the time or a signal, usually with hammers striking gongs: alarm, repeaters, carillon, passing strike, grande and petite sonnerie."
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications qui font entendre l'heure ou un signal, le plus souvent par des marteaux frappant des timbres : réveil, répétitions, carillon, sonnerie en passant, grande et petite sonnerie."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sound complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications sonores"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Also placed here, as in the Berner dictionary, are the discreet strikes, dumb or 'à tact', which are felt rather than heard."
+        },
+        {
+          "@language": "fr",
+          "@value": "Y sont rangées aussi, comme dans le Berner, les sonneries discrètes, à toc ou à tact, que l'on perçoit au toucher plus qu'à l'oreille."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:passing-strike",
+      "skos:broader": {
+        "@id": "wav:sound-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Passing strike"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sonnerie en passant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:carillon",
+      "skos:broader": {
+        "@id": "wav:sound-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carillon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "skos:hasTopConcept": {
+        "@id": "wav:sound-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:repeater",
+      "skos:broader": {
+        "@id": "wav:sound-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tact-strike",
+      "skos:broader": {
+        "@id": "wav:sound-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tact"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tact"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alarm",
+      "skos:broader": {
+        "@id": "wav:sound-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alarm"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réveil"
+        }
+      ]
+    }
+  ]
+}

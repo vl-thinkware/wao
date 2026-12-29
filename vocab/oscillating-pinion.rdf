@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/oscillating-pinion">
+    <dcterms:source rdf:resource="https://archive.horlogerie-suisse.com/Complications/7750/7750.html"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/chronograph-coupling"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">rocking pinion</skos:altLabel>
+    <skos:definition xml:lang="en">A chronograph clutch made of an arbor with two pinions: the lower one stays meshed with the fourth wheel, and the arbor tilts so that the upper one meshes with the chronograph wheel on starting, then moves away from it on stopping.</skos:definition>
+    <skos:definition xml:lang="fr">Embrayage de chronographe formé d'un axe à deux pignons : l'inférieur reste en prise avec la roue de seconde, et l'axe bascule pour que le supérieur engrène avec la roue de chronographe à la mise en marche, puis s'en écarte à l'arrêt.</skos:definition>
+    <skos:example xml:lang="en">Valjoux 7750 and its derivatives (Revolution).</skos:example>
+    <skos:example xml:lang="fr">Valjoux 7750 et ses dérivés (Revolution).</skos:example>
+    <skos:historyNote xml:lang="en">Invented and patented by Edouard Heuer in 1887, according to Revolution.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Inventé et breveté par Edouard Heuer en 1887, selon Revolution.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/chronograph-couplings"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Oscillating pinion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pignon oscillant</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/chronograph-couplings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-couplings">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/oscillating-pinion"/>
+    <skos:prefLabel xml:lang="en">Chronograph couplings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Embrayages de chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-coupling">
+    <skos:prefLabel xml:lang="en">Chronograph coupling</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Embrayage du chronographe</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

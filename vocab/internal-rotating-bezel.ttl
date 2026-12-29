@@ -1,0 +1,52 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:crown-at-2 skos:prefLabel "Crown at 2 o'clock"@en,
+        "Couronne à 2 h"@fr ;
+    skos:related wav:internal-rotating-bezel .
+
+wav:scales-and-graduations skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr ;
+    skos:related wav:internal-rotating-bezel .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:case skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:internal-rotating-bezel a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/derniers-jours-automne-septnotations-jacquespons-businessmontres-gregorypons-czapek-girardperregaux-longines-mido-outoforder-robot-vacheronconstantin>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://passion-horlogere.com/alpina-seastrong-diver-heritage-plongeuse-style/>,
+        <https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/>,
+        <https://www.lesrhabilleurs.com/2021/07/longines-super-compressor-legend-diver/> ;
+    iso-thes:broaderPartitive wav:case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "inner bezel"@en,
+        "internal bezel"@en,
+        "lunette interne"@fr,
+        "lunette intérieure"@fr,
+        "lunette tournante interne"@fr ;
+    skos:definition "Graduated ring placed under the crystal, around the dial, which is turned from outside the case, most often by a crown of its own; sheltered from knocks and from accidental movement, it does the job of a rotating bezel."@en,
+        "Anneau gradué placé sous la glace, autour du cadran, que l'on fait tourner de l'extérieur de la boîte, le plus souvent par une couronne qui lui est propre ; à l'abri des chocs et des déplacements accidentels, il joue le rôle d'une lunette tournante."@fr ;
+    skos:example "Dive watches of the 'super compressor' type, whose crown at 2 o'clock turns the inner bezel; inner compass ring of the Seiko Alpinist."@en,
+        "Montres de plongée de type « super compressor », dont la couronne à 2 h fait tourner la lunette intérieure ; anneau de boussole intérieur de la Seiko Alpinist."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Internal rotating bezel"@en,
+        "Lunette tournante intérieure"@fr .
+

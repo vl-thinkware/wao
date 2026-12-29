@@ -1,0 +1,145 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hairspring-alloys",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance-spring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour spiral"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:silicon"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:movement-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:silicon",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 3102",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3102&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/silicon/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A metalloid used since the 2000s for balance springs and escapement parts: light, non-magnetic and wear-resistant, it needs little or no lubrication."
+        },
+        {
+          "@language": "fr",
+          "@value": "Métalloïde dont on fait, depuis les années 2000, des spiraux et des pièces d'échappement : léger, amagnétique et résistant à l'usure, il demande peu ou pas de lubrification."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "First silicon escapement in the Ulysse Nardin Freak (2001); patent for the self-compensating silicon balance spring filed in 2002 (SJX)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Premier échappement en silicium dans la Freak d'Ulysse Nardin (2001) ; brevet du spiral en silicium autocompensé déposé en 2002 (SJX)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silicon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Silicium"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hairspring-alloys"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Not to be confused with silicone, the elastomer of straps and gaskets."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ne pas confondre avec le silicone, élastomère des bracelets et des joints."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reverser-wheels">
+    <dcterms:source rdf:resource="https://archive.horlogerie-suisse.com/Complications/Rolex/3135.html"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/in-depth-history-eta-2892-a2-thin-automatic-movement-top-range-eta-review/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/a-guide-to-the-automatic-winding-system"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">reversing wheels</skos:altLabel>
+    <skos:altLabel xml:lang="fr">roues d'inverseur</skos:altLabel>
+    <skos:definition xml:lang="en">A reverser made of wheels each combining a hollow outer wheel, an inner wheel with wolf teeth and two small pawls; fitted in pairs, meshed or stacked, one drives the winding while the other idles, depending on the direction in which the weight turns.</skos:definition>
+    <skos:definition xml:lang="fr">Inverseur fait de roues dont chacune réunit une roue extérieure creuse, une roue intérieure à dents de loup et deux petits cliquets ; montées par paire, engrenées ou superposées, l'une entraîne le remontage pendant que l'autre tourne à vide, selon le sens de rotation de la masse.</skos:definition>
+    <skos:example xml:lang="en">Rolex calibres with two meshed reversers; ETA 2824 and Sellita SW200 (Watches by SJX).</skos:example>
+    <skos:example xml:lang="fr">Calibres Rolex à deux inverseurs engrenés ; ETA 2824 et Sellita SW200 (Watches by SJX).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/reverser-types"/>
+    <skos:prefLabel xml:lang="en">Reverser wheels</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roues d'inversion</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/reverser-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reverser-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/reverser-wheels"/>
+    <skos:prefLabel xml:lang="en">Reverser types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'inverseur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

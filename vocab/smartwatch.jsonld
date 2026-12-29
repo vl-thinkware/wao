@@ -1,0 +1,112 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-formats",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch formats"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formats de montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:smartwatch",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2256",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "montre intelligente"
+      },
+      "skos:broader": {
+        "@id": "wav:wristwatch"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Electronic wristwatch that has a wireless link to a phone and that, besides the time, offers functions for communication, measuring and health tracking. Its screen is usually a touch screen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre-bracelet électronique qu'une liaison sans fil rattache à un téléphone et qui, outre l'heure, offre des fonctions de communication, de mesure et de suivi de santé. Son écran est en général tactile."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-formats"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Smartwatch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre connectée"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Its connected functions are not complications in the horological sense."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ses fonctions connectées ne sont pas des complications au sens horloger."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:wristwatch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wristwatch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre-bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

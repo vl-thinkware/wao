@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:case-constructions",
+      "skos:hasTopConcept": {
+        "@id": "wav:monocoque-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case constructions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Constructions de boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:monocoque-case",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2248",
+        "Berner, éd. FH, entrée 397"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://apchronicles.audemarspiguet.com/en/article/the-first-royal-oak-cases"
+        },
+        {
+          "@id": "https://apchronicles.audemarspiguet.com/fr/article/the-first-royal-oak-cases"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2248&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/boite-de-montre/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/history-patek-philippe-nautilus-part-1-nautilus-3700/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-history-of-the-patek-philippe-nautilus"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "monobloc case"
+        },
+        {
+          "@language": "en",
+          "@value": "one-piece case"
+        },
+        {
+          "@language": "fr",
+          "@value": "boîte monobloc"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Case with no removable back, the back being made in one piece with the middle: the movement goes in from the dial side, and the crystal or the bezel closes the case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte sans fond démontable, le fond étant venu d'une pièce avec la carrure : le mouvement entre par le côté du cadran, et c'est la glace ou la lunette qui ferme la boîte."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Seamaster 600 'Ploprof' (1970); Audemars Piguet Royal Oak 5402 (1972); Patek Philippe Nautilus 3700 (1976)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Seamaster 600 « Ploprof » (1970) ; Audemars Piguet Royal Oak 5402 (1972) ; Patek Philippe Nautilus 3700 (1976)."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary traces this construction back to 1880 and to a dust-resistant case by the Genevan François Borgel, which it gives as the earliest."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner fait remonter cette construction à 1880 et à une boîte étanche à la poussière du Genevois François Borgel, qu'il donne pour la plus ancienne."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:case-constructions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Monocoque case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte monocoque"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In English-language writing, 'two-part case' often means a bezel set on a middle-and-back block: that is a monocoque case, not a two-piece case, in which the middle and bezel are one piece and the back comes off. What matters is which parts are made in one. The back of a monocoque case, made in one piece with the middle, has no fixing."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans la presse de langue anglaise, « two-part case » désigne souvent une lunette posée sur un bloc carrure-fond : c'est une boîte monocoque, non une boîte deux pièces, où la carrure et la lunette font corps et le fond se démonte. Ce qui compte est de savoir quelles pièces font corps. Le fond d'une boîte monocoque, venu d'une pièce avec la carrure, n'a pas de fixation."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-constructions"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:cam-regulator skos:broader wav:index-regulation ;
+    skos:prefLabel "Cam regulator"@en,
+        "Raquette à came"@fr .
+
+wav:etachron skos:broader wav:index-regulation ;
+    skos:prefLabel "Etachron regulator system"@en,
+        "Raquetterie Etachron"@fr .
+
+wav:swan-neck-regulator skos:broader wav:index-regulation ;
+    skos:prefLabel "Swan-neck regulator"@en,
+        "Raquette à col de cygne"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:regulator-types skos:hasTopConcept wav:index-regulation ;
+    skos:prefLabel "Regulating systems"@en,
+        "Systèmes de réglage"@fr .
+
+wav:index-regulation a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2826" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2826&lang=fr>,
+        <https://horopedia.org/fr/raquetterie/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Rate adjustment by an index: its two pins, or a pin and a wider piece, the regulator key, stand on either side of the outer coil of the balance spring; depending on which way the index is turned, the active length of the spring increases or decreases."@en,
+        "Réglage de la marche par une raquette : ses deux goupilles, ou une goupille et une pièce plus large, la clé de raquette, encadrent la dernière spire du spiral ; selon le sens où on la tourne, la longueur active du spiral augmente ou diminue."@fr ;
+    skos:editorialNote "The French label is composed: the French sources read name the part, « raquette » (Berner dictionary, entry 2826), and the assembly it belongs to, « raquetterie » (Horopedia), not this way of regulating."@en,
+        "Le libellé français est composé : les sources françaises lues nomment la pièce, « raquette » (Berner, entrée 2826), et l'ensemble dont elle fait partie, « raquetterie » (Horopedia), non cette manière de régler."@fr ;
+    skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Index regulation"@en,
+        "Réglage par raquette"@fr ;
+    skos:scopeNote "The label avoids 'index' alone, which names the part."@en,
+        "Le libellé évite « raquette » seul, qui désigne la pièce."@fr ;
+    skos:topConceptOf wav:regulator-types .
+

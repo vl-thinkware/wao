@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:screw-fixed-caseback a skos:Concept ;
+    dcterms:source <https://horopedia.org/fr/fond-de-boite/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/>,
+        <https://monochrome-watches.com/buhlmann-decompression-02-mechanical-dive-watch-decompression-stops-for-dives-review>,
+        <https://www.patek.com/fr/glossaire> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "clamped caseback"@en,
+        "screw-secured caseback"@en,
+        "fond à vis"@fr ;
+    skos:definition "Back clamped to the middle by several screws around its edge, which compress a gasket; the back itself is not threaded."@en,
+        "Fond plaqué contre la carrure par plusieurs vis réparties sur son pourtour, qui compriment un joint ; le fond lui-même n'est pas fileté."@fr ;
+    skos:example "Gallet Multichron 30 (1939); current Audemars Piguet Royal Oak and Hublot Big Bang."@en,
+        "Gallet Multichron 30 (1939) ; Audemars Piguet Royal Oak et Hublot Big Bang actuelles."@fr ;
+    skos:inScheme wav:caseback-fixings ;
+    skos:prefLabel "Caseback secured by screws"@en,
+        "Fond tenu par des vis"@fr ;
+    skos:scopeNote "Not to be confused with the screw-down caseback, which is threaded and screws as a whole into the middle."@en,
+        "À ne pas confondre avec le fond vissé, qui est fileté et se visse d'un bloc dans la carrure."@fr ;
+    skos:topConceptOf wav:caseback-fixings .
+
+wav:caseback-fixings skos:hasTopConcept wav:screw-fixed-caseback ;
+    skos:prefLabel "Caseback fixings"@en,
+        "Fixations du fond"@fr .
+

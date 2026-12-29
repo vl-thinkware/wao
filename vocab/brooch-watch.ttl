@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:brooch-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "lapel watch"@en,
+        "montre-agrafe"@fr ;
+    skos:definition "Watch pinned to the clothing by a brooch or a clip."@en,
+        "Montre accrochée au vêtement par une broche ou une agrafe."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Brooch watch"@en,
+        "Montre-broche"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:watch-formats skos:hasTopConcept wav:brooch-watch ;
+    skos:prefLabel "Watch formats"@en,
+        "Formats de montre"@fr .
+

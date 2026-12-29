@@ -1,0 +1,58 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:fixed-bars iso-thes:broaderGeneric wav:strap-bars ;
+    skos:broader wav:strap-bars ;
+    skos:prefLabel "Fixed bars"@en,
+        "Barrettes fixes"@fr .
+
+wav:removable-spring-bars iso-thes:broaderGeneric wav:strap-bars ;
+    skos:broader wav:strap-bars ;
+    skos:prefLabel "Spring bars"@en,
+        "Barrettes à ressort"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-or-strap skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:strap-attachment skos:prefLabel "Strap attachment"@en,
+        "Attache du bracelet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:strap-attachments skos:hasTopConcept wav:strap-bars ;
+    skos:prefLabel "Strap attachments"@en,
+        "Attaches du bracelet"@fr .
+
+wav:strap-bars a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 314",
+        "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=314&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr>,
+        <https://www.fratellowatches.com/watch-strap-review-70-straps-for-fixed-lugs-by-glc/> ;
+    iso-thes:broaderPartitive wav:strap-attachment ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Small rods spanning the lugs, around which the end of the strap or bracelet passes. Usually spring-loaded, with ends that retract for fitting and then engage holes in the lugs, they can also be soldered in place."@en,
+        "Petites tiges tendues entre les cornes, autour desquelles passe l'extrémité du bracelet. Le plus souvent à ressort, avec des pivots qui se rétractent au montage puis s'engagent dans les trous des cornes, elles peuvent aussi être soudées."@fr ;
+    skos:inScheme wav:strap-attachments,
+        wav:watch-parts ;
+    skos:prefLabel "Strap bars"@en,
+        "Barrettes"@fr ;
+    skos:related wav:bracelet-or-strap ;
+    skos:scopeNote "Generic of spring bars and fixed bars. In English 'spring bar' is said only of the spring-loaded bar."@en,
+        "Générique des barrettes à ressort et des barrettes fixes. En anglais, « spring bar » ne se dit que de la barrette à ressort."@fr ;
+    skos:topConceptOf wav:strap-attachments .
+

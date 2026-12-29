@@ -1,0 +1,77 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:decorationProcess rdfs:label "decoration process"@en,
+        "procédé de décoration"@fr ;
+    wao:valueScheme wav:decoration-processes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:hand-engine-turning skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Hand engine turning"@en,
+        "Guillochage main"@fr ;
+    skos:topConceptOf wav:decoration-processes .
+
+wav:hand-engraving skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Hand engraving"@en,
+        "Gravure à la main"@fr ;
+    skos:topConceptOf wav:decoration-processes .
+
+wav:laser-engraving skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Laser engraving"@en,
+        "Gravure au laser"@fr ;
+    skos:topConceptOf wav:decoration-processes .
+
+wav:mechanical-engine-turning skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Mechanical engine turning"@en,
+        "Guillochage mécanique"@fr ;
+    skos:topConceptOf wav:decoration-processes .
+
+wav:mechanical-engraving skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Mechanical engraving"@en,
+        "Gravure mécanique"@fr ;
+    skos:topConceptOf wav:decoration-processes .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:stamping skos:inScheme wav:decoration-processes ;
+    skos:prefLabel "Stamping"@en,
+        "Frappe"@fr ;
+    skos:topConceptOf wav:decoration-processes .
+
+wav:decoration-processes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:hasTopConcept wav:hand-engine-turning,
+        wav:hand-engraving,
+        wav:laser-engraving,
+        wav:mechanical-engine-turning,
+        wav:mechanical-engraving,
+        wav:stamping ;
+    skos:prefLabel "Decoration processes"@en,
+        "Procédés de décoration"@fr ;
+    skos:scopeNote "Classifies the processes by which a decoration is obtained, when they tell apart two parts of the same appearance: hand engine turning, mechanical engine turning, stamping, hand engraving, mechanical engraving, laser engraving. The process is an optional refinement of the decoration: the latter states what is seen ('Surface decorations' scheme), the process how it was obtained. Trades, gestures and tools are not described for their own sake. The printing processes of the inscriptions of a dial belong to the 'Printing processes' scheme, the way hour markers and numerals are put on it to the 'Application modes' scheme; enamelling and gem-setting are not covered. The 'decoration process' property takes its values from this scheme. Cumulative values: one decoration may be stamped and then finished by hand."@en,
+        "Classe les procédés par lesquels un décor est obtenu, quand ils distinguent deux pièces de même aspect : guillochage main, guillochage mécanique, frappe, gravure à la main, gravure mécanique, gravure au laser. Le procédé est une précision facultative du décor : celui-ci dit ce que l'on voit (schéma « Décors de surface »), le procédé dit comment il a été obtenu. Les métiers, les gestes et les outils ne sont pas décrits pour eux-mêmes. Les procédés d'impression des inscriptions d'un cadran relèvent du schéma « Procédés d'impression », la manière dont les index et les chiffres y sont portés du schéma « Modes d'application » ; l'émaillage et le sertissage ne sont pas couverts. La propriété « procédé de décoration » y prend ses valeurs. Valeurs cumulatives : un même décor peut être frappé puis repris à la main."@fr ;
+    wao:aboutPart wav:external-parts,
+        wav:movement .
+

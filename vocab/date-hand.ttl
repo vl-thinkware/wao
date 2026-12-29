@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:date skos:prefLabel "Date"@en,
+        "Quantième"@fr ;
+    wao:aboutPart wav:date-hand .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:date-hand a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2789",
+        "Berner, éd. FH, entrée 55" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2789&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=55&lang=fr> ;
+    iso-thes:broaderGeneric wav:hand ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "pointer date hand"@en,
+        "aiguille de date"@fr ;
+    skos:definition "A hand that shows the day of the month by pointing to a scale from 1 to 31, at the centre or on a subsidiary dial, instead of a disc seen through an aperture."@en,
+        "Aiguille qui indique le quantième en désignant une graduation de 1 à 31, au centre ou sur un cadran auxiliaire, à la place d'un disque vu par un guichet."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Date hand"@en,
+        "Aiguille de quantième"@fr .
+
+wav:hand skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

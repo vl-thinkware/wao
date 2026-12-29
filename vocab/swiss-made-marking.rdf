@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/t-swiss-made-t-marking">
+    <skos:prefLabel xml:lang="en">'T SWISS MADE T' marking</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquage « T SWISS MADE T »</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/swiss-made-marking"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/origin-and-lume-markings">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/swiss-made-marking"/>
+    <skos:prefLabel xml:lang="en">Origin and luminous-material markings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquages d'origine et de luminescence</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/swiss-made-marking">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2100</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2417</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Ordonnance du 23 décembre 1971 réglant l'utilisation du nom « Suisse » pour les montres (RS 232.119), art. 1a, 3 et 5 ; traduction anglaise non officielle diffusée par la Fédération de l'industrie horlogère suisse, état au 1er janvier 2017</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2100&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2417&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.fhs.swiss/documents/swiss-made/eng/swiss-made-ordinance.pdf"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Indication of origin 'SWISS MADE' carried by the dial of a watch. In Switzerland its use is reserved for Swiss watches and Swiss movements, as defined by the Federal Council ordinance of 23 December 1971 governing the use of the name 'Swiss' for watches.</skos:definition>
+    <skos:definition xml:lang="fr">Indication de provenance « SWISS MADE » portée par le cadran d'une montre. En Suisse, son emploi est réservé aux montres et aux mouvements suisses, tels que les définit l'ordonnance du Conseil fédéral du 23 décembre 1971 réglant l'utilisation du nom « Suisse » pour les montres.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/origin-and-lume-markings"/>
+    <skos:prefLabel xml:lang="en">'SWISS MADE' marking</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquage « SWISS MADE »</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/swiss-marking"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/t-swiss-made-t-marking"/>
+    <skos:scopeNote xml:lang="en">The value says that the dial bears these two words and nothing more. The forms in which a letter T stands on either side of the indication are separate values, as is the word 'SWISS' alone.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La valeur dit que le cadran porte ces deux mots et rien de plus. Les formes où une lettre T encadre l'indication sont des valeurs distinctes, de même que le mot « SWISS » seul.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/origin-and-lume-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/swiss-marking">
+    <skos:prefLabel xml:lang="en">'SWISS' marking</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquage « SWISS »</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/swiss-made-marking"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bronze skos:prefLabel "Bronze"@en,
+        "Bronze"@fr ;
+    skos:related wav:glucydur .
+
+wav:glucydur a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 351",
+        "Berner, éd. FH, entrée 464",
+        "Berner, éd. FH, entrée 956" ;
+    dcterms:source <https://deployant.com/review-iwc-da-vinci-perpetual-calendar-chronograph/>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=351&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=464&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=956&lang=fr>,
+        <https://horopedia.org/fr/balancier/>,
+        <https://vintagewatchstraps.com/blogglucydurbalances.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Glucidur"@en,
+        "Glucidur"@fr ;
+    skos:broader wav:movement-materials ;
+    skos:definition "A named kind of beryllium copper (beryllium bronze), hardened by heat treatment, hard and non-magnetic, used for monometallic balances."@en,
+        "Sorte nommée de cuproberyllium (bronze au béryllium), durci par traitement thermique, dur et amagnétique, dont on fait des balanciers monométalliques."@fr ;
+    skos:historyNote "The name comes from 'glucinium', an old name for beryllium, and 'dur', for durable. According to D. Boettcher (VintageWatchstraps), beryllium copper was invented in the 1920s by the metallurgists Georg Masing and Otto Dahl at Siemens & Halske."@en,
+        "Le nom vient de « glucinium », ancien nom du béryllium, et de « dur », pour durable. Selon D. Boettcher (VintageWatchstraps), le cuproberyllium a été inventé dans les années 1920 par les métallurgistes Georg Masing et Otto Dahl, chez Siemens & Halske."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Glucydur"@en,
+        "Glucydur"@fr ;
+    skos:related wav:bronze ;
+    skos:scopeNote "The Berner dictionary spells it 'Glucidur'. A Glucydur balance is ordinarily paired with a self-compensating balance spring."@en,
+        "Le Berner écrit « Glucidur ». Le balancier en Glucydur s'associe d'ordinaire à un spiral autocompensateur."@fr ;
+    wao:tradeName "Glucydur" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:movement-materials skos:prefLabel "Movement alloys and materials"@en,
+        "Alliages et matériaux du mouvement"@fr .
+

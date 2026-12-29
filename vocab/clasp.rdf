@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/clasp">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1506</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2280</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 419</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1506&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2280&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=419&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/bracelet-or-strap"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Device that closes a watch bracelet or strap around the wrist, or the chain of a watch, whatever its construction.</skos:definition>
+    <skos:definition xml:lang="fr">Dispositif qui ferme le bracelet d'une montre autour du poignet, ou la chaîne d'une montre, quelle que soit sa construction.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Covers the folding clasps with hinged blades (deployant), and the hook, sliding, magnetic and swivel clasps. The Berner dictionary also counts the buckle among clasps; here the buckle is a separate part.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Couvre les fermoirs à lames articulées qui se replient (déployants) et les fermoirs à crochet, coulissants, magnétiques et à mousqueton. Le Berner compte aussi la bouclette parmi les fermoirs ; ici, la boucle est une pièce distincte.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#claspType">
+    <rdfs:label xml:lang="en">clasp type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de fermoir</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/clasp"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diver-extension">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/clasp"/>
+    <skos:prefLabel xml:lang="en">Diver's extension</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rallonge plongeur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-or-strap">
+    <skos:prefLabel xml:lang="en">Bracelet or strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/clasp-types">
+    <skos:prefLabel xml:lang="en">Clasps and buckles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoirs et boucles</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/clasp"/>
+  </rdf:Description>
+</rdf:RDF>

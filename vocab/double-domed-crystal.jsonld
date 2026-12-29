@@ -1,0 +1,109 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:domed-crystal",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Domed crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace bombée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crystal-shapes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes de glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-domed-crystal",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"
+        },
+        {
+          "@id": "https://www.chronotempus.com/test-de-la-nivada-super-antarctic-100-years/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2021/01/baltic-aquascaphe-gmt/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "glace double dôme"
+      },
+      "skos:broader": {
+        "@id": "wav:domed-crystal"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crystal domed on both faces, outer and inner."
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace bombée sur ses deux faces, l'extérieure et l'intérieure."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-domed crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace double bombée"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

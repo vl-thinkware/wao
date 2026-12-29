@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:ladder-bracelet a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/sept-montres-qui-voient-plus-complique-plus-grand-plus-fort-et-plus-loin-que-les-autres-eyquempons-edox-louiserard-louismoinet-louisvuitton-seiko-msf-venezianico-zenith>,
+        <https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/>,
+        <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/>,
+        <https://timeandtidewatches.com/zenith-chronomaster-revival-shadow-ladder-bracelet-introducing/>,
+        <https://watchesbysjx.com/2020/04/zenith-el-primero-a384-revival-ladder-bracelet-review.html>,
+        <https://www.fratellowatches.com/the-forstner-ladder-bracelet-returns-a-much-loved-classic-to-the-watch-market/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "bamboo bracelet"@en ;
+    skos:broader wav:link-bracelet ;
+    skos:definition "Link bracelet whose crosswise parts, spaced apart, look like the rungs of a ladder: transverse tubes joined by metal loops, or central links with gaps between them."@en,
+        "Bracelet à maillons dont les éléments transversaux, espacés, rappellent les barreaux d'une échelle : des tubes transversaux reliés par des boucles de métal, ou des maillons centraux séparés par des vides."@fr ;
+    skos:example "'Ladder' bracelet of the Zenith El Primero A384, originally produced by Gay Frères (SJX)."@en,
+        "Bonklip bracelet, patented in England in the late 1920s by B.H. Britton and Sons."@en,
+        "Bracelet Bonklip, breveté en Angleterre à la fin des années 1920 par B.H. Britton and Sons."@fr,
+        "Bracelet « échelle » de la Zenith El Primero A384, produit à l'origine par Gay Frères (SJX)."@fr ;
+    skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Ladder bracelet"@en,
+        "Bracelet échelle"@fr ;
+    skos:scopeNote "The name is given to two constructions. The Bonklip bracelet is made of transverse metal tube links joined by metal loops, like the rungs of a ladder; its hook clasp catches on any link, so that it is adjusted without removing links. The bracelet originally produced by Gay Frères for Zenith El Primero chronographs has three rows of links, and links are missing at intervals from the central row: those that remain look like rungs. The name 'ladder' is given to both: a single concept covers them."@en,
+        "Le nom se donne à deux constructions. Le bracelet Bonklip est fait de maillons tubulaires transversaux reliés par des boucles de métal, comme les barreaux d'une échelle ; son fermoir à crochet se prend à n'importe quel maillon, ce qui le règle sans retirer de maillon. Le bracelet produit à l'origine par Gay Frères pour des chronographes Zenith El Primero a trois rangs de maillons, et des maillons manquent par intervalles au rang central : ceux qui restent font penser à des barreaux. Le nom d'« échelle » se donne aux deux : un seul concept les réunit."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-types skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr .
+
+wav:link-bracelet skos:prefLabel "Link bracelet"@en,
+        "Bracelet à maillons"@fr .
+

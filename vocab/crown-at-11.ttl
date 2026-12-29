@@ -1,0 +1,34 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:crown-at-11 a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/>,
+        <https://monochrome-watches.com/buhlmann-decompression-02-mechanical-dive-watch-decompression-stops-for-dives-review> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:crown-on-the-left ;
+    skos:definition "Crown at about eleven o'clock, to the left of the top of the case."@en,
+        "Couronne placée vers 11 h, à gauche du haut de la boîte."@fr ;
+    skos:example "Bühlmann Decompression 02, which has three crowns, at 11, 12 and 1 o'clock: the one at 11 o'clock locks and unlocks the bezel (Monochrome)."@en,
+        "Bühlmann Decompression 02, qui a trois couronnes, à 11 h, 12 h et 1 h : celle de 11 h verrouille et déverrouille la lunette (Monochrome)."@fr ;
+    skos:inScheme wav:crown-positions ;
+    skos:prefLabel "Crown at 11 o'clock"@en,
+        "Couronne à 11 h"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-on-the-left skos:prefLabel "Crown on the left"@en,
+        "Couronne à gauche"@fr .
+
+wav:crown-positions skos:prefLabel "Crown positions"@en,
+        "Positions de la couronne"@fr .
+

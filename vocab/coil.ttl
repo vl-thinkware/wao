@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:coil a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1872",
+        "Berner, éd. FH, entrée 2181",
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 2273",
+        "Berner, éd. FH, entrée 391" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1872&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2273&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=391&lang=fr>,
+        <https://www.europastar.com/1004114115.html>,
+        <https://www.grand-seiko.com/uk-en/about/movement/springdrive>,
+        <https://www.watchonista.com/articles/depth/bulova-accutron-tuning-fork-revolution> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Part formed of turns of fine insulated wire, usually around a soft magnetic core. The magnetic field that a current creates in it turns a stepping motor or keeps a balance or a tuning fork oscillating; conversely, a magnet turning near it induces in it the current of a generator."@en,
+        "Pièce formée de tours d'un fil fin et isolé, le plus souvent autour d'un noyau magnétique doux. Le champ magnétique qu'un courant y crée fait tourner un moteur pas à pas ou entretient les oscillations d'un balancier ou d'un diapason ; à l'inverse, un aimant qui tourne près d'elle y induit le courant d'une génératrice."@fr ;
+    skos:example "Motor coil of a quartz watch; generator coil of an automatic quartz movement (Seiko Kinetic, ETA Autoquartz); stator coil of the Seiko Spring Drive; coils that sustain the tuning fork of the Bulova Accutron."@en,
+        "Bobine-moteur d'une montre à quartz ; bobine de la génératrice d'un mouvement automatique à quartz (Seiko Kinetic, ETA Autoquartz) ; bobine du stator du Spring Drive de Seiko ; bobines qui entretiennent le diapason de l'Accutron de Bulova."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Coil"@en,
+        "Bobine"@fr ;
+    skos:related wav:electromechanical-transducer,
+        wav:generator ;
+    skos:scopeNote "Wound part of a stepping motor, of a generator, or of the device that sustains the balance of an electric watch or the tuning fork of a tuning fork watch: a part of the movement, and of none of these in particular."@en,
+        "Pièce bobinée d'un moteur pas à pas, d'une génératrice, ou du dispositif qui entretient le balancier d'une montre électrique ou le diapason d'une montre à diapason : une partie du mouvement, et d'aucun de ces organes en particulier."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:electromechanical-transducer skos:prefLabel "Electromechanical transducer"@en,
+        "Transducteur électromécanique"@fr .
+
+wav:generator skos:prefLabel "Generator"@en,
+        "Génératrice"@fr .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

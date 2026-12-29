@@ -1,0 +1,213 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-sided-anti-reflective-coating",
+      "skos:inScheme": {
+        "@id": "wav:crystal-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-sided anti-reflective coating"
+        },
+        {
+          "@language": "fr",
+          "@value": "Antireflet sur les deux faces"
+        }
+      ]
+    },
+    {
+      "@id": "wav:outer-anti-reflective-coating",
+      "skos:inScheme": {
+        "@id": "wav:crystal-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Outer-surface anti-reflective coating"
+        },
+        {
+          "@language": "fr",
+          "@value": "Antireflet sur la face extérieure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crystal-treatments",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:anti-reflective-coating"
+        },
+        {
+          "@id": "wav:hardened-glass"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal treatments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitements de glace"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the treatments applied to a crystal: anti-reflective coating (on the inner surface, the outer surface or both) and hardening of mineral glass. The treatment does not change the material, which is given by the 'crystal material' property. The 'crystal treatment' property takes its values from this scheme. Cumulative values: several treatments may be added; for anti-reflective coating, the most specific value states the generic one too."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les traitements appliqués à une glace : antireflet (sur la face intérieure, la face extérieure ou les deux) et durcissement du verre minéral. Le traitement ne change pas la matière, qui se dit par la propriété « matière de la glace ». La propriété « traitement de la glace » y prend ses valeurs. Valeurs cumulatives : plusieurs traitements peuvent s'ajouter ; pour l'antireflet, la valeur la plus précise dit aussi la valeur générique."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:crystal"
+      }
+    },
+    {
+      "@id": "wao:crystalTreatment",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "crystal treatment"
+        },
+        {
+          "@language": "fr",
+          "@value": "traitement de la glace"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:crystal-treatments"
+      }
+    },
+    {
+      "@id": "wav:anti-reflective-coating",
+      "skos:inScheme": {
+        "@id": "wav:crystal-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Anti-reflective coating"
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitement antireflet"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-treatments"
+      }
+    },
+    {
+      "@id": "wav:hardened-glass",
+      "skos:inScheme": {
+        "@id": "wav:crystal-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hardened glass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Verre durci"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-treatments"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crystal",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:inner-anti-reflective-coating",
+      "skos:inScheme": {
+        "@id": "wav:crystal-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Inner-surface anti-reflective coating"
+        },
+        {
+          "@language": "fr",
+          "@value": "Antireflet sur la face intérieure"
+        }
+      ]
+    }
+  ]
+}

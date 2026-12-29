@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/finished-ebauche">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1231</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1415</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://ablogtowatch.com/truth-watch-movement-advertising-defining-watch-caliber-origins"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1231&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1415&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A derivation in which the source calibre is delivered as an ébauche, that is an incomplete movement, which the brand finishes itself: it adds the missing parts, adjusts and decorates it, and gives it its own calibre number.</skos:definition>
+    <skos:definition xml:lang="fr">Dérivation dans laquelle le calibre source est livré à l'état d'ébauche, c'est-à-dire de mouvement incomplet, que la marque termine elle-même : elle y ajoute les parties manquantes, le règle et le décore, et lui donne son propre numéro de calibre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+    <skos:prefLabel xml:lang="en">Ébauche finished by the brand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ébauche finie par la marque</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/supplied-movement"/>
+    <skos:scopeNote xml:lang="en">By an ébauche in the modern sense the Berner dictionary means a movement that lacks its mainspring and its regulating organs, whether or not it has its jewels.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Par ébauche, au sens moderne, le Berner entend un mouvement auquel manquent le ressort moteur et les parties réglantes, qu'il ait ou non ses pierres.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/derivation-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/finished-ebauche"/>
+    <skos:prefLabel xml:lang="en">Derivation types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de dérivation</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/supplied-movement">
+    <skos:prefLabel xml:lang="en">Supplied movement under the brand's own number</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement fourni sous numéro de la marque</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/finished-ebauche"/>
+  </rdf:Description>
+</rdf:RDF>

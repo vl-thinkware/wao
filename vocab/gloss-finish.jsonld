@@ -1,0 +1,173 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:polished-finish",
+      "skos:broader": {
+        "@id": "wav:gloss-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polished finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gloss-finish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 453",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=453&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=453&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "brilliant"
+        },
+        {
+          "@language": "en",
+          "@value": "gloss"
+        },
+        {
+          "@language": "en",
+          "@value": "glossy"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "State of a surface that shines and returns light brightly, whatever gives it that look: polishing, a varnish, a lacquer or a deposit."
+        },
+        {
+          "@language": "fr",
+          "@value": "État d'une surface qui brille et renvoie la lumière avec éclat, quel que soit le moyen qui le lui donne : un polissage, un vernis, une laque ou un dépôt."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gloss finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Brillant"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:lacquering"
+        },
+        {
+          "@id": "wav:matt-finish"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "States the glossy look and nothing more, of a dial above all: not what gives it. 'Polished finish' is a kind of it, the gloss obtained by polishing; the shine of a varnish or a lacquer that has not been polished is a gloss without being a polish. On vintage dials, gloss is the opposite of matt."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dit l'aspect brillant et rien de plus, d'un cadran surtout : non ce qui le donne. « Poli » en est une sorte, le brillant obtenu par polissage ; l'éclat d'un vernis ou d'une laque qui n'ont pas été polis est un brillant sans être un poli. Sur les cadrans d'époque, le brillant s'oppose au mat."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-finishes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:lacquering",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lacquered"
+        },
+        {
+          "@language": "fr",
+          "@value": "Laqué"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:gloss-finish"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:hasTopConcept": {
+        "@id": "wav:gloss-finish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:matt-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Matt finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mat"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:gloss-finish"
+      }
+    }
+  ]
+}

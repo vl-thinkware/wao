@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:exploration-use a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/>,
+        <https://timeandtidewatches.com/best-mountaineering-watches/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch designed for expeditions in the mountains, the polar regions or remote country: robust, water-resistant and legible in all conditions."@en,
+        "Montre conçue pour les expéditions en montagne, aux pôles ou en terrain isolé : robuste, étanche et lisible en toutes conditions."@fr ;
+    skos:example "Rolex Explorer (name registered in 1953), whose ruggedness was first intended for mountaineering in the Himalayas; Tudor Ranger, inspired by the watches worn on the British North Greenland Expedition in the 1950s."@en,
+        "Rolex Explorer (nom déposé en 1953), dont la robustesse a d'abord été pensée pour l'alpinisme en Himalaya ; Tudor Ranger, inspirée des montres portées par l'expédition britannique au nord du Groenland dans les années 1950."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Exploration"@en,
+        "Exploration"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:watch-uses skos:hasTopConcept wav:exploration-use ;
+    skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr .
+

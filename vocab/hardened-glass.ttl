@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hardened-glass a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/>,
+        <https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons>,
+        <https://www.welovewatches.fr/seiko-5-sports-srpd61k1-test-avis.html>,
+        <https://www.welovewatches.fr/seiko-prospex-sne535p1-test-avis.html>,
+        <https://www.welovewatches.fr/urban-tropical-undone.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "tempered glass"@en,
+        "verre trempé"@fr ;
+    skos:definition "Mineral glass hardened by heat tempering or chemical treatment, which resists knocks and scratches better: from about 5 on the Mohs scale for ordinary glass, it reaches 6 or 7."@en,
+        "Verre minéral durci par trempe thermique ou par traitement chimique, qui résiste mieux aux chocs et aux rayures : de 5 environ sur l'échelle de Mohs pour le verre ordinaire, il passe à 6 ou 7."@fr ;
+    skos:inScheme wav:crystal-treatments ;
+    skos:prefLabel "Hardened glass"@en,
+        "Verre durci"@fr ;
+    skos:related wav:mineral-glass ;
+    skos:scopeNote "The material remains mineral glass; this concept only states the treatment."@en,
+        "La matière reste le verre minéral ; ce concept dit seulement le traitement."@fr ;
+    skos:topConceptOf wav:crystal-treatments .
+
+wav:mineral-glass skos:prefLabel "Mineral glass"@en,
+        "Verre minéral"@fr .
+
+wav:crystal-treatments skos:hasTopConcept wav:hardened-glass ;
+    skos:prefLabel "Crystal treatments"@en,
+        "Traitements de glace"@fr .
+

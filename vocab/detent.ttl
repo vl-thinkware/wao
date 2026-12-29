@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:detent a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1132",
+        "Berner, éd. FH, entrée 1248",
+        "Britten, The Watch & Clock Makers' Handbook, 1896, p. 112",
+        "Saunier, Traité d'horlogerie moderne, 1887, § 800 à 802, p. 474 à 477" ;
+    dcterms:source <https://archive.org/details/traitdhorlogeri00saungoog>,
+        <https://archive.org/details/watchclockmaker01britgoog>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1132&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr> ;
+    iso-thes:broaderPartitive wav:detent-escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "The spring blade or pivoted lever of a detent escapement that carries the locking stone on which the wheel rests; the balance moves it aside once per oscillation to release a tooth."@en,
+        "Lame à ressort ou levier pivoté de l'échappement à détente, qui porte la pierre de repos où s'arrête la roue ; le balancier l'écarte à chaque oscillation pour libérer une dent."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Detent"@en,
+        "Détente"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:detent-escapement skos:prefLabel "Detent escapement"@en,
+        "Échappement à détente"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

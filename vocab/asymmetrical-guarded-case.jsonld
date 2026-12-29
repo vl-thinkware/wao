@@ -1,0 +1,155 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:guarded-case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case with crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-guard-shapes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown and pusher guard shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des épaulements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:asymmetrical-guarded-case",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://fratellowatches.com/tbt-seiko-6105-8110"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/speedy-tuesday-omega-speedmaster-professional-145-012-67-buyers-guide/"
+        },
+        {
+          "@id": "https://www.gearpatrol.com/watches/a486351/watch-case-shapes-guide/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2018/06/omega-speedmaster-professional-105-012/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/omega-speedmaster-history-moonwatch/"
+        },
+        {
+          "@id": "https://www.seikowatches.com/us-en/news/20190321-6"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "asymmetrical case with crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "boîte à épaulements asymétrique"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:guarded-case"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Case with crown guards whose middle widens on the crown side to shelter the crown, and the pushers if any, which makes its outline asymmetrical: the crown side is wider than the other."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements dont la carrure s'élargit du côté de la couronne pour l'abriter, ainsi que les poussoirs s'il y en a, ce qui rend son contour asymétrique : le côté de la couronne est plus large que l'autre."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Speedmaster from reference 105.012 (1964) onwards."
+        },
+        {
+          "@language": "en",
+          "@value": "Seiko diver's watch of 1970 (6105-8110): the case extends around the crown, placed at 4 o'clock, to protect it; the first execution of the same watch had a symmetrical case (Seiko, Fratello)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Speedmaster à partir de la référence 105.012 (1964)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Seiko de plongée de 1970 (6105-8110) : la boîte se prolonge autour de la couronne, placée à 4 heures, pour la protéger ; la première exécution de la même montre avait une boîte symétrique (Seiko, Fratello)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Asymmetrical case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte asymétrique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "'Asymmetrical case' is meant here in this one sense: the middle itself widens on the crown side to protect the crown, which sits within that widening. The widening may run along the whole flank, as on a chronograph whose pushers it also shelters, or stay local, around a crown placed at 4 o'clock. Two guards that merely project on either side of the crown, from a middle whose outline is otherwise regular, make a case with rounded, square or pointed crown guards, not an asymmetrical case. The position of the crown is not enough: a case with its crown at 4 o'clock whose outline stays symmetrical does not fall under it. Lugs slimmer on one side than on the other are not enough either, and a case whose outline is irregular for its own sake does not fall under it."
+        },
+        {
+          "@language": "fr",
+          "@value": "« Boîte asymétrique » s'entend ici de ce seul cas : la carrure elle-même s'élargit du côté de la couronne pour la protéger, et la couronne se loge dans cet élargissement. L'élargissement peut courir sur tout le flanc, comme sur un chronographe dont il abrite aussi les poussoirs, ou rester local, autour d'une couronne placée à 4 heures. Deux épaulements qui font seulement saillie de part et d'autre de la couronne, sur une carrure de contour par ailleurs régulier, font une boîte à épaulements arrondis, carrés ou pointus, non une boîte asymétrique. La place de la couronne n'y suffit pas : une boîte à couronne à 4 heures dont le contour reste symétrique n'en relève pas. Des cornes plus minces d'un côté que de l'autre n'y suffisent pas non plus, et une boîte de contour irrégulier voulu pour lui-même n'en relève pas."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

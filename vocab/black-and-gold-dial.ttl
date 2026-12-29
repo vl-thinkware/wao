@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-panda-black-and-gold skos:member wav:black-and-gold-dial ;
+    skos:prefLabel "Panda (light background) or black and gold (black background)"@en,
+        "Panda (fond clair) ou noir et or (fond noir)"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:black-and-gold-dial a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/introducing-hamilton-classics-black-and-gold-capsule-collection-2022-jazzmaster-paneurope-ventura-specs-price/>,
+        <https://wristreview.com/tag-heuer-carrera-chronograph-jps-watch/>,
+        <https://www.sothebys.com/en/buy/auction/2023/important-watches-part-i/daytona-john-player-special-reference-6241-a> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Black dial on which some zones (sub-dials, outer track, flange) are gold-coloured."@en,
+        "Cadran noir dont des zones (cadrans auxiliaires, minuterie, réhaut) sont dorées."@fr ;
+    skos:example "Rolex Cosmograph Daytona known as the 'John Player Special'; Hamilton chronographs of the 'Black and Gold' series (2022), with gold-coloured counters."@en,
+        "Rolex Cosmograph Daytona dite « John Player Special » ; chronographes Hamilton de la série « Black and Gold » (2022), à compteurs dorés."@fr ;
+    skos:historyNote "The press readily links this combination to the black and gold 'John Player Special' livery of the Lotus Formula 1 cars of the 1970s."@en,
+        "La presse rapproche volontiers cette combinaison de la livrée noir et or « John Player Special » des Lotus de Formule 1 des années 1970."@fr ;
+    skos:inScheme wav:colour-schemes ;
+    skos:prefLabel "Black and gold"@en,
+        "Noir et or"@fr ;
+    skos:topConceptOf wav:colour-schemes .
+
+wav:colour-schemes skos:hasTopConcept wav:black-and-gold-dial ;
+    skos:prefLabel "Colour schemes"@en,
+        "Combinaisons de couleurs"@fr .
+

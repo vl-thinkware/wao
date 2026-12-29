@@ -1,0 +1,65 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:24-hour-scale skos:prefLabel "24-hour scale"@en,
+        "Échelle de 24 heures"@fr ;
+    skos:related wav:24-hour-indicator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:24-hour-hand skos:prefLabel "24-hour hand"@en,
+        "Aiguille des 24 heures"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:day-night-indicator skos:prefLabel "Day-night indicator"@en,
+        "Indication jour/nuit"@fr ;
+    skos:related wav:24-hour-indicator .
+
+wav:subdial skos:prefLabel "Sub-dial"@en,
+        "Cadran auxiliaire"@fr .
+
+wav:time-measurement-and-display-complications skos:prefLabel "Complications measuring and displaying time"@en,
+        "Complications de mesure et d'affichage du temps"@fr .
+
+wav:24-hour-indicator a skos:Concept ;
+    dcterms:source <https://api.ecom.longines.com/media/manual/pdf/mode_emploi_l687_en.pdf>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://miyotamovement.com/product/9100/>,
+        <https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/>,
+        <https://wornandwound.com/chronography-4-lemania-5100/>,
+        <https://www.lesrhabilleurs.com/2016/03/zeppelin-lz129-hindenburg/>,
+        <https://www.lesrhabilleurs.com/2018/03/baselworld-2018-patek-philippe-nautilus-aquanaut/>,
+        <https://www.patek.com/fr/glossaire> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "24-hour display"@en,
+        "Affichage 24 heures"@fr ;
+    skos:broader wav:time-measurement-and-display-complications ;
+    skos:definition "Indication of the hour on a twenty-four-hour basis by an auxiliary hand, usually in a sub-dial, that turns once a day in step with the main time; it shows whether the time read on the twelve-hour dial is a.m. or p.m."@en,
+        "Indication de l'heure sur vingt-quatre heures par une aiguille auxiliaire, le plus souvent dans un cadran auxiliaire, qui fait un tour par jour en suivant l'heure principale ; elle montre si l'heure lue sur douze heures est du matin ou de l'après-midi."@fr ;
+    skos:example "24-hour sub-dial of chronographs with the Lemania 5100 calibre; ‘24H AM/PM indicator’ of the Longines L687 chronograph."@en,
+        "Cadran auxiliaire de 24 heures des chronographes à calibre Lemania 5100 ; « 24H AM/PM indicator » du chronographe Longines L687."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "24-hour indicator"@en,
+        "Indicateur 24 heures"@fr ;
+    skos:related wav:day-night-indicator ;
+    skos:scopeNote "Distinct from the day-night indication, which only tells day from night, with no hour graduation; from a second time zone hand, which is set independently of the main time; and from a watch whose hour hand itself turns once in twenty-four hours, which is described by the 24-hour scale."@en,
+        "À distinguer de l'indication jour/nuit, qui dit seulement s'il fait jour ou nuit, sans graduation des heures ; de l'aiguille d'un second fuseau horaire, qui se règle indépendamment de l'heure principale ; et de la montre dont l'aiguille des heures fait elle-même un tour en vingt-quatre heures, qui se décrit par l'échelle de 24 heures."@fr ;
+    wao:aboutPart wav:24-hour-hand,
+        wav:subdial .
+

@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:steel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:904l-steel",
+      "skos:broader": {
+        "@id": "wav:stainless-steel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "904L stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier 904L"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:316l-steel",
+      "skos:broader": {
+        "@id": "wav:stainless-steel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "316L stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier 316L"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:stainless-steel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1865",
+        "Berner, éd. FH, entrée 20"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1865&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=20&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/stainless-steel/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-stainless-steel-grades-explained/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "fr",
+          "@value": "acier inox"
+        },
+        {
+          "@language": "fr",
+          "@value": "inox"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:steel"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A steel alloyed with chromium, and most often nickel as well, which resists corrosion and takes a fine polish; the commonest metal for cases and bracelets."
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier allié de chrome, le plus souvent aussi de nickel, qui résiste à la corrosion et prend un beau poli ; c'est le métal le plus courant des boîtes et des bracelets."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier inoxydable"
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:half-hunter-case a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1764",
+        "Berner, éd. FH, entrée 3043" ;
+    dcterms:source <https://antique-watch.com/knowing-your-hunter-from-your-half-hunter-four-key-points-in-identifying-different-pocket-watches-and-their-cases/>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1764&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr>,
+        <https://monochrome-watches.com/glossary/pink-gold/>,
+        <https://vintagewatchstraps.com/blogsavlep.php>,
+        <https://www.antique-pocket-watch.com/pocket-watch-case.html>,
+        <https://www.fratellowatches.com/half-hunter-czapek-time-jumper/> ;
+    iso-thes:broaderGeneric wav:hunter-case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "demi-hunter case"@en,
+        "savonnette à guichet"@fr ;
+    skos:definition "A hunter case that, when closed, still shows the dial and the base of the hands, through a hole made in the middle of the cover, with or without a glass."@en,
+        "Boîte savonnette qui, même fermée, laisse voir le cadran et la base des aiguilles, par un jour ménagé au milieu du couvercle, avec ou sans verre."@fr ;
+    skos:inScheme wav:case-openings,
+        wav:watch-parts ;
+    skos:prefLabel "Half-hunter case"@en,
+        "Boîte demi-savonnette"@fr ;
+    skos:scopeNote "Said of the case as a part, because of its pierced cover, and of the way the case opens."@en,
+        "Se dit de la boîte comme pièce, par son couvercle percé, et de la manière dont la boîte s'ouvre."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:case-openings skos:prefLabel "Case openings"@en,
+        "Ouvertures de boîte"@fr .
+
+wav:hunter-case skos:prefLabel "Hunter case"@en,
+        "Boîte savonnette"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

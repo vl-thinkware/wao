@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/onion-pushers">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/chronoswiss-opus-chronograph-flag-skeleton-introducing-specs-price/"/>
+    <dcterms:source rdf:resource="https://swisswatches-magazine.com/breitling-40-years-of-the-chronomat/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">onion-shaped pushers</skos:altLabel>
+    <skos:definition xml:lang="en">Chronograph pushers with a swollen, bulb-shaped head, matching an onion crown.</skos:definition>
+    <skos:definition xml:lang="fr">Poussoirs de chronographe à tête renflée en forme de bulbe, assortis à une couronne oignon.</skos:definition>
+    <skos:editorialNote xml:lang="en">Both preferred labels are composed on the name of the matching crown, 'onion crown' and « couronne oignon », which are attested. For these pushers, Swisswatches Magazine has 'onion-shaped pushers'; no French name was read. The Berner dictionary (entry 2714) and the Horopedia page on pushers do not name them.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Les deux libellés préférés sont composés sur le nom de la couronne assortie, « onion crown » et « couronne oignon », qui sont attestés. Pour ces poussoirs, Swisswatches Magazine a « onion-shaped pushers » ; aucun nom français n'a été lu. Le Berner (entrée 2714) et la page d'Horopedia sur les poussoirs ne les nomment pas.</skos:editorialNote>
+    <skos:example xml:lang="en">Breitling Chronomat of 1984 (ref. 81950), which Swisswatches Magazine describes with onion-shaped pushers and crown.</skos:example>
+    <skos:example xml:lang="en">Chronoswiss Opus Chronograph, whose two pushers Monochrome describes as ending in a flattened onion shape, matching the crown.</skos:example>
+    <skos:example xml:lang="fr">Breitling Chronomat de 1984 (réf. 81950), que Swisswatches Magazine décrit avec des poussoirs et une couronne en forme d'oignon.</skos:example>
+    <skos:example xml:lang="fr">Chronoswiss Opus Chronograph, dont Monochrome décrit les deux poussoirs comme terminés en oignon aplati, assortis à la couronne.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+    <skos:prefLabel xml:lang="en">Onion pushers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poussoirs oignon</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/onion-crown"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/pusher-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pusher-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/onion-pushers"/>
+    <skos:prefLabel xml:lang="en">Pusher types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de poussoirs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/onion-crown">
+    <skos:prefLabel xml:lang="en">Onion crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne oignon</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,247 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:plastics",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2122",
+        "Berner, éd. FH, entrée 2620",
+        "Berner, éd. FH, entrée 2666",
+        "Berner, éd. FH, entrée 2668",
+        "Berner, éd. FH, entrée 293",
+        "Berner, éd. FH, entrée 572"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2122&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2122&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2620&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2620&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2666&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2666&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2668&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2668&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=293&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=293&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=572&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=572&lang=fr"
+        },
+        {
+          "@id": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8355296/plastique"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "plastic"
+        },
+        {
+          "@language": "fr",
+          "@value": "matière plastique"
+        },
+        {
+          "@language": "fr",
+          "@value": "plastique"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Materials whose essential ingredient is a polymer, of natural or synthetic origin, to which fillers and additives may be added, and which are shaped by flow, by moulding for instance, at some stage of their making."
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières dont l'ingrédient essentiel est un polymère, d'origine naturelle ou synthétique, auquel peuvent s'ajouter des charges et des additifs, et que l'on met en forme par écoulement, par moulage par exemple, à une étape de leur transformation."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Bakelite watch cases of the Art Deco period; celluloid dials and crystals of inexpensive watches of the early twentieth century; polycarbonate dials and buckles; polyacetal toothed wheels (Berner dictionary)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîtes de montre en bakélite de l'époque Art déco ; cadrans et glaces en celluloïd de montres bon marché du début du XXe siècle ; cadrans et boucles en polycarbonate ; roues dentées en polyacétal (Berner)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plastics"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières plastiques"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A generic term: it designates a plastic, whatever its polymer, with nothing more specified; the synthetic resins such as Bakelite are among them. Acrylic, celluloid, flexible PVC, glass-fibre-reinforced plastic and carbon composite are kinds of it; the last two are composites as well. A plastic may contain additives and fillers, such as the wood powder of Bakelite. Not covered: the other materials in which a polymer binds reinforcing fibres or beads, or a ceramic powder, which belong to 'Ceramics and composites'; cloth or webbing of synthetic fibres, which belongs to 'Textile'; rubber, silicone and the other elastomers, which some sources count among the synthetic materials and others set apart from the plastics, and which are placed among the soft materials."
+        },
+        {
+          "@language": "fr",
+          "@value": "Terme générique : il désigne une matière plastique, quel qu'en soit le polymère, sans autre précision ; les résines de synthèse comme la bakélite en sont. L'acrylique, le celluloïd, le PVC souple, le plastique renforcé de fibres de verre et le composite de carbone en sont des sortes ; les deux derniers sont aussi des composites. Une matière plastique peut contenir des additifs et des charges, comme la poudre de bois de la bakélite. Ne sont pas visés : les autres matières où un polymère lie des fibres ou des billes de renfort, ou une poudre de céramique, qui relèvent de « Céramiques et composites » ; la toile ou la sangle de fibres synthétiques, qui relève de « Textile » ; le caoutchouc, le silicone et les autres élastomères, que certaines sources comptent parmi les matières synthétiques et que d'autres distinguent des plastiques, et qui sont rangés parmi les matières souples."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:carbon-composite",
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carbon composite"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composite de carbone"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flexible-pvc",
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flexible PVC"
+        },
+        {
+          "@language": "fr",
+          "@value": "PVC souple"
+        }
+      ]
+    },
+    {
+      "@id": "wav:celluloid",
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Celluloid"
+        },
+        {
+          "@language": "fr",
+          "@value": "Celluloïd"
+        }
+      ]
+    },
+    {
+      "@id": "wav:acrylic",
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Acrylic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acrylique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:hasTopConcept": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:glass-fibre-reinforced-plastic",
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Glass-fibre-reinforced plastic"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plastique renforcé de fibres de verre"
+        }
+      ]
+    }
+  ]
+}

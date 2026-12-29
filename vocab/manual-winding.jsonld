@@ -1,0 +1,164 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:manual-winding",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2505",
+        "Berner, éd. FH, entrée 2889"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2505&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-creation-of-the-valjouxeta-7750/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Winding of the mainspring by hand, through the crown or, on old watches, with a key."
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage du ressort moteur à la main, par la couronne ou, sur les montres anciennes, par une clé."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:winding-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Manual winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage manuel"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:winding-systems"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:key-winding",
+      "skos:broader": {
+        "@id": "wav:manual-winding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Key winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage à clé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-systems",
+      "skos:hasTopConcept": {
+        "@id": "wav:manual-winding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontages"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pendant-winding",
+      "skos:broader": {
+        "@id": "wav:manual-winding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pendant winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontoir au pendant"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:hand-wound-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand-wound movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à remontage manuel"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:manual-winding"
+      }
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    }
+  ]
+}

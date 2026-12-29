@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Complication_(horology)"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/complication/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:definition xml:lang="en">Scheme of watch complications: the functions and devices that a watch adds to the indication of the hour, the minute and the second.</skos:definition>
+    <skos:definition xml:lang="fr">Schéma des complications horlogères : les fonctions et les dispositifs qu'une montre ajoute à l'indication de l'heure, de la minute et de la seconde.</skos:definition>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/geographic-complications"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/non-horological-complications"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sound-complications"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/technical-complications"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/time-measurement-and-display-complications"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/watch-management-complications"/>
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The scheme follows the eight categories of the Berner dictionary (entry 'complication'): calendar complications, complications measuring and displaying time, astronomical, geographic, sound, watch management, technical and non-horological complications. For the Berner dictionary, it is the additional indication that makes a complication, not the difficulty of manufacture, and the way the watch is wound, by hand or automatically, makes no difference; it admits as exceptions the tourbillon and the carrousel, which indicate nothing, and also counts the remontoire and the automaton among the technical complications. The scheme adds resonance to them, by analogy. Left outside the scheme: the display modes that the Berner dictionary places with the measurement of time (digital, disc, roller, tape, linear and fluid displays): they state the way the time is read, not an additional indication, and none is a complication of this scheme; the hour, minute and seconds counters, which are parts of the chronograph; the slide rule and, more broadly, any function that rests on a scale carried by the external parts (a graduated rotating bezel), which is stated by the 'Scales' and 'Bezel types' schemes; the small seconds, which is a dial layout. The 'has complication' property takes its values from this scheme. Cumulative values: a calibre may combine several complications, each stated by the most specific concept. The 'about part' annotation ties a complication to the mechanism or the part of the 'Watch parts' thesaurus that performs it or carries it. A complication with no part is not an oversight; it falls under one of the following rules. The head of a family, a mere category, has no part: its specific complications carry the links, even where a single mechanism serves the whole family, as the calendar mechanism does for the calendar complications. A built-in non-horological instrument (altimeter, barometer, compass, depth gauge, thermometer) is a complete instrument housed in the watch: its components are not watch parts and have no place in the thesaurus. An indication for which the sources name no part of its own has none: depending on the watch, it is read by a hand, through an aperture or on a disc. This is the case of the signs of the zodiac, the equinoxes and solstices, sidereal time, moonrise and moonset, the countdown and the function indicator. The remontoire is itself the mechanism, and its components change from one construction to another: it has no part of its own, unlike the tourbillon and the carrousel, which have their carriage.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le schéma suit les huit catégories du Berner (entrée « complication ») : complications calendaires, de mesure et d'affichage du temps, astronomiques, géographiques, sonores, de gestion de la montre, techniques, et non horlogères associées. Pour le Berner, c'est l'indication supplémentaire qui fait la complication, non la difficulté de fabrication, et le mode de remontage, manuel ou automatique, n'y change rien ; il admet par exception le tourbillon et le carrousel, qui n'indiquent rien, et range aussi le remontoir d'égalité et l'automate parmi les complications techniques. Le schéma y joint la résonance, par analogie. Restent hors du schéma : les modes d'affichage que le Berner range avec la mesure du temps (affichage numérique, à disque, à rouleau, à ruban, linéaire, fluidique) : ils disent la manière dont l'heure se lit, non une indication de plus, et aucun n'est une complication de ce schéma ; les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe ; la règle à calcul et, plus largement, toute fonction qui tient à une échelle portée par l'habillage (une lunette tournante graduée), qui se dit par les schémas « Échelles » et « Types de lunette » ; la petite seconde, qui est une disposition du cadran. La propriété « a pour complication » prend ses valeurs dans ce schéma. Valeurs cumulatives : un calibre peut réunir plusieurs complications, chacune dite par le concept le plus précis. L'annotation « porte sur la pièce » relie une complication au mécanisme ou à la pièce du thésaurus « Composants de la montre » qui la réalise ou qui la porte. Une complication sans pièce n'est pas un oubli ; elle relève de l'une des règles suivantes. Une tête de famille, simple catégorie, n'a pas de pièce : ses spécifiques portent les liens, même quand un seul mécanisme sert toute la famille, comme le mécanisme de quantième pour les complications calendaires. Un instrument non horloger incorporé (altimètre, baromètre, boussole, profondimètre, thermomètre) est un instrument entier logé dans la montre : ses organes ne sont pas des pièces de montre et n'ont pas de place au thésaurus. Une indication pour laquelle les sources ne nomment pas de pièce qui lui soit propre n'en a pas : elle se lit, selon la montre, par une aiguille, dans un guichet ou sur un disque. C'est le cas des signes du zodiaque, des équinoxes et solstices, du temps sidéral, du lever et du coucher de la lune, du compte à rebours et de l'indication de fonction. Le remontoir d'égalité est lui-même le mécanisme, et ses organes changent d'une construction à l'autre : il n'a pas de pièce propre, à la différence du tourbillon et du carrousel, qui ont leur cage.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/barometer">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Barometer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Baromètre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/triple-axis-tourbillon">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Triple-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon à trois axes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/power-reserve-indicator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Power reserve indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de réserve de marche</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#hasComplication">
+    <rdfs:label xml:lang="en">has complication</rdfs:label>
+    <rdfs:label xml:lang="fr">a pour complication</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/petite-sonnerie">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Petite sonnerie</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/five-minute-repeater">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Five-minute repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à cinq minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/monopusher-chronograph">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Monopusher chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe monopoussoir</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/carrousel">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Carrousel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carrousel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/altimeter">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Altimeter</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Altimètre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/equinoxes-and-solstices">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Equinoxes and solstices</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Équinoxes et solstices</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Date</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sound-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Sound complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications sonores</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/non-horological-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Non-horological complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications non horlogères associées</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dead-beat-seconds">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Dead-beat seconds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Seconde morte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sunrise-sunset">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Sunrise and sunset</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lever et coucher du soleil</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-management-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Watch management complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications de gestion de la montre</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sky-chart">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Star chart</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Voûte céleste</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/world-time">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">World time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Heure universelle</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/big-date">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Big date</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Grande date</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/carillon">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Carillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carillon</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/technical-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Technical complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications techniques</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/leap-year-indicator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Leap-year indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de l'année bissextile</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/alarm">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Alarm</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réveil</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/grande-sonnerie">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Grande sonnerie</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Grande sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-measurement-and-display-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Complications measuring and displaying time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications de mesure et d'affichage du temps</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tide-indicator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Tide indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de marées</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/passing-strike">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Passing strike</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sonnerie en passant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tourbillon">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flying-tourbillon">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Flying tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon volant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-night-indicator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Day-night indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication jour/nuit</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/true-solar-time">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">True solar time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Temps solaire vrai</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/split-seconds-chronograph">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Split-seconds chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à rattrapante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/geographic-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Geographic complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications géographiques</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/year-indication">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Year indication</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de l'année</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/remontoire">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Remontoire</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontoir d'égalité</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/moon-phase">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Moon phase</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Phase de lune</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-of-week">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Day of the week</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Jour de la semaine</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/perpetual-calendar">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième perpétuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/full-calendar">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Triple calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Triple quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/secular-perpetual-calendar">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Secular perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième séculaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/jumping-hour">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Jumping hour</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Heure sautante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/retrograde-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Retrograde display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage rétrograde</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/repeater">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-indication">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Month indication</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication du mois</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/independent-dead-beat-seconds">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Independent dead-beat seconds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Seconde morte indépendante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/resonance">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Resonance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonance</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dumb-repeater">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Dumb repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à toc</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/function-indicator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Function indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de fonction</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/countdown-timer">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Countdown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compte à rebours</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/compass">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Compass</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boussole</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-repeater">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Minute repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-power-reserve-indicator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Striking power reserve indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de réserve de marche de la sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-split-seconds-chronograph">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Double split-seconds chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à double rattrapante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/depth-gauge">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Depth gauge</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profondimètre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/zodiac-sign">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Zodiac sign</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Signe du zodiaque</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Calendar complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications calendaires</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/semi-perpetual-calendar">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Semi-perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième semi-perpétuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-indicator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">24-hour indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur 24 heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/foudroyante">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Foudroyante</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Seconde foudroyante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/westminster-chime">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Westminster chime</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carillon Westminster</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quarter-repeater">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Quarter repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à quarts</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/week-number">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Week number</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Numéro de la semaine</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flyback-chronograph">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Flyback chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe flyback</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tact-strike">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Tact</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tact</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/equation-of-time">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Equation of time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Équation du temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/annual-calendar">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Annual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième annuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-axis-tourbillon">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Double-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon à deux axes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automaton">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Automaton</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Automate</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/astronomical-complications">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Astronomical complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications astronomiques</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sidereal-time">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Sidereal time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Temps sidéral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/easter-date">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Date of Easter</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Date de Pâques</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/thermometer">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Thermometer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Thermomètre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gmt">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">GMT function</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fonction GMT</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/moonrise-moonset">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Moonrise and moonset</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lever et coucher de la lune</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/half-quarter-repeater">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Half-quarter repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à demi-quarts</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/multi-axis-tourbillon">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Multi-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon multiaxial</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

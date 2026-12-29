@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stepping-motor">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2273</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://bhi.co.uk/wp-content/uploads/2025/04/DLC-Tech-L8-V3-revision-4.pdf"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2273&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.europastar.com/watch-knowledge/1004082406-light-powered-watches.html"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/electromechanical-transducer"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">stepper motor</skos:altLabel>
+    <skos:definition xml:lang="en">A motor that turns step by step: at each pulse sent into its coil, its magnetised rotor jumps through a fixed angle; the Lavet motor is the one used in nearly all quartz watches.</skos:definition>
+    <skos:definition xml:lang="fr">Moteur qui tourne pas à pas : à chaque impulsion envoyée dans sa bobine, son rotor aimanté fait un saut d'un angle fixe ; le moteur Lavet est celui de presque toutes les montres à quartz.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Stepping motor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Moteur pas à pas</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/electromechanical-transducer">
+    <skos:prefLabel xml:lang="en">Electromechanical transducer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Transducteur électromécanique</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

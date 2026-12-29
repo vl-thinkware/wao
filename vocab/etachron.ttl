@@ -1,0 +1,52 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+wav:etachron a skos:Concept ;
+    dcterms:source <https://archive.horlogerie-suisse.com/Complications/valgrangesA07111/mouvement-Valgranges-ETA-A07111.html>,
+        <https://portal.eta.ch/technicaldocuments/index/pdf/id/1883>,
+        <https://watchesbysjx.com/2025/03/rate-regulators-mechanical-movement.html>,
+        <https://www.eta.ch/sites/default/files/downloads-items/ETA_Catalogue_Mecaline_2016_0.pdf>,
+        <https://www.fratellowatches.com/aramar-walrus-200m-a-vintage-inspired-dive-watch/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Etachron"@en,
+        "Etachron regulator"@en,
+        "Etachron"@fr,
+        "système de réglage Etachron"@fr ;
+    skos:broader wav:index-regulation ;
+    skos:definition "An index assembly whose index, made of two superposed parts, carries two pins that embrace the outer coil of the balance spring, and whose stud is held by a separate stud support; depending on the calibre, it is completed by an index corrector or by a fine-timing device."@en,
+        "Raquetterie dont la raquette, en deux pièces superposées, porte deux goupilles qui enserrent la dernière spire du spiral, et dont le piton est tenu par un porte-piton distinct ; selon les calibres, elle est complétée par un correcteur de raquette ou par un dispositif de réglage fin."@fr ;
+    skos:example "ETA 2824-2: 'Regulator system ETACHRON and regulator corrector' in the maker's catalogue; the corresponding Sellita calibres, according to Watches by SJX."@en,
+        "ETA 2824-2 : « Raquetterie ETACHRON et correcteur de raquette » au catalogue du fabricant ; calibres Sellita correspondants, selon Watches by SJX."@fr ;
+    skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Etachron regulator system"@en,
+        "Raquetterie Etachron"@fr ;
+    skos:scopeNote "It is an index regulation: a calibre fitted with it is not free-sprung. The variants (with an index corrector, with a fine-timing device) are not told apart."@en,
+        "C'est un réglage par raquette : un calibre qui en est équipé n'est pas à réglage sans raquette. Les variantes (avec correcteur de raquette, avec dispositif de réglage fin) ne sont pas distinguées."@fr ;
+    wao:tradeName "Etachron" ;
+    wao:tradeNameHolder "ETA SA Manufacture Horlogère Suisse" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:index-regulation skos:prefLabel "Index regulation"@en,
+        "Réglage par raquette"@fr .
+
+wav:regulator-types skos:prefLabel "Regulating systems"@en,
+        "Systèmes de réglage"@fr .
+

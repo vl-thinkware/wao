@@ -1,0 +1,48 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:engraving a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1739",
+        "Berner, éd. FH, entrée 1741" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1739&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1741&lang=fr>,
+        <https://horopedia.org/fr/gravure/>,
+        <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Decoration made of an ornamental figure or pattern cut into the surface of a part, or left standing in relief on it."@en,
+        "Décor fait d'une figure ornementale ou d'un motif incisé en creux, ou dégagé en relief, dans la surface d'une pièce."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Engraving"@en,
+        "Gravure"@fr ;
+    skos:related wav:hand-engraving,
+        wav:laser-engraving,
+        wav:mechanical-engraving ;
+    skos:scopeNote "Found on any visible part: main plate, bridges and cock of a movement, caseback, case middle and bezel of a case, dial, buckle. The concept gives what is seen; the process (hand engraving, mechanical engraving, laser engraving) is given separately. Guilloché, made of regular repeated grooves, is a distinct decoration. Identifying inscriptions (brand, calibre number, jewel count) are not a decoration."@en,
+        "Se rencontre sur toute pièce visible : platine, ponts et coq d'un mouvement, fond, carrure et lunette d'une boîte, cadran, boucle. Le concept dit ce que l'on voit ; le procédé (gravure à la main, gravure mécanique, gravure au laser) se dit à part. Le guilloché, fait de sillons réguliers et répétés, est un décor distinct. Les inscriptions d'identification (marque, numéro de calibre, nombre de pierres) ne sont pas un décor."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:hand-engraving skos:prefLabel "Hand engraving"@en,
+        "Gravure à la main"@fr .
+
+wav:laser-engraving skos:prefLabel "Laser engraving"@en,
+        "Gravure au laser"@fr .
+
+wav:mechanical-engraving skos:prefLabel "Mechanical engraving"@en,
+        "Gravure mécanique"@fr .
+
+wav:surface-decorations skos:hasTopConcept wav:engraving ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+

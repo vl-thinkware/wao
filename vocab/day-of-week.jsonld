@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-of-week",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2789",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2789&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/day-date/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-complications-watch-education/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Indication of the day of the week, usually next to the date (day-date)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication du jour de la semaine, le plus souvent à côté du quantième (quantième jour-date)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day of the week"
+        },
+        {
+          "@language": "fr",
+          "@value": "Jour de la semaine"
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:aboutPart": [
+        {
+          "@id": "wav:calendar-mechanism"
+        },
+        {
+          "@id": "wav:day-disc"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des jours"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calendar-complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications calendaires"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:calendar-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de quantième"
+        }
+      ]
+    }
+  ]
+}

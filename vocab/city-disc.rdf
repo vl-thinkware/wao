@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/city-disc">
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/pressreleases/en/2024_PatekPhilippe_World_Time_Date_5330G_001.pdf"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/pressreleases/fr/2024_PatekPhilippe_World_Time_Date_5330G_001.pdf"/>
+    <dcterms:source rdf:resource="https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/worldtime-complications"/>
+    <dcterms:source rdf:resource="https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/heure-universelle-complications"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/complication-mechanisms"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">city disk</skos:altLabel>
+    <skos:definition xml:lang="en">Mobile disc or ring of a world time watch, bearing in a circle the names of cities or places, one for each time zone; it is turned, by a push-piece or by the crown, to bring the reference place opposite a fixed mark, after which it stays still.</skos:definition>
+    <skos:definition xml:lang="fr">Disque ou anneau mobile d'une montre à heures universelles, qui porte en cercle des noms de villes ou de lieux, un par fuseau horaire ; on le tourne, par un poussoir ou par la couronne, pour amener le lieu de référence en face d'un repère fixe, après quoi il reste immobile.</skos:definition>
+    <skos:example xml:lang="en">Patek Philippe World Time ref. 5330G: city disc with twenty-four place names, which a push-piece moves in one-hour steps together with the 24-hour disc and the hour hand.</skos:example>
+    <skos:example xml:lang="fr">Patek Philippe World Time réf. 5330G : disque des villes à vingt-quatre noms de lieux, qu'un poussoir déplace par crans d'une heure avec le disque des 24 heures et l'aiguille des heures.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">City disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des villes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/world-time-city-ring"/>
+    <skos:scopeNote xml:lang="en">This is the part; the series of names it bears is described by the 'City ring' scale, which is also the scale of the names borne by the dial or by a bezel. Unlike the 24-hour disc, which the movement turns once a day, the city disc moves only when the reference zone is changed.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">C'est la pièce ; la suite des noms qu'elle porte se décrit par l'échelle « Anneau des villes », qui est aussi celle des noms que porte le cadran ou une lunette. À la différence du disque des 24 heures, que le mouvement fait tourner d'un tour par jour, le disque des villes ne bouge que lorsqu'on change de fuseau de référence.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/world-time">
+    <skos:prefLabel xml:lang="en">World time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Heure universelle</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/city-disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complication-mechanisms">
+    <skos:prefLabel xml:lang="en">Complication mechanisms</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanismes de complication</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/world-time-city-ring">
+    <skos:prefLabel xml:lang="en">City ring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anneau des villes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/city-disc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/disc">
+    <skos:prefLabel xml:lang="en">Disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

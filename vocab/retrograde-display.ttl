@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:retrograde-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2934" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2934&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://en.worldtempus.com/article/watch-knowledge/how-do-you-make-hand-move-backward-roger-dubuis-82959.html>,
+        <https://monochrome-watches.com/abcs-of-time-alternatives-to-central-hands/>,
+        <https://monochrome-watches.com/glossary/retrograde/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Retrograde"@en,
+        "Rétrograde"@fr ;
+    skos:broader wav:time-measurement-and-display-complications ;
+    skos:definition "Analogue display whose hand does not go full circle: at the end of its arc it jumps back to the start. It serves for the date, the day or the month no less than for the hours, the minutes or the seconds."@en,
+        "Affichage analogique dont l'aiguille ne fait pas le tour complet : arrivée au bout de son arc, elle saute en arrière pour repartir du début. Il peut donner la date, le jour ou le mois aussi bien que les heures, les minutes ou les secondes."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Retrograde display"@en,
+        "Affichage rétrograde"@fr ;
+    wao:aboutPart wav:hand .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:hand skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+
+wav:time-measurement-and-display-complications skos:prefLabel "Complications measuring and displaying time"@en,
+        "Complications de mesure et d'affichage du temps"@fr .
+

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/wave-pattern">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 870</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=870&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/guillochage/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/capturing-the-oceans-energy-with-six-watches-fitted-with-wavey-dials/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/collectors-corner-omega-seamaster-professional-diver-smp-300-bond-watch/"/>
+    <dcterms:source rdf:resource="https://www.welovewatches.fr/omega-seamaster-diver-300m-chronograph-007-first-light-du-jeu-video-au-poignet.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">wave dial</skos:altLabel>
+    <skos:altLabel xml:lang="fr">cadran à vagues</skos:altLabel>
+    <skos:definition xml:lang="en">Decoration of wavy lines, sunk or raised, covering the surface like a swell.</skos:definition>
+    <skos:definition xml:lang="fr">Décor de lignes ondulées, en creux ou en relief, qui couvrent la surface comme une houle.</skos:definition>
+    <skos:example xml:lang="en">Omega Seamaster Professional Diver 300M (stamped waves, later laser-engraved); Breguet Marine (engine-turned waves); Grand Seiko SLGA007 (embossed waves).</skos:example>
+    <skos:example xml:lang="fr">Omega Seamaster Professional Diver 300M (vagues étampées, plus tard gravées au laser) ; Breguet Marine (vagues guillochées) ; Grand Seiko SLGA007 (vagues en relief).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Wave pattern</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Motif de vagues</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/guilloche"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/laser-engraving"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/stamping"/>
+    <skos:scopeNote xml:lang="en">Common on the dials of dive and marine watches; it may be stamped, laser-engraved or engine-turned. Distinct from Côtes de Genève, also called 'vagues de Genève'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Fréquent sur les cadrans des montres de plongée et de marine ; il peut être frappé, gravé au laser ou guilloché. À distinguer des Côtes de Genève, dites aussi « vagues de Genève ».</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stamping">
+    <skos:prefLabel xml:lang="en">Stamping</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Frappe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guilloche">
+    <skos:prefLabel xml:lang="en">Guilloché</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guilloché</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/wave-pattern"/>
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/laser-engraving">
+    <skos:prefLabel xml:lang="en">Laser engraving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravure au laser</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

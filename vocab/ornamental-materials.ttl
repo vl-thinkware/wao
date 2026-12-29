@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:diamond skos:broader wav:ornamental-materials ;
+    skos:prefLabel "Diamond"@en,
+        "Diamant"@fr .
+
+wav:enamel skos:broader wav:ornamental-materials ;
+    skos:prefLabel "Enamel"@en,
+        "Émail"@fr .
+
+wav:mother-of-pearl skos:broader wav:ornamental-materials ;
+    skos:prefLabel "Mother-of-pearl"@en,
+        "Nacre"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:hasTopConcept wav:ornamental-materials ;
+    skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:ornamental-materials a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1150",
+        "Berner, éd. FH, entrée 1307",
+        "Berner, éd. FH, entrée 2306" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1150&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1307&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2306&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Non-metallic materials chosen for their look, on dials, cases and in the decorative crafts: enamel, mother-of-pearl, precious stones."@en,
+        "Matières non métalliques choisies pour leur aspect, sur les cadrans, les boîtes et dans les métiers d'art : émail, nacre, pierres précieuses."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Ornamental materials"@en,
+        "Matières d'ornement"@fr ;
+    skos:topConceptOf wav:materials .
+

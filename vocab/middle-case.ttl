@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:crown-guard iso-thes:broaderPartitive wav:middle-case ;
+    skos:prefLabel "Crown guard"@en,
+        "Épaulement"@fr .
+
+wav:crown-tube iso-thes:broaderPartitive wav:middle-case ;
+    skos:prefLabel "Crown tube"@en,
+        "Tube de couronne"@fr .
+
+wav:lug iso-thes:broaderPartitive wav:middle-case ;
+    skos:prefLabel "Lug"@en,
+        "Corne"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:case skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:middle-case a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 557" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=557&lang=fr>,
+        <https://horopedia.org/case-middle/>,
+        <https://monochrome-watches.com/titoni-heritage-83019-hands-on-review-price/>,
+        <https://restoration.sutcliffehansen.com/glossary/case> ;
+    iso-thes:broaderPartitive wav:case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "case middle"@en,
+        "middle"@en ;
+    skos:definition "The part of the case that surrounds the movement, between the bezel, on the dial side, and the back, both of which are fitted to it. It usually carries the lugs and the crown tube."@en,
+        "Partie de la boîte qui entoure le mouvement, entre la lunette, du côté du cadran, et le fond, fixés l'un et l'autre sur elle. Elle porte en général les cornes et le tube de couronne."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Middle case"@en,
+        "Carrure"@fr .
+

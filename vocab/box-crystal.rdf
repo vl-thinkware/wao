@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/box-crystal">
+    <dcterms:source rdf:resource="https://diywatch.club/en/blog/what-is-top-hat-sapphire-crystal"/>
+    <dcterms:source rdf:resource="https://en.worldtempus.com/article/watches/innovation-and-technology/glass-box-crystals-crystals-have-it-covered-26024.html"/>
+    <dcterms:source rdf:resource="https://fr.worldtempus.com/article/montres/innovation-et-technique/verre-glassbox-sous-un-petit-dome-26024.html"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/glaces/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/elka-watch-co-launches-a-vintage-looking-series-with-the-tour-des-chavannes/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/raymond-weil-presente-une-montre-millesime-en-edition-limitee-largo-winch/"/>
+    <dcterms:source rdf:resource="https://www.gphg.org/en/watches/elka-x-02"/>
+    <dcterms:source rdf:resource="https://www.watchgecko.com/blogs/magazine/watch-crystals-clearly-an-interesting-subject-1"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">box-shaped crystal</skos:altLabel>
+    <skos:altLabel xml:lang="en">glass box</skos:altLabel>
+    <skos:altLabel xml:lang="en">top-hat crystal</skos:altLabel>
+    <skos:altLabel xml:lang="fr">glassbox</skos:altLabel>
+    <skos:altLabel xml:lang="fr">verre cheminée</skos:altLabel>
+    <skos:altLabel xml:lang="fr">verre glassbox</skos:altLabel>
+    <skos:definition xml:lang="en">Crystal whose side, often straight, stands above the bezel as a wall, like the lid of a box; its top may be domed and its upper edge rounded.</skos:definition>
+    <skos:definition xml:lang="fr">Glace dont le flanc, souvent droit, se dresse au-dessus de la lunette comme le couvercle d'une boîte ; le dessus peut être bombé et l'arête supérieure arrondie.</skos:definition>
+    <skos:editorialNote xml:lang="en">Whether the box crystal and the chevé crystal are two shapes is not settled. 'Verre cheminée' was read in one source only, WorldTempus, which also writes 'verres cheminée, ou chevés'; its English text has 'top-hat or concave profiles' there.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Que la glace « glassbox » et la glace chevée soient deux formes n'est pas établi. « Verre cheminée » n'a été lu que dans une source, WorldTempus, qui écrit aussi « verres cheminée, ou chevés » ; son texte anglais porte à cet endroit « top-hat or concave profiles ».</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Box crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace « glassbox »</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/cheve-crystal"/>
+    <skos:scopeNote xml:lang="en">The curve of a domed crystal runs down to the bezel; the box crystal has a wall there. The chevé crystal is defined by its rounded edge; the upper edge of a box crystal may be rounded too, and both names are given to the crystals of the Elka watches. No source read says how the two differ.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La courbe d'une glace bombée descend jusqu'à la lunette ; la glace « glassbox » y présente un flanc dressé. La glace chevée se définit par son bord arrondi ; l'arête supérieure d'une glace « glassbox » peut l'être aussi, et les deux noms sont donnés aux glaces des montres Elka. Aucune source lue ne dit en quoi les deux diffèrent.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-shapes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/box-crystal"/>
+    <skos:prefLabel xml:lang="en">Crystal shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes de glace</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cheve-crystal">
+    <skos:prefLabel xml:lang="en">Chevé crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace chevée</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/box-crystal"/>
+  </rdf:Description>
+</rdf:RDF>

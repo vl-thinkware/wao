@@ -1,0 +1,34 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronometer-certifications skos:inScheme wav:certification-kinds ;
+    skos:prefLabel "Chronometer certifications"@en,
+        "Certifications de chronomètre"@fr ;
+    skos:topConceptOf wav:certification-kinds .
+
+wav:quality-labels skos:inScheme wav:certification-kinds ;
+    skos:prefLabel "Quality and origin labels"@en,
+        "Labels de qualité et de provenance"@fr ;
+    skos:topConceptOf wav:certification-kinds .
+
+wav:certification-kinds a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:hasTopConcept wav:chronometer-certifications,
+        wav:quality-labels ;
+    skos:prefLabel "Certification kinds"@en,
+        "Sortes de certification"@fr ;
+    skos:scopeNote "Generic kinds of certification of a movement or a watch. The scheme has only two top concepts: chronometer certifications, and quality and origin labels. A named certification, issued by a given body, is not part of it: a third-party vocabulary places it under one of the two. The 'certification' property takes as its values those named certifications, declared outside the ontology under one of the two top concepts. Cumulative values: one watch may carry several certifications."@en,
+        "Sortes génériques de certification d'un mouvement ou d'une montre. Le schéma n'a que deux têtes : les certifications de chronomètre et les labels de qualité et de provenance. Une certification nommée, délivrée par un organisme donné, n'y figure pas : un vocabulaire tiers la range sous l'une des deux têtes. La propriété « certification » prend pour valeurs ces certifications nommées, déclarées hors de l'ontologie sous l'une des deux têtes. Valeurs cumulatives : une même montre peut porter plusieurs certifications."@fr .
+

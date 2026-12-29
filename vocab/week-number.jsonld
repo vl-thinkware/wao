@@ -1,0 +1,175 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:week-number",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3069",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3069&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/pressreleases/fr/2019_PatekPhilippe_Calatrava_Weekly_Calendar_Ref_5212A.pdf"
+        },
+        {
+          "@id": "https://www.patek.com/en/collection/complications/5212A-001"
+        },
+        {
+          "@id": "https://www.patek.com/fr/glossaire"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Week-number indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième de la semaine"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Indication of the number of the current week in the year."
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication du numéro d'ordre de la semaine en cours dans l'année."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Patek Philippe Calatrava Weekly Calendar, reference 5212A."
+        },
+        {
+          "@language": "fr",
+          "@value": "Patek Philippe Calatrava Weekly Calendar, référence 5212A."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Week number"
+        },
+        {
+          "@language": "fr",
+          "@value": "Numéro de la semaine"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary lists the « quantième de la semaine » (week number) among the calendar complications, without defining it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner cite le « quantième de la semaine » parmi les complications calendaires, sans le définir."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:calendar-complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications calendaires"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:calendar-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de quantième"
+        }
+      ]
+    }
+  ]
+}

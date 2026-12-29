@@ -1,0 +1,119 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:winding-systems",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontages"
+        }
+      ]
+    },
+    {
+      "@id": "wav:key-winding",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2505",
+        "Berner, éd. FH, entrée 698"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://artisan-du-temps.fr/reparation-montre-gousset/"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2505&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=698&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/how-mechanical-watches-are-wound-a-comprehensive-guide-to-self-winding-and-manual-movements/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US584681A/en"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "remontoir à clé"
+      },
+      "skos:broader": {
+        "@id": "wav:manual-winding"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Manual winding with a key inserted into the watch, often also used to set the hands; typical of old pocket watches, before pendant (crown) winding."
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage manuel par une clé qu'on engage dans la montre, et qui sert souvent aussi à la mise à l'heure ; propre aux montres de poche anciennes, avant le remontoir au pendant."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:winding-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Key winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage à clé"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:manual-winding",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Manual winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage manuel"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

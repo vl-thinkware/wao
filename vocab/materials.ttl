@@ -1,0 +1,396 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:balanceMaterial rdfs:label "balance material"@en,
+        "matière du balancier"@fr ;
+    wao:valueScheme wav:materials .
+
+wao:caseMaterial rdfs:label "case material"@en,
+        "matériau de boîte"@fr ;
+    wao:valueScheme wav:materials .
+
+wao:crystalMaterial rdfs:label "crystal material"@en,
+        "matière de la glace"@fr ;
+    wao:valueScheme wav:materials .
+
+wao:hairspringMaterial rdfs:label "balance spring material"@en,
+        "matière du spiral"@fr ;
+    wao:valueScheme wav:materials .
+
+wao:luminescentMaterial rdfs:label "luminescent material"@en,
+        "matière luminescente"@fr ;
+    wao:valueScheme wav:materials .
+
+wao:material rdfs:label "material"@en,
+        "matériau"@fr ;
+    wao:valueScheme wav:materials .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:14k-gold skos:inScheme wav:materials ;
+    skos:prefLabel "14-carat gold"@en,
+        "Or 14 carats"@fr .
+
+wav:14k-pink-gold skos:inScheme wav:materials ;
+    skos:prefLabel "14-carat pink gold"@en,
+        "Or rose 14 carats"@fr .
+
+wav:14k-white-gold skos:inScheme wav:materials ;
+    skos:prefLabel "14-carat white gold"@en,
+        "Or gris 14 carats"@fr .
+
+wav:14k-yellow-gold skos:inScheme wav:materials ;
+    skos:prefLabel "14-carat yellow gold"@en,
+        "Or jaune 14 carats"@fr .
+
+wav:18k-gold skos:inScheme wav:materials ;
+    skos:prefLabel "18-carat gold"@en,
+        "Or 18 carats"@fr .
+
+wav:18k-pink-gold skos:inScheme wav:materials ;
+    skos:prefLabel "18-carat pink gold"@en,
+        "Or rose 18 carats"@fr .
+
+wav:18k-white-gold skos:inScheme wav:materials ;
+    skos:prefLabel "18-carat white gold"@en,
+        "Or gris 18 carats"@fr .
+
+wav:18k-yellow-gold skos:inScheme wav:materials ;
+    skos:prefLabel "18-carat yellow gold"@en,
+        "Or jaune 18 carats"@fr .
+
+wav:316l-steel skos:inScheme wav:materials ;
+    skos:prefLabel "316L stainless steel"@en,
+        "Acier 316L"@fr .
+
+wav:904l-steel skos:inScheme wav:materials ;
+    skos:prefLabel "904L stainless steel"@en,
+        "Acier 904L"@fr .
+
+wav:9k-gold skos:inScheme wav:materials ;
+    skos:prefLabel "9-carat gold"@en,
+        "Or 9 carats"@fr .
+
+wav:9k-yellow-gold skos:inScheme wav:materials ;
+    skos:prefLabel "9-carat yellow gold"@en,
+        "Or jaune 9 carats"@fr .
+
+wav:acrylic skos:inScheme wav:materials ;
+    skos:prefLabel "Acrylic"@en,
+        "Acrylique"@fr .
+
+wav:alligator-leather skos:inScheme wav:materials ;
+    skos:prefLabel "Alligator leather"@en,
+        "Cuir d'alligator"@fr .
+
+wav:aluminium skos:inScheme wav:materials ;
+    skos:prefLabel "Aluminium"@en,
+        "Aluminium"@fr .
+
+wav:brass skos:inScheme wav:materials ;
+    skos:prefLabel "Brass"@en,
+        "Laiton"@fr .
+
+wav:bronze skos:inScheme wav:materials ;
+    skos:prefLabel "Bronze"@en,
+        "Bronze"@fr .
+
+wav:calfskin skos:inScheme wav:materials ;
+    skos:prefLabel "Calfskin"@en,
+        "Cuir de veau"@fr .
+
+wav:carbon-composite skos:inScheme wav:materials ;
+    skos:prefLabel "Carbon composite"@en,
+        "Composite de carbone"@fr .
+
+wav:celluloid skos:inScheme wav:materials ;
+    skos:prefLabel "Celluloid"@en,
+        "Celluloïd"@fr .
+
+wav:ceramic skos:inScheme wav:materials ;
+    skos:prefLabel "Ceramic"@en,
+        "Céramique"@fr .
+
+wav:chrome-plated skos:inScheme wav:materials ;
+    skos:prefLabel "Chrome-plated base metal"@en,
+        "Métal chromé"@fr .
+
+wav:crocodile-leather skos:inScheme wav:materials ;
+    skos:prefLabel "Crocodile leather"@en,
+        "Cuir de crocodile"@fr .
+
+wav:diamond skos:inScheme wav:materials ;
+    skos:prefLabel "Diamond"@en,
+        "Diamant"@fr .
+
+wav:elastomers skos:inScheme wav:materials ;
+    skos:prefLabel "Elastomers"@en,
+        "Élastomères"@fr .
+
+wav:elinvar skos:inScheme wav:materials ;
+    skos:prefLabel "Elinvar"@en,
+        "Élinvar"@fr .
+
+wav:enamel skos:inScheme wav:materials ;
+    skos:prefLabel "Enamel"@en,
+        "Émail"@fr .
+
+wav:fkm skos:inScheme wav:materials ;
+    skos:prefLabel "FKM rubber"@en,
+        "Caoutchouc FKM"@fr .
+
+wav:flexible-pvc skos:inScheme wav:materials ;
+    skos:prefLabel "Flexible PVC"@en,
+        "PVC souple"@fr .
+
+wav:german-silver skos:inScheme wav:materials ;
+    skos:prefLabel "German silver"@en,
+        "Maillechort"@fr .
+
+wav:glass-fibre-reinforced-plastic skos:inScheme wav:materials ;
+    skos:prefLabel "Glass-fibre-reinforced plastic"@en,
+        "Plastique renforcé de fibres de verre"@fr .
+
+wav:glucydur skos:inScheme wav:materials ;
+    skos:prefLabel "Glucydur"@en,
+        "Glucydur"@fr .
+
+wav:gold skos:inScheme wav:materials ;
+    skos:prefLabel "Gold"@en,
+        "Or"@fr .
+
+wav:gold-capped skos:inScheme wav:materials ;
+    skos:prefLabel "Gold-capped"@en,
+        "Coiffe or"@fr .
+
+wav:gold-filled skos:inScheme wav:materials ;
+    skos:prefLabel "Gold-filled"@en,
+        "Plaqué laminé"@fr .
+
+wav:gold-plated skos:inScheme wav:materials ;
+    skos:prefLabel "Gold-plated"@en,
+        "Plaqué or galvanique"@fr .
+
+wav:grade-5-titanium skos:inScheme wav:materials ;
+    skos:prefLabel "Grade 5 titanium"@en,
+        "Titane de grade 5"@fr .
+
+wav:hairspring-alloys skos:inScheme wav:materials ;
+    skos:prefLabel "Balance-spring alloys"@en,
+        "Alliages pour spiral"@fr .
+
+wav:leather skos:inScheme wav:materials ;
+    skos:prefLabel "Leather"@en,
+        "Cuir"@fr .
+
+wav:luminova skos:inScheme wav:materials ;
+    skos:prefLabel "LumiNova"@en,
+        "LumiNova"@fr .
+
+wav:mainspring-alloys skos:inScheme wav:materials ;
+    skos:prefLabel "Mainspring alloys"@en,
+        "Alliages pour ressort-moteur"@fr .
+
+wav:mineral-glass skos:inScheme wav:materials ;
+    skos:prefLabel "Mineral glass"@en,
+        "Verre minéral"@fr .
+
+wav:mother-of-pearl skos:inScheme wav:materials ;
+    skos:prefLabel "Mother-of-pearl"@en,
+        "Nacre"@fr .
+
+wav:nivachron skos:inScheme wav:materials ;
+    skos:prefLabel "Nivachron"@en,
+        "Nivachron"@fr .
+
+wav:nivaflex skos:inScheme wav:materials ;
+    skos:prefLabel "Nivaflex"@en,
+        "Nivaflex"@fr .
+
+wav:nivarox skos:inScheme wav:materials ;
+    skos:prefLabel "Nivarox"@en,
+        "Nivarox"@fr .
+
+wav:nylon skos:inScheme wav:materials ;
+    skos:prefLabel "Nylon"@en,
+        "Nylon"@fr .
+
+wav:ostrich-leather skos:inScheme wav:materials ;
+    skos:prefLabel "Ostrich leather"@en,
+        "Cuir d'autruche"@fr .
+
+wav:palladium skos:inScheme wav:materials ;
+    skos:prefLabel "Palladium"@en,
+        "Palladium"@fr .
+
+wav:photoluminescent-pigments skos:inScheme wav:materials ;
+    skos:prefLabel "Photoluminescent pigments"@en,
+        "Pigments photoluminescents"@fr .
+
+wav:pink-gold skos:inScheme wav:materials ;
+    skos:prefLabel "Pink gold"@en,
+        "Or rose"@fr .
+
+wav:plated-metals skos:inScheme wav:materials ;
+    skos:prefLabel "Plated and clad metals"@en,
+        "Métaux plaqués"@fr .
+
+wav:platinum skos:inScheme wav:materials ;
+    skos:prefLabel "Platinum"@en,
+        "Platine (métal)"@fr .
+
+wav:precious-metals skos:inScheme wav:materials ;
+    skos:prefLabel "Precious metals"@en,
+        "Métaux précieux"@fr .
+
+wav:promethium-luminous-paint skos:inScheme wav:materials ;
+    skos:prefLabel "Promethium luminous paint"@en,
+        "Peinture lumineuse au prométhium"@fr .
+
+wav:radioluminescent-materials skos:inScheme wav:materials ;
+    skos:prefLabel "Radioluminescent materials"@en,
+        "Matières radioluminescentes"@fr .
+
+wav:radium-luminous-paint skos:inScheme wav:materials ;
+    skos:prefLabel "Radium luminous paint"@en,
+        "Peinture lumineuse au radium"@fr .
+
+wav:rubber skos:inScheme wav:materials ;
+    skos:prefLabel "Rubber"@en,
+        "Caoutchouc"@fr .
+
+wav:sapphire skos:inScheme wav:materials ;
+    skos:prefLabel "Synthetic sapphire"@en,
+        "Saphir synthétique"@fr .
+
+wav:silicon skos:inScheme wav:materials ;
+    skos:prefLabel "Silicon"@en,
+        "Silicium"@fr .
+
+wav:silicone skos:inScheme wav:materials ;
+    skos:prefLabel "Silicone"@en,
+        "Silicone"@fr .
+
+wav:silver skos:inScheme wav:materials ;
+    skos:prefLabel "Silver"@en,
+        "Argent"@fr .
+
+wav:stainless-steel skos:inScheme wav:materials ;
+    skos:prefLabel "Stainless steel"@en,
+        "Acier inoxydable"@fr .
+
+wav:steel skos:inScheme wav:materials ;
+    skos:prefLabel "Steel"@en,
+        "Acier"@fr .
+
+wav:sterling-silver skos:inScheme wav:materials ;
+    skos:prefLabel "Sterling silver"@en,
+        "Argent sterling"@fr .
+
+wav:super-luminova skos:inScheme wav:materials ;
+    skos:prefLabel "Super-LumiNova"@en,
+        "Super-LumiNova"@fr .
+
+wav:synthetic-ruby skos:inScheme wav:materials ;
+    skos:prefLabel "Synthetic ruby"@en,
+        "Rubis synthétique"@fr .
+
+wav:tantalum skos:inScheme wav:materials ;
+    skos:prefLabel "Tantalum"@en,
+        "Tantale"@fr .
+
+wav:textile skos:inScheme wav:materials ;
+    skos:prefLabel "Textile"@en,
+        "Textile"@fr .
+
+wav:titanium skos:inScheme wav:materials ;
+    skos:prefLabel "Titanium"@en,
+        "Titane"@fr .
+
+wav:tritium-gas-tubes skos:inScheme wav:materials ;
+    skos:prefLabel "Tritium gas tubes"@en,
+        "Tubes de tritium gazeux"@fr .
+
+wav:tritium-luminous-paint skos:inScheme wav:materials ;
+    skos:prefLabel "Tritium luminous paint"@en,
+        "Peinture lumineuse au tritium"@fr .
+
+wav:white-gold skos:inScheme wav:materials ;
+    skos:prefLabel "White gold"@en,
+        "Or gris"@fr .
+
+wav:yellow-gold skos:inScheme wav:materials ;
+    skos:prefLabel "Yellow gold"@en,
+        "Or jaune"@fr .
+
+wav:zirconia-ceramic skos:inScheme wav:materials ;
+    skos:prefLabel "Zirconia ceramic"@en,
+        "Céramique de zircone"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:ceramics-and-composites skos:inScheme wav:materials ;
+    skos:prefLabel "Ceramics and composites"@en,
+        "Céramiques et composites"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:crystal-materials skos:inScheme wav:materials ;
+    skos:prefLabel "Crystal materials"@en,
+        "Matériaux de glace"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:luminescent-materials skos:inScheme wav:materials ;
+    skos:prefLabel "Luminescent materials"@en,
+        "Matières luminescentes"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:metals skos:inScheme wav:materials ;
+    skos:prefLabel "Metals"@en,
+        "Métaux"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:movement-materials skos:inScheme wav:materials ;
+    skos:prefLabel "Movement alloys and materials"@en,
+        "Alliages et matériaux du mouvement"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:ornamental-materials skos:inScheme wav:materials ;
+    skos:prefLabel "Ornamental materials"@en,
+        "Matières d'ornement"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:plastics skos:inScheme wav:materials ;
+    skos:prefLabel "Plastics"@en,
+        "Matières plastiques"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:soft-materials skos:inScheme wav:materials ;
+    skos:prefLabel "Soft materials"@en,
+        "Matières souples"@fr ;
+    skos:topConceptOf wav:materials .
+
+wav:materials a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:ceramics-and-composites,
+        wav:crystal-materials,
+        wav:luminescent-materials,
+        wav:metals,
+        wav:movement-materials,
+        wav:ornamental-materials,
+        wav:plastics,
+        wav:soft-materials ;
+    skos:prefLabel "Materials"@en,
+        "Matériaux"@fr ;
+    skos:scopeNote "Classifies the materials of which the parts of a watch are made, in eight families: metals (including precious metals and plated metals), ceramics and composites, plastics, crystal materials, luminescent materials, movement alloys and materials, ornamental materials, soft materials. The criterion is the nature of the material; a material may belong to two families (brass, a metal and a movement material; acrylic and celluloid, plastics and crystal materials; flexible PVC, a plastic and a soft material; glass-fibre-reinforced plastic and carbon composite, plastics and composites). In the same way, '18-carat yellow gold', which gives the fineness and the colour of a gold, is a kind of '18-carat gold' and a kind of 'Yellow gold'. A material in which a polymer binds reinforcing fibres or beads, of carbon or of glass, or a ceramic powder, belongs to the composites; rubber and the other elastomers, to the soft materials. Kinds known by a trade name (Nivarox, Glucydur, Super-LumiNova) carry that name as an annotation. Six properties take their values from this scheme: 'material', 'case material', 'crystal material', 'balance material', 'balance spring material' and 'luminescent material'. Alternative value for each: only one per part, the most specific; a part made of two materials is described through its components. A plating or coating applied to a part (gilding, rhodium plating, PVD) belongs to the 'Surface treatments' scheme; plated metals (gold-plated, gold-filled), which are case materials, remain here."@en,
+        "Classe les matières dont sont faites les pièces d'une montre, en huit familles : métaux (dont métaux précieux et métaux plaqués), céramiques et composites, matières plastiques, matériaux de glace, matières luminescentes, alliages et matériaux du mouvement, matières d'ornement, matières souples. Le critère est la nature de la matière ; une matière peut relever de deux familles (le laiton, métal et matériau du mouvement ; l'acrylique et le celluloïd, matières plastiques et matériaux de glace ; le PVC souple, matière plastique et matière souple ; le plastique renforcé de fibres de verre et le composite de carbone, matières plastiques et composites). De même, « Or jaune 18 carats », qui donne le titre et la couleur d'un or, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune ». Une matière où un polymère lie des fibres ou des billes de renfort, de carbone ou de verre, ou une poudre de céramique, relève des composites ; le caoutchouc et les autres élastomères, des matières souples. Les sortes connues sous un nom commercial (Nivarox, Glucydur, Super-LumiNova) portent ce nom en annotation. Six propriétés y prennent leurs valeurs : « matériau », « matériau de boîte », « matière de la glace », « matière du balancier », « matière du spiral » et « matière luminescente ». Valeur alternative pour chacune : une seule par pièce, la plus précise ; une pièce faite de deux matières se décrit par ses composants. Un dépôt ou un revêtement appliqué à une pièce (dorure, rhodiage, PVD) relève du schéma « Traitements de surface » ; les métaux plaqués (plaqué or, plaqué laminé), matières de boîte, restent ici."@fr .
+

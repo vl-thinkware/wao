@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:calibre-layouts",
+      "skos:hasTopConcept": {
+        "@id": "wav:lepine-calibre"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calibre layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions de calibre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lepine-calibre",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1986",
+        "Berner, éd. FH, entrée 524"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1986&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "open-face calibre"
+        },
+        {
+          "@language": "fr",
+          "@value": "calibre verre"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A layout intended for open-face cases: the winding stem, the centre of the movement and the seconds hand are in line (in a pocket watch: crown at twelve, small seconds at six)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Disposition prévue pour une boîte ouverte : la tige de remontoir, le centre du mouvement et l'aiguille des secondes sont alignés (en montre de poche : couronne à midi, petite seconde à 6 h)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:calibre-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lépine calibre"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre lépine"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The 'Lépine calibre' in the historical sense, the construction with bridges and without a fusee due to Jean-Antoine Lépine, is not meant here."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le « calibre Lépine » au sens historique, la construction à ponts et sans fusée due à Jean-Antoine Lépine, n'est pas visé ici."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:calibre-layouts"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

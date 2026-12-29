@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/california-dial">
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/California_dial"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/ralf-tech-presente-la-nouvelle-wrv-automatique-1977-california/"/>
+    <dcterms:source rdf:resource="https://thewatchobserver.ouest-france.fr/essais-montres/radiomir-california-pam-249-4895/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">error-proof dial</skos:altLabel>
+    <skos:definition xml:lang="en">Layout of the hour numerals: Roman numerals on the upper half of the dial (10 to 2), Arabic numerals on the lower half (4 to 8), usually with a triangle at 12 and bars at 3, 6 and 9.</skos:definition>
+    <skos:definition xml:lang="fr">Disposition des chiffres des heures : romains sur la moitié haute du cadran (de 10 à 2 h), arabes sur la moitié basse (de 4 à 8 h), en général avec un triangle à 12 h et des traits à 3, 6 et 9 h.</skos:definition>
+    <skos:historyNote xml:lang="en">It appeared in the 1930s at Rolex, which patented it in 1942 and called it 'error-proof'; it is also seen on Panerai Radiomir watches with Rolex movements of the Second World War. The name 'California' was given to it only much later.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Apparue dans les années 1930 chez Rolex, qui l'a brevetée en 1942 et la disait « error-proof » ; elle se voit aussi sur des Panerai Radiomir à mouvement Rolex de la Seconde Guerre mondiale. Le nom « California » ne lui a été donné que bien plus tard.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+    <skos:prefLabel xml:lang="en">California dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran California</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/numeral-styles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/california-dial"/>
+    <skos:prefLabel xml:lang="en">Numeral styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles de chiffres</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

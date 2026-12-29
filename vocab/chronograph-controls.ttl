@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:chronographControl rdfs:label "chronograph control"@en,
+        "commande du chronographe"@fr ;
+    wao:valueScheme wav:chronograph-controls .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:cam-lever skos:inScheme wav:chronograph-controls ;
+    skos:prefLabel "Cam-and-lever system"@en,
+        "Navette"@fr ;
+    skos:topConceptOf wav:chronograph-controls .
+
+wav:chronograph-control skos:prefLabel "Chronograph control"@en,
+        "Commande du chronographe"@fr .
+
+wav:column-wheel skos:inScheme wav:chronograph-controls ;
+    skos:prefLabel "Column wheel"@en,
+        "Roue à colonnes"@fr ;
+    skos:topConceptOf wav:chronograph-controls .
+
+wav:chronograph-controls a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:cam-lever,
+        wav:column-wheel ;
+    skos:prefLabel "Chronograph controls"@en,
+        "Commandes de chronographe"@fr ;
+    skos:scopeNote "Classifies the organs that control the start, stop and reset of the chronograph: column wheel, or cam (lever). Both concepts are also members of the 'Watch parts' thesaurus, where they name the part. The 'chronograph control' property takes its values from this scheme. Alternative value: only one per calibre."@en,
+        "Classe les organes qui commandent le départ, l'arrêt et la remise à zéro du chronographe : roue à colonnes, ou came (navette). Les deux concepts sont aussi des membres du thésaurus « Composants de la montre », où ils désignent la pièce. La propriété « commande du chronographe » y prend ses valeurs. Valeur alternative : une seule par calibre."@fr ;
+    wao:aboutPart wav:chronograph-control .
+

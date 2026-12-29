@@ -1,0 +1,165 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:chronographArchitecture",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "chronograph architecture"
+        },
+        {
+          "@language": "fr",
+          "@value": "architecture du chronographe"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:chronograph-architectures"
+      }
+    },
+    {
+      "@id": "wav:chronograph-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:integrated-chronograph",
+      "skos:inScheme": {
+        "@id": "wav:chronograph-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Integrated chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe intégré"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:chronograph-architectures"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:chronograph-module",
+      "skos:inScheme": {
+        "@id": "wav:chronograph-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module chronographe"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:chronograph-architectures"
+      }
+    },
+    {
+      "@id": "wav:chronograph-architectures",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:chronograph-module"
+        },
+        {
+          "@id": "wav:integrated-chronograph"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph architectures"
+        },
+        {
+          "@language": "fr",
+          "@value": "Architectures de chronographe"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies chronograph calibres by the place of the chronograph mechanism: integrated into the movement from its design, or added as a module on a base calibre. The chronograph module is also a member of the 'Watch parts' thesaurus, where it names the part. The 'chronograph architecture' property takes its values from this scheme. Alternative value: only one per calibre."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les calibres de chronographe selon la place du mécanisme de chronographe : intégré au mouvement dès sa conception, ou rapporté sous la forme d'un module sur un calibre de base. Le module chronographe est aussi un membre du thésaurus « Composants de la montre », où il désigne la pièce. La propriété « architecture du chronographe » y prend ses valeurs. Valeur alternative : une seule par calibre."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:chronograph-mechanism"
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aftermarket-part">
+    <dcterms:source rdf:resource="https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/"/>
+    <dcterms:source rdf:resource="https://www.chronotempus.com/investir-dans-des-montres-de-collections-est-ce-vraiment-rentable/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/watch-restoration-seiko-7002-dive-watch/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/"/>
+    <dcterms:source rdf:resource="https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">aftermarket</skos:altLabel>
+    <skos:altLabel xml:lang="fr">pièce d'un tiers</skos:altLabel>
+    <skos:definition xml:lang="en">Status of a part fitted to an individual watch: it was not on the watch when it left the factory and does not come from the manufacturer of the watch, but from a third party (aftermarket dial, hands, bezel insert or bracelet).</skos:definition>
+    <skos:definition xml:lang="fr">Statut d'une pièce montée sur un exemplaire : elle ne l'équipait pas à sa sortie de fabrique et ne vient pas du fabricant de la montre, mais d'un tiers (cadran, aiguilles, insert de lunette ou bracelet d'un autre fournisseur).</skos:definition>
+    <skos:editorialNote xml:lang="en">The French label joins an ordinary noun to a word read on two French sites: Chronotempus says « aftermarket » of a leather strap that is not the original one, and the discussion below an article of Les Rhabilleurs says it of a bezel insert (« insert aftermarket »). The alternative label « pièce d'un tiers » is composed.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé français joint un nom ordinaire à un mot lu sur deux sites français : Chronotempus dit « aftermarket » d'un bracelet en cuir qui n'est pas d'origine, et la discussion qui suit un article des Rhabilleurs le dit d'un insert de lunette (« insert aftermarket »). Le libellé alternatif « pièce d'un tiers » est composé.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Aftermarket part</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pièce aftermarket</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">It is the part that comes from a third party, not the work, although the trade also calls 'aftermarket' the stones set on a watch after it left the factory. A part of the manufacturer on which a third party has set stones or applied a coating keeps its own originality status: the work is an intervention ('Refinished, restored or modified').</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">C'est la pièce qui vient d'un tiers, non le travail, bien que le commerce anglophone dise aussi « aftermarket » des pierres serties sur une montre après sa sortie de fabrique. Une pièce du fabricant sur laquelle un tiers a serti des pierres ou appliqué un revêtement garde son propre statut d'originalité : ce travail est une intervention (« Refait, restauré ou modifié »).</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/originality-statuses">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/aftermarket-part"/>
+    <skos:prefLabel xml:lang="en">Originality statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Statuts d'originalité</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

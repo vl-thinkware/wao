@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guarded-case">
+    <skos:prefLabel xml:lang="en">Case with crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/asymmetrical-guarded-case">
+    <dcterms:source rdf:resource="https://fratellowatches.com/tbt-seiko-6105-8110"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/speedy-tuesday-omega-speedmaster-professional-145-012-67-buyers-guide/"/>
+    <dcterms:source rdf:resource="https://www.gearpatrol.com/watches/a486351/watch-case-shapes-guide/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2018/06/omega-speedmaster-professional-105-012/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/omega-speedmaster-history-moonwatch/"/>
+    <dcterms:source rdf:resource="https://www.seikowatches.com/us-en/news/20190321-6"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">asymmetrical case with crown guards</skos:altLabel>
+    <skos:altLabel xml:lang="fr">boîte à épaulements asymétrique</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:definition xml:lang="en">Case with crown guards whose middle widens on the crown side to shelter the crown, and the pushers if any, which makes its outline asymmetrical: the crown side is wider than the other.</skos:definition>
+    <skos:definition xml:lang="fr">Boîte à épaulements dont la carrure s'élargit du côté de la couronne pour l'abriter, ainsi que les poussoirs s'il y en a, ce qui rend son contour asymétrique : le côté de la couronne est plus large que l'autre.</skos:definition>
+    <skos:example xml:lang="en">Omega Speedmaster from reference 105.012 (1964) onwards.</skos:example>
+    <skos:example xml:lang="en">Seiko diver's watch of 1970 (6105-8110): the case extends around the crown, placed at 4 o'clock, to protect it; the first execution of the same watch had a symmetrical case (Seiko, Fratello).</skos:example>
+    <skos:example xml:lang="fr">Omega Speedmaster à partir de la référence 105.012 (1964).</skos:example>
+    <skos:example xml:lang="fr">Seiko de plongée de 1970 (6105-8110) : la boîte se prolonge autour de la couronne, placée à 4 heures, pour la protéger ; la première exécution de la même montre avait une boîte symétrique (Seiko, Fratello).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Asymmetrical case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte asymétrique</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">'Asymmetrical case' is meant here in this one sense: the middle itself widens on the crown side to protect the crown, which sits within that widening. The widening may run along the whole flank, as on a chronograph whose pushers it also shelters, or stay local, around a crown placed at 4 o'clock. Two guards that merely project on either side of the crown, from a middle whose outline is otherwise regular, make a case with rounded, square or pointed crown guards, not an asymmetrical case. The position of the crown is not enough: a case with its crown at 4 o'clock whose outline stays symmetrical does not fall under it. Lugs slimmer on one side than on the other are not enough either, and a case whose outline is irregular for its own sake does not fall under it.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">« Boîte asymétrique » s'entend ici de ce seul cas : la carrure elle-même s'élargit du côté de la couronne pour la protéger, et la couronne se loge dans cet élargissement. L'élargissement peut courir sur tout le flanc, comme sur un chronographe dont il abrite aussi les poussoirs, ou rester local, autour d'une couronne placée à 4 heures. Deux épaulements qui font seulement saillie de part et d'autre de la couronne, sur une carrure de contour par ailleurs régulier, font une boîte à épaulements arrondis, carrés ou pointus, non une boîte asymétrique. La place de la couronne n'y suffit pas : une boîte à couronne à 4 heures dont le contour reste symétrique n'en relève pas. Des cornes plus minces d'un côté que de l'autre n'y suffisent pas non plus, et une boîte de contour irrégulier voulu pour lui-même n'en relève pas.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-guard-shapes">
+    <skos:prefLabel xml:lang="en">Crown and pusher guard shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des épaulements</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

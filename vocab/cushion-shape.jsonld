@@ -1,0 +1,111 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:cushion-shape",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://businessmontres.com/article/archives-21-le-petit-dictionnaire-illustre-de-lhorlogerie-lettre-c"
+        },
+        {
+          "@id": "https://oracleoftime.com/a-beginners-guide-to-case-shapes/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/aramar-walrus-200m-a-vintage-inspired-dive-watch/"
+        },
+        {
+          "@id": "https://www.gearpatrol.com/watches/a486351/watch-case-shapes-guide/"
+        },
+        {
+          "@id": "https://www.gphg.org/en/watches/historiques-american-1921"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Squarish outline with bowed sides and rounded corners, between square and round."
+        },
+        {
+          "@language": "fr",
+          "@value": "Contour carré aux côtés bombés et aux coins arrondis, entre le carré et le rond."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Panerai Radiomir."
+        },
+        {
+          "@language": "fr",
+          "@value": "Panerai Radiomir."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cushion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coussin"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:cushion-shape"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

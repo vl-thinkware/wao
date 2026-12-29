@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:24-hour-disc skos:prefLabel "24-hour disc"@en,
+        "Disque des 24 heures"@fr .
+
+wav:city-disc skos:prefLabel "City disc"@en,
+        "Disque des villes"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:geographic-complications skos:prefLabel "Geographic complications"@en,
+        "Complications géographiques"@fr .
+
+wav:world-time a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 3402" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3402&lang=fr>,
+        <https://monochrome-watches.com/glossary/world-timer/>,
+        <https://timeandtidewatches.com/watch-complications-watch-education/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "World timer"@en,
+        "Heures du monde"@fr,
+        "Heures universelles"@fr ;
+    skos:broader wav:geographic-complications ;
+    skos:definition "Indication of the time all round the world at once, zone by zone: it is read against a ring that bears the names of cities, usually twenty-four."@en,
+        "Indication de l'heure qu'il est au même moment dans les différents fuseaux du monde : elle se lit en regard d'une couronne qui porte des noms de villes, d'ordinaire vingt-quatre."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "World time"@en,
+        "Heure universelle"@fr ;
+    skos:related wav:world-time-city-ring ;
+    wao:aboutPart wav:24-hour-disc,
+        wav:city-disc .
+
+wav:world-time-city-ring skos:prefLabel "City ring"@en,
+        "Anneau des villes"@fr ;
+    skos:related wav:world-time .
+

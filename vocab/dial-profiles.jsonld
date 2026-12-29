@@ -1,0 +1,297 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pie-pan-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pie-pan dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran pie-pan"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:flat-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flat dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran plat"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wav:domed-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Domed dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran bombé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wav:stepped-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stepped dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran à trottoir"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bevelled-edge-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial with bevelled edges"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran à bords biseautés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wav:sunken-subdials",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sunken sub-dials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadrans auxiliaires creusés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wao:dialProfile",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial profile"
+        },
+        {
+          "@language": "fr",
+          "@value": "profil du cadran"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sandwich-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sandwich dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran sandwich"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wav:curved-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Curved dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran cylindrique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      }
+    },
+    {
+      "@id": "wav:dial-profiles",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:bevelled-edge-dial"
+        },
+        {
+          "@id": "wav:curved-dial"
+        },
+        {
+          "@id": "wav:domed-dial"
+        },
+        {
+          "@id": "wav:flat-dial"
+        },
+        {
+          "@id": "wav:pie-pan-dial"
+        },
+        {
+          "@id": "wav:sandwich-dial"
+        },
+        {
+          "@id": "wav:stepped-dial"
+        },
+        {
+          "@id": "wav:sunken-subdials"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils de cadran"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies dials by their relief: overall profile (flat, domed, curved, stepped, with bevelled edges, with raised centre and sloping rim, known as pie-pan) and local relief or construction (sunken sub-dials, sandwich dial). The design of the layout belongs to the 'Dial styles' scheme, the decoration of the surface to the 'Surface decorations' scheme. The 'dial profile' property takes its values from this scheme. Cumulative values: an overall profile and a local relief combine."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les cadrans selon leur relief : profil d'ensemble (plat, bombé, cylindrique, à trottoir, à bords biseautés, à centre surélevé et pourtour incliné, dit « pie-pan ») et relief local ou construction (cadrans auxiliaires creusés, cadran sandwich). Le dessin du tracé relève du schéma « Styles de cadran », le décor de la surface du schéma « Décors de surface ». La propriété « profil du cadran » y prend ses valeurs. Valeurs cumulatives : un profil d'ensemble et un relief local se combinent."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    }
+  ]
+}

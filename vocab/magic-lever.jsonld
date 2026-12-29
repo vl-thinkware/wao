@@ -1,0 +1,161 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pawl-winding",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pawl winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage à cliquets"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:magic-lever",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://museum.seiko.co.jp/en/knowledge/trivia04/"
+        },
+        {
+          "@id": "https://museum.seiko.co.jp/en/seiko_history/milestone/milestone_05/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9r20th/chapter7/index"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "levier magique"
+      },
+      "skos:broader": {
+        "@id": "wav:pawl-winding"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A pawl winding whose one-piece, slightly elastic lever ends in two prongs, one that pulls and one that pushes, engaged with a ratchet-toothed wheel; carried by an eccentric pin driven by the weight, it turns the wheel in the same direction whichever way the weight rotates."
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage à cliquets dont le levier, d'une seule pièce et légèrement élastique, se termine par deux becs, l'un qui tire, l'autre qui pousse, en prise avec une roue à denture de rochet ; porté par un tourillon excentré qu'entraîne la masse, il fait tourner la roue dans le même sens quel que soit le sens de rotation de la masse."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Developed by Seiko in 1959 and first fitted to the Gyro Marvel, then to the Sportsmatic 5 of 1963 (Seiko Museum)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mis au point par Seiko en 1959 et monté d'abord sur la Gyro Marvel, puis sur la Sportsmatic 5 de 1963 (Seiko Museum)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:reverser-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Magic Lever"
+        },
+        {
+          "@language": "fr",
+          "@value": "Magic Lever"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The name belongs to a single maker; according to Watches by SJX, other houses use a lever of the same kind. The maker gives 'pallet lever mechanism' as the generic name."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le nom appartient à un seul fabricant ; selon Watches by SJX, d'autres maisons emploient un levier du même genre. Le fabricant donne « pallet lever mechanism » pour nom générique."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Magic Lever",
+      "wao:tradeNameHolder": "Seiko"
+    },
+    {
+      "@id": "wav:reverser-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'inverseur"
+        }
+      ]
+    }
+  ]
+}

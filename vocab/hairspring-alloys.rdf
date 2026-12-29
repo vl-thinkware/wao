@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-materials">
+    <skos:prefLabel xml:lang="en">Movement alloys and materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages et matériaux du mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-alloys">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1301</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 264</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3140</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1301&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=264&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3140&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2025/07/hairspring-materials-evolution-part-1.html"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">hairspring alloys</skos:altLabel>
+    <skos:altLabel xml:lang="fr">alliages de spiral</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>
+    <skos:definition xml:lang="en">Alloys from which balance springs are made: for the most part self-compensating alloys, whose elasticity hardly varies with temperature, rust-resistant and little affected by magnetism.</skos:definition>
+    <skos:definition xml:lang="fr">Alliages dont on fait le spiral : pour l'essentiel des alliages autocompensateurs, dont l'élasticité varie très peu avec la température, inoxydables et peu sensibles au magnétisme.</skos:definition>
+    <skos:example xml:lang="en">Rolex's Parachrom, a niobium-zirconium alloy; Seiko's Spron 610 (SJX).</skos:example>
+    <skos:example xml:lang="fr">Parachrom de Rolex, alliage de niobium et de zirconium ; Spron 610 de Seiko (SJX).</skos:example>
+    <skos:historyNote xml:lang="en">According to the Berner dictionary, a balance spring of hardened steel, a magnetic metal that rusts, could not do without a compensation balance; the nickel steels (Elinvar in 1913, then Metelinvar, Durinval, Isoval, Nivarox) brought the compensating balance spring, used with a monometallic balance.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon le Berner, un spiral d'acier trempé, métal magnétique et qui rouille, ne pouvait se passer d'un balancier compensateur ; les aciers au nickel (élinvar en 1913, puis mételinvar, durinval, isoval, nivarox) ont apporté le spiral compensateur, employé avec un balancier monométallique.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Balance-spring alloys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages pour spiral</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/mainspring-alloys"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/silicon"/>
+    <skos:scopeNote xml:lang="en">The generic term for alloys known under a trade name (Elinvar, Nivarox, Nivachron) and for alloys peculiar to one house. Silicon, which is not an alloy, is not covered.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Générique des alliages connus sous un nom commercial (Elinvar, Nivarox, Nivachron) et des alliages propres à une maison. Le silicium, qui n'est pas un alliage, n'en relève pas.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivachron">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
+    <skos:prefLabel xml:lang="en">Nivachron</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nivachron</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivarox">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
+    <skos:prefLabel xml:lang="en">Nivarox</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nivarox</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/silicon">
+    <skos:prefLabel xml:lang="en">Silicon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Silicium</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mainspring-alloys">
+    <skos:prefLabel xml:lang="en">Mainspring alloys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages pour ressort-moteur</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/elinvar">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
+    <skos:prefLabel xml:lang="en">Elinvar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Élinvar</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

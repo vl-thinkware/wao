@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/generator">
+    <skos:prefLabel xml:lang="en">Generator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Génératrice</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-quartz-movement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2181</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 273</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 52</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2181&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2181&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=273&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=273&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=52&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://mensflair.com/best-kinetic-watches/"/>
+    <dcterms:source rdf:resource="https://www.seikowatches.com/us-en/customerservice/faq/general-information-5"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/quartz-movement"/>
+    <skos:definition xml:lang="en">A quartz movement whose accumulator is recharged by a generator, driven by an oscillating weight that the wearer's movements set in motion.</skos:definition>
+    <skos:definition xml:lang="fr">Mouvement à quartz dont l'accumulateur est rechargé par une génératrice, qu'entraîne une masse oscillante mue par les gestes du porteur.</skos:definition>
+    <skos:example xml:lang="en">According to the Berner dictionary: Seiko AGS (1988), later Kinetic; ETA Autoquartz (1996).</skos:example>
+    <skos:example xml:lang="fr">Selon le Berner : Seiko AGS (1988), devenu Kinetic ; ETA Autoquartz (1996).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-types"/>
+    <skos:prefLabel xml:lang="en">Automatic quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique à quartz</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The criterion lies in the generator combined with the accumulator; the Berner dictionary calls such a calibre a hybrid. It is not an 'Automatic movement', which names the mechanical movement only.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le critère tient à la génératrice jointe à l'accumulateur ; le Berner qualifie un tel calibre d'hybride. Ce n'est pas un « Mouvement automatique », nom du seul mouvement mécanique.</skos:scopeNote>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/generator"/>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-resonator">
+    <skos:prefLabel xml:lang="en">Quartz resonator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonateur à quartz</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/battery">
+    <skos:prefLabel xml:lang="en">Battery or accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile ou accumulateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-types">
+    <skos:prefLabel xml:lang="en">Movement types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-movement">
+    <skos:prefLabel xml:lang="en">Quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

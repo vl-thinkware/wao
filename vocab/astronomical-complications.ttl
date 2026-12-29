@@ -1,0 +1,85 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:day-night-indicator skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Day-night indicator"@en,
+        "Indication jour/nuit"@fr .
+
+wav:easter-date skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Date of Easter"@en,
+        "Date de Pâques"@fr .
+
+wav:equation-of-time skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Equation of time"@en,
+        "Équation du temps"@fr .
+
+wav:equinoxes-and-solstices skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Equinoxes and solstices"@en,
+        "Équinoxes et solstices"@fr .
+
+wav:moon-phase skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Moon phase"@en,
+        "Phase de lune"@fr .
+
+wav:moonrise-moonset skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Moonrise and moonset"@en,
+        "Lever et coucher de la lune"@fr .
+
+wav:sidereal-time skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Sidereal time"@en,
+        "Temps sidéral"@fr .
+
+wav:sky-chart skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Star chart"@en,
+        "Voûte céleste"@fr .
+
+wav:sunrise-sunset skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Sunrise and sunset"@en,
+        "Lever et coucher du soleil"@fr .
+
+wav:tide-indicator skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Tide indicator"@en,
+        "Indicateur de marées"@fr .
+
+wav:true-solar-time skos:broader wav:astronomical-complications ;
+    skos:prefLabel "True solar time"@en,
+        "Temps solaire vrai"@fr .
+
+wav:zodiac-sign skos:broader wav:astronomical-complications ;
+    skos:prefLabel "Zodiac sign"@en,
+        "Signe du zodiaque"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:hasTopConcept wav:astronomical-complications ;
+    skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:astronomical-complications a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Astronomical indications"@en,
+        "Indications astronomiques"@fr ;
+    skos:definition "Complications that show an astronomical cycle, phenomenon or time: sunrise and sunset, day-night indication, equation of time, equinoxes and solstices, signs of the zodiac, moon phases, moonrise and moonset, tides, date of Easter, star chart, sidereal time."@en,
+        "Complications qui indiquent un cycle, un phénomène ou un temps astronomique : lever et coucher du soleil, indication jour/nuit, équation du temps, équinoxes et solstices, signes du zodiaque, phases de lune, lever et coucher de la lune, marées, date de Pâques, voûte céleste, temps sidéral."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Astronomical complications"@en,
+        "Complications astronomiques"@fr ;
+    skos:scopeNote "The date of Easter is placed here, as in the Berner dictionary, although it comes from the computus and not from an observed phenomenon; so is the day-night indication. The hour angle (longitude), which the Berner dictionary also lists, is read in a watch on a bezel graduated in degrees: it is described by the hour-angle scale, not by a complication."@en,
+        "La date de Pâques y est rangée, comme dans le Berner, bien qu'elle relève du comput et non d'un phénomène observé ; l'indication jour/nuit aussi. L'angle horaire (longitude), que le Berner cite également, se lit dans une montre sur une lunette graduée en degrés : il se décrit par l'échelle d'angle horaire, non par une complication."@fr ;
+    skos:topConceptOf wav:complications .
+

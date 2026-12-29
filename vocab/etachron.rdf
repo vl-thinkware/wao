@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/etachron">
+    <dcterms:source rdf:resource="https://archive.horlogerie-suisse.com/Complications/valgrangesA07111/mouvement-Valgranges-ETA-A07111.html"/>
+    <dcterms:source rdf:resource="https://portal.eta.ch/technicaldocuments/index/pdf/id/1883"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2025/03/rate-regulators-mechanical-movement.html"/>
+    <dcterms:source rdf:resource="https://www.eta.ch/sites/default/files/downloads-items/ETA_Catalogue_Mecaline_2016_0.pdf"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/aramar-walrus-200m-a-vintage-inspired-dive-watch/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Etachron</skos:altLabel>
+    <skos:altLabel xml:lang="en">Etachron regulator</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Etachron</skos:altLabel>
+    <skos:altLabel xml:lang="fr">système de réglage Etachron</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/index-regulation"/>
+    <skos:definition xml:lang="en">An index assembly whose index, made of two superposed parts, carries two pins that embrace the outer coil of the balance spring, and whose stud is held by a separate stud support; depending on the calibre, it is completed by an index corrector or by a fine-timing device.</skos:definition>
+    <skos:definition xml:lang="fr">Raquetterie dont la raquette, en deux pièces superposées, porte deux goupilles qui enserrent la dernière spire du spiral, et dont le piton est tenu par un porte-piton distinct ; selon les calibres, elle est complétée par un correcteur de raquette ou par un dispositif de réglage fin.</skos:definition>
+    <skos:example xml:lang="en">ETA 2824-2: 'Regulator system ETACHRON and regulator corrector' in the maker's catalogue; the corresponding Sellita calibres, according to Watches by SJX.</skos:example>
+    <skos:example xml:lang="fr">ETA 2824-2 : « Raquetterie ETACHRON et correcteur de raquette » au catalogue du fabricant ; calibres Sellita correspondants, selon Watches by SJX.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+    <skos:prefLabel xml:lang="en">Etachron regulator system</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquetterie Etachron</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">It is an index regulation: a calibre fitted with it is not free-sprung. The variants (with an index corrector, with a fine-timing device) are not told apart.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">C'est un réglage par raquette : un calibre qui en est équipé n'est pas à réglage sans raquette. Les variantes (avec correcteur de raquette, avec dispositif de réglage fin) ne sont pas distinguées.</skos:scopeNote>
+    <wao:tradeName>Etachron</wao:tradeName>
+    <wao:tradeNameHolder>ETA SA Manufacture Horlogère Suisse</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
+    <rdfs:label xml:lang="en">trade name holder</rdfs:label>
+    <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/index-regulation">
+    <skos:prefLabel xml:lang="en">Index regulation</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réglage par raquette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-types">
+    <skos:prefLabel xml:lang="en">Regulating systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes de réglage</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

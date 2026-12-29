@@ -1,0 +1,131 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:dial-profiles",
+      "skos:hasTopConcept": {
+        "@id": "wav:domed-dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:domed-dial",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 401",
+        "Berner, éd. FH, entrée 511"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=401&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/elka-watch-co-launches-a-vintage-looking-series-with-the-tour-des-chavannes/"
+        },
+        {
+          "@id": "https://www.chronotempus.com/tissot-presente-3-elegantes-visodate-lelegance-dune-icone-horlogere-suisse/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-the-glashutte-original-sixties-chronograph-annual-edition/"
+        },
+        {
+          "@id": "https://www.gphg.org/en/watches/elka-x-02"
+        },
+        {
+          "@id": "https://www.gphg.org/fr/watches/clifton-1830"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "spherical dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "cadran sphérique"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Convex dial, higher at the centre than at the edge."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran convexe, plus haut au centre qu'au bord."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:dial-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Domed dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran bombé"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary (entry 511) lists this shape as a 'spherical' dial (round or square spherical)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner (entrée 511) donne cette forme sous le nom de cadran « sphérique » (rond ou carré sphérique)."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-profiles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

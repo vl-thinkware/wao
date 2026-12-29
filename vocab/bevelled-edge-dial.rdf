@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-profiles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/bevelled-edge-dial"/>
+    <skos:prefLabel xml:lang="en">Dial profiles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profils de cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pie-pan-dial">
+    <skos:prefLabel xml:lang="en">Pie-pan dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran pie-pan</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/bevelled-edge-dial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bevelled-edge-dial">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 511</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=511&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=511&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Dial whose rim slopes down in a straight line from the central part, which is flat, domed or cylindrical, with a sharp angle between the two.</skos:definition>
+    <skos:definition xml:lang="fr">Cadran dont le pourtour descend en pente droite depuis la partie centrale, plane, bombée ou cylindrique, avec une arête vive entre les deux.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+    <skos:prefLabel xml:lang="en">Dial with bevelled edges</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran à bords biseautés</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pie-pan-dial"/>
+    <skos:scopeNote xml:lang="en">In the figure of the Berner dictionary (entry 511), the dial keeps the same thickness throughout: the whole rim slopes, its edge is not cut away. On the cylindrical dial, only two opposite edges slope. The same entry sets apart the dial with arched edges, flat at the centre, whose rim comes down in a curve, without an angle.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Dans la figure du Berner (entrée 511), le cadran garde partout la même épaisseur : c'est tout le pourtour qui est en pente, son bord n'est pas taillé dans la matière. Sur le cadran cylindrique, seuls deux bords opposés sont en pente. La même entrée distingue le cadran à bords arqués, plat au centre, dont le pourtour descend en courbe, sans arête.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+  </rdf:Description>
+</rdf:RDF>

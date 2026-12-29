@@ -1,0 +1,33 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:cannon-pinion a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 642" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=642&lang=fr> ;
+    iso-thes:broaderPartitive wav:motion-works ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A tubular pinion, friction-fitted on the centre-wheel arbor, that carries the minute hand and drives the motion works at one turn an hour; the friction fit lets the hands be set without stopping the watch."@en,
+        "Pignon tubulaire, ajusté à frottement sur l'axe de la roue de centre, qui porte l'aiguille des minutes et mène la minuterie à raison d'un tour par heure ; ce frottement permet de mettre à l'heure sans arrêter la montre."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cannon pinion"@en,
+        "Chaussée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:motion-works skos:prefLabel "Motion works"@en,
+        "Minuterie (rouage)"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

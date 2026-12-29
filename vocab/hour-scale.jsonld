@@ -1,0 +1,135 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:24-hour-scale",
+      "skos:broader": {
+        "@id": "wav:hour-scale"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:scales",
+      "skos:hasTopConcept": {
+        "@id": "wav:hour-scale"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:12-hour-scale",
+      "skos:broader": {
+        "@id": "wav:hour-scale"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "12-hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de 12 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hour-scale",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1250",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Scale that divides the turn into hours, twelve or twenty-four, against which a hand or a marker gives the hour."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle qui divise le tour en heures, douze ou vingt-quatre, et sur laquelle une aiguille ou un repère donne l'heure."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des heures"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary names it together with the minute scale and the seconds scale. Its two kinds differ by the number of hours to the turn; when the hour hand reads it on the dial, it is one with the hour circle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner la nomme avec l'échelle des minutes et l'échelle des secondes. Ses deux sortes se distinguent par le nombre d'heures d'un tour ; quand l'aiguille des heures la lit sur le cadran, elle se confond avec le tour d'heures."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

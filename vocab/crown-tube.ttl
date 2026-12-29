@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:pendant skos:prefLabel "Pendant"@en,
+        "Pendant"@fr ;
+    skos:related wav:crown-tube .
+
+wav:screw-down-crown skos:prefLabel "Screw-down crown"@en,
+        "Couronne vissée"@fr ;
+    skos:related wav:crown-tube .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown skos:prefLabel "Crown"@en,
+        "Couronne"@fr .
+
+wav:middle-case skos:prefLabel "Middle case"@en,
+        "Carrure"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:crown-tube a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2505",
+        "Swatch Group Management Services AG, brevet US 7651259 B2, « Watch with rotating element », 26 janvier 2010" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2505&lang=fr>,
+        <https://horopedia.org/crown/>,
+        <https://horopedia.org/fr/couronne/>,
+        <https://patents.google.com/patent/US7651259B2/en>,
+        <https://watchesbysjx.com/2026/09/insight-watch-crowns-water-resistance.html> ;
+    iso-thes:broaderPartitive wav:middle-case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A small tube pressed or screwed into the middle, through which the stem of a crown passes and on which the crown turns; it carries the thread of screw-down crowns and some of the gaskets. On a wristwatch, the tube of the winding crown is what remains of the pocket-watch pendant."@en,
+        "Petit tube chassé ou vissé dans la carrure, que traverse la tige d'une couronne et sur lequel tourne cette couronne ; il porte le filetage des couronnes vissées et une partie des joints. Sur la montre-bracelet, celui de la couronne de remontoir est ce qui reste du pendant des montres de poche."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Crown tube"@en,
+        "Tube de couronne"@fr ;
+    skos:related wav:crown .
+

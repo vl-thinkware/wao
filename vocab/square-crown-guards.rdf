@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guarded-case">
+    <skos:prefLabel xml:lang="en">Case with crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-guard-shapes">
+    <skos:prefLabel xml:lang="en">Crown and pusher guard shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des épaulements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/square-crown-guards">
+    <dcterms:source rdf:resource="https://revolutionwatch.com/square-crown-guard-submariner-reference-5512/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/fratellos-top-5-tudor-submariner-references-ever-produced/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2017/11/rolex-submariner-5512-steve-mcqueen/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">square crown guards</skos:altLabel>
+    <skos:altLabel xml:lang="fr">protège-couronne carrés</skos:altLabel>
+    <skos:altLabel xml:lang="fr">épaulements carrés</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:definition xml:lang="en">Case with crown guards whose guards are square-shaped, with sharp corners, on either side of the crown.</skos:definition>
+    <skos:definition xml:lang="fr">Boîte à épaulements dont les épaulements sont de forme carrée, aux angles vifs, de part et d'autre de la couronne.</skos:definition>
+    <skos:example xml:lang="en">Earliest Rolex Submariner 5512 (1959); earliest Tudor Submariner 7928.</skos:example>
+    <skos:example xml:lang="fr">Premières Rolex Submariner 5512 (1959) ; premières Tudor Submariner 7928.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Case with square crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements carrés</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-domed-crystal">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"/>
+    <dcterms:source rdf:resource="https://www.chronotempus.com/test-de-la-nivada-super-antarctic-100-years/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2021/01/baltic-aquascaphe-gmt/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">glace double dôme</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/domed-crystal"/>
+    <skos:definition xml:lang="en">Crystal domed on both faces, outer and inner.</skos:definition>
+    <skos:definition xml:lang="fr">Glace bombée sur ses deux faces, l'extérieure et l'intérieure.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+    <skos:prefLabel xml:lang="en">Double-domed crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace double bombée</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-shapes">
+    <skos:prefLabel xml:lang="en">Crystal shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes de glace</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/domed-crystal">
+    <skos:prefLabel xml:lang="en">Domed crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace bombée</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

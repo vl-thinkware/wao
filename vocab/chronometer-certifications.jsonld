@@ -1,0 +1,102 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:chronometer-certifications",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 594",
+        "Berner, éd. FH, entrée 666"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://committee.iso.org/standard/54804.html"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=594&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=666&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/chronometer/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Certifications that a movement or a watch has passed the precision tests of an official, neutral body and may be called a chronometer; ISO 3159 lays down the definition of the term and the test programme for wrist-chronometers with a spring balance oscillator."
+        },
+        {
+          "@language": "fr",
+          "@value": "Certifications attestant qu'un mouvement ou une montre a subi avec succès les épreuves de précision d'un organisme officiel et neutre, et peut porter le titre de chronomètre ; la norme ISO 3159 fixe la définition du terme et le programme d'épreuves des chronomètres-bracelets à balancier-spiral."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:certification-kinds"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronometer certifications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Certifications de chronomètre"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:certification-kinds"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:certification-kinds",
+      "skos:hasTopConcept": {
+        "@id": "wav:chronometer-certifications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Certification kinds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sortes de certification"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

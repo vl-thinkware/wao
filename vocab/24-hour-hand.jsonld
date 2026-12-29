@@ -1,0 +1,182 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:second-time-zone-hand",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Second time zone hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille de second fuseau"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:24-hour-hand"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hand",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur 24 heures"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:24-hour-hand"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:24-hour-hand",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://herbelin.de/wp-content/uploads/2022/04/Mode_Emploi_1445.pdf"
+        },
+        {
+          "@id": "https://revolutionwatch.com/on-the-case/"
+        },
+        {
+          "@id": "https://www.citizenwatch-global.com/support/pdf/b612/e.pdf"
+        },
+        {
+          "@id": "https://www.citizenwatch-global.com/support/pdf/b612/f.pdf"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:hand"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "aiguille 24 heures"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A hand that turns once in twenty-four hours and points to the hour on a 24-hour scale, at the centre or in a sub-dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille qui fait un tour en vingt-quatre heures et désigne l'heure sur une échelle de 24 heures, au centre ou dans un cadran auxiliaire."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Hand of the sub-dial at 9 o'clock of Citizen Eco-Drive chronographs with a B61* calibre, which follows the hour hand; 24-hour GMT hand of the Michel Herbelin Cap Camarat GMT."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille du cadran auxiliaire à 9 heures des chronographes Citizen Eco-Drive à calibre B61*, qui suit l'aiguille des heures ; aiguille GMT 24 h de la Michel Herbelin Cap Camarat GMT."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille des 24 heures"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:second-time-zone-hand"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Linked to the hour hand and read on a fixed scale, it shows whether the time read on twelve hours is a.m. or p.m.: it is the hand of the 24-hour indicator. Set independently of the main time, or read on a 24-hour bezel or flange that is turned, it gives the time in a second zone and is then called a second time zone hand or GMT hand. The hour hand of a watch whose dial counts twenty-four hours remains an hour hand."
+        },
+        {
+          "@language": "fr",
+          "@value": "Liée à l'aiguille des heures et lue sur une échelle fixe, elle montre si l'heure lue sur douze heures est du matin ou de l'après-midi : c'est l'aiguille de l'indicateur 24 heures. Réglable à part de l'heure principale, ou lue sur une lunette ou un réhaut de 24 heures que l'on tourne, elle donne l'heure d'un second fuseau et se dit alors aiguille de second fuseau ou aiguille GMT. L'aiguille des heures d'une montre dont le cadran compte vingt-quatre heures reste une aiguille des heures."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

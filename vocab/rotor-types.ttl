@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:rotorType rdfs:label "rotor type"@en,
+        "type de masse oscillante"@fr ;
+    wao:valueScheme wav:rotor-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bumper-rotor skos:inScheme wav:rotor-types ;
+    skos:prefLabel "Bumper"@en,
+        "Masse oscillante à butées"@fr ;
+    skos:topConceptOf wav:rotor-types .
+
+wav:central-rotor skos:inScheme wav:rotor-types ;
+    skos:prefLabel "Central rotor"@en,
+        "Rotor central"@fr ;
+    skos:topConceptOf wav:rotor-types .
+
+wav:micro-rotor skos:inScheme wav:rotor-types ;
+    skos:prefLabel "Micro-rotor"@en,
+        "Microrotor"@fr ;
+    skos:topConceptOf wav:rotor-types .
+
+wav:peripheral-rotor skos:inScheme wav:rotor-types ;
+    skos:prefLabel "Peripheral rotor"@en,
+        "Masse périphérique"@fr ;
+    skos:topConceptOf wav:rotor-types .
+
+wav:rotor skos:prefLabel "Oscillating weight"@en,
+        "Masse oscillante"@fr .
+
+wav:rotor-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bumper-rotor,
+        wav:central-rotor,
+        wav:micro-rotor,
+        wav:peripheral-rotor ;
+    skos:prefLabel "Rotor types"@en,
+        "Types de masse oscillante"@fr ;
+    skos:scopeNote "Classifies the oscillating weights of automatic winding by their position and travel: central rotor, micro-rotor, peripheral rotor, bumper, which does not make a full turn. The 'rotor type' property takes its values from this scheme. Alternative value: only one per calibre."@en,
+        "Classe les masses oscillantes d'un remontage automatique selon leur place et leur course : rotor central, microrotor, masse périphérique, masse oscillante à butées, qui ne fait pas un tour complet. La propriété « type de masse oscillante » y prend ses valeurs. Valeur alternative : une seule par calibre."@fr ;
+    wao:aboutPart wav:rotor .
+

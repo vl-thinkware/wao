@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-at-1">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/buhlmann-decompression-02-mechanical-dive-watch-decompression-stops-for-dives-review"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/vacheron-constantin-historique-american-1921-drivers-watch/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/vacheron-constantin-historiques-american-1921-40mm-white-gold-review-price/"/>
+    <dcterms:source rdf:resource="https://www.gphg.org/en/watches/historiques-american-1921"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Crown at about one o'clock, to the right of the top of the case.</skos:definition>
+    <skos:definition xml:lang="fr">Couronne placée vers 1 h, à droite du haut de la boîte.</skos:definition>
+    <skos:example xml:lang="en">Vacheron Constantin Historiques American 1921, whose crown is in the upper right-hand corner of the cushion-shaped case (Monochrome); Bühlmann Decompression 02, which has three crowns, at 11, 12 and 1 o'clock: the one at 1 o'clock works the decompression dial (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">Vacheron Constantin Historiques American 1921, dont la couronne est dans l'angle supérieur droit de la boîte coussin (Monochrome) ; Bühlmann Decompression 02, qui a trois couronnes, à 11 h, 12 h et 1 h : celle de 1 h commande le cadran de décompression (Monochrome).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-positions"/>
+    <skos:prefLabel xml:lang="en">Crown at 1 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à 1 h</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The dial of the American 1921 is turned in the case, so that its twelve faces the crown. The position is counted on the case: sources put this crown at 1 o'clock or half-way between 1 and 2, at 1:30.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le cadran de l'American 1921 est tourné dans la boîte, de sorte que son midi est en face de la couronne. La position se compte sur la boîte : les sources placent cette couronne à 1 h ou à mi-chemin entre 1 h et 2 h, à 1 h 30.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-positions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-positions">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/crown-at-1"/>
+    <skos:prefLabel xml:lang="en">Crown positions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Positions de la couronne</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

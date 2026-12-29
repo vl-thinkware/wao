@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aperture">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1764</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1764&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">window</skos:altLabel>
+    <skos:altLabel xml:lang="fr">fenêtre</skos:altLabel>
+    <skos:definition xml:lang="en">Opening cut in the dial, or in the cover of a case, through which an indication is read: an item of the calendar (most commonly the date, at 3 o'clock, but also the day, the month or the year), jumping hours, the moon phase, the power reserve or, in the cover of a half-hunter, the hands.</skos:definition>
+    <skos:definition xml:lang="fr">Ouverture pratiquée dans le cadran, ou dans le couvercle d'une boîte, à travers laquelle on lit une indication : une donnée du calendrier (le plus couramment la date, à 3 h, mais aussi le jour, le mois ou le millésime), les heures sautantes, la phase de Lune, la réserve de marche ou, dans le couvercle d'une demi-savonnette, les aiguilles.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Aperture</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guichet</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/case-cover"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/date-disc"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dial"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/disc"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/moon-phase-disc"/>
+    <skos:scopeNote xml:lang="en">An opening of the dial, of a cover or, by extension, of a caseback: related to each of them, part of none.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Ouverture du cadran, d'un couvercle ou, par extension, d'un fond : reliée à chacun d'eux, partie d'aucun.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date-disc">
+    <skos:prefLabel xml:lang="en">Date disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des quantièmes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-cover">
+    <skos:prefLabel xml:lang="en">Cover</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couvercle</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-disc">
+    <skos:prefLabel xml:lang="en">Day disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des jours</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-disc">
+    <skos:prefLabel xml:lang="en">Month disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des mois</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
+    <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/moon-phase-disc">
+    <skos:prefLabel xml:lang="en">Moon-phase disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque de phase de lune</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-digital-display">
+    <skos:prefLabel xml:lang="en">Mechanical digital display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage numérique mécanique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/disc">
+    <skos:prefLabel xml:lang="en">Disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+  </rdf:Description>
+</rdf:RDF>

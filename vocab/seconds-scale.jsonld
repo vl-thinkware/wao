@@ -1,0 +1,113 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:seconds-scale",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1180",
+        "Berner, éd. FH, entrée 1250",
+        "Berner, éd. FH, entrée 768"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1180&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Scale of the sixty seconds of the minute, read against the seconds hand or the chronograph hand; each second may be subdivided into fractions on it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des soixante secondes de la minute, lue par l'aiguille des secondes ou par l'aiguille de chronographe ; chaque seconde peut y être subdivisée en fractions."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Seconds scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des secondes"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The fineness of the subdivision follows the step of the hand: the Berner dictionary describes timers whose hand advances in jumps of a fifth, a tenth or a fiftieth of a second. This fineness is a number, not a kind of scale: the scheme does not single out a 'fifth-of-a-second' or a 'tenth-of-a-second' scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "La finesse de la subdivision suit le pas de l'aiguille : le Berner décrit des compteurs dont l'aiguille avance par sauts d'un cinquième, d'un dixième ou d'un cinquantième de seconde. Cette finesse est un nombre, non une sorte d'échelle : le schéma ne distingue pas d'échelle « au cinquième » ou « au dixième de seconde »."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:scales",
+      "skos:hasTopConcept": {
+        "@id": "wav:seconds-scale"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

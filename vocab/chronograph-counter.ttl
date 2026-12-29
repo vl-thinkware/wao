@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-counter a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 663",
+        "Berner, éd. FH, entrée 762",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=663&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://horopedia.org/?p=69217>,
+        <https://monochrome-watches.com/a-lange-sohne-1815-chronograph-boutique-edition-full-review-with-tons-of-photos-specs-and-price/>,
+        <https://monochrome-watches.com/montblanc-nicolas-rieussec-automatic-reviewed/>,
+        <https://monochrome-watches.com/the-abcs-of-time-beyond-telling-time-the-important-additional-hands-on-a-mechanical-watch/>,
+        <https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/>,
+        <https://wornandwound.com/chronography-3-counting-registers/>,
+        <https://wornandwound.com/montblanc-introduces-a-new-version-of-the-star-legacy-nicolas-rieussec-chronograph/> ;
+    iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "hour counter"@en,
+        "minute counter"@en,
+        "compteur d'heures"@fr,
+        "compteur de minutes"@fr,
+        "totalisateur"@fr ;
+    skos:definition "The mechanism by which a chronograph keeps count of the minutes (the turns of the chronograph seconds hand) or of the hours measured, and shows their total, usually by a hand on a sub-dial, sometimes by a hand at the centre of the main dial. The range is usually 30, 45 or 60 minutes for the minute counter and 12 hours for the hour counter, which some chronographs have as well; according to the way its hand advances, a counter is continuous (dragging), semi-instantaneous or instantaneous."@en,
+        "Mécanisme par lequel un chronographe tient le compte des minutes (les tours de l'aiguille de seconde du chronographe) ou des heures mesurées, et en montre le total, d'ordinaire par une aiguille sur un cadran auxiliaire, parfois par une aiguille au centre du cadran principal. L'étendue est le plus souvent de 30, 45 ou 60 minutes pour le compteur des minutes et de 12 heures pour le compteur des heures, que certains chronographes ont en plus ; selon la manière dont son aiguille avance, un compteur est traînant, demi-instantané ou instantané."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph counter"@en,
+        "Compteur de chronographe"@fr ;
+    skos:related wav:chronograph-counter-hand,
+        wav:subdial ;
+    skos:scopeNote "The concept names the mechanism. The sub-dial on which it is usually displayed, which usage also calls a counter or a register, and the hand that moves over it each have their own concept: 'Sub-dial' and 'Chronograph counter hand'. In 'Two-register chronograph' and in 'Sub-dial layouts', the register is the sub-dial."@en,
+        "Le concept désigne le mécanisme. Le cadran auxiliaire sur lequel il s'affiche d'ordinaire, que l'usage appelle aussi « compteur », et l'aiguille qui s'y déplace ont chacun leur concept : « Cadran auxiliaire » et « Aiguille de compteur ». Dans « Chronographe à deux compteurs » et dans « Dispositions des compteurs », le mot désigne le cadran auxiliaire."@fr .
+
+wav:chronograph-counter-hand skos:prefLabel "Chronograph counter hand"@en,
+        "Aiguille de compteur"@fr ;
+    skos:related wav:chronograph-counter .
+
+wav:chronograph-mechanism skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:subdial skos:prefLabel "Sub-dial"@en,
+        "Cadran auxiliaire"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

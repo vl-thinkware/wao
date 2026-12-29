@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/responsibility-mark">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+    <skos:prefLabel xml:lang="en">Maker's mark</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poinçon de maître</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-markings">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fineness-mark"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/official-hallmark"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/responsibility-mark"/>
+    <skos:prefLabel xml:lang="en">Case markings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquages de la boîte</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Marks applied to the case, struck or engraved, that come from a rule or from a usage common to several houses. In this version they are those of precious metals. A value names what the mark is, not its design, its place on the case, the office that applied it or the person it identifies. The mark of one authority (the head of a Saint Bernard, the head of Helvetia) is not a value of this scheme: it is a kind of official hallmark, for an extension vocabulary. The common control mark, which the assay offices of the states of the Hallmarking Convention apply, is another kind of official hallmark and has no value of its own in this version. No value says that a case is marked with its origin, its water resistance or a metal that is not precious; the water resistance and the metal themselves are given by 'water resistance (m)' and 'case material'. The 'case marking' property takes its values from this scheme. Cumulative values: several can be found on the same case.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Marques apposées sur la boîte, par frappe ou par gravure, qui viennent d'une règle ou d'un usage commun à plusieurs maisons. Dans cette version, ce sont celles des métaux précieux. Une valeur nomme ce qu'est la marque, non son dessin, sa place sur la boîte, le bureau qui l'a apposée ou la personne qu'elle identifie. La marque d'une seule autorité (la tête de saint-bernard, la tête d'Helvetia) n'est pas une valeur de ce schéma : c'est une sorte de poinçon officiel, pour un vocabulaire d'extension. Le poinçon commun, qu'apposent les bureaux de contrôle des États de la Convention de Vienne, est une autre sorte de poinçon officiel et n'a pas de valeur propre dans cette version. Aucune valeur ne dit qu'une boîte porte la mention de son origine, de son étanchéité ou d'un métal qui n'est pas précieux ; l'étanchéité et le métal eux-mêmes se donnent par « étanchéité (m) » et « matériau de boîte ». La propriété « marquage de la boîte » y prend ses valeurs. Valeurs cumulatives : plusieurs peuvent se trouver sur une même boîte.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseMarking">
+    <rdfs:label xml:lang="en">case marking</rdfs:label>
+    <rdfs:label xml:lang="fr">marquage de la boîte</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fineness-mark">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+    <skos:prefLabel xml:lang="en">Fineness mark</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de titre</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/official-hallmark">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+    <skos:prefLabel xml:lang="en">Official hallmark</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Poinçon officiel</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

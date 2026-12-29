@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:guarded-case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case with crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-guard-shapes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown and pusher guard shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des épaulements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:square-crown-guards",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://revolutionwatch.com/square-crown-guard-submariner-reference-5512/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/fratellos-top-5-tudor-submariner-references-ever-produced/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2017/11/rolex-submariner-5512-steve-mcqueen/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "square crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "protège-couronne carrés"
+        },
+        {
+          "@language": "fr",
+          "@value": "épaulements carrés"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:guarded-case"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Case with crown guards whose guards are square-shaped, with sharp corners, on either side of the crown."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements dont les épaulements sont de forme carrée, aux angles vifs, de part et d'autre de la couronne."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Earliest Rolex Submariner 5512 (1959); earliest Tudor Submariner 7928."
+        },
+        {
+          "@language": "fr",
+          "@value": "Premières Rolex Submariner 5512 (1959) ; premières Tudor Submariner 7928."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-guard-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case with square crown guards"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte à épaulements carrés"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

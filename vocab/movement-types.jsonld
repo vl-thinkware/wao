@@ -1,0 +1,347 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:automatic-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tuning-fork-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tuning fork movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à diapason"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-types"
+      }
+    },
+    {
+      "@id": "wav:quartz-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-types"
+      }
+    },
+    {
+      "@id": "wav:electric-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electric movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement électrique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-types"
+      }
+    },
+    {
+      "@id": "wav:mechanical-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement mécanique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-types"
+      }
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wao:definingFacet",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining facet"
+        },
+        {
+          "@language": "fr",
+          "@value": "facette qui définit"
+        }
+      ]
+    },
+    {
+      "@id": "wav:automatic-quartz-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique à quartz"
+        }
+      ]
+    },
+    {
+      "@id": "wao:energySource",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "energy source"
+        },
+        {
+          "@language": "fr",
+          "@value": "source d'énergie"
+        }
+      ]
+    },
+    {
+      "@id": "wao:windingSystem",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "winding system"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-types",
+      "@type": "skos:ConceptScheme",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 273",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=273&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-technical-perspective-defining-and-understanding-hybrid-watches/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:electric-movement"
+        },
+        {
+          "@id": "wav:mechanical-movement"
+        },
+        {
+          "@id": "wav:quartz-movement"
+        },
+        {
+          "@id": "wav:tuning-fork-movement"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de mouvement"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies movements by the combination of their time base, their energy source and their winding system: mechanical movement (hand-wound, automatic), quartz movement (solar quartz, automatic quartz), tuning fork movement, electric movement. It is a derived classification: each type is defined by values of the 'Time bases', 'Energy sources' and 'Winding systems' schemes, given by the 'defining value' annotation; the type of a calibre is computed from its 'time base', 'energy source' and 'winding system' facets. The criteria are positive: a calibre whose facets are not sufficient for any type receives none, and this absence denies nothing. The display, analogue or digital, is no part of the type. The spring-driven movement regulated by a quartz crystal has no type here: apart from its house names, the press calls it a 'hybrid', a word also said of other constructions, and by the Berner dictionary of the automatic quartz movement. The 'movement type' property takes its values from this scheme. Cumulative values: a calibre may receive two kinds of one type, such as a quartz movement that has a solar cell and a generator."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les mouvements selon la combinaison de leur base de temps, de leur source d'énergie et de leur remontage : mouvement mécanique (à remontage manuel, automatique), mouvement à quartz (à quartz solaire, automatique à quartz), mouvement à diapason, mouvement électrique. C'est une classification dérivée : chaque type est défini par des valeurs des schémas « Bases de temps », « Sources d'énergie » et « Remontages », que donne l'annotation « valeur qui définit » ; le type d'un calibre se calcule à partir de ses facettes « base de temps », « source d'énergie » et « remontage ». Les critères sont positifs : un calibre dont les facettes ne suffisent pour aucun type n'en reçoit pas, et cette absence ne nie rien. L'affichage, analogique ou numérique, n'entre pas dans le type. Le mouvement à ressort régulé par un quartz n'y a pas de type : hors ses noms de maison, la presse le dit « hybride », mot qui se dit aussi d'autres constructions, et dans le Berner du mouvement automatique à quartz. La propriété « type de mouvement » y prend ses valeurs. Valeurs cumulatives : un calibre peut recevoir deux sortes d'un même type, comme un mouvement à quartz qui a une cellule solaire et une génératrice."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      },
+      "wao:definingFacet": [
+        {
+          "@id": "wao:energySource"
+        },
+        {
+          "@id": "wao:timeBase"
+        },
+        {
+          "@id": "wao:windingSystem"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:timeBase",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "time base"
+        },
+        {
+          "@language": "fr",
+          "@value": "base de temps"
+        }
+      ]
+    },
+    {
+      "@id": "wav:solar-quartz-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Solar quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz solaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hand-wound-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand-wound movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à remontage manuel"
+        }
+      ]
+    },
+    {
+      "@id": "wao:movementType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de mouvement"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:movement-types"
+      }
+    }
+  ]
+}

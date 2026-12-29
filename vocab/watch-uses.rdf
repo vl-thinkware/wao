@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-uses">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/aviation-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/diving-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/exploration-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/marine-navigation-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/medical-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/motor-racing-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/railway-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sailing-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/space-use"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/use-by-blind-people"/>
+    <skos:prefLabel xml:lang="en">Watch uses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Usages de la montre</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Use the watch is designed for, distinct from its style. The value names the use (diving, aviation, sailing); its definition describes the watch made for it, and its alternative labels, where it has any, name that watch. The use states what or whom the watch is intended for, not the device that answers it: that is stated by another facet (a scale, a complication, a display type). 'Military' is not a use: it is a matter of who commissioned the watch. 'Racing chronograph' is expressed by the complication (chronograph) and by the use (motor racing). The 'watch use' property takes its values from this scheme. Cumulative values: a watch may be designed for several uses.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Usage pour lequel la montre est conçue, distinct de son style. La valeur nomme l'usage (plongée, aviation, voile) ; sa définition décrit la montre faite pour lui, et ses libellés alternatifs, quand elle en a, nomment cette montre. L'usage dit à quoi ou à qui la montre est destinée, non le dispositif qui y répond : celui-ci se dit par une autre facette (une échelle, une complication, un type d'affichage). « Militaire » n'est pas un usage : c'est le fait d'un commanditaire. « Chronographe de course » se dit par la complication (chronographe) et par l'usage (course automobile). La propriété « usage de la montre » y prend ses valeurs. Valeurs cumulatives : une montre peut être conçue pour plusieurs usages.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aviation-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Aviation</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aviation</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sailing-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Sailing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Voile</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/medical-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Medical care</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Soins médicaux</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/use-by-blind-people">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Use by blind people</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Usage par les personnes aveugles</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/motor-racing-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Motor racing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Course automobile</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/marine-navigation-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Marine navigation</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Navigation maritime</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diving-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Diving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Plongée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exploration-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Exploration</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Exploration</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/railway-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Railway service</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Service ferroviaire</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/space-use">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Spaceflight</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Vol spatial</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#watchUse">
+    <rdfs:label xml:lang="en">watch use</rdfs:label>
+    <rdfs:label xml:lang="fr">usage de la montre</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

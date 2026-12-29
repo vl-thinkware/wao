@@ -1,0 +1,119 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:ComponentDesign rdfs:label "Component design"@en,
+        "Composant (type)"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:colour rdfs:label "colour"@en,
+        "couleur"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wao:decorationProcess rdfs:label "decoration process"@en,
+        "procédé de décoration"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wao:luminescentMaterial rdfs:label "luminescent material"@en,
+        "matière luminescente"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wao:material rdfs:label "material"@en,
+        "matériau"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wao:surfaceDecoration rdfs:label "surface decoration"@en,
+        "décor de surface"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wao:surfaceFinish rdfs:label "surface finish"@en,
+        "finition de surface"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wao:surfaceTreatment rdfs:label "surface treatment"@en,
+        "traitement de surface"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wav:aperture iso-thes:broaderPartitive wav:external-parts ;
+    skos:prefLabel "Aperture"@en,
+        "Guichet"@fr .
+
+wav:bracelet-or-strap iso-thes:broaderPartitive wav:external-parts ;
+    skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:case iso-thes:broaderPartitive wav:external-parts ;
+    skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:colours skos:prefLabel "Colours"@en,
+        "Couleurs"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wav:decoration-processes skos:prefLabel "Decoration processes"@en,
+        "Procédés de décoration"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wav:dial iso-thes:broaderPartitive wav:external-parts ;
+    skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:hand iso-thes:broaderPartitive wav:external-parts ;
+    skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+
+wav:scales-and-graduations iso-thes:broaderPartitive wav:external-parts ;
+    skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr .
+
+wav:shapes skos:prefLabel "Shapes"@en,
+        "Formes"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wav:surface-decorations skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wav:surface-finishes skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr ;
+    wao:aboutPart wav:external-parts .
+
+wav:surface-treatments skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr ;
+    wao:aboutPart wav:external-parts .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:external-parts a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1775" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1775&lang=fr> ;
+    iso-thes:broaderPartitive wav:watch ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "All the parts that surround the movement: the case, which houses and protects it, with its crystal and its controls; the dial and the hands, on which the time is read; and the bracelet or strap. The look of the watch, its materials and the type it belongs to depend on them."@en,
+        "Ensemble des pièces qui entourent le mouvement : la boîte, qui le loge et le protège, avec sa glace et ses organes de commande ; le cadran et les aiguilles, où se lit l'heure ; et le bracelet. L'aspect de la montre, ses matières et le genre auquel elle appartient en dépendent."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "External parts"@en,
+        "Habillage"@fr ;
+    skos:scopeNote "The Berner dictionary lists the crystal and the crown beside the case; here they are placed under the case, of which they are parts. The bracelet or strap, which the Berner definition does not name, is attached to the external parts."@en,
+        "Le Berner cite la glace et la couronne à côté de la boîte ; elles sont rangées ici sous la boîte, dont elles sont des parties. Le bracelet, que la définition du Berner ne nomme pas, est rattaché à l'habillage."@fr .
+

@@ -1,0 +1,183 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:perpetual-calendar",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième perpétuel"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:perpetual-calendar-cam"
+      }
+    },
+    {
+      "@id": "wav:perpetual-calendar-cam",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 535",
+        "Demande de brevet européen EP 1 818 738 A2, « Quantième perpétuel séculaire », publiée le 15 août 2007, § 0019 et 0020"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1818738NWA2/document.pdf"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/calendrier-perpetuel/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:cam"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:calendar-mechanism"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "fr",
+          "@value": "came calendrier perpétuel"
+        },
+        {
+          "@language": "fr",
+          "@value": "came de programmation du quantième perpétuel"
+        },
+        {
+          "@language": "fr",
+          "@value": "came des mois"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Cam that carries the programme of a perpetual calendar: its rim has one step for each month, whose depth tells the length of the month, and a follower riding on it governs the jump of the date at the end of months shorter than thirty-one days."
+        },
+        {
+          "@language": "fr",
+          "@value": "Came qui porte le programme d'un quantième perpétuel : son pourtour compte un échelon par mois, dont la profondeur dit la longueur du mois, et un palpeur qui le suit règle le saut du quantième à la fin des mois de moins de trente et un jours."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perpetual calendar cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came de quantième perpétuel"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A part peculiar to the perpetual calendar. In the construction that the Berner dictionary lists among the cams commonly found in complicated watches, it has forty-eight divisions, one for each month of the four-year cycle, and turns once in four years. Another construction uses a month cam with twelve steps, which turns once a year, and a satellite cam for the month of February, which advances a quarter of a turn each year."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce propre au quantième perpétuel. Dans la construction que le Berner compte parmi les cames courantes des montres à complication, elle a quarante-huit divisions, une par mois du cycle de quatre ans, et fait un tour en quatre ans. Une autre construction emploie une came des mois de douze échelons, qui fait un tour par an, et une came satellite pour le mois de février, qui avance d'un quart de tour par an."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:cam",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:calendar-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de quantième"
+        }
+      ]
+    }
+  ]
+}

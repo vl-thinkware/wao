@@ -1,0 +1,131 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:supplied-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Supplied movement under the brand's own number"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement fourni sous numéro de la marque"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:unbranded-calibre"
+      }
+    },
+    {
+      "@id": "wav:derivation-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:unbranded-calibre"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Derivation types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de dérivation"
+        }
+      ]
+    },
+    {
+      "@id": "wav:unbranded-calibre",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://thewatchology.com/articles/seiko/seiko-nh35-nh36-movement-explained/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A derivation in which the maker of a calibre that it fits to its own watches, or a company of its group, sells to other brands a version of it that carries not its brand but a separate number, given by the seller, with minor differences at most."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dérivation dans laquelle le fabricant d'un calibre qu'il monte dans ses propres montres, ou une société de son groupe, en vend à d'autres marques une version qui porte non sa marque mais un numéro distinct, donné par le vendeur, avec au plus des différences mineures."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "The calibre that Seiko fits to its own watches as the 4R35 is supplied to third parties as the NH35 (Fratello)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le calibre que Seiko monte dans ses montres sous le nom 4R35 est fourni aux tiers sous le nom NH35 (Fratello)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:derivation-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Unbranded version sold to other brands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Version sans marque vendue à d'autres marques"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:supplied-movement"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In a supplied movement under the brand's own number, the buyer gives the number. The source is the calibre that the maker fits to its own watches, the derived calibre the one sold to other brands, whichever came first."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans un mouvement fourni sous numéro de la marque, c'est l'acheteur qui donne le numéro. La source est le calibre que le fabricant monte dans ses propres montres, le calibre dérivé celui qui est vendu à d'autres marques, quel que soit le premier apparu."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:derivation-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

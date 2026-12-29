@@ -1,0 +1,196 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:jumping-hour",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jumping hour"
+        },
+        {
+          "@language": "fr",
+          "@value": "Heure sautante"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:star-wheel"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complication-mechanisms",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complication mechanisms"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanismes de complication"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des jours"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:star-wheel"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:month-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des mois"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:star-wheel"
+      }
+    },
+    {
+      "@id": "wav:star-wheel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1434",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1434&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1434&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:complication-mechanisms"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "day-star"
+        },
+        {
+          "@language": "en",
+          "@value": "hour-star"
+        },
+        {
+          "@language": "en",
+          "@value": "month-star"
+        },
+        {
+          "@language": "en",
+          "@value": "star"
+        },
+        {
+          "@language": "fr",
+          "@value": "étoile des heures"
+        },
+        {
+          "@language": "fr",
+          "@value": "étoile des jours"
+        },
+        {
+          "@language": "fr",
+          "@value": "étoile des mois"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Wheel that stands still between two jumps: a jumper with its spring holds it by its pointed teeth until a finger or a pin moves it on by one tooth. Its main use is in calendar mechanisms, where it carries the discs of the date, the day, the month or the moon phase; jumping-hour watches use it too."
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue qui reste immobile entre deux sauts : un sautoir à ressort la retient par ses dents pointues jusqu'à ce qu'un doigt ou une goupille la fasse avancer d'une dent. On la trouve avant tout dans les quantièmes, où elle porte les disques de la date, du jour, du mois ou de la phase de lune, mais aussi dans les montres à heures sautantes."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Star wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Étoile"
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

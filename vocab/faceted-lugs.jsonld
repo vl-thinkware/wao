@@ -1,0 +1,118 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:faceted-lugs"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:faceted-lugs",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1468",
+        "Berner, éd. FH, entrée 852"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1468&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=852&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/angelus-chronographe-telemetre-monopusher-37mm-calibre-a5000-vintage-inspired-review/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/tag-heuer-carrera-chronosprint-x-porsche-rallye-black-dial-chronograph-2025-video-review-price/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/eterna-1948-legacy-la-saga-du-best-seller-originel-continue/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/lange-finally-makes-a-steel-watch-the-a-lange-sohne-odysseus/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/patek-philippe-calatrava-8-day-ref-5328g-review/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2018/08/joseph-bonnie-omega-constellation/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "cornes facettées"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Lugs cut into crisp flat planes whose edges catch the light."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes taillées en plans nets dont les arêtes accrochent la lumière."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:lug-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Faceted lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes à facettes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:lug-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

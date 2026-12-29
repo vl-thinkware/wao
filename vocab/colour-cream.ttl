@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:colour-cream a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/grand-seiko-elegance-manual-sbgw301-ivory-cream-dial-hand-wound-calibre-9s64-specs-price/>,
+        <https://wornandwound.com/review/review-grand-seiko-elegance-gmt-ref-sbgm221/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "ivory"@en,
+        "ivoire"@fr ;
+    skos:definition "Warm, slightly yellow white."@en,
+        "Blanc chaud, légèrement jaune."@fr ;
+    skos:inScheme wav:colours ;
+    skos:prefLabel "Cream"@en,
+        "Crème"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colours skos:hasTopConcept wav:colour-cream ;
+    skos:prefLabel "Colours"@en,
+        "Couleurs"@fr .
+

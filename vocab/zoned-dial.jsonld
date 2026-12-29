@@ -1,0 +1,92 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:zoned-dial",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 3527",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3527&lang=fr"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "zoned dial"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Dial decorated with a ring whose colour or finish is not that of the rest."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran décoré d'un anneau dont la couleur ou l'aspect n'est pas celui du reste."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial with zones"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran à zones"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:dial-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:zoned-dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

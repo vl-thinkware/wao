@@ -1,0 +1,205 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:luminescent-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Luminescent materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières luminescentes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:super-luminova",
+      "skos:broader": {
+        "@id": "wav:photoluminescent-pigments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super-LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "Super-LumiNova"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:luminova",
+      "skos:broader": {
+        "@id": "wav:photoluminescent-pigments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "LumiNova"
+        }
+      ]
+    },
+    {
+      "@id": "wav:photoluminescent-pigments",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2042",
+        "Berner, éd. FH, entrée 2550",
+        "Berner, éd. FH, entrée 3182",
+        "ISO 17514:2024, Instruments de mesure du temps — Dépôts photoluminescents — Méthodes d'essais et exigences, aperçu public, introduction et § 3.1"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://cdn.standards.iteh.ai/samples/78645/d3c47672ed764832a22e9dd6774e943e/ISO-17514-2024.pdf"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2042&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2550&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3182&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/luminous/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-watch-face-lume/"
+        },
+        {
+          "@id": "https://www.bfs.de/EN/topics/ion/daily-life/watches/watches_node.html"
+        },
+        {
+          "@id": "https://www.montres-passion.fr/quelle-difference-entre-radium-tritium-et-super-luminova/"
+        },
+        {
+          "@id": "https://www.nemoto.co.jp/wp-content/uploads/2021/09/pamphlet_en.pdf"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "phosphorescent pigments"
+        },
+        {
+          "@language": "fr",
+          "@value": "matières photoluminescentes"
+        },
+        {
+          "@language": "fr",
+          "@value": "pigments phosphorescents"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:luminescent-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Non-radioactive pigments that store the natural or artificial light they receive and give it back slowly in the dark; their glow fades within a few hours, and the cycle can be repeated indefinitely. Today's are based on strontium aluminate."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pigments non radioactifs qui emmagasinent la lumière reçue, naturelle ou artificielle, et la restituent lentement dans l'obscurité ; leur éclat s'estompe en quelques heures, et le cycle se répète indéfiniment. Ceux d'aujourd'hui sont à base d'aluminate de strontium."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Seiko's LumiBrite (Revolution)."
+        },
+        {
+          "@language": "fr",
+          "@value": "LumiBrite de Seiko (Revolution)."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to Nemoto's brochure, LumiNova, developed in 1993, glows ten times brighter and ten times longer than conventional phosphorescent pigments; the same brochure also describes pigments of copper-doped zinc sulphide. Strontium aluminate is given by the Berner dictionary and by the German Federal Office for Radiation Protection."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon la brochure de Nemoto, le LumiNova, mis au point en 1993, luit dix fois plus fort et dix fois plus longtemps que les pigments phosphorescents classiques ; la même brochure décrit par ailleurs des pigments de sulfure de zinc dopé au cuivre. L'aluminate de strontium est donné par le Berner et par l'Office fédéral allemand de radioprotection."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Photoluminescent pigments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pigments photoluminescents"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The generic term for pigments known under a trade name (LumiNova, Super-LumiNova) and for names peculiar to one house. Radioluminescent materials (radium, tritium and promethium paints, tritium gas tubes) are not covered. ISO 17514:2024 calls 'photoluminescent deposit' the composite of photoluminescent pigment and binder that is applied to a support."
+        },
+        {
+          "@language": "fr",
+          "@value": "Générique des pigments connus sous un nom commercial (LumiNova, Super-LumiNova) et des appellations propres à une maison. Les matières radioluminescentes (peintures au radium, au tritium, au prométhium, tubes de tritium gazeux) n'en relèvent pas. L'ISO 17514:2024 appelle « dépôt photoluminescent » le composite fait de pigment photoluminescent et de liant qu'on applique sur un support."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

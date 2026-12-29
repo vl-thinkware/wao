@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bridge">
+    <skos:prefLabel xml:lang="en">Bridge</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pont</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/three-quarter-plate">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2686</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 524</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2686&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=524&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://fr.worldtempus.com/article/top-5/top-5-cap-sur-lhorlogerie-allemande-83010.html"/>
+    <dcterms:source rdf:resource="https://lenouveaureveil.com/glashutte-original-sixties-chronograph-annual-edition-2026/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/glossary/"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2013/08/lange-and-the-hallmarks-of-german-watchmaking-explaining-their-background-and-history.html"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/bridge"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">calibre trois-quarts platine</skos:altLabel>
+    <skos:altLabel xml:lang="fr">pont trois-quarts</skos:altLabel>
+    <skos:definition xml:lang="en">A large bridge that carries all the wheels of the going train, barrel and fourth wheel included, but neither the escape wheel nor the balance, which stay separate; it covers about three quarters of the movement.</skos:definition>
+    <skos:definition xml:lang="fr">Grand pont qui porte tous les mobiles du rouage, barillet et roue de seconde compris, mais ni la roue d'échappement ni le balancier, qui restent à part ; il couvre environ les trois quarts du mouvement.</skos:definition>
+    <skos:example xml:lang="en">Movements by A. Lange &amp; Söhne, with a three-quarter plate in untreated German silver.</skos:example>
+    <skos:example xml:lang="fr">Mouvements d'A. Lange &amp; Söhne, à platine trois-quarts en maillechort non traité.</skos:example>
+    <skos:historyNote xml:lang="en">According to Watches by SJX, it derives from the full-plate construction and was taken from English watchmaking by Ferdinand Adolph Lange, in Glashütte, in the nineteenth century.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon Watches by SJX, elle dérive de la construction à pleine platine et a été reprise de l'horlogerie anglaise par Ferdinand Adolph Lange, à Glashütte, au XIXe siècle.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-architectures"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Three-quarter plate</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Platine trois-quarts</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Names both a movement architecture and the part itself, the bridge, whose material can be stated.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Désigne à la fois une architecture de mouvement et la pièce elle-même, le pont, dont on peut dire la matière.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-architectures"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-frame-constructions">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/three-quarter-plate"/>
+    <skos:prefLabel xml:lang="en">Construction of the frame: full plate, three-quarter plate or bridges</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Construction du bâti : pleine platine, platine trois-quarts ou ponts</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-architectures">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/three-quarter-plate"/>
+    <skos:prefLabel xml:lang="en">Movement architectures</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Architectures de mouvement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

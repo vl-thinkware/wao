@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:stainless-steel skos:broader wav:steel ;
+    skos:prefLabel "Stainless steel"@en,
+        "Acier inoxydable"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:metals skos:prefLabel "Metals"@en,
+        "Métaux"@fr .
+
+wav:steel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 20" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=20&lang=fr>,
+        <https://timeandtidewatches.com/watch-stainless-steel-grades-explained/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:metals ;
+    skos:definition "An alloy of iron with a little carbon, whose grades differ in what is added to them and in how they are treated. Those of cases and bracelets are essentially stainless; in the movement, steel is used for screws, pinions and springs."@en,
+        "Alliage de fer et d'un peu de carbone, dont les nuances diffèrent par ce qu'on y ajoute et par la façon de les traiter. Celles des boîtes et des bracelets sont pour l'essentiel inoxydables ; dans le mouvement, on fait en acier des vis, des pignons et des ressorts."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Steel"@en,
+        "Acier"@fr .
+

@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:capacitive-pushers a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 2714",
+        "Berner, éd. FH, entrée 3212",
+        "Berner, éd. FH, entrée 3315" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2714&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3212&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3315&lang=fr>,
+        <https://patents.google.com/patent/EP1207439B1/fr>,
+        <https://patents.google.com/patent/US6868046B2/en> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "capacitive buttons"@en,
+        "touch controls"@en,
+        "touch keys"@en,
+        "commandes tactiles"@fr,
+        "poussoirs capacitifs"@fr,
+        "touches à effleurement"@fr ;
+    skos:definition "Sensors that do the work of pushers without anything moving. Each has its electrode behind the crystal or behind a part of the middle that does not conduct; a finger laid over it plays the part of the other electrode, and the sensor responds to the resulting change in electrical capacitance."@en,
+        "Capteurs qui font l'office de poussoirs sans que rien ne bouge. Chacun a son électrode derrière la glace ou derrière une partie de la carrure qui ne conduit pas ; le doigt qu'on pose en face joue le rôle de l'autre électrode, et le capteur réagit à la variation de capacité électrique qui en résulte."@fr ;
+    skos:example "Omega Sensor (1980), whose functions are programmed by an electronic touch key, or capacitive sensor (Berner dictionary)."@en,
+        "Omega Sensor (1980), dont les fonctions se programment par une touche électronique à effleurement, ou capteur capacitif (Berner)."@fr ;
+    skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Capacitive keys"@en,
+        "Touches capacitives"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pusher-types skos:hasTopConcept wav:capacitive-pushers ;
+    skos:prefLabel "Pusher types"@en,
+        "Types de poussoirs"@fr .
+

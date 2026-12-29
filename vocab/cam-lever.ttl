@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:cam-lever a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2314",
+        "Berner, éd. FH, entrée 535" ;
+    dcterms:source <https://archive.horlogerie-suisse.com/Complications/Chap12.htm>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2314&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr>,
+        <https://horopedia.org/fr/mesure-temps-courts/>,
+        <https://monochrome-watches.com/valjoux-7750-chronograph-history-50-years-technical-explanation-evolution-clones-in-depth-review/>,
+        <https://revolutionwatch.com/pocket-guide-column-cam-wheel-chronographs/> ;
+    iso-thes:broaderGeneric wav:chronograph-control ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "cam system"@en,
+        "cam-lever"@en,
+        "commande par came"@fr ;
+    skos:definition "A chronograph control without a column wheel: a cam with several positions, moved by the pushers, works the levers. Its parts can be stamped, which makes it simpler to manufacture than the column wheel."@en,
+        "Commande de chronographe sans roue à colonnes : une came à plusieurs positions, déplacée par les poussoirs, actionne les leviers. Ses pièces peuvent être découpées, ce qui la rend plus simple à fabriquer que la roue à colonnes."@fr ;
+    skos:example "Valjoux 7750 (Revolution)."@en,
+        "Valjoux 7750 (Revolution)."@fr ;
+    skos:inScheme wav:chronograph-controls,
+        wav:watch-parts ;
+    skos:prefLabel "Cam-and-lever system"@en,
+        "Navette"@fr ;
+    skos:topConceptOf wav:chronograph-controls .
+
+wav:chronograph-control skos:prefLabel "Chronograph control"@en,
+        "Commande du chronographe"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:chronograph-controls skos:hasTopConcept wav:cam-lever ;
+    skos:prefLabel "Chronograph controls"@en,
+        "Commandes de chronographe"@fr .
+

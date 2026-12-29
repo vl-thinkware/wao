@@ -1,0 +1,75 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:crystalShape rdfs:label "crystal shape"@en,
+        "forme de la glace"@fr ;
+    wao:valueScheme wav:crystal-shapes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:double-domed-crystal skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Double-domed crystal"@en,
+        "Glace double bombée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bevelled-crystal skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Bevelled crystal"@en,
+        "Glace à biseau"@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+
+wav:box-crystal skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Box crystal"@en,
+        "Glace « glassbox »"@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+
+wav:cheve-crystal skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Chevé crystal"@en,
+        "Glace chevée"@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+
+wav:concave-crystal skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Concave crystal"@en,
+        "Glace concave"@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+
+wav:crystal skos:prefLabel "Crystal"@en,
+        "Glace"@fr .
+
+wav:domed-crystal skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Domed crystal"@en,
+        "Glace bombée"@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+
+wav:flat-crystal skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Flat crystal"@en,
+        "Glace plate"@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+
+wav:crystal-shapes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bevelled-crystal,
+        wav:box-crystal,
+        wav:cheve-crystal,
+        wav:concave-crystal,
+        wav:domed-crystal,
+        wav:flat-crystal ;
+    skos:prefLabel "Crystal shapes"@en,
+        "Formes de glace"@fr ;
+    skos:scopeNote "Classifies crystals by their profile: flat, domed (including double-domed), box, chevé, concave, and by the working of their edge (bevelled). The degree of doming is not distinguished: a highly domed crystal remains a domed crystal. The box crystal is defined by its side, which stands above the bezel as a wall, the chevé crystal by its rounded edge; how far the two overlap is not settled. The material of the crystal is given by the 'crystal material' property; its treatments belong to the 'Crystal treatments' scheme. The 'crystal shape' property takes its values from this scheme. Mixed reading: a profile and a bevelled edge may apply to the same crystal; flat and domed exclude each other. The box crystal and the chevé crystal, defined by their side or their edge, exclude neither."@en,
+        "Classe les glaces selon leur profil : plate, bombée (dont double bombée), « glassbox », chevée, concave, et selon le travail de leur bord (à biseau). Le degré du bombé n'est pas distingué : une glace très bombée reste une glace bombée. La glace « glassbox » se définit par son flanc dressé au-dessus de la lunette, la glace chevée par son bord arrondi ; jusqu'où les deux se recouvrent n'est pas établi. La matière de la glace se dit par la propriété « matière de la glace », ses traitements relèvent du schéma « Traitements de glace ». La propriété « forme de la glace » y prend ses valeurs. Lecture mixte : un profil et un bord biseauté peuvent se dire de la même glace ; plate et bombée s'excluent. La glace « glassbox » et la glace chevée, définies par leur flanc ou leur bord, n'excluent ni l'une ni l'autre."@fr ;
+    wao:aboutPart wav:crystal .
+

@@ -1,0 +1,134 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:marker-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:baton-markers"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour-marker types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'index"
+        }
+      ]
+    },
+    {
+      "@id": "wav:baton-markers",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1799",
+        "Berner, éd. FH, entrée 325"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=325&lang=fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/"
+        },
+        {
+          "@id": "https://wornandwound.com/review/affordable-vintage-citizen-52-0110/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "bar markers"
+        },
+        {
+          "@language": "en",
+          "@value": "rectangular indices"
+        },
+        {
+          "@language": "en",
+          "@value": "stick markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "chiffres bâtons"
+        },
+        {
+          "@language": "fr",
+          "@value": "index rectangulaires"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Markers shaped as a thick straight bar pointing to the centre of the dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Index en forme de trait épais et droit, dirigé vers le centre du cadran."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Baton markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index bâtons"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Markers described as rectangular are baton markers when the marker is an elongated bar pointing to the centre; a square marker is not one."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les index dits rectangulaires sont des index bâtons quand l'index est un trait allongé dirigé vers le centre ; un index carré n'en est pas un."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

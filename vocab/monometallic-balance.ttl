@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-balance-constructions skos:member wav:monometallic-balance ;
+    skos:prefLabel "Construction of the balance: monometallic or bimetallic"@en,
+        "Construction du balancier : monométallique ou bimétallique"@fr .
+
+wav:monometallic-balance-with-screws skos:broader wav:monometallic-balance ;
+    skos:prefLabel "Monometallic balance with screws"@en,
+        "Balancier monométallique à vis"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:balance-types skos:hasTopConcept wav:monometallic-balance ;
+    skos:prefLabel "Balance types"@en,
+        "Types de balancier"@fr .
+
+wav:monometallic-balance a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 264",
+        "Berner, éd. FH, entrée 298",
+        "Berner, éd. FH, entrée 37",
+        "Berner, éd. FH, entrée 759",
+        "Britten, The Watch & Clock Makers' Handbook, 1896, p. 91" ;
+    dcterms:source <https://archive.org/details/watchclockmaker01britgoog>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=264&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=37&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=759&lang=fr>,
+        <https://en.worldtempus.com/article/breguet-tradition-fusee-tourbillon-silicon-balance-spring-7435.html>,
+        <https://www.vintagewatchstraps.com/temperatureeffects.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "An uncut balance whose rim and arms are of a single metal or alloy (brass, German silver, a beryllium alloy, titanium)."@en,
+        "Balancier non coupé, dont la serge et les bras sont d'un seul métal ou alliage (laiton, maillechort, alliage au béryllium, titane)."@fr ;
+    skos:inScheme wav:balance-types ;
+    skos:prefLabel "Monometallic balance"@en,
+        "Balancier monométallique"@fr ;
+    skos:scopeNote "The screws, masses or small bimetallic blades (affixes) fitted to it may be of other metals. The Berner dictionary (entry 298) pairs it with a self-compensating balance spring, which makes compensation by the balance unnecessary. That is the usual pairing, but a plain brass balance with a steel balance spring, without compensation, is a monometallic balance too. The material of the balance is stated separately."@en,
+        "Les vis, les masses ou les petites lames bimétalliques (affixes) qu'il porte peuvent être d'autres métaux. Le Berner (entrée 298) l'associe à un spiral autocompensateur, qui rend inutile la compensation par le balancier. C'est l'association ordinaire, mais un simple balancier de laiton à spiral d'acier, sans compensation, est aussi un balancier monométallique. La matière du balancier se dit à part."@fr ;
+    skos:topConceptOf wav:balance-types .
+

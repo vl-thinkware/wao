@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:open-face-case a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3043",
+        "Berner, éd. FH, entrée 397" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr>,
+        <https://monochrome-watches.com/opinion-is-there-still-a-place-for-pocket-watches-in-the-21st-century/> ;
+    iso-thes:broaderGeneric wav:pocket-watch-case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Lépine case"@en ;
+    skos:definition "Pocket-watch case with no cover over the dial, its crown at twelve o'clock, so that the winding stem lines up with the twelve of the dial; its thickness is kept to a minimum, and its bezel leaves a wide opening."@en,
+        "Boîte de montre de poche sans couvercle sur le cadran, dont la couronne est à 12 h, si bien que la tige de remontoir s'aligne sur le midi du cadran ; son épaisseur est réduite au minimum, et sa lunette laisse une large ouverture."@fr ;
+    skos:inScheme wav:case-openings,
+        wav:watch-parts ;
+    skos:prefLabel "Open-face case"@en,
+        "Boîte lépine"@fr ;
+    skos:scopeNote "Said of the case as a part and of the way the case opens. Not to be confused with the Lépine calibre, in which it is the small seconds that lines up with the stem."@en,
+        "Se dit de la boîte comme pièce et de la manière dont la boîte s'ouvre. À distinguer du calibre lépine, où c'est la petite seconde qui est alignée avec la tige."@fr ;
+    skos:topConceptOf wav:case-openings .
+
+wav:pocket-watch-case skos:prefLabel "Pocket-watch case"@en,
+        "Boîte de montre de poche"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:case-openings skos:hasTopConcept wav:open-face-case ;
+    skos:prefLabel "Case openings"@en,
+        "Ouvertures de boîte"@fr .
+

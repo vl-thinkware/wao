@@ -1,0 +1,266 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:energySource",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "energy source"
+        },
+        {
+          "@language": "fr",
+          "@value": "source d'énergie"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:motor-organ"
+      }
+    },
+    {
+      "@id": "wav:fusee",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:motor-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fusee"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fusée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:energy-sources",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Energy sources"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sources d'énergie"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:motor-organ"
+      }
+    },
+    {
+      "@id": "wav:barrel",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:motor-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barrel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barillet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:solar-cell",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:motor-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Solar cell"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cellule solaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:generator",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:motor-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Generator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Génératrice"
+        }
+      ]
+    },
+    {
+      "@id": "wav:motor-organ",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2414",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/organe-moteur/"
+        },
+        {
+          "@id": "https://horopedia.org/watch-movement/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "power source"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The part of the movement that supplies its energy. In a given watch it brings together the organs that produce, store or even out that energy, which are its parts: the barrel with its mainspring, and the fusee where there is one, in a mechanical watch; the battery or accumulator, with the solar cell or generator that charges it, in an electronic watch (the weight in a clock)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Partie du mouvement qui lui fournit son énergie. Dans une montre donnée, elle réunit les organes qui produisent, emmagasinent ou régularisent cette énergie, et qui en sont des parties : le barillet avec son ressort, et la fusée s'il y en a une, dans une montre mécanique ; la pile ou l'accumulateur, avec la cellule solaire ou la génératrice qui le charge, dans une montre électronique (le poids dans une horloge)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motor organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe moteur"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary (entry 2414) lists the weight, the barrel, the cell and the battery as so many motor organs. The thesaurus files them as parts, not as kinds, because the motor organ of one watch may bring several together: a solar cell and an accumulator, a generator and an accumulator."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner (entrée 2414) énumère le poids, le barillet, la pile et la batterie comme autant d'organes moteurs. Le thésaurus les range en parties, et non en sortes, parce que l'organe moteur d'une montre peut en réunir plusieurs : une cellule solaire et un accumulateur, une génératrice et un accumulateur."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:battery",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:motor-organ"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Battery or accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile ou accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "wao:powerReserveHours",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "power reserve (h)"
+        },
+        {
+          "@language": "fr",
+          "@value": "réserve de marche (h)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:motor-organ"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

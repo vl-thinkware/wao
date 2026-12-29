@@ -1,0 +1,66 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:lugWidthMm rdfs:label "strap attachment width (mm)"@en,
+        "largeur d'attache du bracelet (mm)"@fr ;
+    wao:aboutPart wav:strap-attachment .
+
+wao:strapAttachment rdfs:label "strap attachment"@en,
+        "attache du bracelet"@fr ;
+    wao:aboutPart wav:strap-attachment .
+
+wav:strap-attachments skos:prefLabel "Strap attachments"@en,
+        "Attaches du bracelet"@fr ;
+    wao:aboutPart wav:strap-attachment .
+
+wav:strap-bars iso-thes:broaderPartitive wav:strap-attachment ;
+    skos:prefLabel "Strap bars"@en,
+        "Barrettes"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-or-strap skos:prefLabel "Bracelet or strap"@en,
+        "Bracelet"@fr .
+
+wav:case skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:lug skos:prefLabel "Lug"@en,
+        "Corne"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:strap-attachment a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 252",
+        "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=252&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr> ;
+    iso-thes:broaderPartitive wav:case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "attache"@fr ;
+    skos:definition "The means by which the strap or bracelet is joined to the case: lugs taking spring bars, wire lugs, fixed bars, or attachments integrated into the middle."@en,
+        "Moyen par lequel le bracelet est relié à la boîte : cornes recevant des barrettes à ressort, anses à fil, barrettes fixes, ou attaches intégrées à la carrure."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Strap attachment"@en,
+        "Attache du bracelet"@fr ;
+    skos:related wav:bracelet-or-strap,
+        wav:lug ;
+    skos:scopeNote "The attachment is placed under the case, not under the middle: the bars, placed under it, are added parts, which can mostly be removed and are no part of the middle. The lugs, to which the Berner dictionary refers for the attachment, stay under the middle, with which they are one; an associative link relates them to the attachment. The ways of attaching the strap are stated by the 'Strap attachments' scheme."@en,
+        "L'attache est rangée sous la boîte, non sous la carrure : les barrettes, rangées sous elle, sont des pièces rapportées, qui se retirent pour la plupart et ne font pas partie de la carrure. Les cornes et les anses, auxquelles le Berner renvoie pour l'attache, restent rangées sous la carrure, avec laquelle elles font corps ; un lien associatif les relie à l'attache. Les manières d'attacher le bracelet se disent par le schéma « Attaches du bracelet »."@fr .
+

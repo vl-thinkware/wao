@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:satin-finish skos:prefLabel "Satin finish"@en,
+        "Satiné"@fr .
+
+wav:snailing skos:prefLabel "Snailing"@en,
+        "Colimaçonnage"@fr ;
+    skos:related wav:sunburst-finish .
+
+wav:sunburst-finish a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3031" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=fr>,
+        <https://horopedia.org/fr/abecedaire-horloger/>,
+        <https://horopedia.org/fr/soleillage/>,
+        <https://monochrome-watches.com/introducing-iwc-pilots-watch-chronograph-edition-racing-green-iw377726-price/>,
+        <https://monochrome-watches.com/klo-co-alpesailer-hands-on/>,
+        <https://passion-horlogere.com/baume-mercier-clifton-club/>,
+        <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html>,
+        <https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing>,
+        <https://www.patek.com/fr/manufacture/artisans-du-temps/finitions-manuelles>,
+        <https://www.universalgeneve.com/fr-fr/watches/polerouter/the-polerouter-date/UGPO002/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "sunburst"@en,
+        "sunray brushed"@en,
+        "sunray finish"@en,
+        "satinage soleil"@fr,
+        "soleillage"@fr,
+        "soleillé"@fr ;
+    skos:broader wav:satin-finish ;
+    skos:definition "Satin finish whose fine straight lines radiate from the centre of the surface: light draws on it bright beams that turn with the viewing angle."@en,
+        "Satiné dont les traits fins et droits rayonnent depuis le centre de la surface : la lumière y forme des faisceaux clairs qui tournent avec l'angle de vue."@fr ;
+    skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Sunburst finish"@en,
+        "Satiné soleil"@fr ;
+    skos:related wav:snailing ;
+    skos:scopeNote "Common on dials, where it usually goes with a galvanic deposit or a coloured coating; it is also found on oscillating weights and bridges. Distinct from snailing, whose rays are curved, and from a guilloché of radiating grooves, which is a cut decoration."@en,
+        "Fréquent sur les cadrans, où il s'associe d'ordinaire à un dépôt galvanique ou à un revêtement coloré ; il se rencontre aussi sur des masses oscillantes et des ponts. À distinguer du colimaçonnage, dont les rayons sont arqués, et d'un guilloché à sillons rayonnants, qui est un décor taillé."@fr .
+
+wav:surface-finishes skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr .
+

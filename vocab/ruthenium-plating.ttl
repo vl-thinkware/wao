@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:ruthenium-plating a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3009" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3009&lang=fr>,
+        <https://magmontres.fr/fp-journe-chronometre-a-resonance/>,
+        <https://magmontres.fr/fp-journe-tourbillon-souverain/>,
+        <https://monochrome-watches.com/schwarz-etienne-1902-petite-seconde-heure-doree-black-dlc-titanium-review-price/>,
+        <https://sellita.ch/images/documents/Catalogue2024_FR.pdf> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "ruthenium plating"@en,
+        "traitement ruthénium"@fr,
+        "traité au ruthénium"@fr ;
+    skos:definition "Electroplated with ruthenium, a platinum-group metal, silvery grey in colour."@en,
+        "Recouvert par voie galvanique de ruthénium, un métal du groupe du platine, d'un gris argenté."@fr ;
+    skos:editorialNote "The French label is composed on the pattern of « nickelé » and « rhodié »: it was read in no source. The pages read say « traité au ruthénium », « recouvert de ruthénium » (Magmontres) and « ruthénium anthracite » (Sellita)."@en,
+        "Le libellé français est composé sur le modèle de « nickelé » et de « rhodié » : il n'a été lu dans aucune source. Les pages lues disent « traité au ruthénium », « recouvert de ruthénium » (Magmontres) et « ruthénium anthracite » (Sellita)."@fr ;
+    skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Ruthenium-plated"@en,
+        "Ruthénié"@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:surface-treatments skos:hasTopConcept wav:ruthenium-plating ;
+    skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr .
+

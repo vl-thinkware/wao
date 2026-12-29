@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:caseback-fixings",
+      "skos:hasTopConcept": {
+        "@id": "wav:bayonet-caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback fixings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fixations du fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:compressor-caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super Compressor caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond Super Compressor"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bayonet-caseback"
+      }
+    },
+    {
+      "@id": "wav:bayonet-caseback",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 69",
+      "dcterms:source": [
+        {
+          "@id": "https://businessmontres.com/article/septmontres-chic-sportives-gphg2024-jacquespons-businessmontres-gragorypons-oris-parmigianifleurier-sherpa-singerreimagined-tagheuer-tudor-zenith"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=69&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/introducing-new-sherpa-ultradive-moon-and-ultradive-sun-compressor-dive-watches-specs-price/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/EP2874022A1/fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Back locked by a short turn: pins on one of the two parts engage in notches of the other, as on a lens mount."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond verrouillé par une courte rotation : des ergots portés par l'une des deux pièces s'engagent dans des encoches de l'autre, comme sur une monture d'objectif."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Enicar's Super Compressor cases, whose back is bayonet-mounted instead of threaded (Monochrome)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîtes Super Compressor d'Enicar, dont le fond se monte à baïonnette au lieu de se visser (Monochrome)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:caseback-fixings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bayonet caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à baïonnette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:caseback-fixings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

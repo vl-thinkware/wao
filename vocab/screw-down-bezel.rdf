@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-bezel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/lunette/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/iwc-schaffhausen-devoile-lingenieur-automatic-35/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/la-saga-rolex-le-boitier-oyster/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/90-years-of-the-oyster-the-indomitable-crown/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/on-the-case/"/>
+    <dcterms:source rdf:resource="https://www.ablogtowatch.com/first-rolex-oyster-watch-1926/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/fixed-bezel"/>
+    <skos:definition xml:lang="en">Threaded fixed bezel that itself screws onto the middle like the lid of a jar, with no separate screws.</skos:definition>
+    <skos:definition xml:lang="fr">Lunette fixe filetée, qui se visse elle-même sur la carrure à la manière d'un couvercle de bocal, sans vis rapportées.</skos:definition>
+    <skos:example xml:lang="en">Rolex Oyster case (1926), whose bezel, back and crown screw down; according to Revolution, the flutes of the bezel allowed it to be screwed onto the middle with a special tool, and Oyster bezels are no longer screwed on today.</skos:example>
+    <skos:example xml:lang="fr">Boîte Oyster de Rolex (1926), dont la lunette, le fond et la couronne se vissent ; selon Revolution, les cannelures de la lunette permettaient de la visser sur la carrure avec un outil spécial, et les lunettes Oyster ne sont plus vissées aujourd'hui.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
+    <skos:prefLabel xml:lang="en">Screw-down bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette vissée</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/exposed-screw-bezel"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/fluted-bezel"/>
+    <skos:scopeNote xml:lang="en">The Berner dictionary counts screwing, with snapping and hinging, among the ways of fitting the bezel and the back of a case. Distinct from the bezel with exposed screws, held by screws whose heads show on its face; a bezel held by hidden screws, driven in from under the middle, falls under neither value. In French, « lunette vissée » is also said of a bezel held by screws: Passion Horlogère writes it of an IWC Ingenieur whose five screws are visible, which falls under 'Bezel with exposed screws'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner compte le vissage, avec le cran et la charnière, parmi les manières d'ajuster la lunette et le fond d'une boîte. À distinguer de la lunette à vis apparentes, tenue par des vis dont les têtes se voient sur sa face ; une lunette tenue par des vis cachées, engagées par-dessous la carrure, ne relève d'aucune des deux valeurs. « Lunette vissée » se dit aussi d'une lunette tenue par des vis : Passion Horlogère l'écrit d'une IWC Ingenieur dont les cinq vis sont visibles, qui relève de « Lunette à vis apparentes ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-bezel-fittings">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/screw-down-bezel"/>
+    <skos:prefLabel xml:lang="en">Fitting of a fixed bezel: exposed screws, or screwed onto the middle</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tenue d'une lunette fixe : vis apparentes, ou vissée sur la carrure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exposed-screw-bezel">
+    <skos:prefLabel xml:lang="en">Bezel with exposed screws</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette à vis apparentes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/screw-down-bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fluted-bezel">
+    <skos:prefLabel xml:lang="en">Fluted bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette cannelée</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/screw-down-bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-types">
+    <skos:prefLabel xml:lang="en">Bezel types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de lunette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fixed-bezel">
+    <skos:prefLabel xml:lang="en">Fixed bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette fixe</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/independent-dead-beat-seconds">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1595</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3059</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1595&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1595&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3059&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3059&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/gronefeld-one-hertz-independent-deadbeat-seconds/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2015/03/27/give-me-five-dead-beat-seconds-at-baselworld-2015-2/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Independent seconds</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/dead-beat-seconds"/>
+    <skos:definition xml:lang="en">Dead-beat seconds with a train of its own and a hand set at the centre of the dial: this hand can be stopped while the watch goes on running.</skos:definition>
+    <skos:definition xml:lang="fr">Seconde morte dotée de son propre rouage et d'une aiguille au centre du cadran : on peut arrêter cette aiguille pendant que la montre continue de marcher.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Independent dead-beat seconds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Seconde morte indépendante</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary describes its mechanism: the escape pinion holds back a flirt mounted on this train and, once a second, lets it make one turn, which moves the hand on by one step.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner en décrit le mécanisme : le pignon d'échappement retient un fouet monté sur ce rouage et, une fois par seconde, le laisse faire un tour, qui fait avancer l'aiguille d'un pas.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/centre-seconds-hand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dead-beat-seconds">
+    <skos:prefLabel xml:lang="en">Dead-beat seconds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Seconde morte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/centre-seconds-hand">
+    <skos:prefLabel xml:lang="en">Centre seconds hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille de seconde au centre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

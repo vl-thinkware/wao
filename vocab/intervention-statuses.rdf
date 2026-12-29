@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/intervention-statuses">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/reworked"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/undetermined-intervention"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/untouched"/>
+    <skos:prefLabel xml:lang="en">Intervention statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Interventions subies</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">What was done to a part fitted to an individual watch after the part was made: refinished, restored or modified, untouched, or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component). The 'intervention status' property takes its values from this scheme. Mixed reading: several interventions on one part combine; 'Untouched', 'Intervention undetermined' and 'Refinished, restored or modified', with the kinds of the latter, exclude one another. No value says where the part comes from, which belongs to the 'Originality statuses' scheme, nor who carried out the work, the maker or a third party. Replacing a part is not an intervention on it: the part fitted in its place has its own originality status, and its own intervention status. Stated gaps: that one kind of intervention only is ruled out or in doubt (a case said to be unpolished, a luminous compound said to be the original one) has no value; whether a cleaning is an intervention is not settled. The effects of age and use belong to the 'Conditions' scheme.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Ce qu'a subi une pièce montée sur un exemplaire depuis qu'elle a été fabriquée : refaite, restaurée ou modifiée, non retravaillée, ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant). La propriété « intervention subie » y prend ses valeurs. Lecture mixte : plusieurs interventions sur une même pièce se combinent ; « Non retravaillé », « Intervention non déterminée » et « Refait, restauré ou modifié », avec les sortes de ce dernier, s'excluent. Aucune valeur ne dit d'où vient la pièce, ce qui relève du schéma « Statuts d'originalité », ni qui a fait le travail, le fabricant ou un tiers. Remplacer une pièce n'est pas une intervention sur elle : celle qui est montée à sa place a son propre statut d'originalité et ses propres interventions. Manques reconnus : qu'une seule sorte d'intervention soit exclue ou mise en doute (une boîte dite non polie, une matière luminescente dite d'origine) n'a pas de valeur ; savoir si un nettoyage est une intervention n'est pas tranché. Les effets du temps et de l'usage relèvent du schéma « États ».</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#intervention">
+    <rdfs:label xml:lang="en">intervention status</rdfs:label>
+    <rdfs:label xml:lang="fr">intervention subie</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reworked">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+    <skos:prefLabel xml:lang="en">Refinished, restored or modified</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Refait, restauré ou modifié</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/untouched">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+    <skos:prefLabel xml:lang="en">Untouched</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Non retravaillé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/undetermined-intervention">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+    <skos:prefLabel xml:lang="en">Intervention undetermined</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Intervention non déterminée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/relumed">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+    <skos:prefLabel xml:lang="en">Relumed</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Relumé</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/redial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+    <skos:prefLabel xml:lang="en">Redial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran repeint</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,205 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:regulatorType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "regulating system"
+        },
+        {
+          "@language": "fr",
+          "@value": "système de réglage"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:regulator-index"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulator-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes de réglage"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:regulator-index"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:balance-cock",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance cock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Coq de balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulator-index",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2826",
+        "Berner, éd. FH, entrée 2875",
+        "Berner, éd. FH, entrée 845"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2826&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=845&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/index-regulator/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-guide-regulating-organ/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-rolex-regulator-or-how-the-crown-makes-its-watches-superlative-chronometers/"
+        },
+        {
+          "@id": "https://www.smallseconds.co/glossary/regulation"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "index"
+        },
+        {
+          "@language": "en",
+          "@value": "regulator"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Part for regulating the daily rate of a watch: its position sets the active length of the balance spring. Fitted friction-tight on the upper endpiece of the balance or on the stud support, it usually has a long arm, the tail, which is moved against the fast and slow scale of the balance cock, and a short arm carrying two pins, or a pin and a wider piece, the regulator key or boot, on either side of the spring."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce de réglage de la marche diurne d'une montre : sa position fixe la longueur active du spiral. Montée à frottement gras sur le coqueret ou sur le porte-piton, elle a d'ordinaire un bras long, la queue ou flèche, que l'on déplace devant la graduation avance-retard du coq, et un bras court portant deux goupilles, ou une goupille et une pièce plus large, la clé de raquette, de part et d'autre du spiral."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulator index"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:balance-cock"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In English the Berner dictionary calls this part the 'index'. That word alone also names the hour markers of a dial, and 'regulator' has several meanings in horology: hence the compound label."
+        },
+        {
+          "@language": "fr",
+          "@value": "En anglais, le Berner appelle cette pièce « index ». Ce mot seul désigne aussi les index du cadran, et « régulateur » a plusieurs sens en horlogerie : d'où le libellé anglais composé."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ]
+    }
+  ]
+}

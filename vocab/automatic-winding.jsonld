@@ -1,0 +1,348 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:automatic-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:automatic-winding"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:windingDirection",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "winding direction"
+        },
+        {
+          "@language": "fr",
+          "@value": "sens du remontage"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:automatic-winding"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wao:windingSystem",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "winding system"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontage"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:automatic-winding"
+      }
+    },
+    {
+      "@id": "wav:rotor",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:automatic-winding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Oscillating weight"
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:automatic-module",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module automatique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:automatic-winding"
+      }
+    },
+    {
+      "@id": "wav:ratchet-wheel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ratchet wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rochet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:automatic-winding"
+      }
+    },
+    {
+      "@id": "wav:winding-systems",
+      "skos:hasTopConcept": {
+        "@id": "wav:automatic-winding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontages"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:automatic-winding"
+      }
+    },
+    {
+      "@id": "wav:reverser",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:automatic-winding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser"
+        },
+        {
+          "@language": "fr",
+          "@value": "Inverseur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:click",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Click"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cliquet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:automatic-winding"
+      }
+    },
+    {
+      "@id": "wav:automatic-winding",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1889",
+        "Berner, éd. FH, entrée 2232",
+        "Berner, éd. FH, entrée 2889",
+        "Berner, éd. FH, entrée 2990"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1889&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2990&lang=fr"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic"
+        },
+        {
+          "@language": "en",
+          "@value": "Automatic winding mechanism"
+        },
+        {
+          "@language": "en",
+          "@value": "self-winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Automatique"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontoir automatique"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The device that winds the mainspring from the movements of the wrist: an oscillating weight drives the barrel ratchet through a reduction train. A reverser may make both directions of rotation of the weight wind the spring (bidirectional winding); otherwise only one direction does (unidirectional winding)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositif qui arme le ressort de barillet grâce aux mouvements du poignet : une masse oscillante entraîne le rochet du barillet par un rouage de réduction. Un inverseur peut faire servir les deux sens de rotation de la masse (remontage bidirectionnel) ; sinon un seul sens arme le ressort (remontage unidirectionnel)."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:watch-parts"
+        },
+        {
+          "@id": "wav:winding-systems"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage automatique"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Two readings of one concept. As a value of the 'winding system' property ('Winding systems' scheme), it states that the mainspring of a calibre is wound by the movements of the wearer; the labels « Automatique » and 'Automatic' name this reading. As a part in the 'Watch parts' thesaurus, it is the device itself, which the Berner dictionary calls 'automatic winding mechanism' (entry 2889), of which the oscillating weight and the reverser are parts and to which the 'winding system' and 'winding direction' properties refer. The two readings go together: a calibre that carries the value has the device. A borderline case: in an automatic quartz movement the oscillating weight serves to produce current through a generator; that is not automatic winding in the sense of the value, and the energy source of such a calibre states the generator."
+        },
+        {
+          "@language": "fr",
+          "@value": "Deux lectures d'un même concept. Valeur de la propriété « remontage » (schéma « Remontages ») : elle dit d'un calibre que son ressort de barillet s'arme par les mouvements du porteur ; les libellés « Automatique » et « Automatic » nomment cette lecture. Pièce du thésaurus « Composants de la montre » : le dispositif lui-même, que le Berner appelle « remontoir automatique » (entrée 2889), dont la masse oscillante et l'inverseur sont des parties et sur lequel portent les propriétés « remontage » et « sens du remontage ». Les deux lectures vont ensemble : un calibre qui porte la valeur comporte le dispositif. Cas limite : dans un mouvement automatique à quartz, la masse oscillante sert à produire du courant par une génératrice ; ce n'est pas un remontage automatique au sens de la valeur, et la source d'énergie de ce calibre dit la génératrice."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:winding-systems"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-directions",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding directions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sens du remontage"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:automatic-winding"
+      }
+    }
+  ]
+}

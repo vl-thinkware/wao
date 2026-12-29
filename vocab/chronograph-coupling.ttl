@@ -1,0 +1,62 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:chronographCoupling rdfs:label "chronograph coupling"@en,
+        "embrayage du chronographe"@fr ;
+    wao:aboutPart wav:chronograph-coupling .
+
+wav:chronograph-couplings skos:prefLabel "Chronograph couplings"@en,
+        "Embrayages de chronographe"@fr ;
+    wao:aboutPart wav:chronograph-coupling .
+
+wav:horizontal-clutch iso-thes:broaderGeneric wav:chronograph-coupling ;
+    skos:prefLabel "Horizontal clutch"@en,
+        "Embrayage horizontal"@fr .
+
+wav:oscillating-pinion iso-thes:broaderGeneric wav:chronograph-coupling ;
+    skos:prefLabel "Oscillating pinion"@en,
+        "Pignon oscillant"@fr .
+
+wav:vertical-clutch iso-thes:broaderGeneric wav:chronograph-coupling ;
+    skos:prefLabel "Vertical clutch"@en,
+        "Embrayage vertical"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-mechanism skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:chronograph-coupling a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1321" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1321&lang=fr>,
+        <https://horopedia.org/chronograph/>,
+        <https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/>,
+        <https://watchesbysjx.com/2024/08/chronograph-horizontal-clutch-explained.html>,
+        <https://watchesbysjx.com/2024/09/chronograph-vertical-clutch-explained.html> ;
+    iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "chronograph clutch"@en ;
+    skos:definition "The device that links the going train to the chronograph seconds wheel when the chronograph starts and separates them when it stops: horizontal clutch, vertical clutch or oscillating pinion."@en,
+        "Dispositif qui relie le rouage de la montre au mobile de seconde du chronographe à la mise en marche et l'en sépare à l'arrêt : embrayage horizontal, embrayage vertical ou pignon oscillant."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Chronograph coupling"@en,
+        "Embrayage du chronographe"@fr .
+

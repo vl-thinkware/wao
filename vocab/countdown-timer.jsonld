@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:countdown-timer",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2842",
+        "Berner, éd. FH, entrée 3256",
+        "Berner, éd. FH, entrée 762",
+        "Berner, éd. FH, entrée 768"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2842&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Countdown timer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteur à rebours"
+        },
+        {
+          "@language": "fr",
+          "@value": "Temporisateur"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:time-measurement-and-display-complications"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Function that counts down an interval of time set in advance and signals its end; chiefly used to prepare for a start, for instance that of a regatta."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fonction qui décompte un intervalle de temps fixé d'avance et en signale le terme ; elle sert surtout à préparer un départ, par exemple celui d'une régate."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Countdown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compte à rebours"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:countdown-scale"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Does not cover a countdown read on a rotating bezel or on a graduation, which is described by the countdown scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ne couvre pas le compte à rebours lu sur une lunette tournante ou sur une graduation, qui se décrit par l'échelle de compte à rebours."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:time-measurement-and-display-complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications measuring and displaying time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications de mesure et d'affichage du temps"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:countdown-scale",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Countdown scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de compte à rebours"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:countdown-timer"
+      }
+    }
+  ]
+}

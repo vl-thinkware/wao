@@ -1,0 +1,170 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:three-register",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Three-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à trois compteurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-register-layouts",
+      "skos:member": {
+        "@id": "wav:subdials-3-6-9"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Layout of the registers: their number and their positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disposition des compteurs : leur nombre et leurs places"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdial-layouts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions des compteurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:subdials-3-6-9",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/a-technical-perspective-the-latest-evolution-of-the-iconic-valjoux-7750-chronograph-by-tissot/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/frederique-constant-flyback-chronograph-manufacture-panda-navy-price/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-bi-compax-vs-tri-compax/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "3-6-9 layout"
+        },
+        {
+          "@language": "fr",
+          "@value": "disposition 3-6-9"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:three-register"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Three-register chronograph whose sub-dials sit at 3, 6 and 9 o'clock."
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à trois compteurs dont les cadrans auxiliaires sont à 3, 6 et 9 h."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Chronographs built on the ETA (Valjoux) 7753; Frederique Constant Flyback Chronograph Manufacture: 30-minute counter at 3, date at 6 and small seconds at 9 o'clock (Monochrome)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographes à calibre ETA (Valjoux) 7753 ; Frederique Constant Flyback Chronograph Manufacture : compteur de 30 minutes à 3 h, date à 6 h et petite seconde à 9 h (Monochrome)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 3, 6 and 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 3, 6 et 9 h"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:subdials-6-9-12"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The position of the small seconds varies from one calibre to another: it is given by one of the values 'Small seconds at 3 o'clock', 'Small seconds at 6 o'clock' or 'Small seconds at 9 o'clock'."
+        },
+        {
+          "@language": "fr",
+          "@value": "La place de la petite seconde varie d'un calibre à l'autre : elle se dit par l'une des valeurs « Petite seconde à 3 h », « Petite seconde à 6 h » ou « Petite seconde à 9 h »."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:subdials-6-9-12",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 6, 9 and 12 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 6, 9 et 12 h"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:subdials-3-6-9"
+      }
+    }
+  ]
+}

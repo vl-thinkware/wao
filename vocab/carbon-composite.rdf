@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/carbon-composite">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2620</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 764</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2620&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=764&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.worldtempus.com/article/watches/innovation-and-technology/materials-complex-composites-an-in-depth-look-at-carbon-fibre-watches-27095.html"/>
+    <dcterms:source rdf:resource="https://fratellowatches.com/back-to-basics-watch-case-materials-explained-from-aluminum-to-zirconium-dioxide"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/composites-de-carbone/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/unusual-materials-used-for-watch-cases-beyond-steel-gold-titanium-the-abcs-of-time"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-materials-watch-education/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Carbon fibre</skos:altLabel>
+    <skos:altLabel xml:lang="en">Forged carbon</skos:altLabel>
+    <skos:altLabel xml:lang="fr">carbone forgé</skos:altLabel>
+    <skos:altLabel xml:lang="fr">fibre de carbone</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/ceramics-and-composites"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/plastics"/>
+    <skos:definition xml:lang="en">A composite of carbon fibres bound in a resin, either woven and impregnated or chopped and moulded under pressure (forged carbon); used for light, hard, corrosion-resistant cases.</skos:definition>
+    <skos:definition xml:lang="fr">Matériau composite fait de fibres de carbone liées par une résine, tissées puis imprégnées, ou coupées et moulées sous pression (carbone forgé) ; on en fait des boîtes légères, dures et résistantes à la corrosion.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Carbon composite</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composite de carbone</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ceramics-and-composites">
+    <skos:prefLabel xml:lang="en">Ceramics and composites</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Céramiques et composites</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/plastics">
+    <skos:prefLabel xml:lang="en">Plastics</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matières plastiques</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

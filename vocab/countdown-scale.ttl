@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:regatta-scale skos:broader wav:countdown-scale ;
+    skos:prefLabel "Regatta scale"@en,
+        "Échelle de régate"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:countdown-timer skos:prefLabel "Countdown"@en,
+        "Compte à rebours"@fr ;
+    skos:related wav:countdown-scale .
+
+wav:scales skos:hasTopConcept wav:countdown-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:countdown-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 766",
+        "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=766&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Scale graduated backwards, showing the time left until a deadline rather than the time elapsed."@en,
+        "Échelle graduée à rebours, qui indique le temps restant jusqu'à une échéance plutôt que le temps écoulé."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Countdown scale"@en,
+        "Échelle de compte à rebours"@fr ;
+    skos:related wav:countdown-timer ;
+    skos:topConceptOf wav:scales .
+

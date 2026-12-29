@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:dead-beat-seconds skos:prefLabel "Dead-beat seconds"@en,
+        "Seconde morte"@fr ;
+    wao:aboutPart wav:centre-seconds-hand .
+
+wav:independent-dead-beat-seconds skos:prefLabel "Independent dead-beat seconds"@en,
+        "Seconde morte indépendante"@fr ;
+    wao:aboutPart wav:centre-seconds-hand .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hand skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:centre-seconds-hand a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3059",
+        "Berner, éd. FH, entrée 3374" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3374&lang=fr> ;
+    iso-thes:broaderGeneric wav:hand ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "central seconds hand"@en,
+        "sweep seconds hand"@en,
+        "grande seconde"@fr,
+        "seconde au centre"@fr,
+        "trotteuse centrale"@fr ;
+    skos:definition "Seconds hand that turns on the axis of the hour and minute hands, at the centre of the main dial, and sweeps the whole minute track in one minute; in a mechanical watch it advances in small steps, at the rate of the vibrations of the balance."@en,
+        "Aiguille des secondes qui tourne sur l'axe des aiguilles des heures et des minutes, au centre du cadran principal, et parcourt toute la minuterie en une minute ; dans une montre mécanique, elle avance par petits sauts, au rythme des alternances du balancier."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Centre seconds hand"@en,
+        "Aiguille de seconde au centre"@fr ;
+    skos:scopeNote "'Trotteuse' alone names any seconds hand that advances in small steps, and is not given as a label; the Berner dictionary gives 'grande seconde' as a synonym of centre seconds."@en,
+        "« Trotteuse » seul désigne toute aiguille des secondes qui avance par petits sauts, et n'est pas donné en libellé ; le Berner donne « grande seconde » pour synonyme de seconde au centre."@fr .
+

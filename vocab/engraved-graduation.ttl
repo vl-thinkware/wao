@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:engraved-filled-graduation skos:broader wav:engraved-graduation ;
+    skos:prefLabel "Engraved and filled scale"@en,
+        "Graduation gravée et remplie"@fr .
+
+wav:exclusive-graduation-processes skos:member wav:engraved-graduation ;
+    skos:prefLabel "Process of the graduation: printed or engraved"@en,
+        "Procédé de la graduation : imprimée ou gravée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:engraved-marking skos:prefLabel "Engraved"@en,
+        "Gravé"@fr .
+
+wav:graduation-modes skos:hasTopConcept wav:engraved-graduation ;
+    skos:prefLabel "Graduation modes"@en,
+        "Modes de graduation"@fr .
+
+wav:engraved-graduation a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1741" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1741&lang=fr>,
+        <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/history-rolex-daytona-chronograph-1963-in-depth-review/>,
+        <https://monochrome-watches.com/rolex-daytona-116500ln-steel-cerachrom-black-bezel-live-photos-price/>,
+        <https://monochrome-watches.com/rolex-daytona-rolesium-126502-white-enamel-ultimate-cosmograph-steel-platinum-review-price/>,
+        <https://patents.google.com/patent/US20240034691A1/en>,
+        <https://revolutionwatch.com/rolexs-70-year-ceramic-coke-gmt-bezel/>,
+        <https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Scale recessed in the material of its support, whether the recess is cut, etched, made by laser or moulded: for instance in a steel bezel or in a ceramic insert."@en,
+        "Échelle en creux dans la matière de son support, que le creux soit taillé, attaqué à l'acide, fait au laser ou moulé : par exemple dans une lunette en acier ou dans un insert en céramique."@fr ;
+    skos:example "Steel bezel of the Rolex Cosmograph Daytona 6239, with an engraved tachymeter scale; steel bezel with engraved numerals of the Omega Speedmaster CK 2915, with its 'Base 1000' scale."@en,
+        "Lunette d'acier de la Rolex Cosmograph Daytona 6239, à échelle tachymétrique gravée ; lunette d'acier à chiffres gravés de l'Omega Speedmaster CK 2915, à échelle « Base 1000 »."@fr ;
+    skos:inScheme wav:graduation-modes ;
+    skos:prefLabel "Engraved scale"@en,
+        "Graduation gravée"@fr ;
+    skos:related wav:engraved-marking ;
+    skos:scopeNote "A process value, named by the word of usage, which says 'engraved' even of the moulded recesses of a ceramic bezel: it holds for a one-piece bezel as for a bezel insert, where it is added to the value that states the insert. When the recesses are filled, its kind, 'Engraved and filled scale', states it. Engraving in the broad sense can also leave a pattern in relief; a scale in relief is not an engraved scale here."@en,
+        "Valeur de procédé, nommée par le mot de l'usage, qui dit « gravé » même des creux moulés d'une lunette en céramique : elle vaut pour une lunette d'une seule pièce comme pour un insert de lunette, où elle s'ajoute à la valeur qui dit l'insert. Quand les creux sont remplis, c'est sa sorte, « Graduation gravée et remplie », qui le dit. La gravure au sens large peut aussi laisser un motif en relief ; une échelle en relief n'est pas ici une graduation gravée."@fr ;
+    skos:topConceptOf wav:graduation-modes .
+

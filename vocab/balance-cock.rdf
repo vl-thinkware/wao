@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-cock">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2686</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 845</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2686&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=845&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://fr.worldtempus.com/article/top-5/top-5-cap-sur-lhorlogerie-allemande-83010.html"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/cock"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">The cock in which the upper pivot of the balance staff turns; as a rule the balance-spring stud and the regulator index are mounted on it too, and it often has graduations that help in adjusting the index.</skos:definition>
+    <skos:definition xml:lang="fr">Coq dans lequel l'axe du balancier tourne par son pivot supérieur ; le piton du spiral et la raquette y sont d'ordinaire montés aussi, et il porte souvent des graduations qui aident aux retouches de la raquette.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/balance-supports"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Balance cock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Coq de balancier</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/balance-supports"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-index">
+    <skos:prefLabel xml:lang="en">Regulator index</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/balance-cock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-supports">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/balance-cock"/>
+    <skos:prefLabel xml:lang="en">Balance supports</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Supports du balancier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cock">
+    <skos:prefLabel xml:lang="en">Cock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Coq</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/full-balance-bridge">
+    <skos:prefLabel xml:lang="en">Full balance bridge</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pont de balancier traversant</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/balance-cock"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stud">
+    <skos:prefLabel xml:lang="en">Stud</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Piton</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/balance-cock"/>
+  </rdf:Description>
+</rdf:RDF>

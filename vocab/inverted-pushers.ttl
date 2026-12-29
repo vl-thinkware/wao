@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pump-pushers skos:prefLabel "Pump pushers"@en,
+        "Poussoirs à pompe"@fr ;
+    skos:related wav:inverted-pushers .
+
+wav:inverted-pushers a skos:Concept ;
+    dcterms:source <https://italianwatchspotter.com/chronograph-pushers/?lang=en>,
+        <https://oracleoftime.com/a-beginners-guide-to-chronograph-pusher-design/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Chronograph pushers whose whole head, and not just the stem that carries it, sinks into the case when pressed; they look like pump pushers turned upside down."@en,
+        "Poussoirs de chronographe dont la tête entière, et non la seule tige qui la porte, s'enfonce dans la boîte quand on les presse ; ils ont l'aspect de poussoirs à pompe retournés."@fr ;
+    skos:editorialNote "The French label is composed on the English one: no French name of these pushers was read. The Berner dictionary (entry 2714) and the Horopedia page on pushers do not name them."@en,
+        "Le libellé français est composé d'après l'anglais : aucun nom français de ces poussoirs n'a été lu. Le Berner (entrée 2714) et la page d'Horopedia sur les poussoirs ne les nomment pas."@fr ;
+    skos:example "Mulco Prima with the Valjoux 22 calibre; IWC Top Gun."@en,
+        "Mulco Prima à calibre Valjoux 22 ; IWC Top Gun."@fr ;
+    skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Inverted pushers"@en,
+        "Poussoirs inversés"@fr ;
+    skos:related wav:pump-pushers ;
+    skos:scopeNote "A rare shape, which guides hold to be a variant of pump pushers."@en,
+        "Forme rare, que les guides tiennent pour une variante des poussoirs à pompe."@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pusher-types skos:hasTopConcept wav:inverted-pushers ;
+    skos:prefLabel "Pusher types"@en,
+        "Types de poussoirs"@fr .
+

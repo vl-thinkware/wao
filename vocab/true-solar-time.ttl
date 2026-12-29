@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:astronomical-complications skos:prefLabel "Astronomical complications"@en,
+        "Complications astronomiques"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:equation-cam skos:prefLabel "Equation cam"@en,
+        "Came d'équation"@fr .
+
+wav:equation-of-time skos:prefLabel "Equation of time"@en,
+        "Équation du temps"@fr ;
+    skos:related wav:true-solar-time .
+
+wav:true-solar-time a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1926",
+        "Berner, éd. FH, entrée 535" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1926&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://en.wikipedia.org/wiki/Solar_time>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/editorial-class-in-session-equation-of-time-30052.html>,
+        <https://watchesbysjx.com/2024/11/equation-of-time-history-part-2.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Apparent solar time"@en,
+        "Heure vraie"@fr ;
+    skos:broader wav:astronomical-complications ;
+    skos:definition "Indication of true (apparent) solar time, the time shown by a sundial, which follows the actual motion of the Sun rather than mean time; it is usually given by an additional minute hand, an arrangement known as a running equation of time."@en,
+        "Indication du temps solaire vrai, celui que marque un cadran solaire, qui suit la marche réelle du Soleil et non le temps moyen ; elle se fait d'ordinaire par une aiguille des minutes supplémentaire, disposition dite équation du temps marchante."@fr ;
+    skos:example "Breguet Marine Tourbillon Équation Marchante; Blancpain Villeret Équation du Temps Marchante."@en,
+        "Breguet Marine Tourbillon Équation Marchante ; Blancpain Villeret Équation du Temps Marchante."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "True solar time"@en,
+        "Temps solaire vrai"@fr ;
+    skos:related wav:equation-of-time ;
+    skos:scopeNote "Gives solar time itself, not its difference from mean time, which is stated by the equation of time; both indications rest on the same equation cam."@en,
+        "Donne l'heure solaire elle-même, non l'écart avec le temps moyen, qui se dit par l'équation du temps ; les deux indications reposent sur la même came d'équation."@fr ;
+    wao:aboutPart wav:equation-cam .
+

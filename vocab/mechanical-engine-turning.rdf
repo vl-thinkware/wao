@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-engine-turning">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1767</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://apchronicles.audemarspiguet.com/en/article/guillochage-tapisserie"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1767&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1767&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/guillochage/"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/tour-a-tapisserie/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/how-watches-work-what-is-guilloche/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Process in which the decoration is cut by a graver, as in hand engine turning, but on a machine that itself drives the work and the tool instead of being worked by the operator's hand: an automatic lathe, or a 'tapisserie' copying machine, in which a feeler follows a pattern that the graver reproduces on a smaller scale.</skos:definition>
+    <skos:definition xml:lang="fr">Procédé où le décor est taillé par un burin, comme au guillochage main, mais sur une machine qui conduit elle-même la pièce et l'outil au lieu d'être actionnée à la main par l'opérateur : tour automatique, ou tour à tapisserie, où un palpeur suit une matrice que le burin reproduit en réduction.</skos:definition>
+    <skos:editorialNote xml:lang="en">The English label is composed, on 'Hand engine turning' and on the French label: no English name of this process was read. The sources name the machine: 'guilloché copying machine' (Audemars Piguet, Monochrome), 'brocading machine' (Fratello). The Berner dictionary sets 'automatic turning' against engine turning worked by hand (entry 1767).</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé anglais est composé, d'après « Hand engine turning » et le libellé français : aucun nom anglais de ce procédé n'a été lu. Les sources nomment la machine : « guilloché copying machine » (Audemars Piguet, Monochrome), « brocading machine » (Fratello). Le Berner oppose « automatic turning » au guillochage dont la machine est actionnée à la main (entrée 1767).</skos:editorialNote>
+    <skos:example xml:lang="en">'Tapisserie' pattern of the dials of the Audemars Piguet Royal Oak, engraved on copying machines derived from models of the late nineteenth century.</skos:example>
+    <skos:example xml:lang="fr">Motif « Tapisserie » des cadrans de l'Audemars Piguet Royal Oak, gravé sur des machines à copier dérivées de modèles de la fin du XIXe siècle.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Mechanical engine turning</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guillochage mécanique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/hand-engine-turning"/>
+    <skos:scopeNote xml:lang="en">The Berner dictionary sets hand engine turning against automatic lathes, stamping and numerical control. The graver works as it does on a rose engine, which tells this process from a decoration milled on a numerically controlled machine and from a stamped one.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner oppose le guillochage main aux tours automatiques, à l'étampage et à la commande numérique. Le burin y travaille comme sur un tour à guillocher, ce qui distingue ce procédé du décor fraisé sur une machine à commande numérique et du décor frappé.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decoration-processes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mechanical-engine-turning"/>
+    <skos:prefLabel xml:lang="en">Decoration processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés de décoration</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-engine-turning">
+    <skos:prefLabel xml:lang="en">Hand engine turning</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guillochage main</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/mechanical-engine-turning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guilloche">
+    <skos:prefLabel xml:lang="en">Guilloché</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guilloché</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/mechanical-engine-turning"/>
+  </rdf:Description>
+</rdf:RDF>

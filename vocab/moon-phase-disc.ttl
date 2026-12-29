@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:moon-phase skos:prefLabel "Moon phase"@en,
+        "Phase de lune"@fr ;
+    wao:aboutPart wav:moon-phase-disc .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:aperture skos:prefLabel "Aperture"@en,
+        "Guichet"@fr ;
+    skos:related wav:moon-phase-disc .
+
+wav:calendar-mechanism skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+
+wav:disc skos:prefLabel "Disc"@en,
+        "Disque"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:moon-phase-disc a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1172",
+        "Berner, éd. FH, entrée 2544" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2544&lang=fr> ;
+    iso-thes:broaderGeneric wav:disc ;
+    iso-thes:broaderPartitive wav:calendar-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "lunar disc"@en,
+        "moon disc"@en,
+        "disque des phases lunaires"@fr ;
+    skos:definition "A disc painted or printed with moons that turns under the dial and shows in an aperture the appearance of the moon through its cycle."@en,
+        "Disque peint ou imprimé de lunes qui tourne sous le cadran et fait apparaître dans un guichet l'aspect de la lune au fil de sa lunaison."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Moon-phase disc"@en,
+        "Disque de phase de lune"@fr ;
+    skos:related wav:aperture .
+

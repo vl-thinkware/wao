@@ -1,0 +1,167 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-controls",
+      "skos:hasTopConcept": {
+        "@id": "wav:cam-lever"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph controls"
+        },
+        {
+          "@language": "fr",
+          "@value": "Commandes de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-control",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph control"
+        },
+        {
+          "@language": "fr",
+          "@value": "Commande du chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cam-lever",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2314",
+        "Berner, éd. FH, entrée 535"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://archive.horlogerie-suisse.com/Complications/Chap12.htm"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2314&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/mesure-temps-courts/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/valjoux-7750-chronograph-history-50-years-technical-explanation-evolution-clones-in-depth-review/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/pocket-guide-column-cam-wheel-chronographs/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:chronograph-control"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "cam system"
+        },
+        {
+          "@language": "en",
+          "@value": "cam-lever"
+        },
+        {
+          "@language": "fr",
+          "@value": "commande par came"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A chronograph control without a column wheel: a cam with several positions, moved by the pushers, works the levers. Its parts can be stamped, which makes it simpler to manufacture than the column wheel."
+        },
+        {
+          "@language": "fr",
+          "@value": "Commande de chronographe sans roue à colonnes : une came à plusieurs positions, déplacée par les poussoirs, actionne les leviers. Ses pièces peuvent être découpées, ce qui la rend plus simple à fabriquer que la roue à colonnes."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Valjoux 7750 (Revolution)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Valjoux 7750 (Revolution)."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:chronograph-controls"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam-and-lever system"
+        },
+        {
+          "@language": "fr",
+          "@value": "Navette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:chronograph-controls"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

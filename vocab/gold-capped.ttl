@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:gold-capped a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1196" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1196&lang=fr>,
+        <https://monochrome-watches.com/history-of-the-rolex-air-king-the-underrated-pilots-watch/>,
+        <https://www.fratellowatches.com/buying-gold-watch/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "gold cap"@en,
+        "gold coping"@en,
+        "goldcap"@en ;
+    skos:broader wav:plated-metals ;
+    skos:definition "A base metal covered with a thick layer of gold, about 80 to 300 micrometres according to the Berner dictionary, forming a cap over the case."@en,
+        "Métal de base revêtu d'une couche d'or épaisse, d'environ 80 à 300 micromètres selon le Berner, qui forme une coiffe sur la boîte."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Gold-capped"@en,
+        "Coiffe or"@fr ;
+    skos:scopeNote "The Berner dictionary (entry 1196) makes gold capping and rolled gold plate, 10 to 80 micrometres thick, the two kinds of 'doublé'; 'Gold-filled' here means rolled gold plate, of which gold capping is therefore not a kind."@en,
+        "Le Berner (entrée 1196) fait de la coiffe or et du plaqué laminé, de 10 à 80 micromètres, les deux sortes du doublé ; la coiffe or n'est donc pas une sorte de « Plaqué laminé »."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:plated-metals skos:prefLabel "Plated and clad metals"@en,
+        "Métaux plaqués"@fr .
+

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cylinder-escapement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 968</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Britten, Old Clocks and Watches and their Makers, 1899, p. 172, 177 et 183</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Britten, The Watch &amp; Clock Makers' Handbook, 1896, p. 98 et 99</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Encyclopédie, t. V, 1755, art. ÉCHAPPEMENT, p. 232 à 239</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Glasgow, Watch and Clock Making, 1885, § 17, p. 20, et § 85, p. 126 à 130</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Lepaute, Traité d'horlogerie, éd. de 1767, p. 171 à 173</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Reid, Treatise on Clock and Watch Making, Philadelphie, 1832, p. 226 et 227</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Saunier, Traité d'horlogerie moderne, 1887, § 192 à 195, p. 94 à 97</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://archive.org/details/frick-31072003413285"/>
+    <dcterms:source rdf:resource="https://archive.org/details/traitdhorlogeri00saungoog"/>
+    <dcterms:source rdf:resource="https://archive.org/details/traitedhorlogeri00lepa"/>
+    <dcterms:source rdf:resource="https://archive.org/details/treatiseonclock02reidgoog"/>
+    <dcterms:source rdf:resource="https://archive.org/details/watchandclockma00glasgoog"/>
+    <dcterms:source rdf:resource="https://archive.org/details/watchclockmaker01britgoog"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=968&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ECHAPPEMENT"/>
+    <dcterms:source rdf:resource="https://www.vintagewatchstraps.com/blogcylinder.php"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">horizontal escapement</skos:altLabel>
+    <skos:definition xml:lang="en">A frictional-rest escapement without a lever: the escape wheel acts directly, with its teeth, on the cylinder, a small notched tube that takes the place of the balance staff.</skos:definition>
+    <skos:definition xml:lang="fr">Échappement à repos frottant, sans ancre : la roue agit directement, par ses dents, sur le cylindre, petit tube échancré qui tient lieu d'axe du balancier.</skos:definition>
+    <skos:historyNote xml:lang="en">A first form of it dates from about 1695: it is credited to Thomas Tompion (Reid, Berner dictionary), or to Edward Booth, known as Barlow, who patented it that year with Tompion and William Houghton (Britten, 1899). George Graham gave it its lasting form, with a hollow cylinder (Reid): about 1700 according to Glasgow (1885), in 1720 according to the Berner dictionary, in 1725 according to Britten (1899). Its brass wheels wore the cylinder and English makers gave it up; the Swiss made both parts of hardened steel, and in 1896 they and the French alone produced it, at a very low price, for the lower grades of watches (Britten, 1896). The Berner dictionary places it between the verge escapement, whose place it took, and the detached escapements, which took its own.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Une première forme date de 1695 environ : elle est attribuée à Thomas Tompion (Reid, Berner), ou à Edward Booth, dit Barlow, qui la breveta cette année-là avec Tompion et William Houghton (Britten, 1899). George Graham lui donna sa forme durable, à cylindre creux (Reid) : vers 1700 selon Glasgow (1885), en 1720 selon le Berner, en 1725 selon Britten (1899). Ses roues en laiton usaient le cylindre et les horlogers anglais l'abandonnèrent ; les Suisses firent les deux pièces en acier trempé, et en 1896 eux et les Français étaient seuls à le produire, à très bas prix, pour les montres de qualité inférieure (Britten, 1896). Le Berner le situe entre l'échappement à verge, dont il a pris la place, et les échappements libres, qui ont pris la sienne.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Cylinder escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à cylindre</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">One tooth gives both impulses: it rests on the outside of the cylinder, pushes the first lip as it enters, rests on the inside, then pushes the second lip as it leaves. The balance thus receives an impulse at every swing. The English name 'horizontal escapement' comes from the wheel, which lies flat in the watch, unlike that of the verge escapement (Britten, 1896). In Lepaute (1767), « échappement de Graham » is this escapement; in the Berner dictionary, it is the deadbeat escapement of clocks.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Une même dent donne les deux impulsions : elle repose sur l'extérieur du cylindre, pousse la première lèvre en entrant, repose à l'intérieur, puis pousse la seconde lèvre en sortant. Le balancier reçoit ainsi une impulsion à chaque alternance. Le nom anglais « horizontal escapement » vient de la roue, qui est à plat dans la montre, à la différence de celle de l'échappement à verge (Britten, 1896). Chez Lepaute (1767), l'« échappement de Graham » est cet échappement ; dans le Berner, c'est l'échappement à ancre sans recul des pendules.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapements">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cylinder-escapement"/>
+    <skos:prefLabel xml:lang="en">Escapements</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cylinder">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/cylinder-escapement"/>
+    <skos:prefLabel xml:lang="en">Cylinder</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cylindre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement">
+    <skos:prefLabel xml:lang="en">Escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

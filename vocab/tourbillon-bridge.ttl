@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:tourbillon-bridge a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2686",
+        "Berner, éd. FH, entrée 3317" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2686&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=fr>,
+        <https://horlogerie-suisse.com/le-poli-noir/>,
+        <https://monochrome-watches.com/a-technical-perspective-all-you-want-to-know-about-finishing-in-haute-horlogerie>,
+        <https://passion-horlogere.com/montblanc-exo-tourbillon/>,
+        <https://watchesbysjx.com/2024/07/lange-datograph-perpetual-tourbillon-honeygold-lumen-review.html> ;
+    iso-thes:broaderGeneric wav:bridge ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "tourbillon cock"@en ;
+    skos:definition "The bridge that holds a tourbillon carriage and carries one of its pivots. A traditional tourbillon has one on each side of the carriage; a flying tourbillon has none above it, its carriage being held on one side only."@en,
+        "Pont qui tient la cage d'un tourbillon et en porte un pivot. Un tourbillon traditionnel en a un de chaque côté de la cage ; un tourbillon volant n'en a pas au-dessus, sa cage n'étant tenue que d'un côté."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Tourbillon bridge"@en,
+        "Pont de tourbillon"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bridge skos:prefLabel "Bridge"@en,
+        "Pont"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

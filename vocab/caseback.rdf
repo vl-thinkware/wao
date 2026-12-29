@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback-medallion">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+    <skos:prefLabel xml:lang="en">Caseback medallion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Médaillon de fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/compressor-caseback">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+    <skos:prefLabel xml:lang="en">Super Compressor caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond Super Compressor</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback-crystal">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+    <skos:prefLabel xml:lang="en">Caseback crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace de fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1579</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1579&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">back</skos:altLabel>
+    <skos:altLabel xml:lang="en">case back</skos:altLabel>
+    <skos:altLabel xml:lang="fr">fond de boîte</skos:altLabel>
+    <skos:definition xml:lang="en">The part that closes the case at the back, behind the movement; it may be snapped onto the middle, screwed down, hinged, or made in one piece with the middle.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce qui ferme la boîte au dos, derrière le mouvement ; elle peut être encliquetée sur la carrure, vissée, à charnière, ou ne faire qu'un avec la carrure.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aperture">
+    <skos:prefLabel xml:lang="en">Aperture</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guichet</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-screw">
+    <skos:prefLabel xml:lang="en">Bezel screw</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Vis de lunette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback-profiles">
+    <skos:prefLabel xml:lang="en">Caseback profiles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profils du fond</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback-fixings">
+    <skos:prefLabel xml:lang="en">Caseback fixings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fixations du fond</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#casebackFixing">
+    <rdfs:label xml:lang="en">caseback fixing</rdfs:label>
+    <rdfs:label xml:lang="fr">fixation du fond</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#casebackProfile">
+    <rdfs:label xml:lang="en">caseback profile</rdfs:label>
+    <rdfs:label xml:lang="fr">profil du fond</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+</rdf:RDF>

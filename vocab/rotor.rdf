@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rotor">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2113</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2191</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2113&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2191&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">rotor</skos:altLabel>
+    <skos:altLabel xml:lang="fr">rotor</skos:altLabel>
+    <skos:altLabel xml:lang="fr">volant</skos:altLabel>
+    <skos:definition xml:lang="en">The unbalanced weight of automatic winding: made of heavy metal and pivoted in the movement, it turns or swings as the wrist moves, and in doing so winds the mainspring. Its pivot is at the centre of the movement or, for a micro-rotor, away from the centre, the weight then lying within the thickness of the movement.</skos:definition>
+    <skos:definition xml:lang="fr">Masse à balourd du remontage automatique : faite d'un métal lourd et pivotée dans le mouvement, elle tourne ou oscille au gré des gestes du poignet et arme ainsi le ressort-moteur. Son pivot est au centre du mouvement ou, pour un microrotor, à l'écart du centre, la masse étant alors logée dans l'épaisseur du mouvement.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Oscillating weight</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Masse oscillante</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/generator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/generator">
+    <skos:prefLabel xml:lang="en">Generator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Génératrice</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/rotor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#rotorType">
+    <rdfs:label xml:lang="en">rotor type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de masse oscillante</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/rotor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rotor-types">
+    <skos:prefLabel xml:lang="en">Rotor types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de masse oscillante</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/rotor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-winding">
+    <skos:prefLabel xml:lang="en">Automatic winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage automatique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

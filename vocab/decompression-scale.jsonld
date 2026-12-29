@@ -1,0 +1,124 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:decompression-scale",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        },
+        {
+          "@id": "https://monochrome-watches.com/ollech-wajs-ow-ocean-graph-review-price/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US3505808A/en"
+        },
+        {
+          "@id": "https://www.chronotempus.com/test-de-la-vulcain-cricket-natical/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/new-christopher-ward-c65-super-compressor-elite/"
+        },
+        {
+          "@id": "https://www.welovewatches.fr/mido-ocean-star-decompression-timer-1961-le-retour-dune-plongeuse-de-legende.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "no-decompression scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "échelle de plongée sans palier"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Scale that sets depths against the times a diver may stay without decompression stops, or against the stops to be made; it usually shares its zero with a minute scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle qui met en regard des profondeurs et les durées de plongée permises sans palier, ou les paliers de décompression à faire ; elle partage d'ordinaire son zéro avec une échelle des minutes."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "No-decompression scale of the Doxa SUB (patent applied for in Switzerland in 1967); decompression scales of the Aquastar Deepstar and the Ollech & Wajs Ocean Graph."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle sans palier des Doxa SUB (brevet demandé en Suisse en 1967) ; échelles de décompression de l'Aquastar Deepstar et de l'Ollech & Wajs Ocean Graph."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decompression scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de décompression"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:scales",
+      "skos:hasTopConcept": {
+        "@id": "wav:decompression-scale"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

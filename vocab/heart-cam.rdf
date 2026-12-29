@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/heart-cam">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2104</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 535</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 724</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://citizenwatch-global.com/promaster/brand_history/index.html"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2104&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=535&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=724&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2025/02/chronograph-reset-mechanism-explained.html"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/cam"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">heart piece</skos:altLabel>
+    <skos:altLabel xml:lang="fr">came pour chronographe</skos:altLabel>
+    <skos:altLabel xml:lang="fr">cœur de chronographe</skos:altLabel>
+    <skos:definition xml:lang="en">A heart-shaped cam fixed on a chronograph arbor (seconds, counter): on reset a hammer presses on it and turns it to its lowest point, which brings the hand back to zero.</skos:definition>
+    <skos:definition xml:lang="fr">Came en forme de cœur fixée sur un axe du chronographe (seconde, compteur) : à la remise à zéro, un marteau appuie sur elle et la fait tourner jusqu'à son point bas, ce qui ramène l'aiguille à zéro.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Heart cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cœur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-mechanism">
+    <skos:prefLabel xml:lang="en">Chronograph mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cam">
+    <skos:prefLabel xml:lang="en">Cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Came</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

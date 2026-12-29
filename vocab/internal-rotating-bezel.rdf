@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/internal-rotating-bezel">
+    <dcterms:source rdf:resource="https://businessmontres.com/article/derniers-jours-automne-septnotations-jacquespons-businessmontres-gregorypons-czapek-girardperregaux-longines-mido-outoforder-robot-vacheronconstantin"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/alpina-seastrong-diver-heritage-plongeuse-style/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2021/07/longines-super-compressor-legend-diver/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">inner bezel</skos:altLabel>
+    <skos:altLabel xml:lang="en">internal bezel</skos:altLabel>
+    <skos:altLabel xml:lang="fr">lunette interne</skos:altLabel>
+    <skos:altLabel xml:lang="fr">lunette intérieure</skos:altLabel>
+    <skos:altLabel xml:lang="fr">lunette tournante interne</skos:altLabel>
+    <skos:definition xml:lang="en">Graduated ring placed under the crystal, around the dial, which is turned from outside the case, most often by a crown of its own; sheltered from knocks and from accidental movement, it does the job of a rotating bezel.</skos:definition>
+    <skos:definition xml:lang="fr">Anneau gradué placé sous la glace, autour du cadran, que l'on fait tourner de l'extérieur de la boîte, le plus souvent par une couronne qui lui est propre ; à l'abri des chocs et des déplacements accidentels, il joue le rôle d'une lunette tournante.</skos:definition>
+    <skos:example xml:lang="en">Dive watches of the 'super compressor' type, whose crown at 2 o'clock turns the inner bezel; inner compass ring of the Seiko Alpinist.</skos:example>
+    <skos:example xml:lang="fr">Montres de plongée de type « super compressor », dont la couronne à 2 h fait tourner la lunette intérieure ; anneau de boussole intérieur de la Seiko Alpinist.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Internal rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante intérieure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales-and-graduations">
+    <skos:prefLabel xml:lang="en">Scales and graduations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduations et échelles</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/internal-rotating-bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-at-2">
+    <skos:prefLabel xml:lang="en">Crown at 2 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à 2 h</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/internal-rotating-bezel"/>
+  </rdf:Description>
+</rdf:RDF>

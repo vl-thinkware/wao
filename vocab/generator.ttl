@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:automatic-quartz-movement skos:prefLabel "Automatic quartz movement"@en,
+        "Mouvement automatique à quartz"@fr ;
+    wao:definingValue wav:generator .
+
+wav:coil skos:prefLabel "Coil"@en,
+        "Bobine"@fr ;
+    skos:related wav:generator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:motor-organ skos:prefLabel "Motor organ"@en,
+        "Organe moteur"@fr .
+
+wav:rotor skos:prefLabel "Oscillating weight"@en,
+        "Masse oscillante"@fr ;
+    skos:related wav:generator .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:energy-sources skos:hasTopConcept wav:generator ;
+    skos:prefLabel "Energy sources"@en,
+        "Sources d'énergie"@fr .
+
+wav:generator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1675",
+        "Berner, éd. FH, entrée 2181" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1675&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=fr>,
+        <https://www.grand-seiko.com/uk-en/about/movement/springdrive> ;
+    iso-thes:broaderPartitive wav:motor-organ ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "microgenerator"@en,
+        "microgénératrice"@fr ;
+    skos:definition "A miniature generator that turns mechanical motion into electric current, in effect a motor run backwards: it is driven by the oscillating weight in an automatic quartz movement, or by the going train in a spring-driven movement regulated by a quartz crystal."@en,
+        "Génératrice miniature qui transforme un mouvement mécanique en courant électrique, en somme un moteur fonctionnant à l'envers : elle est entraînée par la masse oscillante dans un mouvement automatique à quartz, ou par le rouage dans un mouvement à ressort régulé par un quartz."@fr ;
+    skos:example "According to the Berner dictionary: Seiko's AGS (1988), renamed Kinetic in 1994, and ETA's Autoquartz (1996). In a Spring Drive movement, the glide wheel and the wire-wound stator form another (Grand Seiko)."@en,
+        "Selon le Berner : l'AGS de Seiko (1988), rebaptisée Kinetic en 1994, et l'Autoquartz d'ETA (1996). Dans un mouvement Spring Drive, la roue glissante et le stator bobiné en forment une autre (Grand Seiko)."@fr ;
+    skos:inScheme wav:energy-sources,
+        wav:watch-parts ;
+    skos:prefLabel "Generator"@en,
+        "Génératrice"@fr ;
+    skos:related wav:rotor ;
+    skos:topConceptOf wav:energy-sources .
+

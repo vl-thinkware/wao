@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/parashock">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Parashock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Parashock</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/etachoc">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Etachoc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Etachoc</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/incabloc">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Incabloc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Incabloc</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diashock">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Diashock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Diashock</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/novodiac">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Novodiac</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Novodiac</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-protection-systems">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Shock absorber systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes d'amortisseur</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the devices that protect the pivots of the balance from shocks: the generic value 'Shock absorber' and, under it, named kinds, known by the name their maker gave them (Incabloc, KIF, Novodiac, Etachoc, Nivachoc, Diashock, Parashock), together with a historical device, the pare-chute. All are also members of the 'Watch parts' thesaurus. A named kind enters only if a source shows it in the watches of several independent houses, through the device itself or through a movement supplied to other houses, or if the Berner dictionary gives it as a headword; a shock absorber whose name is attested only in the watches of one house or one group comes, in this scheme, under the generic value. The 'shock absorber system' property takes its values from this scheme. Alternative value: only one per calibre, the most specific.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les dispositifs qui protègent des chocs les pivots du balancier : la valeur générique « Amortisseur » et, sous elle, des sortes nommées, connues sous le nom que leur a donné leur fabricant (Incabloc, KIF, Novodiac, Etachoc, Nivachoc, Diashock, Parashock), ainsi qu'un dispositif historique, le pare-chute. Tous sont aussi des membres du thésaurus « Composants de la montre ». Une sorte nommée n'y entre que si une source la montre dans les montres de plusieurs maisons indépendantes, par le dispositif lui-même ou par un mouvement livré à d'autres maisons, ou si le Berner la donne en vedette ; un amortisseur dont le nom n'est attesté que dans les montres d'une maison ou d'un groupe relève, dans ce schéma, de la valeur générique. La propriété « système d'amortisseur » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-absorber">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Shock absorber</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Amortisseur</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pare-chute">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Pare-chute</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pare-chute</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/kif">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">KIF</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">KIF</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#shockProtection">
+    <rdfs:label xml:lang="en">shock absorber system</rdfs:label>
+    <rdfs:label xml:lang="fr">système d'amortisseur</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivachoc">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:prefLabel xml:lang="en">Nivachoc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nivachoc</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

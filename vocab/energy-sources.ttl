@@ -1,0 +1,67 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:energySource rdfs:label "energy source"@en,
+        "source d'énergie"@fr ;
+    wao:valueScheme wav:energy-sources .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:accumulator skos:inScheme wav:energy-sources ;
+    skos:prefLabel "Accumulator"@en,
+        "Accumulateur"@fr .
+
+wav:primary-cell skos:inScheme wav:energy-sources ;
+    skos:prefLabel "Primary cell"@en,
+        "Pile"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:barrel skos:inScheme wav:energy-sources ;
+    skos:prefLabel "Barrel"@en,
+        "Barillet"@fr ;
+    skos:topConceptOf wav:energy-sources .
+
+wav:battery skos:inScheme wav:energy-sources ;
+    skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr ;
+    skos:topConceptOf wav:energy-sources .
+
+wav:generator skos:inScheme wav:energy-sources ;
+    skos:prefLabel "Generator"@en,
+        "Génératrice"@fr ;
+    skos:topConceptOf wav:energy-sources .
+
+wav:motor-organ skos:prefLabel "Motor organ"@en,
+        "Organe moteur"@fr .
+
+wav:solar-cell skos:inScheme wav:energy-sources ;
+    skos:prefLabel "Solar cell"@en,
+        "Cellule solaire"@fr ;
+    skos:topConceptOf wav:energy-sources .
+
+wav:energy-sources a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:barrel,
+        wav:battery,
+        wav:generator,
+        wav:solar-cell ;
+    skos:prefLabel "Energy sources"@en,
+        "Sources d'énergie"@fr ;
+    skos:scopeNote "Classifies the organs that supply or store the energy of a movement: barrel, battery or accumulator, generator, solar cell; 'Battery or accumulator' has two kinds, the primary cell and the accumulator. All these concepts are also members of the 'Watch parts' thesaurus. The way the mainspring of the barrel is wound belongs to the 'Winding systems' scheme. The 'energy source' property takes its values from this scheme. Cumulative values: each organ that supplies or stores the energy on which the movement runs is stated; a solar quartz movement combines a cell and an accumulator, an automatic quartz movement a generator and an accumulator; a movement recharged only by a charger outside the watch carries its accumulator alone. Each of the two kinds of 'Battery or accumulator' states the generic value too: the generic value and one of its kinds, given together, state a single organ. The battery or the generator of an auxiliary module, which does not power the running of the movement (lighting, measurement, connected functions), is not an energy source of the movement. The movement type, which belongs to the 'Movement types' scheme, is computed from the values so given."@en,
+        "Classe les organes qui fournissent ou emmagasinent l'énergie d'un mouvement : barillet, pile ou accumulateur, génératrice, cellule solaire ; « Pile ou accumulateur » a deux sortes, la pile et l'accumulateur. Tous ces concepts sont aussi des membres du thésaurus « Composants de la montre ». La manière d'armer le ressort du barillet relève du schéma « Remontages ». La propriété « source d'énergie » y prend ses valeurs. Valeurs cumulatives : chaque organe qui fournit ou garde l'énergie de la marche se dit ; un mouvement à quartz solaire réunit une cellule et un accumulateur, un mouvement automatique à quartz une génératrice et un accumulateur ; un mouvement que l'on ne recharge que par un chargeur extérieur à la montre ne porte que son accumulateur. Chacune des deux sortes de « Pile ou accumulateur » dit aussi la valeur générique : la valeur générique et l'une de ses sortes, données ensemble, ne disent qu'un organe. La pile ou la génératrice d'un module annexe, qui n'alimente pas la marche (éclairage, mesure, fonctions connectées), n'est pas une source d'énergie du mouvement. Le type de mouvement, qui relève du schéma « Types de mouvement », se calcule sur les valeurs ainsi données."@fr ;
+    wao:aboutPart wav:motor-organ .
+

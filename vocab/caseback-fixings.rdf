@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback-fixings">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/bayonet-caseback"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hinged-caseback"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/screw-down-caseback"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/screw-fixed-caseback"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/snap-on-caseback"/>
+    <skos:prefLabel xml:lang="en">Caseback fixings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fixations du fond</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies casebacks by the way they are held on the middle: screw-down, secured by screws, snap-on, bayonet, hinged. A back made in one piece with the middle has no fixing: it is stated by the construction of the case (monocoque case, 'Case constructions' scheme). The Super Compressor caseback, which states how the back seals the case and not how it is fixed, is not a value of this scheme: it is a kind of caseback in the 'Watch parts' thesaurus. The 'caseback fixing' property takes its values from this scheme. Alternative value: only one per caseback.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les fonds selon la manière dont ils tiennent sur la carrure : vissé, tenu par des vis, à pression, à baïonnette, à charnière. Un fond venu d'une pièce avec la carrure n'a pas de fixation : il se dit par la construction de la boîte (boîte monocoque, schéma « Constructions de boîte »). Le fond Super Compressor, qui dit comment le fond assure l'étanchéité et non comment il est fixé, n'est pas une valeur de ce schéma : c'est une sorte de fond du thésaurus « Composants de la montre ». La propriété « fixation du fond » y prend ses valeurs. Valeur alternative : une seule par fond.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/snap-on-caseback">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+    <skos:prefLabel xml:lang="en">Snap-on caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond à pression</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-fixed-caseback">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+    <skos:prefLabel xml:lang="en">Caseback secured by screws</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond tenu par des vis</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
+    <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bayonet-caseback">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+    <skos:prefLabel xml:lang="en">Bayonet caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond à baïonnette</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hinged-caseback">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+    <skos:prefLabel xml:lang="en">Hinged caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond à charnière</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#casebackFixing">
+    <rdfs:label xml:lang="en">caseback fixing</rdfs:label>
+    <rdfs:label xml:lang="fr">fixation du fond</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-caseback">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+    <skos:prefLabel xml:lang="en">Screw-down caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond vissé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

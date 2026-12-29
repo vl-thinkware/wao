@@ -1,0 +1,169 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:westminster-chime",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Westminster chime"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carillon Westminster"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:gong"
+      }
+    },
+    {
+      "@id": "wav:carillon",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carillon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carillon"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:gong"
+      }
+    },
+    {
+      "@id": "wav:gong",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1704",
+        "Berner, éd. FH, entrée 3291"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1704&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3291&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:striking-mechanism"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Sounding part of a striking watch: a hardened-steel wire or blade, held at one end only so that it vibrates when the hammer strikes it. A pair, one low-pitched and one high, is enough for the hours, quarters and minutes; a carillon needs three or four."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce sonore d'une montre à sonnerie : un fil ou une lame d'acier trempé, tenu par un seul bout pour vibrer sous le coup du marteau. Une paire, note grave et note aiguë, suffit aux heures, aux quarts et aux minutes ; il en faut trois ou quatre à un carillon."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gong"
+        },
+        {
+          "@language": "fr",
+          "@value": "Timbre"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:repeater",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:gong"
+      }
+    },
+    {
+      "@id": "wav:striking-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de sonnerie"
+        }
+      ]
+    }
+  ]
+}

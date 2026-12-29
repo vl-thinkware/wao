@@ -1,0 +1,58 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:crown-at-10 skos:broader wav:crown-on-the-left ;
+    skos:prefLabel "Crown at 10 o'clock"@en,
+        "Couronne à 10 h"@fr .
+
+wav:crown-at-11 skos:broader wav:crown-on-the-left ;
+    skos:prefLabel "Crown at 11 o'clock"@en,
+        "Couronne à 11 h"@fr .
+
+wav:crown-at-8 skos:broader wav:crown-on-the-left ;
+    skos:prefLabel "Crown at 8 o'clock"@en,
+        "Couronne à 8 h"@fr .
+
+wav:crown-at-9 skos:broader wav:crown-on-the-left ;
+    skos:prefLabel "Crown at 9 o'clock"@en,
+        "Couronne à 9 h"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-positions skos:hasTopConcept wav:crown-on-the-left ;
+    skos:prefLabel "Crown positions"@en,
+        "Positions de la couronne"@fr .
+
+wav:crown-on-the-left a skos:Concept ;
+    dcterms:source <https://deployant.com/review-the-return-of-the-fugu-citizen-promaster-ny008-aka-fugu/>,
+        <https://fr.worldtempus.com/article/lheure-du-savoir/tag-heuer-monaco-surtout-ne-jamais-la-rendre-raisonnable-tag-heuer-83037.html>,
+        <https://monochrome-watches.com/tudor-pelagos-lhd-left-handed-review-price/>,
+        <https://revolutionwatch.com/southpaws-a-roundup-of-left-hand-crown-watches-past-and-present/>,
+        <https://thewatchobserver.ouest-france.fr/actualites-montres/tudor-pelagos-lhd-avis-prix-photos-une-nouvelle-montre-de-plongee-pour-gaucher-tres-reussie-1292/>,
+        <https://timeandtidewatches.com/destro-watches-does-crown-position-really-matter-opinion/>,
+        <https://www.lesrhabilleurs.com/2021/06/jacques-bianchi-jb-200-2021/>,
+        <https://www.montres-de-luxe.com/Rolex-Oyster-Perpetual-GMT-Master-II-virage-a-gauche_a17538.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "left crown"@en,
+        "left-hand crown"@en ;
+    skos:definition "Crown on the left-hand side of the case seen from the front, the side of nine o'clock."@en,
+        "Couronne placée du côté gauche de la boîte vue de face, celui de 9 h."@fr ;
+    skos:example "Charlie Chaplin's Rolex Oyster, which Revolution calls 'left-handed'; legend has it that he ordered it with the crown on the left (Time+Tide). Jacques Bianchi JB200 of 1982, in a 42 mm steel case 'avec couronne à gauche' (Les Rhabilleurs)."@en,
+        "Rolex Oyster de Charlie Chaplin, que Revolution dit « left-handed » ; la légende veut qu'il l'ait commandée avec la couronne à gauche (Time+Tide). Jacques Bianchi JB200 de 1982, à boîte d'acier de 42 mm « avec couronne à gauche » (Les Rhabilleurs)."@fr ;
+    skos:inScheme wav:crown-positions ;
+    skos:prefLabel "Crown on the left"@en,
+        "Couronne à gauche"@fr ;
+    skos:scopeNote "Generic term for the positions of the crown on the left-hand side (at about 8, at 9, at about 10, at about 11 o'clock): it states the side without stating the hour. The left-hand side is here that of the hours from 7 to 11: a crown at 12 or at 6 o'clock is on neither side. Sources use it of the winding crown; an additional crown placed on that side, at 10 o'clock for instance, comes under it by its place alone. The press, in English as in French, calls 'destro', from the Italian for 'right', a watch whose winding crown is on the left, made for the right wrist."@en,
+        "Terme générique des positions de la couronne du côté gauche (vers 8 h, à 9 h, vers 10 h, vers 11 h) : il dit le côté sans dire l'heure. Le côté gauche est ici celui des heures de 7 h à 11 h : une couronne à 12 h ou à 6 h n'est d'aucun côté. Les sources le disent de la couronne de remontoir ; une couronne de plus placée de ce côté, à 10 h par exemple, en relève par sa seule place. La presse, de langue anglaise comme de langue française, dit « destro », de l'italien « droit », la montre dont la couronne de remontoir est à gauche, faite pour le poignet droit."@fr ;
+    skos:topConceptOf wav:crown-positions .
+

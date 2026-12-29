@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:printingProcess rdfs:label "printing process"@en,
+        "procédé d'impression"@fr ;
+    wao:valueScheme wav:printing-processes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:gilt-dial-process skos:inScheme wav:printing-processes ;
+    skos:prefLabel "Gilt (dial process)"@en,
+        "Gilt (procédé de cadran)"@fr ;
+    skos:topConceptOf wav:printing-processes .
+
+wav:pad-printing skos:inScheme wav:printing-processes ;
+    skos:prefLabel "Pad printing"@en,
+        "Tampographie"@fr ;
+    skos:topConceptOf wav:printing-processes .
+
+wav:screen-printing skos:inScheme wav:printing-processes ;
+    skos:prefLabel "Screen printing"@en,
+        "Sérigraphie"@fr ;
+    skos:topConceptOf wav:printing-processes .
+
+wav:printing-processes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:gilt-dial-process,
+        wav:pad-printing,
+        wav:screen-printing ;
+    skos:prefLabel "Printing processes"@en,
+        "Procédés d'impression"@fr ;
+    skos:scopeNote "Classifies the processes by which the inscriptions, numerals and tracks of a dial are produced: pad printing, screen printing, and the galvanic reserve of so-called 'gilt' dials, in which the inscriptions are not printed but left in reserve in a galvanic deposit. They specify the 'Printed' mode of the 'Application modes' scheme, which covers markings laid flat on the dial, without relief. The 'printing process' property takes its values from this scheme. Cumulative values: two processes may be found on the same dial."@en,
+        "Classe les procédés par lesquels les inscriptions, les chiffres et les minuteries d'un cadran sont obtenus : tampographie, sérigraphie, et la réserve galvanique des cadrans dits « gilt », où les inscriptions ne sont pas imprimées mais réservées dans un dépôt galvanique. Ils précisent le mode « Imprimé » du schéma « Modes d'application », qui réunit les marquages portés à plat sur le cadran, sans relief. La propriété « procédé d'impression » y prend ses valeurs. Valeurs cumulatives : deux procédés peuvent se rencontrer sur un même cadran."@fr ;
+    wao:aboutPart wav:dial .
+

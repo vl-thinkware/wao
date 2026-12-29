@@ -1,0 +1,150 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:heart-cam",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2104",
+        "Berner, éd. FH, entrée 535",
+        "Berner, éd. FH, entrée 724"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://citizenwatch-global.com/promaster/brand_history/index.html"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2104&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=724&lang=fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2025/02/chronograph-reset-mechanism-explained.html"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:cam"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:chronograph-mechanism"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "heart piece"
+        },
+        {
+          "@language": "fr",
+          "@value": "came pour chronographe"
+        },
+        {
+          "@language": "fr",
+          "@value": "cœur de chronographe"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A heart-shaped cam fixed on a chronograph arbor (seconds, counter): on reset a hammer presses on it and turns it to its lowest point, which brings the hand back to zero."
+        },
+        {
+          "@language": "fr",
+          "@value": "Came en forme de cœur fixée sur un axe du chronographe (seconde, compteur) : à la remise à zéro, un marteau appuie sur elle et la fait tourner jusqu'à son point bas, ce qui ramène l'aiguille à zéro."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Heart cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cœur"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cam",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

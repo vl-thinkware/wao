@@ -1,0 +1,241 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hour-markers",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour markers and numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index et chiffres"
+        }
+      ]
+    },
+    {
+      "@id": "wav:arabic-3-6-9-numerals",
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Arabic numerals at 3, 6 and 9"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres arabes à 3, 6 et 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:california-dial",
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "California dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran California"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:numeral-styles"
+      }
+    },
+    {
+      "@id": "wao:numeralStyle",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "numeral style"
+        },
+        {
+          "@language": "fr",
+          "@value": "style de chiffres"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:numeral-styles"
+      }
+    },
+    {
+      "@id": "wav:arabic-numerals",
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Arabic numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres arabes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:numeral-styles"
+      }
+    },
+    {
+      "@id": "wav:numeral-styles",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:arabic-numerals"
+        },
+        {
+          "@id": "wav:california-dial"
+        },
+        {
+          "@id": "wav:roman-numerals"
+        },
+        {
+          "@id": "wav:turkish-numerals"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Numeral styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de chiffres"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the hour numerals of a dial by their system, design and arrangement: Arabic numerals, with two kinds, Breguet numerals (a design) and Arabic numerals at 3, 6 and 9 (an arrangement); Roman numerals; Turkish numerals; and the California dial, an arrangement that mixes Roman and Arabic numerals. The shape of the markers belongs to the 'Hour-marker types' scheme. The 'numeral style' property takes its values from this scheme. Alternative value: only one per dial, the most specific ('Breguet numerals' states 'Arabic numerals' too); a mixed arrangement has its own value."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les chiffres des heures d'un cadran selon leur système, leur dessin et leur disposition : chiffres arabes, avec deux sortes, les chiffres Breguet (un dessin) et les chiffres arabes à 3, 6 et 9 h (une disposition) ; chiffres romains ; chiffres turcs ; et le cadran California, disposition qui mêle chiffres romains et arabes. La forme des index relève du schéma « Types d'index ». La propriété « style de chiffres » y prend ses valeurs. Valeur alternative : une seule par cadran, la plus précise (« Chiffres Breguet » dit aussi « Chiffres arabes ») ; une disposition mixte a sa propre valeur."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hour-markers"
+      }
+    },
+    {
+      "@id": "wav:turkish-numerals",
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Turkish numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres turcs"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:numeral-styles"
+      }
+    },
+    {
+      "@id": "wav:breguet-numerals",
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Breguet numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres Breguet"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:roman-numerals",
+      "skos:inScheme": {
+        "@id": "wav:numeral-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roman numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chiffres romains"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:numeral-styles"
+      }
+    }
+  ]
+}

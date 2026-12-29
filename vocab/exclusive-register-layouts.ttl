@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:exclusiveValues rdfs:label "mutually exclusive values"@en,
+        "valeurs qui s'excluent"@fr .
+
+wao:subdialLayout rdfs:label "sub-dial layout"@en,
+        "disposition des compteurs"@fr ;
+    wao:exclusiveValues wav:exclusive-register-layouts .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:exclusive-register-layouts a skos:Collection ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:member wav:four-register,
+        wav:single-register,
+        wav:subdials-3-6-9,
+        wav:subdials-3-6-9-12,
+        wav:subdials-3-9,
+        wav:subdials-6-9-12,
+        wav:three-register,
+        wav:two-register ;
+    skos:prefLabel "Layout of the registers: their number and their positions"@en,
+        "Disposition des compteurs : leur nombre et leurs places"@fr .
+
+wav:four-register skos:prefLabel "Four-register chronograph"@en,
+        "Chronographe à quatre compteurs"@fr .
+
+wav:single-register skos:prefLabel "Single-register chronograph"@en,
+        "Chronographe à un compteur"@fr .
+
+wav:subdials-3-6-9 skos:prefLabel "Sub-dials at 3, 6 and 9 o'clock"@en,
+        "Compteurs à 3, 6 et 9 h"@fr .
+
+wav:subdials-3-6-9-12 skos:prefLabel "Sub-dials at 3, 6, 9 and 12 o'clock"@en,
+        "Compteurs à 3, 6, 9 et 12 h"@fr .
+
+wav:subdials-3-9 skos:prefLabel "Sub-dials at 3 and 9 o'clock"@en,
+        "Compteurs à 3 et 9 h"@fr .
+
+wav:subdials-6-9-12 skos:prefLabel "Sub-dials at 6, 9 and 12 o'clock"@en,
+        "Compteurs à 6, 9 et 12 h"@fr .
+
+wav:three-register skos:prefLabel "Three-register chronograph"@en,
+        "Chronographe à trois compteurs"@fr .
+
+wav:two-register skos:prefLabel "Two-register chronograph"@en,
+        "Chronographe à deux compteurs"@fr .
+

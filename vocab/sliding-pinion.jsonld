@@ -1,0 +1,166 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:sliding-pinion",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2575",
+        "Berner, éd. FH, entrée 294",
+        "Berner, éd. FH, entrée 878"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2575&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2575&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=294&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=878&lang=fr"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-movement-parts-watch-education/"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/keylesswork.php"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:keyless-works"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "castle wheel"
+        },
+        {
+          "@language": "en",
+          "@value": "clutch wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "pignon baladeur"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A pinion mounted to slide on the square section of the stem: on one side it drives the winding pinion and winds the mainspring; on the other it drives the setting wheel and turns the hands."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon monté coulissant sur la partie carrée de la tige : d'un côté, il mène le pignon de remontoir et arme le ressort ; de l'autre, il mène le renvoi et fait tourner les aiguilles."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sliding pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon coulant"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-pinion",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon de remontoir"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:sliding-pinion"
+      }
+    },
+    {
+      "@id": "wav:keyless-works",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keyless works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontoir et de mise à l'heure"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:setting-wheel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Setting wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Renvoi"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:sliding-pinion"
+      }
+    }
+  ]
+}

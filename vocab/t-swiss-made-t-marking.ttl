@@ -1,0 +1,60 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:swiss-made-marking skos:prefLabel "'SWISS MADE' marking"@en,
+        "Marquage « SWISS MADE »"@fr ;
+    skos:related wav:t-swiss-made-t-marking .
+
+wav:t-swiss-t-marking skos:prefLabel "'T SWISS T' marking"@en,
+        "Marquage « T SWISS T »"@fr ;
+    skos:related wav:t-swiss-made-t-marking .
+
+wav:tritium-luminous-paint skos:prefLabel "Tritium luminous paint"@en,
+        "Peinture lumineuse au tritium"@fr .
+
+wav:origin-and-lume-markings skos:hasTopConcept wav:t-swiss-made-t-marking ;
+    skos:prefLabel "Origin and luminous-material markings"@en,
+        "Marquages d'origine et de luminescence"@fr .
+
+wav:t-swiss-made-t-marking a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3369",
+        "ISO 3157:1975, Radioluminescence for time measurement instruments — Specifications, avant-propos, § 4.2.1 et 4.6 (aperçu public d'un distributeur de normes)",
+        "ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, § 3.3.1, 3.4 et 3.7 (aperçu public d'un distributeur de normes)",
+        "OCDE, Decision of the Council on the Adoption of Radiation Protection Standards for Radioluminous Timepieces, 19 juillet 1966, Acts of the Organisation, vol. 6, § 4.2 et 4.5 (p. 235 et 237)" ;
+    dcterms:source <https://cdn.standards.iteh.ai/samples/8329/7ad0a63c7b2846ceb38923816ed52674/ISO-3157-1975.pdf>,
+        <https://cdn.standards.iteh.ai/samples/8330/e85f61bb153d4b2681b102a1eec88dbd/ISO-3157-1991.pdf>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3369&lang=fr>,
+        <https://legalinstruments.oecd.org/public/doc/423/dbdae53d-a353-4536-82ea-8ad5ae845a12.pdf>,
+        <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Dial marking in which the indication of origin 'SWISS MADE' stands between two letters T. T is the letter by which ISO 3157 marks tritium: it states that the luminous deposits of the watch are activated by tritium."@en,
+        "Marquage du cadran où l'indication de provenance « SWISS MADE » est encadrée par deux lettres T. T est la lettre par laquelle l'ISO 3157 marque le tritium : elle dit que les dépôts luminescents de la montre sont activés au tritium."@fr ;
+    skos:editorialNote "The rule under which the letters T were first printed on ordinary dials, and its date, have not been established: none of the texts read prescribes them, the permission to mark the other instruments with the letter T is read only in the 1991 edition of ISO 3157, and no primary source was found for the date of 1964 given by dealers and forums."@en,
+        "La règle qui a fait imprimer les lettres T sur les cadrans ordinaires, et sa date, ne sont pas établies : aucun des textes lus ne les prescrit, la faculté de marquer les autres instruments de la lettre T ne se lit que dans l'édition de 1991 de l'ISO 3157, et aucune source première n'a été trouvée pour la date de 1964 que donnent des marchands et des forums."@fr ;
+    skos:example "Omega Speedmaster ST 105.003, whose dial has a T on either side of 'SWISS MADE'."@en,
+        "Omega Speedmaster ST 105.003, dont le cadran porte un T de part et d'autre de « SWISS MADE »."@fr ;
+    skos:historyNote "Found on Swiss dials of the tritium period, from the 1960s to the late 1990s. The Radiation Protection Standards for Radioluminous Timepieces adopted by the OECD Council on 19 July 1966 require no marking on ordinary timepieces and prescribe only 'T 25', on special ones. ISO 3157, first published in 1975 on the basis of that text, designates tritium by the letter T; the sentence that allows the letter T on the other instruments is read in its second edition (1991), not in the marking clause of the first."@en,
+        "Se rencontre sur les cadrans suisses de la période du tritium, des années 1960 à la fin des années 1990. Les normes de radioprotection pour les instruments horaires radioluminescents adoptées par le Conseil de l'OCDE le 19 juillet 1966 n'imposent aucun marquage aux instruments ordinaires et ne prescrivent que « T 25 », sur les instruments spéciaux. L'ISO 3157, publiée en 1975 sur la base de ce texte, désigne le tritium par la lettre T ; la phrase qui permet la lettre T sur les autres instruments se lit dans sa deuxième édition (1991), non dans l'article sur le marquage de la première."@fr ;
+    skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "'T SWISS MADE T' marking"@en,
+        "Marquage « T SWISS MADE T »"@fr ;
+    skos:related wav:swiss-made-marking,
+        wav:t-swiss-t-marking,
+        wav:tritium-luminous-paint ;
+    skos:scopeNote "Under ISO 3157:1991 (clause 3.7) the letter T is optional on an ordinary instrument, whose activity may not exceed 277 MBq (7.5 mCi) when it is worn; only a special instrument must be marked, with 'T 25'. The marking states what the dial declares, not what the watch still contains."@en,
+        "Selon l'ISO 3157:1991 (§ 3.7), la lettre T est facultative sur un instrument ordinaire, dont l'activité ne dépasse pas 277 MBq (7,5 mCi) s'il est porté ; seul un instrument spécial doit être marqué, par « T 25 ». Le marquage dit ce que le cadran déclare, non ce que la montre contient encore."@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+

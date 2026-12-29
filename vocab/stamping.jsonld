@@ -1,0 +1,176 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:decoration-processes",
+      "skos:hasTopConcept": {
+        "@id": "wav:stamping"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decoration processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés de décoration"
+        }
+      ]
+    },
+    {
+      "@id": "wav:wave-pattern",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wave pattern"
+        },
+        {
+          "@language": "fr",
+          "@value": "Motif de vagues"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:stamping"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:stamping",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1406",
+        "Berner, éd. FH, entrée 1408",
+        "Berner, éd. FH, entrée 1612",
+        "Berner, éd. FH, entrée 1613",
+        "Berner, éd. FH, entrée 1767"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1406&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1408&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1612&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1612&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1613&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/frapper/"
+        },
+        {
+          "@id": "https://horopedia.org/fr/guillochage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "die stamping"
+        },
+        {
+          "@language": "fr",
+          "@value": "estampage"
+        },
+        {
+          "@language": "fr",
+          "@value": "étampage"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Process in which the decoration is impressed, sunk or raised, into the surface by an engraved die under the pressure of a press."
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédé où le décor est imprimé en creux ou en relief dans la surface par une matrice gravée, sous la pression d'une presse."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:decoration-processes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stamping"
+        },
+        {
+          "@language": "fr",
+          "@value": "Frappe"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Repeats one design identically, whether a figured relief or a pattern that recalls guilloché work. The Berner dictionary distinguishes 'frappe' and 'estampage', which reproduce a design, from 'étampage', which cuts out and forms parts; common usage also says 'étampé' of a stamped decoration."
+        },
+        {
+          "@language": "fr",
+          "@value": "Répète un même dessin à l'identique, relief figuré ou motif qui rappelle un guillochis. Le Berner distingue la frappe et l'estampage, qui reproduisent un dessin, de l'étampage, qui découpe et forme les pièces ; l'usage courant dit aussi « étampé » d'un décor frappé."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:decoration-processes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:guilloche",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guilloché"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:stamping"
+      }
+    }
+  ]
+}

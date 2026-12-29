@@ -1,0 +1,143 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:chronograph-coupling",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph coupling"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage du chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:horizontal-clutch",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://horopedia.org/fr/mesure-temps-courts/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/CH720479A1/fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2024/08/chronograph-horizontal-clutch-explained.html"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:chronograph-coupling"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "lateral clutch"
+        },
+        {
+          "@language": "en",
+          "@value": "lateral coupling"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A chronograph clutch in which an intermediate wheel, carried by a pivoting arm and driven all the time by a wheel fixed on the fourth-wheel arbor, is moved sideways to mesh with the chronograph wheel; the start can make the hand jump."
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage de chronographe où une roue intermédiaire, portée par un bras pivotant et entraînée en permanence par une roue fixée sur le mobile de seconde, est déplacée de côté pour engrener avec la roue de chronographe ; le départ peut faire sauter l'aiguille."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:chronograph-couplings"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Horizontal clutch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage horizontal"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:chronograph-couplings"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-couplings",
+      "skos:hasTopConcept": {
+        "@id": "wav:horizontal-clutch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph couplings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayages de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

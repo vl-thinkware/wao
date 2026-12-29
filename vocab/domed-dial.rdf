@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-profiles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/domed-dial"/>
+    <skos:prefLabel xml:lang="en">Dial profiles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profils de cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/domed-dial">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 401</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 511</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=401&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=511&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/elka-watch-co-launches-a-vintage-looking-series-with-the-tour-des-chavannes/"/>
+    <dcterms:source rdf:resource="https://www.chronotempus.com/tissot-presente-3-elegantes-visodate-lelegance-dune-icone-horlogere-suisse/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/hands-on-the-glashutte-original-sixties-chronograph-annual-edition/"/>
+    <dcterms:source rdf:resource="https://www.gphg.org/en/watches/elka-x-02"/>
+    <dcterms:source rdf:resource="https://www.gphg.org/fr/watches/clifton-1830"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">spherical dial</skos:altLabel>
+    <skos:altLabel xml:lang="fr">cadran sphérique</skos:altLabel>
+    <skos:definition xml:lang="en">Convex dial, higher at the centre than at the edge.</skos:definition>
+    <skos:definition xml:lang="fr">Cadran convexe, plus haut au centre qu'au bord.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+    <skos:prefLabel xml:lang="en">Domed dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran bombé</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary (entry 511) lists this shape as a 'spherical' dial (round or square spherical).</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner (entrée 511) donne cette forme sous le nom de cadran « sphérique » (rond ou carré sphérique).</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+  </rdf:Description>
+</rdf:RDF>

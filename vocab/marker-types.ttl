@@ -1,0 +1,83 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:markerType rdfs:label "hour-marker type"@en,
+        "type d'index"@fr ;
+    wao:valueScheme wav:marker-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:arrow-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Arrowhead markers"@en,
+        "Index flèches"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:baton-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Baton markers"@en,
+        "Index bâtons"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:diamond-shaped-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Diamond-shaped markers"@en,
+        "Index losange"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:faceted-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Faceted markers"@en,
+        "Index facettés"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:hour-markers skos:prefLabel "Hour markers and numerals"@en,
+        "Index et chiffres"@fr .
+
+wav:round-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Round markers"@en,
+        "Index ronds"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:square-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Square markers"@en,
+        "Index carrés"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:surrounded-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Markers with metal surrounds"@en,
+        "Index à entourage métallique"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:triangle-markers skos:inScheme wav:marker-types ;
+    skos:prefLabel "Triangle markers"@en,
+        "Index triangulaires"@fr ;
+    skos:topConceptOf wav:marker-types .
+
+wav:marker-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:arrow-markers,
+        wav:baton-markers,
+        wav:diamond-shaped-markers,
+        wav:faceted-markers,
+        wav:round-markers,
+        wav:square-markers,
+        wav:surrounded-markers,
+        wav:triangle-markers ;
+    skos:prefLabel "Hour-marker types"@en,
+        "Types d'index"@fr ;
+    skos:scopeNote "Classifies the hour markers of a dial by their shape (batons, round, square, triangle, arrowhead, diamond-shaped) and by their make (faceted, with metal surrounds). The way they are put on the dial belongs to the 'Application modes' scheme, numerals to the 'Numeral styles' scheme. The 'hour-marker type' property takes its values from this scheme. Cumulative values: one dial often mixes several shapes (batons and a triangle at 12 o'clock)."@en,
+        "Classe les index d'un cadran selon leur forme (bâtons, ronds, carrés, triangulaires, flèches, losanges) et selon leur façon (facettés, à entourage métallique). La manière dont ils sont portés sur le cadran relève du schéma « Modes d'application », les chiffres du schéma « Styles de chiffres ». La propriété « type d'index » y prend ses valeurs. Valeurs cumulatives : un même cadran mêle souvent plusieurs formes (des bâtons et un triangle à 12 h)."@fr ;
+    wao:aboutPart wav:hour-markers .
+

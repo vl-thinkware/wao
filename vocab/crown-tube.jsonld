@@ -1,0 +1,164 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-tube",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2505",
+        "Swatch Group Management Services AG, brevet US 7651259 B2, « Watch with rotating element », 26 janvier 2010"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2505&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/crown/"
+        },
+        {
+          "@id": "https://horopedia.org/fr/couronne/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US7651259B2/en"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2026/09/insight-watch-crowns-water-resistance.html"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:middle-case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A small tube pressed or screwed into the middle, through which the stem of a crown passes and on which the crown turns; it carries the thread of screw-down crowns and some of the gaskets. On a wristwatch, the tube of the winding crown is what remains of the pocket-watch pendant."
+        },
+        {
+          "@language": "fr",
+          "@value": "Petit tube chassé ou vissé dans la carrure, que traverse la tige d'une couronne et sur lequel tourne cette couronne ; il porte le filetage des couronnes vissées et une partie des joints. Sur la montre-bracelet, celui de la couronne de remontoir est ce qui reste du pendant des montres de poche."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown tube"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tube de couronne"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crown"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:screw-down-crown",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Screw-down crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne vissée"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crown-tube"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pendant",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pendant"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pendant"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crown-tube"
+      }
+    },
+    {
+      "@id": "wav:crown",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:middle-case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Middle case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carrure"
+        }
+      ]
+    }
+  ]
+}

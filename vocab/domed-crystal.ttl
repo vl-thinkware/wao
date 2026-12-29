@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:double-domed-crystal skos:broader wav:domed-crystal ;
+    skos:prefLabel "Double-domed crystal"@en,
+        "Glace double bombée"@fr .
+
+wav:exclusive-crystal-profiles skos:member wav:domed-crystal ;
+    skos:prefLabel "Profile of the crystal: flat or domed"@en,
+        "Profil de la glace : plate ou bombée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crystal-shapes skos:hasTopConcept wav:domed-crystal ;
+    skos:prefLabel "Crystal shapes"@en,
+        "Formes de glace"@fr .
+
+wav:domed-crystal a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1679",
+        "Berner, éd. FH, entrée 401" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=401&lang=fr>,
+        <https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons>,
+        <https://wornandwound.com/review/affordable-vintage-ow-caribbean-1000/>,
+        <https://www.fratellowatches.com/hands-on-baltic-hms-002-silver-an-affordable-looker-with-a-sector-dial/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "high-domed crystal"@en,
+        "highly domed crystal"@en ;
+    skos:definition "Convex crystal, higher at the centre than at the edge; a common shape for vintage acrylic crystals."@en,
+        "Glace convexe, plus haute au centre qu'au bord ; forme courante des glaces acryliques anciennes."@fr ;
+    skos:inScheme wav:crystal-shapes ;
+    skos:prefLabel "Domed crystal"@en,
+        "Glace bombée"@fr ;
+    skos:scopeNote "The degree of doming is not distinguished, for want of a threshold: a crystal described as highly domed or ultra-domed remains a domed crystal."@en,
+        "Le degré du bombé n'est pas distingué, faute de seuil : une glace dite très bombée (en anglais « highly domed », « ultra-domed ») reste une glace bombée."@fr ;
+    skos:topConceptOf wav:crystal-shapes .
+

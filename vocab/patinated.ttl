@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:faded skos:broader wav:patinated ;
+    skos:prefLabel "Faded"@en,
+        "Délavé"@fr .
+
+wav:tropical skos:broader wav:patinated ;
+    skos:prefLabel "Tropical"@en,
+        "Tropical"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:conditions skos:hasTopConcept wav:patinated ;
+    skos:prefLabel "Conditions"@en,
+        "États"@fr .
+
+wav:patinated a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2488" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2488&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/>,
+        <https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
+        <https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-ref-105-002-62-sc-a-stainless> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Condition of a part fitted to an individual watch whose tint or surface has changed slowly and naturally over time: yellowed or browned luminous compound, darkened dial or metal."@en,
+        "État d'une pièce montée sur un exemplaire dont la teinte ou la surface s'est modifiée lentement et naturellement avec le temps : matière luminescente jaunie ou brunie, cadran ou métal assombri."@fr ;
+    skos:inScheme wav:conditions ;
+    skos:prefLabel "Patinated"@en,
+        "Patiné"@fr ;
+    skos:scopeNote "General term: faded and tropical name particular forms of it. A patina produced on purpose is not a condition: given to the part when it was made, it is a surface treatment; given to it afterwards, it is an intervention."@en,
+        "Terme général : délavé et tropical en nomment des formes particulières. Une patine obtenue à dessein n'est pas un état : donnée à la pièce lors de sa fabrication, c'est un traitement de surface ; donnée après coup, c'est une intervention."@fr ;
+    skos:topConceptOf wav:conditions .
+

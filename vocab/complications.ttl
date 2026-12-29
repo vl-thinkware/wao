@@ -1,0 +1,355 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:hasComplication rdfs:label "has complication"@en,
+        "a pour complication"@fr ;
+    wao:valueScheme wav:complications .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:24-hour-indicator skos:inScheme wav:complications ;
+    skos:prefLabel "24-hour indicator"@en,
+        "Indicateur 24 heures"@fr .
+
+wav:alarm skos:inScheme wav:complications ;
+    skos:prefLabel "Alarm"@en,
+        "Réveil"@fr .
+
+wav:altimeter skos:inScheme wav:complications ;
+    skos:prefLabel "Altimeter"@en,
+        "Altimètre"@fr .
+
+wav:annual-calendar skos:inScheme wav:complications ;
+    skos:prefLabel "Annual calendar"@en,
+        "Quantième annuel"@fr .
+
+wav:automaton skos:inScheme wav:complications ;
+    skos:prefLabel "Automaton"@en,
+        "Automate"@fr .
+
+wav:barometer skos:inScheme wav:complications ;
+    skos:prefLabel "Barometer"@en,
+        "Baromètre"@fr .
+
+wav:big-date skos:inScheme wav:complications ;
+    skos:prefLabel "Big date"@en,
+        "Grande date"@fr .
+
+wav:carillon skos:inScheme wav:complications ;
+    skos:prefLabel "Carillon"@en,
+        "Carillon"@fr .
+
+wav:carrousel skos:inScheme wav:complications ;
+    skos:prefLabel "Carrousel"@en,
+        "Carrousel"@fr .
+
+wav:chronograph skos:inScheme wav:complications ;
+    skos:prefLabel "Chronograph"@en,
+        "Chronographe"@fr .
+
+wav:compass skos:inScheme wav:complications ;
+    skos:prefLabel "Compass"@en,
+        "Boussole"@fr .
+
+wav:countdown-timer skos:inScheme wav:complications ;
+    skos:prefLabel "Countdown"@en,
+        "Compte à rebours"@fr .
+
+wav:date skos:inScheme wav:complications ;
+    skos:prefLabel "Date"@en,
+        "Quantième"@fr .
+
+wav:day-night-indicator skos:inScheme wav:complications ;
+    skos:prefLabel "Day-night indicator"@en,
+        "Indication jour/nuit"@fr .
+
+wav:day-of-week skos:inScheme wav:complications ;
+    skos:prefLabel "Day of the week"@en,
+        "Jour de la semaine"@fr .
+
+wav:dead-beat-seconds skos:inScheme wav:complications ;
+    skos:prefLabel "Dead-beat seconds"@en,
+        "Seconde morte"@fr .
+
+wav:depth-gauge skos:inScheme wav:complications ;
+    skos:prefLabel "Depth gauge"@en,
+        "Profondimètre"@fr .
+
+wav:double-axis-tourbillon skos:inScheme wav:complications ;
+    skos:prefLabel "Double-axis tourbillon"@en,
+        "Tourbillon à deux axes"@fr .
+
+wav:double-split-seconds-chronograph skos:inScheme wav:complications ;
+    skos:prefLabel "Double split-seconds chronograph"@en,
+        "Chronographe à double rattrapante"@fr .
+
+wav:dumb-repeater skos:inScheme wav:complications ;
+    skos:prefLabel "Dumb repeater"@en,
+        "Répétition à toc"@fr .
+
+wav:easter-date skos:inScheme wav:complications ;
+    skos:prefLabel "Date of Easter"@en,
+        "Date de Pâques"@fr .
+
+wav:equation-of-time skos:inScheme wav:complications ;
+    skos:prefLabel "Equation of time"@en,
+        "Équation du temps"@fr .
+
+wav:equinoxes-and-solstices skos:inScheme wav:complications ;
+    skos:prefLabel "Equinoxes and solstices"@en,
+        "Équinoxes et solstices"@fr .
+
+wav:five-minute-repeater skos:inScheme wav:complications ;
+    skos:prefLabel "Five-minute repeater"@en,
+        "Répétition à cinq minutes"@fr .
+
+wav:flyback-chronograph skos:inScheme wav:complications ;
+    skos:prefLabel "Flyback chronograph"@en,
+        "Chronographe flyback"@fr .
+
+wav:flying-tourbillon skos:inScheme wav:complications ;
+    skos:prefLabel "Flying tourbillon"@en,
+        "Tourbillon volant"@fr .
+
+wav:foudroyante skos:inScheme wav:complications ;
+    skos:prefLabel "Foudroyante"@en,
+        "Seconde foudroyante"@fr .
+
+wav:full-calendar skos:inScheme wav:complications ;
+    skos:prefLabel "Triple calendar"@en,
+        "Triple quantième"@fr .
+
+wav:function-indicator skos:inScheme wav:complications ;
+    skos:prefLabel "Function indicator"@en,
+        "Indication de fonction"@fr .
+
+wav:gmt skos:inScheme wav:complications ;
+    skos:prefLabel "GMT function"@en,
+        "Fonction GMT"@fr .
+
+wav:grande-sonnerie skos:inScheme wav:complications ;
+    skos:prefLabel "Grande sonnerie"@en,
+        "Grande sonnerie"@fr .
+
+wav:half-quarter-repeater skos:inScheme wav:complications ;
+    skos:prefLabel "Half-quarter repeater"@en,
+        "Répétition à demi-quarts"@fr .
+
+wav:independent-dead-beat-seconds skos:inScheme wav:complications ;
+    skos:prefLabel "Independent dead-beat seconds"@en,
+        "Seconde morte indépendante"@fr .
+
+wav:jumping-hour skos:inScheme wav:complications ;
+    skos:prefLabel "Jumping hour"@en,
+        "Heure sautante"@fr .
+
+wav:leap-year-indicator skos:inScheme wav:complications ;
+    skos:prefLabel "Leap-year indicator"@en,
+        "Indication de l'année bissextile"@fr .
+
+wav:minute-repeater skos:inScheme wav:complications ;
+    skos:prefLabel "Minute repeater"@en,
+        "Répétition à minutes"@fr .
+
+wav:monopusher-chronograph skos:inScheme wav:complications ;
+    skos:prefLabel "Monopusher chronograph"@en,
+        "Chronographe monopoussoir"@fr .
+
+wav:month-indication skos:inScheme wav:complications ;
+    skos:prefLabel "Month indication"@en,
+        "Indication du mois"@fr .
+
+wav:moon-phase skos:inScheme wav:complications ;
+    skos:prefLabel "Moon phase"@en,
+        "Phase de lune"@fr .
+
+wav:moonrise-moonset skos:inScheme wav:complications ;
+    skos:prefLabel "Moonrise and moonset"@en,
+        "Lever et coucher de la lune"@fr .
+
+wav:multi-axis-tourbillon skos:inScheme wav:complications ;
+    skos:prefLabel "Multi-axis tourbillon"@en,
+        "Tourbillon multiaxial"@fr .
+
+wav:passing-strike skos:inScheme wav:complications ;
+    skos:prefLabel "Passing strike"@en,
+        "Sonnerie en passant"@fr .
+
+wav:perpetual-calendar skos:inScheme wav:complications ;
+    skos:prefLabel "Perpetual calendar"@en,
+        "Quantième perpétuel"@fr .
+
+wav:petite-sonnerie skos:inScheme wav:complications ;
+    skos:prefLabel "Petite sonnerie"@en,
+        "Petite sonnerie"@fr .
+
+wav:power-reserve-indicator skos:inScheme wav:complications ;
+    skos:prefLabel "Power reserve indicator"@en,
+        "Indicateur de réserve de marche"@fr .
+
+wav:quarter-repeater skos:inScheme wav:complications ;
+    skos:prefLabel "Quarter repeater"@en,
+        "Répétition à quarts"@fr .
+
+wav:remontoire skos:inScheme wav:complications ;
+    skos:prefLabel "Remontoire"@en,
+        "Remontoir d'égalité"@fr .
+
+wav:repeater skos:inScheme wav:complications ;
+    skos:prefLabel "Repeater"@en,
+        "Répétition"@fr .
+
+wav:resonance skos:inScheme wav:complications ;
+    skos:prefLabel "Resonance"@en,
+        "Résonance"@fr .
+
+wav:retrograde-display skos:inScheme wav:complications ;
+    skos:prefLabel "Retrograde display"@en,
+        "Affichage rétrograde"@fr .
+
+wav:secular-perpetual-calendar skos:inScheme wav:complications ;
+    skos:prefLabel "Secular perpetual calendar"@en,
+        "Quantième séculaire"@fr .
+
+wav:semi-perpetual-calendar skos:inScheme wav:complications ;
+    skos:prefLabel "Semi-perpetual calendar"@en,
+        "Quantième semi-perpétuel"@fr .
+
+wav:sidereal-time skos:inScheme wav:complications ;
+    skos:prefLabel "Sidereal time"@en,
+        "Temps sidéral"@fr .
+
+wav:sky-chart skos:inScheme wav:complications ;
+    skos:prefLabel "Star chart"@en,
+        "Voûte céleste"@fr .
+
+wav:split-seconds-chronograph skos:inScheme wav:complications ;
+    skos:prefLabel "Split-seconds chronograph"@en,
+        "Chronographe à rattrapante"@fr .
+
+wav:striking-power-reserve-indicator skos:inScheme wav:complications ;
+    skos:prefLabel "Striking power reserve indicator"@en,
+        "Indicateur de réserve de marche de la sonnerie"@fr .
+
+wav:sunrise-sunset skos:inScheme wav:complications ;
+    skos:prefLabel "Sunrise and sunset"@en,
+        "Lever et coucher du soleil"@fr .
+
+wav:tact-strike skos:inScheme wav:complications ;
+    skos:prefLabel "Tact"@en,
+        "Tact"@fr .
+
+wav:thermometer skos:inScheme wav:complications ;
+    skos:prefLabel "Thermometer"@en,
+        "Thermomètre"@fr .
+
+wav:tide-indicator skos:inScheme wav:complications ;
+    skos:prefLabel "Tide indicator"@en,
+        "Indicateur de marées"@fr .
+
+wav:tourbillon skos:inScheme wav:complications ;
+    skos:prefLabel "Tourbillon"@en,
+        "Tourbillon"@fr .
+
+wav:triple-axis-tourbillon skos:inScheme wav:complications ;
+    skos:prefLabel "Triple-axis tourbillon"@en,
+        "Tourbillon à trois axes"@fr .
+
+wav:true-solar-time skos:inScheme wav:complications ;
+    skos:prefLabel "True solar time"@en,
+        "Temps solaire vrai"@fr .
+
+wav:week-number skos:inScheme wav:complications ;
+    skos:prefLabel "Week number"@en,
+        "Numéro de la semaine"@fr .
+
+wav:westminster-chime skos:inScheme wav:complications ;
+    skos:prefLabel "Westminster chime"@en,
+        "Carillon Westminster"@fr .
+
+wav:world-time skos:inScheme wav:complications ;
+    skos:prefLabel "World time"@en,
+        "Heure universelle"@fr .
+
+wav:year-indication skos:inScheme wav:complications ;
+    skos:prefLabel "Year indication"@en,
+        "Indication de l'année"@fr .
+
+wav:zodiac-sign skos:inScheme wav:complications ;
+    skos:prefLabel "Zodiac sign"@en,
+        "Signe du zodiaque"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:astronomical-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Astronomical complications"@en,
+        "Complications astronomiques"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:calendar-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Calendar complications"@en,
+        "Complications calendaires"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:geographic-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Geographic complications"@en,
+        "Complications géographiques"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:non-horological-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Non-horological complications"@en,
+        "Complications non horlogères associées"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:sound-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Sound complications"@en,
+        "Complications sonores"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:technical-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Technical complications"@en,
+        "Complications techniques"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:time-measurement-and-display-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Complications measuring and displaying time"@en,
+        "Complications de mesure et d'affichage du temps"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:watch-management-complications skos:inScheme wav:complications ;
+    skos:prefLabel "Watch management complications"@en,
+        "Complications de gestion de la montre"@fr ;
+    skos:topConceptOf wav:complications .
+
+wav:complications a skos:ConceptScheme ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://monochrome-watches.com/glossary/complication/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:definition "Scheme of watch complications: the functions and devices that a watch adds to the indication of the hour, the minute and the second."@en,
+        "Schéma des complications horlogères : les fonctions et les dispositifs qu'une montre ajoute à l'indication de l'heure, de la minute et de la seconde."@fr ;
+    skos:hasTopConcept wav:astronomical-complications,
+        wav:calendar-complications,
+        wav:geographic-complications,
+        wav:non-horological-complications,
+        wav:sound-complications,
+        wav:technical-complications,
+        wav:time-measurement-and-display-complications,
+        wav:watch-management-complications ;
+    skos:prefLabel "Complications"@en,
+        "Complications"@fr ;
+    skos:scopeNote "The scheme follows the eight categories of the Berner dictionary (entry 'complication'): calendar complications, complications measuring and displaying time, astronomical, geographic, sound, watch management, technical and non-horological complications. For the Berner dictionary, it is the additional indication that makes a complication, not the difficulty of manufacture, and the way the watch is wound, by hand or automatically, makes no difference; it admits as exceptions the tourbillon and the carrousel, which indicate nothing, and also counts the remontoire and the automaton among the technical complications. The scheme adds resonance to them, by analogy. Left outside the scheme: the display modes that the Berner dictionary places with the measurement of time (digital, disc, roller, tape, linear and fluid displays): they state the way the time is read, not an additional indication, and none is a complication of this scheme; the hour, minute and seconds counters, which are parts of the chronograph; the slide rule and, more broadly, any function that rests on a scale carried by the external parts (a graduated rotating bezel), which is stated by the 'Scales' and 'Bezel types' schemes; the small seconds, which is a dial layout. The 'has complication' property takes its values from this scheme. Cumulative values: a calibre may combine several complications, each stated by the most specific concept. The 'about part' annotation ties a complication to the mechanism or the part of the 'Watch parts' thesaurus that performs it or carries it. A complication with no part is not an oversight; it falls under one of the following rules. The head of a family, a mere category, has no part: its specific complications carry the links, even where a single mechanism serves the whole family, as the calendar mechanism does for the calendar complications. A built-in non-horological instrument (altimeter, barometer, compass, depth gauge, thermometer) is a complete instrument housed in the watch: its components are not watch parts and have no place in the thesaurus. An indication for which the sources name no part of its own has none: depending on the watch, it is read by a hand, through an aperture or on a disc. This is the case of the signs of the zodiac, the equinoxes and solstices, sidereal time, moonrise and moonset, the countdown and the function indicator. The remontoire is itself the mechanism, and its components change from one construction to another: it has no part of its own, unlike the tourbillon and the carrousel, which have their carriage."@en,
+        "Le schéma suit les huit catégories du Berner (entrée « complication ») : complications calendaires, de mesure et d'affichage du temps, astronomiques, géographiques, sonores, de gestion de la montre, techniques, et non horlogères associées. Pour le Berner, c'est l'indication supplémentaire qui fait la complication, non la difficulté de fabrication, et le mode de remontage, manuel ou automatique, n'y change rien ; il admet par exception le tourbillon et le carrousel, qui n'indiquent rien, et range aussi le remontoir d'égalité et l'automate parmi les complications techniques. Le schéma y joint la résonance, par analogie. Restent hors du schéma : les modes d'affichage que le Berner range avec la mesure du temps (affichage numérique, à disque, à rouleau, à ruban, linéaire, fluidique) : ils disent la manière dont l'heure se lit, non une indication de plus, et aucun n'est une complication de ce schéma ; les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe ; la règle à calcul et, plus largement, toute fonction qui tient à une échelle portée par l'habillage (une lunette tournante graduée), qui se dit par les schémas « Échelles » et « Types de lunette » ; la petite seconde, qui est une disposition du cadran. La propriété « a pour complication » prend ses valeurs dans ce schéma. Valeurs cumulatives : un calibre peut réunir plusieurs complications, chacune dite par le concept le plus précis. L'annotation « porte sur la pièce » relie une complication au mécanisme ou à la pièce du thésaurus « Composants de la montre » qui la réalise ou qui la porte. Une complication sans pièce n'est pas un oubli ; elle relève de l'une des règles suivantes. Une tête de famille, simple catégorie, n'a pas de pièce : ses spécifiques portent les liens, même quand un seul mécanisme sert toute la famille, comme le mécanisme de quantième pour les complications calendaires. Un instrument non horloger incorporé (altimètre, baromètre, boussole, profondimètre, thermomètre) est un instrument entier logé dans la montre : ses organes ne sont pas des pièces de montre et n'ont pas de place au thésaurus. Une indication pour laquelle les sources ne nomment pas de pièce qui lui soit propre n'en a pas : elle se lit, selon la montre, par une aiguille, dans un guichet ou sur un disque. C'est le cas des signes du zodiaque, des équinoxes et solstices, du temps sidéral, du lever et du coucher de la lune, du compte à rebours et de l'indication de fonction. Le remontoir d'égalité est lui-même le mécanisme, et ses organes changent d'une construction à l'autre : il n'a pas de pièce propre, à la différence du tourbillon et du carrousel, qui ont leur cage."@fr .
+

@@ -1,0 +1,269 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bevelled-crystal",
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bevelled crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace à biseau"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      }
+    },
+    {
+      "@id": "wav:concave-crystal",
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Concave crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace concave"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      }
+    },
+    {
+      "@id": "wav:flat-crystal",
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flat crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace plate"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      }
+    },
+    {
+      "@id": "wao:crystalShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "crystal shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme de la glace"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:crystal-shapes"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crystal-shapes",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:bevelled-crystal"
+        },
+        {
+          "@id": "wav:box-crystal"
+        },
+        {
+          "@id": "wav:cheve-crystal"
+        },
+        {
+          "@id": "wav:concave-crystal"
+        },
+        {
+          "@id": "wav:domed-crystal"
+        },
+        {
+          "@id": "wav:flat-crystal"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes de glace"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies crystals by their profile: flat, domed (including double-domed), box, chevé, concave, and by the working of their edge (bevelled). The degree of doming is not distinguished: a highly domed crystal remains a domed crystal. The box crystal is defined by its side, which stands above the bezel as a wall, the chevé crystal by its rounded edge; how far the two overlap is not settled. The material of the crystal is given by the 'crystal material' property; its treatments belong to the 'Crystal treatments' scheme. The 'crystal shape' property takes its values from this scheme. Mixed reading: a profile and a bevelled edge may apply to the same crystal; flat and domed exclude each other. The box crystal and the chevé crystal, defined by their side or their edge, exclude neither."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les glaces selon leur profil : plate, bombée (dont double bombée), « glassbox », chevée, concave, et selon le travail de leur bord (à biseau). Le degré du bombé n'est pas distingué : une glace très bombée reste une glace bombée. La glace « glassbox » se définit par son flanc dressé au-dessus de la lunette, la glace chevée par son bord arrondi ; jusqu'où les deux se recouvrent n'est pas établi. La matière de la glace se dit par la propriété « matière de la glace », ses traitements relèvent du schéma « Traitements de glace ». La propriété « forme de la glace » y prend ses valeurs. Lecture mixte : un profil et un bord biseauté peuvent se dire de la même glace ; plate et bombée s'excluent. La glace « glassbox » et la glace chevée, définies par leur flanc ou leur bord, n'excluent ni l'une ni l'autre."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:crystal"
+      }
+    },
+    {
+      "@id": "wav:crystal",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-domed-crystal",
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-domed crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace double bombée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:box-crystal",
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Box crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace « glassbox »"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      }
+    },
+    {
+      "@id": "wav:cheve-crystal",
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chevé crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace chevée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      }
+    },
+    {
+      "@id": "wav:domed-crystal",
+      "skos:inScheme": {
+        "@id": "wav:crystal-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Domed crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace bombée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-shapes"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

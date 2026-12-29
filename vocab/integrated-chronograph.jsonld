@@ -1,0 +1,115 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:integrated-chronograph",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2232",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/mesure-temps-courts/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/valjoux-7750-chronograph-history-50-years-technical-explanation-evolution-clones-in-depth-review/"
+        },
+        {
+          "@id": "https://sellita.ch/images/documents/Catalogue2024_ENG.pdf"
+        },
+        {
+          "@id": "https://sellita.ch/images/documents/Catalogue2024_FR.pdf"
+        },
+        {
+          "@id": "https://wornandwound.com/watchmakers-bench-are-all-chronographs-created-equal-integrated-versus-modular-chronographs/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A calibre designed as a chronograph from the start: the chronograph mechanism is part of the movement instead of a module added to a base calibre."
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre conçu dès l'origine comme chronographe : le mécanisme du chronographe fait partie du mouvement, au lieu d'être un module ajouté à un calibre de base."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Valjoux 72, Valjoux 7750, Zenith El Primero (Worn & Wound)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Valjoux 72, Valjoux 7750, Zenith El Primero (Worn & Wound)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:chronograph-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Integrated chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe intégré"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:chronograph-architectures"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:chronograph-architectures",
+      "skos:hasTopConcept": {
+        "@id": "wav:integrated-chronograph"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph architectures"
+        },
+        {
+          "@language": "fr",
+          "@value": "Architectures de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

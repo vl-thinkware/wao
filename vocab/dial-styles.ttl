@@ -1,0 +1,71 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:dialStyle rdfs:label "dial style"@en,
+        "style de cadran"@fr ;
+    wao:valueScheme wav:dial-styles .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:b-uhr-type-a-dial skos:inScheme wav:dial-styles ;
+    skos:prefLabel "B-Uhr Type A dial"@en,
+        "Cadran B-Uhr type A"@fr ;
+    skos:topConceptOf wav:dial-styles .
+
+wav:b-uhr-type-b-dial skos:inScheme wav:dial-styles ;
+    skos:prefLabel "B-Uhr Type B dial"@en,
+        "Cadran B-Uhr type B"@fr ;
+    skos:topConceptOf wav:dial-styles .
+
+wav:crosshair-dial skos:inScheme wav:dial-styles ;
+    skos:prefLabel "Crosshair dial"@en,
+        "Cadran à réticule"@fr ;
+    skos:topConceptOf wav:dial-styles .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:openworked-dial skos:inScheme wav:dial-styles ;
+    skos:prefLabel "Skeleton dial"@en,
+        "Cadran squelette"@fr ;
+    skos:topConceptOf wav:dial-styles .
+
+wav:sector-dial skos:inScheme wav:dial-styles ;
+    skos:prefLabel "Sector dial"@en,
+        "Cadran secteur"@fr ;
+    skos:topConceptOf wav:dial-styles .
+
+wav:zoned-dial skos:inScheme wav:dial-styles ;
+    skos:prefLabel "Dial with zones"@en,
+        "Cadran à zones"@fr ;
+    skos:topConceptOf wav:dial-styles .
+
+wav:dial-styles a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:b-uhr-type-a-dial,
+        wav:b-uhr-type-b-dial,
+        wav:crosshair-dial,
+        wav:openworked-dial,
+        wav:sector-dial,
+        wav:zoned-dial ;
+    skos:prefLabel "Dial styles"@en,
+        "Styles de cadran"@fr ;
+    skos:scopeNote "Classifies dials by the overall design of their layout: sector, crosshair, zoned, skeleton, B-Uhr Type A and Type B dials. The skeleton dial, a matter of construction as much as of layout, is placed here because it combines with a design. The relief (stepped, sandwich) belongs to the 'Dial profiles' scheme, the style of the numerals to the 'Numeral styles' scheme, the colour combination to the 'Colour schemes' scheme. The 'dial style' property takes its values from this scheme. Cumulative values: two designs may be superimposed (a sector dial with a crosshair)."@en,
+        "Classe les cadrans selon le dessin d'ensemble de leur tracé : cadran secteur, à réticule, à zones, squelette, cadrans B-Uhr de type A et de type B. Le cadran squelette, qui tient à la construction autant qu'au tracé, y est rangé parce qu'il se cumule avec un dessin. Le relief (à trottoir, sandwich) relève du schéma « Profils de cadran », le style des chiffres du schéma « Styles de chiffres », la combinaison de couleurs du schéma « Combinaisons de couleurs ». La propriété « style de cadran » y prend ses valeurs. Valeurs cumulatives : deux dessins peuvent se superposer (un cadran secteur à réticule)."@fr ;
+    wao:aboutPart wav:dial .
+

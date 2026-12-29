@@ -1,0 +1,543 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lollipop-chronograph-seconds-hand",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'Lollipop' chronograph seconds hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Trotteuse de chronographe « lollipop »"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:arrow-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Arrow hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles flèche"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:hand-styles",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:alpha-hands"
+        },
+        {
+          "@id": "wav:arrow-hands"
+        },
+        {
+          "@id": "wav:baton-hands"
+        },
+        {
+          "@id": "wav:breguet-hands"
+        },
+        {
+          "@id": "wav:dauphine-hands"
+        },
+        {
+          "@id": "wav:fleur-de-lys-hands"
+        },
+        {
+          "@id": "wav:lance-hands"
+        },
+        {
+          "@id": "wav:leaf-hands"
+        },
+        {
+          "@id": "wav:lollipop-chronograph-seconds-hand"
+        },
+        {
+          "@id": "wav:louis-xv-hands"
+        },
+        {
+          "@id": "wav:lozenge-hands"
+        },
+        {
+          "@id": "wav:mercedes-hands"
+        },
+        {
+          "@id": "wav:pear-hands"
+        },
+        {
+          "@id": "wav:plongeur-hands"
+        },
+        {
+          "@id": "wav:skeleton-hands"
+        },
+        {
+          "@id": "wav:sword-hands"
+        },
+        {
+          "@id": "wav:syringe-hands"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles d'aiguilles"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies hands by their design. Four kinds of values: a shape, which describes each hand (dauphine, sword, baton and its pencil kind, alpha, lance, leaf, Breguet, spade, syringe…); piercing (skeleton hands, including cathedral hands), which combines with a shape; a named set, which describes the hour and minute hands together, of different shapes (Mercedes hands, plongeur hands); the shape of a single hand (double-pear hour hand, 'lollipop' chronograph seconds hand). The material, colour and luminous material of the hands are outside this scheme. The 'hand style' property takes its values from this scheme: stated of a watch, it is read of the hour and minute hands, except for values specific to another hand. Cumulative values: the hands of one watch may be of different styles, and a shape may be pierced."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les aiguilles selon leur dessin. Quatre sortes de valeurs : une forme, qui décrit chaque aiguille (dauphine, glaive, bâton et sa sorte crayon, alpha, lance, feuille, Breguet, poire, seringue…) ; l'ajourage (aiguilles squelette, dont les aiguilles cathédrale), qui se cumule avec une forme ; un jeu nommé, qui décrit ensemble les aiguilles des heures et des minutes, de formes différentes (aiguilles Mercedes, aiguilles plongeur) ; la forme d'une seule aiguille (aiguille des heures à double poire, trotteuse de chronographe « lollipop »). La matière, la couleur et la matière luminescente des aiguilles ne relèvent pas de ce schéma. La propriété « style d'aiguilles » y prend ses valeurs : dite d'une montre, elle se lit des aiguilles des heures et des minutes, sauf pour les valeurs propres à une autre aiguille. Valeurs cumulatives : les aiguilles d'une même montre peuvent être de styles différents, et une forme peut être ajourée."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:hand"
+      }
+    },
+    {
+      "@id": "wav:cathedral-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cathedral hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles cathédrale"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fleur-de-lys-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fleur-de-lys hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles fleur de lys"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:sword-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sword hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles glaive"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:louis-xv-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Louis XV hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles Louis XV"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:breguet-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Breguet hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles Breguet"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:pear-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spade hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles poire"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:mercedes-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mercedes hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles Mercedes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:pencil-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pencil hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles crayon"
+        }
+      ]
+    },
+    {
+      "@id": "wav:skeleton-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Skeleton hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles squelette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wao:handStyle",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "hand style"
+        },
+        {
+          "@language": "fr",
+          "@value": "style d'aiguilles"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:leaf-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Leaf hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles feuille"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:alpha-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alpha hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles alpha"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:double-pear-hand",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double-pear hour hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille à double poire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:plongeur-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plongeur hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles plongeur"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:baton-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Baton hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles bâton"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:hand",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguille"
+        }
+      ]
+    },
+    {
+      "@id": "wav:syringe-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Syringe hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles seringue"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:dauphine-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dauphine hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles dauphine"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "wav:lozenge-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lozenge hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles losange"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:lance-hands",
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lance hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles lance"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      }
+    }
+  ]
+}

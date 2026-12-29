@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:carrousel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 556",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=556&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Tourbillon>,
+        <https://monochrome-watches.com/glossary/carrousel/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Karrusel"@en,
+        "Karussel"@en ;
+    skos:broader wav:technical-complications ;
+    skos:definition "Device in which a rotating carriage takes the balance and the escapement round with it, as in a tourbillon, but without a fixed wheel: the wheel that drives the carriage is not the one that drives the escapement."@en,
+        "Dispositif où une cage tournante emporte le balancier et l'échappement, comme dans un tourbillon, mais sans roue fixe : le mobile qui entraîne la cage n'est pas celui qui anime l'échappement."@fr ;
+    skos:historyNote "The Berner dictionary dates it to 1892 and names Bahne Bonniksen as its author; the carriage it describes takes its drive from the third wheel and turns more slowly than that of a tourbillon."@en,
+        "Le Berner le date de 1892 et lui donne pour auteur Bahne Bonniksen ; la cage qu'il décrit reçoit son mouvement de la roue moyenne et tourne plus lentement que celle d'un tourbillon."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Carrousel"@en,
+        "Carrousel"@fr ;
+    skos:scopeNote "Like the tourbillon, it gives no additional indication; usage nevertheless counts it among the complications."@en,
+        "Comme le tourbillon, il ne donne aucune indication supplémentaire ; l'usage le range pourtant parmi les complications."@fr ;
+    wao:aboutPart wav:carrousel-carriage .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:carrousel-carriage skos:prefLabel "Carrousel carriage"@en,
+        "Cage de carrousel"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:technical-complications skos:prefLabel "Technical complications"@en,
+        "Complications techniques"@fr .
+

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-seconds-hand">
+    <skos:prefLabel xml:lang="en">Chronograph seconds hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille de seconde de chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 663</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=663&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Chronograph"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/chronograph/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/time-measurement-and-display-complications"/>
+    <skos:definition xml:lang="en">Mechanism by which a watch that shows the time also measures durations: pushers start and stop a chronograph hand, usually at the centre, and bring it back to zero, on demand and without disturbing the running of the watch. Counters often total the minutes and the hours.</skos:definition>
+    <skos:definition xml:lang="fr">Mécanisme par lequel une montre qui indique l'heure mesure aussi des durées : des poussoirs lancent une aiguille de chronographe, le plus souvent au centre, l'arrêtent et la ramènent à zéro, à la demande et sans troubler la marche de la montre. Des compteurs totalisent souvent les minutes et les heures.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Generic of the chronographs. Used alone, the term denotes the simple chronograph, with neither flyback nor split-seconds. The hour, minute and seconds counters are parts of it, not separate complications.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Générique des chronographes. Employé seul, le terme désigne le chronographe simple, sans retour en vol ni rattrapante. Les compteurs d'heures, de minutes et de secondes en sont des pièces, non des complications distinctes.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-seconds-hand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/split-seconds-chronograph">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/chronograph"/>
+    <skos:prefLabel xml:lang="en">Split-seconds chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à rattrapante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flyback-chronograph">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/chronograph"/>
+    <skos:prefLabel xml:lang="en">Flyback chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe flyback</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/monopusher-chronograph">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/chronograph"/>
+    <skos:prefLabel xml:lang="en">Monopusher chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe monopoussoir</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-mechanism">
+    <skos:prefLabel xml:lang="en">Chronograph mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de chronographe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/chronograph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-measurement-and-display-complications">
+    <skos:prefLabel xml:lang="en">Complications measuring and displaying time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications de mesure et d'affichage du temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

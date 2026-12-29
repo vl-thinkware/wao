@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:black-polish skos:prefLabel "Black polish"@en,
+        "Poli noir"@fr ;
+    skos:related wav:zaratsu-polish .
+
+wav:mirror-polish skos:prefLabel "Mirror polish"@en,
+        "Poli miroir"@fr .
+
+wav:surface-finishes skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr .
+
+wav:zaratsu-polish a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
+        <https://timeandtidewatches.com/watch-finishing-techniques/>,
+        <https://timeandtidewatches.com/what-is-zaratsu-polishing-watch-education/>,
+        <https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9s25th/chapter10/index> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:mirror-polish ;
+    skos:definition "Flat, distortion-free mirror polish with crisp edges, obtained by holding the part against the front face of a rotating disc rather than its edge."@en,
+        "Poli miroir plan et sans distorsion, aux arêtes nettes, obtenu en appliquant la pièce contre la face d'un disque tournant et non contre sa tranche."@fr ;
+    skos:example "Grand Seiko cases."@en,
+        "Boîtes Grand Seiko."@fr ;
+    skos:historyNote "The word comes from 'Sallaz', the name engraved ('GEBR. SALLAZ') on the polishing machines acquired by Seiko in the early 1950s and pronounced 'zaratsu' in Japan. The technique is not exclusive to Grand Seiko: Credor and other watches of the Seiko group use it, as does Citizen, outside that group."@en,
+        "Le mot vient de « Sallaz », nom gravé (« GEBR. SALLAZ ») sur les machines à polir acquises par Seiko au début des années 1950 et prononcé « zaratsu » au Japon. La technique n'est pas propre à Grand Seiko : Credor et d'autres montres du groupe Seiko l'emploient, de même que Citizen, hors de ce groupe."@fr ;
+    skos:inScheme wav:surface-finishes ;
+    skos:prefLabel "Zaratsu polishing"@en,
+        "Polissage Zaratsu"@fr ;
+    skos:related wav:black-polish ;
+    skos:scopeNote "Given mostly to cases, hands and hour markers, on larger surfaces than those of the black polish of movement parts, to which the press likens it."@en,
+        "Donné surtout aux boîtes, aux aiguilles et aux index, sur des surfaces plus grandes que celles du poli noir des pièces de mouvement, dont la presse le rapproche."@fr .
+

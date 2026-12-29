@@ -1,0 +1,365 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:two-register",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Two-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à deux compteurs"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:subdial-layouts"
+      }
+    },
+    {
+      "@id": "wav:three-register",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Three-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à trois compteurs"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:subdial-layouts"
+      }
+    },
+    {
+      "@id": "wav:single-register",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Single-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à un compteur"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:subdial-layouts"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdial-layouts",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:four-register"
+        },
+        {
+          "@id": "wav:regulator-display"
+        },
+        {
+          "@id": "wav:single-register"
+        },
+        {
+          "@id": "wav:small-seconds"
+        },
+        {
+          "@id": "wav:three-register"
+        },
+        {
+          "@id": "wav:two-register"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions des compteurs"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the arrangements of the sub-dials and indications of a dial: number of registers of a chronograph (one, two, three, four) and their position (at 3 and 9 o'clock; at 3, 6 and 9; at 6, 9 and 12; at 3, 6, 9 and 12), position of the small seconds (at 3, 6 or 9 o'clock), regulator display. A register is here any sub-dial on the dial of a chronograph, whatever it shows: the minutes or the hours of the time measured, the small seconds, the date, a 24-hour indication; a sub-dial that gives two indications counts once. A counter read by a hand at the centre of the dial is not one, nor is an aperture, which has no hand of its own. The list is open: no value states a chronograph that has no sub-dial. The 'sub-dial layout' property takes its values from this scheme. Mixed reading: three criteria combine here, the layout of the registers, the position of the small seconds and the regulator display: one value of each, the most specific, may apply to the same dial; two register layouts exclude each other, and so do a layout and a small seconds at a place that is not one of its own (registers at 3 and 9 o'clock, small seconds at 6)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les dispositions des cadrans auxiliaires et des indications d'un cadran : nombre de compteurs d'un chronographe (un, deux, trois, quatre) et leur place (à 3 et 9 h ; à 3, 6 et 9 h ; à 6, 9 et 12 h ; à 3, 6, 9 et 12 h), place de la petite seconde (à 3, 6 ou 9 h), affichage régulateur. Un compteur est ici tout cadran auxiliaire du cadran d'un chronographe, quoi qu'il montre : les minutes ou les heures du temps mesuré, la petite seconde, la date, une indication sur 24 heures ; un cadran auxiliaire qui donne deux indications compte pour un. Un totalisateur qui se lit par une aiguille au centre du cadran n'en est pas un, ni un guichet, qui n'a pas d'aiguille à lui. La liste est ouverte : aucune valeur ne dit un chronographe qui n'a aucun cadran auxiliaire. La propriété « disposition des compteurs » y prend ses valeurs. Lecture mixte : trois critères s'y combinent, la disposition des compteurs, la place de la petite seconde et l'affichage régulateur : une valeur de chacun, la plus précise, peut se dire du même cadran ; deux dispositions de compteurs s'excluent, de même qu'une disposition et une petite seconde à une place qui n'est pas l'une des siennes (compteurs à 3 et 9 h, petite seconde à 6 h)."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:subdial"
+      }
+    },
+    {
+      "@id": "wav:subdial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran auxiliaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:subdial-layouts"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdials-3-9",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 3 and 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 3 et 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds-at-3",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds at 3 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde à 3 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulator-display",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulator display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage régulateur"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:subdial-layouts"
+      }
+    },
+    {
+      "@id": "wav:small-seconds-at-9",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds at 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde à 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdials-3-6-9",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 3, 6 and 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 3, 6 et 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds-at-6",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds at 6 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde à 6 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:four-register",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Four-register chronograph"
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographe à quatre compteurs"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:subdial-layouts"
+      }
+    },
+    {
+      "@id": "wao:subdialLayout",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "sub-dial layout"
+        },
+        {
+          "@language": "fr",
+          "@value": "disposition des compteurs"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:subdial-layouts"
+      }
+    },
+    {
+      "@id": "wav:subdials-3-6-9-12",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 3, 6, 9 and 12 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 3, 6, 9 et 12 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdials-6-9-12",
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 6, 9 and 12 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 6, 9 et 12 h"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

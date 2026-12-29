@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pad-printing a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3224",
+        "Berner, éd. FH, entrée 997",
+        "Berner, éd. FH, entrée 998" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3224&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=997&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=998&lang=fr>,
+        <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "transfer"@en,
+        "décalquage"@fr,
+        "décalque"@fr ;
+    skos:definition "Printing by transfer: a soft pad picks the ink from an engraved plate and lays it on the dial or the hands. It makes most inscriptions, numerals and minute tracks."@en,
+        "Impression par report : un tampon souple prend l'encre sur une plaque gravée et la dépose sur le cadran ou les aiguilles. C'est le procédé de la plupart des inscriptions, chiffres et minuteries."@fr ;
+    skos:inScheme wav:printing-processes ;
+    skos:prefLabel "Pad printing"@en,
+        "Tampographie"@fr ;
+    skos:scopeNote "The Berner dictionary treats 'décalquage' (transfer) and pad printing as synonyms."@en,
+        "Le Berner tient décalquage et tampographie pour synonymes."@fr ;
+    skos:topConceptOf wav:printing-processes .
+
+wav:printing-processes skos:hasTopConcept wav:pad-printing ;
+    skos:prefLabel "Printing processes"@en,
+        "Procédés d'impression"@fr .
+

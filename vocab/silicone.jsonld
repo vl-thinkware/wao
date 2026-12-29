@@ -1,0 +1,130 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:silicone",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3103",
+        "Berner, éd. FH, entrée 434"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3103&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "polysiloxane"
+        },
+        {
+          "@language": "en",
+          "@value": "silicone rubber"
+        },
+        {
+          "@language": "fr",
+          "@value": "polysiloxane"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:elastomers"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A synthetic polymer (polysiloxane), heat-stable and harmless; cross-linked, it gives soft straps and gaskets, in linear form oils and greases."
+        },
+        {
+          "@language": "fr",
+          "@value": "Polymère de synthèse (polysiloxane), stable à la chaleur et inoffensif ; réticulé, il donne des bracelets souples et des joints, sous forme linéaire des huiles et des graisses."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silicone"
+        },
+        {
+          "@language": "fr",
+          "@value": "Silicone"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Not to be confused with silicon, the material of balance springs and escapement parts."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ne pas confondre avec le silicium, matière des spiraux et des pièces d'échappement."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:elastomers",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Elastomers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Élastomères"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

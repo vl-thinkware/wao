@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-quartz-movement">
+    <skos:prefLabel xml:lang="en">Automatic quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique à quartz</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-bases">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+    <skos:prefLabel xml:lang="en">Time bases</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bases de temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-resonator">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1157</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2919</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1157&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2919&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.grand-seiko.com/uk-en/about/movement/springdrive"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/regulating-organ"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">quartz crystal</skos:altLabel>
+    <skos:definition xml:lang="en">A small blade of quartz, most often cut as a tuning fork vibrating at 32,768 Hz; kept vibrating by the watch's circuit, it provides its time base.</skos:definition>
+    <skos:definition xml:lang="fr">Petite lame de quartz, le plus souvent découpée en diapason et vibrant à 32 768 Hz ; entretenue par le circuit de la montre, elle en fournit la base de temps.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Quartz resonator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Résonateur à quartz</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulating-organ">
+    <skos:prefLabel xml:lang="en">Regulating organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe réglant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/solar-quartz-movement">
+    <skos:prefLabel xml:lang="en">Solar quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz solaire</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-movement">
+    <skos:prefLabel xml:lang="en">Quartz movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à quartz</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tri-synchro-regulator">
+    <skos:prefLabel xml:lang="en">Tri-synchro regulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Régulateur Tri-synchro</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/quartz-resonator"/>
+  </rdf:Description>
+</rdf:RDF>

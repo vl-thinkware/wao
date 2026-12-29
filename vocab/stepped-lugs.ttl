@@ -1,0 +1,34 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:stepped-lugs a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/>,
+        <https://monochrome-watches.com/the-surprising-emile-chouriet-heritier-a-guichets/>,
+        <https://oracleoftime.com/case-studies-avant-garde-case-shapes-of-2026/>,
+        <https://oracleoftime.com/ming-57-05-comet-worldtimer/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Lugs whose sides are cut into successive steps, in the manner of Art Deco architecture."@en,
+        "Cornes dont les flancs sont taillés en paliers successifs, à la manière de l'architecture Art déco."@fr ;
+    skos:editorialNote "The French label is composed on the English one: « cornes à gradins » was read in no source. The Berner dictionary (entry 852) and the Horopedia page on lugs do not name this lug. The French pages of Patek Philippe on reference 5270 say « attaches de bracelet à double godrons », and Business Montres says « cornes à double échelon » of a Maurice Lacroix; whether these names cover every stepped lug is not established."@en,
+        "Le libellé français est composé d'après l'anglais : « cornes à gradins » n'a été lu dans aucune source. Le Berner (entrée 852) et la page d'Horopedia sur les cornes ne nomment pas cette corne. Les pages françaises de Patek Philippe sur la référence 5270 disent « attaches de bracelet à double godrons », et Business Montres dit « cornes à double échelon » d'une Maurice Lacroix ; que ces noms valent pour toute corne à gradins n'est pas établi."@fr ;
+    skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Stepped lugs"@en,
+        "Cornes à gradins"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug-shapes skos:hasTopConcept wav:stepped-lugs ;
+    skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr .
+

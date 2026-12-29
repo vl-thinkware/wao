@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback-medallion">
+    <dcterms:source rdf:resource="https://passion-horlogere.com/grand-seiko-tribute-to-44-gs/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/omega-constellation-watches/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/top-5-vintage-watch-case-backs-styles/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2017/05/omega-constellation/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Separate ornamental piece, of metal or enamel, set into the outside of the caseback or fixed on it, which bears an emblem of the maker or of the model line.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce d'ornement rapportée, en métal ou en émail, incrustée dans l'extérieur du fond ou fixée sur lui, qui porte un emblème de la maison ou de la ligne.</skos:definition>
+    <skos:example xml:lang="en">Gold observatory medallion of some Omega Constellation; medallions of Grand Seiko and King Seiko; enamel medallions of the Longines Conquest and Flagship of the 1950s.</skos:example>
+    <skos:example xml:lang="fr">Médaillon d'or à l'observatoire de certaines Omega Constellation ; médaillons des Grand Seiko et King Seiko ; médaillons émaillés des Longines Conquest et Flagship des années 1950.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Caseback medallion</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Médaillon de fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
+    <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

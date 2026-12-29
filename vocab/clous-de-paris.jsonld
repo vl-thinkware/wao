@@ -1,0 +1,135 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:surface-decorations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:guilloche",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guilloché"
+        }
+      ]
+    },
+    {
+      "@id": "wav:clous-de-paris",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://horopedia.org/fr/guillochage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/dial-styles-history-and-evolution-of-a-watchs-crucial-part-abcs-of-time"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-finishing-techniques/"
+        },
+        {
+          "@id": "https://www.watchtime.net/stories/patek-philippe/uhrenveredelung-clous-de-paris"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "hobnail"
+      },
+      "skos:broader": {
+        "@id": "wav:guilloche"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Pattern of straight grooves crossing at right angles, which leave in relief a regular grid of small square-based pyramids."
+        },
+        {
+          "@language": "fr",
+          "@value": "Motif de sillons droits croisés à angle droit, qui laissent en relief un quadrillage régulier de petites pyramides à base carrée."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Bezel of the Patek Philippe Calatrava; dial of the Breguet Classique 7337."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette de la Patek Philippe Calatrava ; cadran de la Breguet Classique 7337."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clous de Paris"
+        },
+        {
+          "@language": "fr",
+          "@value": "Clous de Paris"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A pattern, not a process: it may be engine-turned, machined or stamped. Found on dials and bezels."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un motif, non un procédé : il peut être guilloché, usiné ou frappé. Se rencontre sur des cadrans et des lunettes."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:time-bases",
+      "skos:hasTopConcept": {
+        "@id": "wav:tuning-fork"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Time bases"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bases de temps"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulating-organ",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe réglant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tuning-fork-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tuning fork movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à diapason"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:tuning-fork"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tuning-fork",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1157",
+        "Berner, éd. FH, entrée 2256"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1157&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:regulating-organ"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A two-pronged metal resonator whose vibrations are sustained electrically and serve as the time base of tuning fork watches; not to be confused with the quartz resonator cut as a tuning fork."
+        },
+        {
+          "@language": "fr",
+          "@value": "Résonateur métallique à deux branches, dont les vibrations sont entretenues électriquement et servent de base de temps aux montres à diapason ; à ne pas confondre avec le résonateur à quartz taillé en diapason."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Bulova Accutron (1960), with a 360 Hz tuning fork."
+        },
+        {
+          "@language": "fr",
+          "@value": "Bulova Accutron (1960), à diapason de 360 Hz."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary credits the Swiss engineer Max Hetzel with the first tuning fork for a wristwatch, in 1953; it adds that Hetzel fitted this fork, which vibrated at 360 Hz, to the Accutron, brought out by Bulova in 1960."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner attribue à l'ingénieur suisse Max Hetzel l'invention, en 1953, du premier diapason pour montre-bracelet ; il ajoute que Hetzel monta ce diapason, qui vibrait à 360 Hz, dans l'Accutron, que Bulova lança en 1960."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:time-bases"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tuning fork"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diapason"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:time-bases"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    }
+  ]
+}

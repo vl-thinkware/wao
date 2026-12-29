@@ -1,0 +1,32 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-at-4 a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/>,
+        <https://www.fratellowatches.com/seiko-skx007-vs-citizen-ny0040/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Crown at about four o'clock. It may be the only crown of the watch; on a two-crown watch it is usually the one for the movement, the other, at two, working the inner bezel."@en,
+        "Couronne placée vers 4 h. Ce peut être la seule couronne de la montre ; sur une montre à deux couronnes, c'est en général celle du mouvement, l'autre, à 2 h, commandant la lunette intérieure."@fr ;
+    skos:example "Seiko SKX007, whose single crown sits at 4 o'clock (Fratello)."@en,
+        "Seiko SKX007, dont l'unique couronne est à 4 h (Fratello)."@fr ;
+    skos:inScheme wav:crown-positions ;
+    skos:prefLabel "Crown at 4 o'clock"@en,
+        "Couronne à 4 h"@fr ;
+    skos:topConceptOf wav:crown-positions .
+
+wav:crown-positions skos:hasTopConcept wav:crown-at-4 ;
+    skos:prefLabel "Crown positions"@en,
+        "Positions de la couronne"@fr .
+

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/unidirectional-winding">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3398</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3398&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://portal.eta.ch/en/mecaline/7750-7750-5.html"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/a-guide-to-the-automatic-winding-system/"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/pressreleases/fr/2016_PatekPhilippe_Annual_Calendar_Ref_5396.pdf"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">one-way winding</skos:altLabel>
+    <skos:altLabel xml:lang="en">unidirectional self-winding</skos:altLabel>
+    <skos:altLabel xml:lang="en">unilateral winding</skos:altLabel>
+    <skos:altLabel xml:lang="fr">remontage automatique unidirectionnel</skos:altLabel>
+    <skos:altLabel xml:lang="fr">remontage monodirectionnel</skos:altLabel>
+    <skos:definition xml:lang="en">Automatic winding in which the oscillating weight winds the mainspring only when it turns one way; the other way, it turns without winding anything.</skos:definition>
+    <skos:definition xml:lang="fr">Remontage automatique dans lequel la masse oscillante n'arme le ressort de barillet que lorsqu'elle tourne dans un sens ; dans l'autre, elle tourne sans rien armer.</skos:definition>
+    <skos:example xml:lang="en">Valjoux 7750: unidirectional self-winding (ETA technical data).</skos:example>
+    <skos:example xml:lang="fr">Valjoux 7750 : remontage automatique unidirectionnel (fiche technique d'ETA).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/winding-directions"/>
+    <skos:prefLabel xml:lang="en">Unidirectional winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage unidirectionnel</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/winding-directions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-directions">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/unidirectional-winding"/>
+    <skos:prefLabel xml:lang="en">Winding directions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sens du remontage</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

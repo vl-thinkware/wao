@@ -1,0 +1,196 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:tritium-luminous-paint",
+      "skos:broader": {
+        "@id": "wav:radioluminescent-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tritium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au tritium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:luminescent-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Luminescent materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières luminescentes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:promethium-luminous-paint",
+      "skos:broader": {
+        "@id": "wav:radioluminescent-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Promethium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au prométhium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:radioluminescent-materials",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2042",
+        "Berner, éd. FH, entrée 2750",
+        "Berner, éd. FH, entrée 2808",
+        "Berner, éd. FH, entrée 3369",
+        "ISO 17514:2024, Instruments de mesure du temps — Dépôts photoluminescents — Méthodes d'essais et exigences, aperçu public, introduction",
+        "ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, aperçu public, § 2 (définitions) et 3.3"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://cdn.standards.iteh.ai/samples/78645/d3c47672ed764832a22e9dd6774e943e/ISO-17514-2024.pdf"
+        },
+        {
+          "@id": "https://cdn.standards.iteh.ai/samples/8330/b6c9072311874d95b22af387b827ce4c/ISO-3157-1991.pdf"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2042&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2750&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2808&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3369&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:luminescent-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Luminescent materials in which the radiation of a radionuclide keeps a crystalline powder, zinc sulphide for example, glowing continuously, with no need of light."
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières luminescentes dans lesquelles le rayonnement d'un radioélément fait luire en permanence une poudre cristalline, de sulfure de zinc par exemple, sans apport de lumière."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Radioluminescent materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières radioluminescentes"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The generic term for radium, tritium and promethium luminous paints and for tritium gas tubes; photoluminescent pigments, which are not radioactive, are not covered. ISO 3157:1991 calls 'radioluminescent deposit' the substance in powder form mixed with a binder and fixed on a support, and allowed only tritium and promethium-147 as radionuclides. According to the introduction of ISO 17514:2024, these deposits, once common, are now used only for certain products, and ISO 3157 has been withdrawn."
+        },
+        {
+          "@language": "fr",
+          "@value": "Générique des peintures lumineuses au radium, au tritium et au prométhium et des tubes de tritium gazeux ; les pigments photoluminescents, non radioactifs, n'en relèvent pas. L'ISO 3157:1991 appelle « dépôt radioluminescent » la substance en poudre mêlée à un liant et fixée sur un support, et n'admettait comme radioéléments que le tritium et le prométhium 147. Selon l'introduction de l'ISO 17514:2024, ces dépôts, courants autrefois, ne servent plus que pour certains produits, et l'ISO 3157 a été retirée."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:radium-luminous-paint",
+      "skos:broader": {
+        "@id": "wav:radioluminescent-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Radium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au radium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tritium-gas-tubes",
+      "skos:broader": {
+        "@id": "wav:radioluminescent-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tritium gas tubes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tubes de tritium gazeux"
+        }
+      ]
+    }
+  ]
+}

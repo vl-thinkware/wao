@@ -1,0 +1,244 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:mainspring-alloys",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mainspring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour ressort-moteur"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hairspring-alloys"
+      }
+    },
+    {
+      "@id": "wav:nivachron",
+      "skos:broader": {
+        "@id": "wav:hairspring-alloys"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivachron"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivachron"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:elinvar",
+      "skos:broader": {
+        "@id": "wav:hairspring-alloys"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Elinvar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Élinvar"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivarox",
+      "skos:broader": {
+        "@id": "wav:hairspring-alloys"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivarox"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivarox"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hairspring-alloys",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1301",
+        "Berner, éd. FH, entrée 264",
+        "Berner, éd. FH, entrée 3140"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1301&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=264&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2025/07/hairspring-materials-evolution-part-1.html"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "hairspring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "alliages de spiral"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Alloys from which balance springs are made: for the most part self-compensating alloys, whose elasticity hardly varies with temperature, rust-resistant and little affected by magnetism."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages dont on fait le spiral : pour l'essentiel des alliages autocompensateurs, dont l'élasticité varie très peu avec la température, inoxydables et peu sensibles au magnétisme."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex's Parachrom, a niobium-zirconium alloy; Seiko's Spron 610 (SJX)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Parachrom de Rolex, alliage de niobium et de zirconium ; Spron 610 de Seiko (SJX)."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary, a balance spring of hardened steel, a magnetic metal that rusts, could not do without a compensation balance; the nickel steels (Elinvar in 1913, then Metelinvar, Durinval, Isoval, Nivarox) brought the compensating balance spring, used with a monometallic balance."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner, un spiral d'acier trempé, métal magnétique et qui rouille, ne pouvait se passer d'un balancier compensateur ; les aciers au nickel (élinvar en 1913, puis mételinvar, durinval, isoval, nivarox) ont apporté le spiral compensateur, employé avec un balancier monométallique."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance-spring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour spiral"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:mainspring-alloys"
+        },
+        {
+          "@id": "wav:silicon"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The generic term for alloys known under a trade name (Elinvar, Nivarox, Nivachron) and for alloys peculiar to one house. Silicon, which is not an alloy, is not covered."
+        },
+        {
+          "@language": "fr",
+          "@value": "Générique des alliages connus sous un nom commercial (Elinvar, Nivarox, Nivachron) et des alliages propres à une maison. Le silicium, qui n'est pas un alliage, n'en relève pas."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:movement-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:silicon",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silicon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Silicium"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hairspring-alloys"
+      }
+    }
+  ]
+}

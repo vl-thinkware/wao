@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/baton-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Baton markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index bâtons</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/arrow-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Arrowhead markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index flèches</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diamond-shaped-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Diamond-shaped markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index losange</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/square-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Square markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index carrés</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/marker-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/arrow-markers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/baton-markers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/diamond-shaped-markers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/faceted-markers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/round-markers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/square-markers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/surrounded-markers"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/triangle-markers"/>
+    <skos:prefLabel xml:lang="en">Hour-marker types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'index</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the hour markers of a dial by their shape (batons, round, square, triangle, arrowhead, diamond-shaped) and by their make (faceted, with metal surrounds). The way they are put on the dial belongs to the 'Application modes' scheme, numerals to the 'Numeral styles' scheme. The 'hour-marker type' property takes its values from this scheme. Cumulative values: one dial often mixes several shapes (batons and a triangle at 12 o'clock).</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les index d'un cadran selon leur forme (bâtons, ronds, carrés, triangulaires, flèches, losanges) et selon leur façon (facettés, à entourage métallique). La manière dont ils sont portés sur le cadran relève du schéma « Modes d'application », les chiffres du schéma « Styles de chiffres ». La propriété « type d'index » y prend ses valeurs. Valeurs cumulatives : un même cadran mêle souvent plusieurs formes (des bâtons et un triangle à 12 h).</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hour-markers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/triangle-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Triangle markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index triangulaires</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/faceted-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Faceted markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index facettés</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/round-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Round markers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index ronds</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-markers">
+    <skos:prefLabel xml:lang="en">Hour markers and numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index et chiffres</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surrounded-markers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+    <skos:prefLabel xml:lang="en">Markers with metal surrounds</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index à entourage métallique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#markerType">
+    <rdfs:label xml:lang="en">hour-marker type</rdfs:label>
+    <rdfs:label xml:lang="fr">type d'index</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
+  </rdf:Description>
+</rdf:RDF>

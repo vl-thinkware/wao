@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:ostrich-leather a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 950" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=950&lang=fr>,
+        <https://en.wikipedia.org/wiki/Ostrich_leather>,
+        <https://southafrica.co.za/ostrich-leather.html>,
+        <https://www.fratellowatches.com/watch-strap-review-52-revisiting-finwatchstraps/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "ostrich"@en,
+        "autruche"@fr ;
+    skos:broader wav:leather ;
+    skos:definition "Leather made from ostrich skin, recognisable by the small bumps left by the feather follicles, mostly on the back; leg leather, very sturdy, carries a pattern of its own."@en,
+        "Cuir tiré de la peau de l'autruche, reconnaissable aux petites bosses que laissent les follicules des plumes, surtout sur le dos ; le cuir des pattes, très résistant, porte un motif qui lui est propre."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Ostrich leather"@en,
+        "Cuir d'autruche"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:leather skos:prefLabel "Leather"@en,
+        "Cuir"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+

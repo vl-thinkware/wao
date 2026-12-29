@@ -1,0 +1,194 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escapements",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapements"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pallet-pin",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pallet pin"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cheville d'ancre"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:pin-pallet-escapement"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lever-escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pin-pallet-escapement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 124",
+        "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 653",
+        "Saunier, Traité d'horlogerie moderne, 1887, § 796, p. 470 et 471"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://archive.horlogerie-suisse.com/journal-suisse-horlogerie/technique/description-montre-suisse-echappement-organe-regulateur-13392704.html"
+        },
+        {
+          "@id": "https://archive.org/details/traitdhorlogeri00saungoog"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=124&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=653&lang=fr"
+        },
+        {
+          "@id": "https://museum.seiko.co.jp/en/knowledge/MechanicalTimepieces09/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lever-escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Roskopf escapement"
+        },
+        {
+          "@language": "en",
+          "@value": "pin-lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "ancre à chevilles"
+        },
+        {
+          "@language": "fr",
+          "@value": "échappement Roskopf"
+        },
+        {
+          "@language": "fr",
+          "@value": "échappement à ancre à chevilles"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A lever escapement without jewelled pallets: steel pins, standing upright on the lever, do their work; it was fitted to inexpensive watches and alarm clocks."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre sans palettes en rubis : des chevilles d'acier, dressées sur l'ancre, en font le travail ; il a équipé les montres et réveils économiques."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary credits it to L. Perron, a watchmaker of Besançon, and dates it to 1798 in its entry on the escapement, to 1834 in its entry on the watch; Saunier also gives Perron and 1798. Georges-Frédéric Roskopf took it up in 1867 for his low-priced watch (Berner dictionary)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner l'attribue à L. Perron, horloger de Besançon, et le date de 1798 dans son entrée « échappement », de 1834 dans son entrée « montre » ; Saunier donne aussi Perron et 1798. Georges-Frédéric Roskopf l'a repris en 1867 pour sa montre à bas prix (Berner)."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:escapements"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pin-pallet escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à chevilles"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

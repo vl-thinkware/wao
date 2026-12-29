@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/curved-dial">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 511</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=511&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/grand-seiko-elegance-manual-sbgw301-ivory-cream-dial-hand-wound-calibre-9s64-specs-price/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/cartier-tank-cintree-a-complete-guide/"/>
+    <dcterms:source rdf:resource="https://www.analogshift.com/blogs/transmissions/cartier-tank-cintree-watch-history-references"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">cylindrical dial</skos:altLabel>
+    <skos:definition xml:lang="en">Dial bent along a single axis, like a section of a cylinder, usually to follow a case that is itself curved.</skos:definition>
+    <skos:definition xml:lang="fr">Cadran cintré selon un seul axe, comme une portion de cylindre, en général pour suivre une boîte de forme elle-même galbée.</skos:definition>
+    <skos:example xml:lang="en">Cartier Tank Cintrée.</skos:example>
+    <skos:example xml:lang="fr">Cartier Tank Cintrée.</skos:example>
+    <skos:hiddenLabel xml:lang="fr">cadran galbé</skos:hiddenLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+    <skos:prefLabel xml:lang="en">Curved dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran cylindrique</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary (entry 511) calls 'cylindrical' the dial bent along a single axis; its 'curved' (galbé) names an outline with arched sides, seen from the front. That is why the French label is « cadran cylindrique » and not « cadran galbé ». In English, 'curved dial' is found in the press for the dial of a watch with a curved case. The press also says 'curved' of a round convex dial, which is here the 'Domed dial' (Monochrome, of a Grand Seiko).</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner (entrée 511) appelle « cylindrique » le cadran cintré selon un seul axe ; « galbé » y désigne un contour aux côtés arqués, vu de face. D'où le libellé « cadran cylindrique », et non « cadran galbé ». En anglais, « curved dial » se lit dans la presse pour le cadran d'une montre à boîte cintrée. La presse dit aussi « curved » d'un cadran rond convexe, qui est ici le « Cadran bombé » (Monochrome, d'une Grand Seiko).</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-profiles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/curved-dial"/>
+    <skos:prefLabel xml:lang="en">Dial profiles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profils de cadran</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

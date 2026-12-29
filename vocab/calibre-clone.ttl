@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:calibre-clone a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 827",
+        "Berner, éd. FH, entrée 844" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=827&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=844&lang=fr>,
+        <https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/>,
+        <https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A derivation in which another maker reproduces the construction of the source calibre and manufactures it itself, without being supplied with it, as a rule once the patents have expired."@en,
+        "Dérivation dans laquelle un autre fabricant reproduit la construction du calibre source et la produit lui-même, sans en être fourni, en règle générale après l'expiration des brevets."@fr ;
+    skos:example "Sellita SW200, a clone of the ETA 2824-2, from which it differs by one more jewel (Monochrome)."@en,
+        "Sellita SW200, clone de l'ETA 2824-2, dont il diffère par un rubis de plus (Monochrome)."@fr ;
+    skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Clone by another maker"@en,
+        "Clone par un autre fabricant"@fr ;
+    skos:scopeNote "A clone is sold under the name of its own maker. A copy that bears the mark of the original maker is a counterfeit, not a type of derivation."@en,
+        "Le clone est vendu sous le nom de son propre fabricant. Une copie qui porte la marque du fabricant d'origine est une contrefaçon, non un type de dérivation."@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:derivation-types skos:hasTopConcept wav:calibre-clone ;
+    skos:prefLabel "Derivation types"@en,
+        "Types de dérivation"@fr .
+

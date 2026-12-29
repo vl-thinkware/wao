@@ -1,0 +1,209 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:shock-absorber",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:etachoc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Etachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Etachoc"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:novodiac"
+      }
+    },
+    {
+      "@id": "wav:novodiac",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://circulawatches.com/en/blog/Sellita-SW200-1-A-top-class-Swiss-movement"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/"
+        },
+        {
+          "@id": "https://wornandwound.com/farer-introduces-the-aquamatic-collection-four-new-divers-in-fun-summer-colors/"
+        },
+        {
+          "@id": "https://www.incabloc.ch/amortisseurs-de-choc/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A simplified version of the Incabloc, intended for low-cost calibres: the lyre-shaped spring is replaced by a three-pronged wire spring, held by friction alone and easy to remove."
+        },
+        {
+          "@language": "fr",
+          "@value": "Version simplifiée de l'Incabloc, destinée aux calibres économiques : le ressort en lyre y est remplacé par un ressort en fil à trois branches, tenu par simple friction et facile à retirer."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "ETA 2824-2 in its Standard and Elaborated executions, which usually receive the Novodiac or the Etachoc according to Monochrome; Sellita SW200-1 in its Standard execution, according to Circula; Sellita SW220-1 of the Farer AquaMatic, according to Worn & Wound."
+        },
+        {
+          "@language": "fr",
+          "@value": "ETA 2824-2 dans ses exécutions Standard et Élaborée, qui reçoivent d'ordinaire le Novodiac ou l'Etachoc selon Monochrome ; Sellita SW200-1 d'exécution Standard, selon Circula ; Sellita SW220-1 de la Farer AquaMatic, selon Worn & Wound."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:shock-protection-systems"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Novodiac"
+        },
+        {
+          "@language": "fr",
+          "@value": "Novodiac"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:etachoc"
+        },
+        {
+          "@id": "wav:incabloc"
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Novodiac",
+      "wao:tradeNameHolder": "Incabloc SA"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-protection-systems",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes d'amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:incabloc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Incabloc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Incabloc"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    }
+  ]
+}

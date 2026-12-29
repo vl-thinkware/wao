@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:jewelCount rdfs:label "number of jewels"@en,
+        "nombre de rubis"@fr ;
+    wao:aboutPart wav:bearing .
+
+wav:ball-bearing iso-thes:broaderGeneric wav:bearing ;
+    skos:prefLabel "Ball bearing"@en,
+        "Palier à billes"@fr .
+
+wav:cap-jewel iso-thes:broaderPartitive wav:bearing ;
+    skos:prefLabel "Endstone"@en,
+        "Contre-pivot"@fr .
+
+wav:chaton iso-thes:broaderPartitive wav:bearing ;
+    skos:prefLabel "Chaton"@en,
+        "Chaton"@fr .
+
+wav:hole-jewel iso-thes:broaderPartitive wav:bearing ;
+    skos:prefLabel "Jewel hole"@en,
+        "Pierre percée"@fr .
+
+wav:shock-absorber iso-thes:broaderGeneric wav:bearing ;
+    skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:bearing a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2454",
+        "Berner, éd. FH, entrée 905" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2454&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=905&lang=fr> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "The support of a turning part: the pieces that carry it and guide its rotation. In a watch it is most often a bush, usually a jewel, in which a pivot turns; the oscillating weight of an automatic watch may turn on a ball bearing."@en,
+        "Point d'appui d'un mobile tournant : les pièces qui le portent et le guident dans sa rotation. Dans la montre, c'est le plus souvent un coussinet, d'ordinaire une pierre, dans lequel tourne un pivot ; la masse oscillante d'une montre automatique peut tourner sur un palier à billes."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bearing"@en,
+        "Palier"@fr .
+

@@ -1,0 +1,197 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:skeleton-movement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3148",
+        "Berner, éd. FH, entrée 66",
+        "Berner, éd. FH, entrée 67"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3148&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=66&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=67&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/ajourage-squelettage/"
+        },
+        {
+          "@id": "https://quillandpad.com/2018/04/03/face-off-2018-santos-de-cartier-skeleton-vs-2010-cartier-santos-dumont-squelette/"
+        },
+        {
+          "@id": "https://sellita.ch/images/documents/Catalogue2024_ENG.pdf"
+        },
+        {
+          "@id": "https://sellita.ch/images/documents/Catalogue2024_FR.pdf"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-finishing-techniques/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/the-rare-1994-platinum-omega-speedmaster-skeleton-by-armin-strom/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "skeletonisation"
+        },
+        {
+          "@language": "en",
+          "@value": "skeletonised movement"
+        },
+        {
+          "@language": "en",
+          "@value": "skeletonization"
+        },
+        {
+          "@language": "fr",
+          "@value": "mouvement squeletté"
+        },
+        {
+          "@language": "fr",
+          "@value": "squelettage"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:openworked-movement"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A movement whose main plate and bridges are both cut away through their whole thickness and keep little more than the metal that holds the working parts, so that these can be seen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement dont la platine et les ponts sont, l'une et les autres, ajourés sur toute leur épaisseur et ne gardent guère que le métal qui tient les organes fonctionnels, pour laisser voir ceux-ci."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Cartier 9611 MC, designed as a skeleton from the outset, whose bridges form the numerals (Quill & Pad)."
+        },
+        {
+          "@language": "en",
+          "@value": "Omega 867: the 861 skeletonised by Armin Strom (Fratello)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cartier 9611 MC, conçu d'emblée comme un squelette, dont les ponts forment les chiffres (Quill & Pad)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega 867 : le 861 squeletté par Armin Strom (Fratello)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Skeleton movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement squelette"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:openworked-dial"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The value says what the movement is, not how it came to be so: a movement skeletonised after the fact, by its maker or by someone else, and a movement designed as a skeleton are both skeleton movements, whether they are cut by hand or by machine. It goes with any construction of the frame, and says nothing about the decoration of the metal that is left, often engraved or bevelled. A movement in which only the main plate, only the bridges or another single part of the frame is cut away, or whose main plate and bridges are opened at one place only, is openworked, even when it is sold as a skeleton. The Berner dictionary also calls skeleton a watch whose plate and bridges are made of a transparent material; here the transparent material is that of these parts, and does not by itself make a skeleton movement. Nor does a skeleton dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "La valeur dit ce qu'est le mouvement, non comment il l'est devenu : un mouvement squeletté après coup, par son fabricant ou par un autre, et un mouvement conçu comme un squelette sont l'un et l'autre des mouvements squelettes, découpés à la main ou à la machine. Elle va avec toute construction du bâti, et ne dit rien du décor du métal qui reste, souvent gravé ou anglé. Un mouvement dont seule la platine, seuls les ponts ou une seule autre pièce du bâti sont ajourés, ou dont la platine et les ponts ne sont ouverts qu'à un endroit, est un mouvement ajouré, même quand il est vendu comme squelette. Le Berner appelle aussi squelette une montre dont la platine et les ponts sont faits en matière transparente ; ici, la matière transparente est celle de ces pièces, et ne fait pas à elle seule un mouvement squelette. Un cadran squelette non plus."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:openworked-dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Skeleton dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran squelette"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:skeleton-movement"
+      }
+    },
+    {
+      "@id": "wav:openworked-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Openworked movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement ajouré"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:movement-architectures",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement architectures"
+        },
+        {
+          "@language": "fr",
+          "@value": "Architectures de mouvement"
+        }
+      ]
+    }
+  ]
+}

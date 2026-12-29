@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-salmon">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/complete-history-of-the-audemars-piguet-royal-oak-jumbo-series-5402-14802-15002-15202-16202-review"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/"/>
+    <dcterms:source rdf:resource="https://www.yahoo.com/lifestyle/brief-history-salmon-dial-why-160000540.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Pale orange-pink with a golden cast.</skos:definition>
+    <skos:definition xml:lang="fr">Rose orangé pâle à reflet doré.</skos:definition>
+    <skos:historyNote xml:lang="en">The name is recent; the traditional term is 'gilded dial', the tint originally coming from gold electroplated onto a metal dial, usually brass.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le nom est récent ; la tradition parle de « cadran doré », la teinte venant à l'origine d'un dépôt électrolytique d'or sur un cadran de métal, le plus souvent en laiton.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Salmon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Saumon</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colours">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-salmon"/>
+    <skos:prefLabel xml:lang="en">Colours</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couleurs</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

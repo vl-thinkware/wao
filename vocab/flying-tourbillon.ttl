@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:flying-tourbillon a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3317" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=fr>,
+        <https://en.wikipedia.org/wiki/Tourbillon> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:tourbillon ;
+    skos:definition "Tourbillon whose carriage is held on one side only, cantilevered, with no upper bridge."@en,
+        "Tourbillon dont la cage n'est tenue que d'un côté, en porte-à-faux, sans pont supérieur."@fr ;
+    skos:historyNote "The Berner dictionary credits it to Alfred Helwig, who taught at the Glashütte school of watchmaking, and dates it to 1920."@en,
+        "Le Berner l'attribue à Alfred Helwig, qui enseignait à l'école d'horlogerie de Glashütte, et le date de 1920."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Flying tourbillon"@en,
+        "Tourbillon volant"@fr ;
+    wao:aboutPart wav:tourbillon-carriage .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:tourbillon skos:prefLabel "Tourbillon"@en,
+        "Tourbillon"@fr .
+
+wav:tourbillon-carriage skos:prefLabel "Tourbillon carriage"@en,
+        "Cage de tourbillon"@fr .
+

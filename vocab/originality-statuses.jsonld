@@ -1,0 +1,231 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:aftermarket-part",
+      "skos:inScheme": {
+        "@id": "wav:originality-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aftermarket part"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce aftermarket"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:originality-statuses"
+      }
+    },
+    {
+      "@id": "wao:originality",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "originality status"
+        },
+        {
+          "@language": "fr",
+          "@value": "statut d'originalité"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:originality-statuses"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:originality-statuses",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:aftermarket-part"
+        },
+        {
+          "@id": "wav:original-to-the-watch"
+        },
+        {
+          "@id": "wav:period-replacement"
+        },
+        {
+          "@id": "wav:service-part"
+        },
+        {
+          "@id": "wav:undetermined-originality"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Originality statuses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Statuts d'originalité"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Where a part fitted to an individual watch comes from, with regard to what the watch was when it left the factory: the part it had then, a part fitted since (period-correct replacement, service part, aftermarket part), or undetermined when neither examination nor the sources allow one to say. It is observed on an individual, never on a type (configuration, component), which is common to all the watches of that type. The 'originality status' property takes its values from this scheme. Alternative values: a part comes from one place only. An intervention on the part (repainted dial, renewed luminous compound, repolished case) belongs to the 'Intervention statuses' scheme. Stated gap: that a part is not the original one, without its being known which kind of replacement it is, has no value; nor has a genuine part of the right period that is not correct for the model."
+        },
+        {
+          "@language": "fr",
+          "@value": "D'où vient une pièce montée sur un exemplaire, au regard de ce qu'il était à sa sortie de fabrique : la pièce qu'il avait alors, une pièce montée depuis (remplacement d'époque, pièce de service, pièce aftermarket), ou non déterminé quand ni l'examen ni les sources ne permettent de le dire. Ce statut se constate sur un individu, jamais sur un type (configuration, composant), commun à tous les exemplaires de ce type. La propriété « statut d'originalité » y prend ses valeurs. Valeurs alternatives : une pièce n'a qu'une provenance. Une intervention sur la pièce (cadran repeint, matière luminescente refaite, boîte repolie) relève du schéma « Interventions subies ». Manque reconnu : qu'une pièce n'est pas celle d'origine, sans que l'on sache de quelle sorte de remplacement il s'agit, n'a pas de valeur ; une pièce authentique, de la bonne époque mais non conforme au modèle, n'en a pas non plus."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:watch"
+      }
+    },
+    {
+      "@id": "wav:service-part",
+      "skos:inScheme": {
+        "@id": "wav:originality-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Service part"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce de service"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:originality-statuses"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:original-to-the-watch",
+      "skos:inScheme": {
+        "@id": "wav:originality-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Original to the watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Monté d'origine"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:originality-statuses"
+      }
+    },
+    {
+      "@id": "wav:undetermined-originality",
+      "skos:inScheme": {
+        "@id": "wav:originality-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Undetermined"
+        },
+        {
+          "@language": "fr",
+          "@value": "Non déterminé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:originality-statuses"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:period-replacement",
+      "skos:inScheme": {
+        "@id": "wav:originality-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Period-correct replacement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remplacement d'époque"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:originality-statuses"
+      }
+    }
+  ]
+}

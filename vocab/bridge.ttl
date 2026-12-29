@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:cock iso-thes:broaderGeneric wav:bridge ;
+    skos:prefLabel "Cock"@en,
+        "Coq"@fr .
+
+wav:full-balance-bridge iso-thes:broaderGeneric wav:bridge ;
+    skos:prefLabel "Full balance bridge"@en,
+        "Pont de balancier traversant"@fr .
+
+wav:three-quarter-plate iso-thes:broaderGeneric wav:bridge ;
+    skos:prefLabel "Three-quarter plate"@en,
+        "Platine trois-quarts"@fr .
+
+wav:tourbillon-bridge iso-thes:broaderGeneric wav:bridge ;
+    skos:prefLabel "Tourbillon bridge"@en,
+        "Pont de tourbillon"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:frame skos:prefLabel "Frame"@en,
+        "Bâti"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:bridge a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2686" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2686&lang=fr> ;
+    iso-thes:broaderPartitive wav:frame ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "bar"@en ;
+    skos:definition "A part screwed to the main plate and located by steady pins, which acts as a bearing for one or more wheels; it takes the name of the wheel it supports (barrel bridge, pallet bridge…)."@en,
+        "Pièce vissée sur la platine et positionnée par des pieds, qui sert de palier à un ou plusieurs mobiles ; elle porte le nom du mobile qu'elle soutient (pont de barillet, pont d'ancre…)."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bridge"@en,
+        "Pont"@fr .
+

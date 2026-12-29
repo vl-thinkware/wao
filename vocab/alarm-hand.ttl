@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:alarm skos:prefLabel "Alarm"@en,
+        "Réveil"@fr ;
+    wao:aboutPart wav:alarm-hand .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:alarm-hand a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2935",
+        "Berner, éd. FH, entrée 55" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2935&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=55&lang=fr> ;
+    iso-thes:broaderGeneric wav:hand ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "aiguille de réveil"@fr ;
+    skos:definition "The hand that is set, on the dial, to the time at which the alarm is to go off."@en,
+        "Aiguille que l'on place, sur le cadran, sur l'heure à laquelle le réveil doit se déclencher."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Alarm hand"@en,
+        "Aiguille de sonnerie"@fr ;
+    skos:scopeNote "'Aiguille de sonnerie' is the French term of the Berner dictionary, which gives it for alarm clocks, where this hand points to the time of the alarm; 'aiguille de réveil' is also said."@en,
+        "« Aiguille de sonnerie » est le terme du Berner, qui le donne pour les réveils, où cette aiguille indique l'heure de la sonnerie ; « aiguille de réveil » se dit aussi."@fr .
+
+wav:hand skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

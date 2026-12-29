@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:radium-luminous-paint a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2808" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2808&lang=fr>,
+        <https://monochrome-watches.com/glossary/radium/>,
+        <https://revolutionwatch.com/the-watch-face-lume/>,
+        <https://www.bag.admin.ch/dam/fr/sd-web/k7P-SMZiAg8O/Fiche-dinformation-Montres-contenant-du-radium.pdf>,
+        <https://www.bfs.de/EN/topics/ion/daily-life/watches/watches_node.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "radium paint"@en,
+        "matière lumineuse au radium"@fr,
+        "peinture au radium"@fr ;
+    skos:broader wav:radioluminescent-materials ;
+    skos:definition "Luminous paint in which zinc sulphide glows permanently under the radiation of a radium salt; it was laid as a paste on hands and hour markers, and was given up because of its radioactivity."@en,
+        "Peinture lumineuse dont le sulfure de zinc luit en permanence sous le rayonnement d'un sel de radium ; on en garnissait, à l'état de pâte, les aiguilles et les repères des heures, et sa radioactivité l'a fait abandonner."@fr ;
+    skos:hiddenLabel "radium"@en,
+        "radium"@fr ;
+    skos:historyNote "According to Revolution, radium luminous paint was invented in 1902 by William J. Hammer and used in the United States from 1914. According to the Berner dictionary, tritium replaced it gradually in Switzerland from 1959, decisively from 1963, and it was given up there in 1968."@en,
+        "Selon Revolution, la peinture lumineuse au radium est inventée en 1902 par William J. Hammer et employée aux États-Unis à partir de 1914. Selon le Berner, le tritium la remplace progressivement en Suisse à partir de 1959, résolument à partir de 1963, et elle y est abandonnée en 1968."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Radium luminous paint"@en,
+        "Peinture lumineuse au radium"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:radioluminescent-materials skos:prefLabel "Radioluminescent materials"@en,
+        "Matières radioluminescentes"@fr .
+

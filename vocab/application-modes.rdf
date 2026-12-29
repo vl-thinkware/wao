@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/application-modes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/applied-marking"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cut-out-marking"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/embossed-marking"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/engraved-marking"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/painted-marking"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/printed-marking"/>
+    <skos:prefLabel xml:lang="en">Application modes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Modes d'application</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the ways in which hour markers, numerals, the logo or inscriptions are put on a dial: applied, printed, painted, engraved, embossed, cut out. The criterion is how the marking is made, not its shape: the shape of the markers belongs to the 'Hour-marker types' scheme, the precise printing process to the 'Printing processes' scheme. The 'application mode' property takes its values from this scheme. Cumulative values: one dial may combine applied markers and printed text.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les manières dont les index, les chiffres, le logo ou les inscriptions sont portés sur un cadran : appliqués, imprimés, peints, gravés, étampés en relief, ajourés. Le critère est le mode de réalisation, non la forme : la forme des index relève du schéma « Types d'index », le procédé d'impression précis du schéma « Procédés d'impression ». La propriété « mode d'application » y prend ses valeurs. Valeurs cumulatives : un même cadran peut réunir des index appliqués et un texte imprimé.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/applique"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/dial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#applicationMode">
+    <rdfs:label xml:lang="en">application mode</rdfs:label>
+    <rdfs:label xml:lang="fr">mode d'application</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cut-out-marking">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+    <skos:prefLabel xml:lang="en">Cut out</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ajouré</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraved-marking">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+    <skos:prefLabel xml:lang="en">Engraved</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/applied-marking">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+    <skos:prefLabel xml:lang="en">Applied</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Appliqué</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/embossed-marking">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+    <skos:prefLabel xml:lang="en">Embossed</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Étampé en relief</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/painted-marking">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+    <skos:prefLabel xml:lang="en">Painted</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Peint</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/printed-marking">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+    <skos:prefLabel xml:lang="en">Printed</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Imprimé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/application-modes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/applique">
+    <skos:prefLabel xml:lang="en">Applique</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Applique</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

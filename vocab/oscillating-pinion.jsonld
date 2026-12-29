@@ -1,0 +1,151 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:chronograph-coupling",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph coupling"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage du chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-couplings",
+      "skos:hasTopConcept": {
+        "@id": "wav:oscillating-pinion"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph couplings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayages de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:oscillating-pinion",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://archive.horlogerie-suisse.com/Complications/7750/7750.html"
+        },
+        {
+          "@id": "https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:chronograph-coupling"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "rocking pinion"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A chronograph clutch made of an arbor with two pinions: the lower one stays meshed with the fourth wheel, and the arbor tilts so that the upper one meshes with the chronograph wheel on starting, then moves away from it on stopping."
+        },
+        {
+          "@language": "fr",
+          "@value": "Embrayage de chronographe formé d'un axe à deux pignons : l'inférieur reste en prise avec la roue de seconde, et l'axe bascule pour que le supérieur engrène avec la roue de chronographe à la mise en marche, puis s'en écarte à l'arrêt."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Valjoux 7750 and its derivatives (Revolution)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Valjoux 7750 et ses dérivés (Revolution)."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Invented and patented by Edouard Heuer in 1887, according to Revolution."
+        },
+        {
+          "@language": "fr",
+          "@value": "Inventé et breveté par Edouard Heuer en 1887, selon Revolution."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:chronograph-couplings"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Oscillating pinion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pignon oscillant"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:chronograph-couplings"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:impulse-pin iso-thes:broaderPartitive wav:roller ;
+    skos:prefLabel "Impulse pin"@en,
+        "Cheville de plateau"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:lever-escapement skos:prefLabel "Lever escapement"@en,
+        "Échappement à ancre"@fr .
+
+wav:roller a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2623" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2623&lang=fr> ;
+    iso-thes:broaderPartitive wav:lever-escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "table roller"@en,
+        "grand plateau"@fr ;
+    skos:definition "The disc by which the lever and the balance act on each other: mounted on the balance staff, it is set with the impulse pin, which the lever pushes to give its impulse, and it restricts the travel of the fork. Better escapements have a second, smaller disc, the safety roller."@en,
+        "Disque par lequel l'ancre et le balancier agissent l'un sur l'autre : monté sur l'axe du balancier, il est garni de la cheville de plateau, que l'ancre pousse pour donner son impulsion, et il borne la course de la fourchette. Les échappements soignés en ont un second, plus petit, le plateau de sûreté."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Roller"@en,
+        "Plateau"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-virgule-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Double virgule escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à double virgule</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#escapementType">
+    <rdfs:label xml:lang="en">escapement type</rdfs:label>
+    <rdfs:label xml:lang="fr">type d'échappement</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapements">
+    <skos:prefLabel xml:lang="en">Escapements</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappements</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 124</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=124&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=fr"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/distributing-organ"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">The mechanism that links the going train to the regulating organ: it gives it the impulses that keep it oscillating and lets the train advance only step by step, at their rhythm.</skos:definition>
+    <skos:definition xml:lang="fr">Mécanisme qui relie le rouage à l'organe réglant : il lui donne les impulsions qui entretiennent ses oscillations et ne laisse avancer le rouage que pas à pas, au rythme de celles-ci.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/constant-force-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Constant-force escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à force constante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/duplex-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Duplex escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement duplex</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/distributing-organ">
+    <skos:prefLabel xml:lang="en">Power distribution organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe distributeur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/detent-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Detent escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à détente</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escape-wheel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Escape wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue d'échappement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/virgule-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Virgule escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à virgule</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cylinder-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Cylinder escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à cylindre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lever-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Lever escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à ancre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/verge-escapement">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <skos:prefLabel xml:lang="en">Verge escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à verge</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

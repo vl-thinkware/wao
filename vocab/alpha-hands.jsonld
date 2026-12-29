@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:alpha-hands",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 55",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=55&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/hands-time-guide-names-used-watch-hands"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-hand-style-guide-watch-education/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/styles-of-watch-hands-and-who-does-them-best-part-one/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2016/09/montres-omega-icones/"
+        },
+        {
+          "@id": "https://www.themodestman.com/types-of-watch-hands"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Hands whose body, joined to the centre by a narrow stem, widens at once and then tapers evenly to the tip, as an elongated triangle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles dont le corps, relié au centre par une tige étroite, s'élargit aussitôt puis s'effile régulièrement jusqu'à la pointe, en triangle allongé."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Speedmaster CK 2998."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Speedmaster CK 2998."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:hand-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alpha hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles alpha"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:lance-hands"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Distinct from leaf hands, which swell towards the middle: the Berner dictionary lists the two shapes separately ('alpha pleine' and 'feuille'). Not covered: the hands that the same entry names 'alpha à contrepoids', drawn with a pointed tail and a body that tapers from the centre, without a narrow stem. Two sources give 'lance' as another name for alpha hands, others set lance hands apart; whether they are two shapes is not settled."
+        },
+        {
+          "@language": "fr",
+          "@value": "À distinguer des aiguilles feuille, renflées vers le milieu : le Berner donne les deux formes séparément (« alpha pleine » et « feuille »). Ne sont pas couvertes les aiguilles que la même entrée nomme « alpha à contrepoids », dessinées avec une queue pointue et un corps qui s'effile dès le centre, sans tige étroite. Deux sources donnent « lance » pour un autre nom des aiguilles alpha, d'autres mettent les aiguilles lance à part ; qu'il s'agisse de deux formes n'est pas établi."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:hand-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:lance-hands",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lance hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles lance"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:alpha-hands"
+      }
+    },
+    {
+      "@id": "wav:hand-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:alpha-hands"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles d'aiguilles"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

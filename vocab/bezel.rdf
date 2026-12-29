@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#printColour">
+    <rdfs:label xml:lang="en">print colour</rdfs:label>
+    <rdfs:label xml:lang="fr">couleur des impressions</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#bezelShape">
+    <rdfs:label xml:lang="en">bezel shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme de la lunette</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2047</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2047&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">lunette de boîte de montre</skos:altLabel>
+    <skos:definition xml:lang="en">The ring of the case that frames the dial and generally holds the crystal. Pressed, snapped or screwed onto the middle, it may be fixed or rotating and may carry a scale (dive minutes, 24 hours, tachymeter).</skos:definition>
+    <skos:definition xml:lang="fr">Anneau de la boîte qui entoure le cadran et, en général, porte la glace. Chassé, encliqueté ou vissé sur la carrure, il peut être fixe ou tournant et porter une échelle (minutes de plongée, 24 heures, tachymètre).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flange">
+    <skos:prefLabel xml:lang="en">Flange</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réhaut</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-screw">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+    <skos:prefLabel xml:lang="en">Bezel screw</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Vis de lunette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-insert">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+    <skos:prefLabel xml:lang="en">Bezel insert</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Insert de lunette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales-and-graduations">
+    <skos:prefLabel xml:lang="en">Scales and graduations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduations et échelles</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel-types">
+    <skos:prefLabel xml:lang="en">Bezel types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de lunette</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#bezelType">
+    <rdfs:label xml:lang="en">bezel type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de lunette</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/bezel"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,75 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:automatic-movement skos:prefLabel "Automatic movement"@en,
+        "Mouvement automatique"@fr ;
+    wao:definingValue wav:mechanical-oscillator .
+
+wav:balance-spring-oscillator iso-thes:broaderGeneric wav:mechanical-oscillator ;
+    skos:prefLabel "Balance and balance spring"@en,
+        "Balancier-spiral"@fr .
+
+wav:hand-wound-movement skos:prefLabel "Hand-wound movement"@en,
+        "Mouvement à remontage manuel"@fr ;
+    wao:definingValue wav:mechanical-oscillator .
+
+wav:mechanical-movement skos:prefLabel "Mechanical movement"@en,
+        "Mouvement mécanique"@fr ;
+    wao:definingValue wav:mechanical-oscillator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:regulating-organ skos:prefLabel "Regulating organ"@en,
+        "Organe réglant"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:time-bases skos:hasTopConcept wav:mechanical-oscillator ;
+    skos:prefLabel "Time bases"@en,
+        "Bases de temps"@fr .
+
+wav:mechanical-oscillator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 2422",
+        "Berner, éd. FH, entrée 2919" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2422&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2422&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2919&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2919&lang=fr>,
+        <https://monochrome-watches.com/frederique-constant-slimline-monolithic-manufacture-video-review-technical-guide-specs-price/>,
+        <https://monochrome-watches.com/technical-perspective-flexure-revolution-compliant-mechanisms-applied-watchmaking>,
+        <https://watchesbysjx.com/2021/03/frederique-constant-slimline-monolithic-manufacture-40hz-silicon.html> ;
+    iso-thes:broaderGeneric wav:regulating-organ ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "mechanical resonator"@en,
+        "résonateur mécanique"@fr ;
+    skos:definition "Regulating organ made of a mass and a restoring force, spring or gravity, whose to-and-fro motion sets the frequency: the balance and balance spring is its usual form in a watch, the pendulum in a clock. The tuning fork and the quartz resonator, which are electromechanical resonators, do not come under it in this vocabulary."@en,
+        "Organe réglant fait d'une masse et d'un rappel, ressort ou pesanteur, dont le va-et-vient fixe la fréquence : le balancier-spiral en est la forme courante dans la montre, le pendule dans l'horloge. Le diapason et le résonateur à quartz, résonateurs électromécaniques, n'en relèvent pas dans ce vocabulaire."@fr ;
+    skos:example "Frederique Constant calibre FC-810, whose one-piece silicon oscillator beats at 40 Hz."@en,
+        "Calibre FC-810 de Frederique Constant, dont l'oscillateur en silicium d'une seule pièce bat à 40 Hz."@fr ;
+    skos:inScheme wav:time-bases,
+        wav:watch-parts ;
+    skos:prefLabel "Mechanical oscillator"@en,
+        "Oscillateur mécanique"@fr ;
+    skos:scopeNote "A generic value: it states that the oscillator of the calibre is mechanical, without saying which. The balance and balance spring, which the Berner dictionary calls a mechanical oscillator, has its own value, a kind of this one and more specific. A mechanical oscillator of another kind has none and comes under this value alone: for instance the flexible one-piece silicon oscillator that takes the place of balance and balance spring, which the sources describe by a circumlocution or under a house name, for want of an established generic name. The value therefore does not say, by itself, that the calibre has no balance and balance spring. The Berner dictionary, which gives 'mechanical resonator' (pendulum, sprung balance) as a sub-headword, sets apart the tuning fork and the quartz crystal, as electromechanical resonators: each has its own value in the 'Time bases' scheme."@en,
+        "Valeur générique : elle dit que l'oscillateur du calibre est mécanique, sans dire lequel. Le balancier-spiral, que le Berner dit un oscillateur mécanique, a sa propre valeur, sorte de celle-ci et plus précise. Un oscillateur mécanique d'un autre genre n'en a pas et ne relève que de celle-ci : ainsi l'oscillateur flexible en silicium, d'une seule pièce, qui tient lieu de balancier et de spiral, que les sources décrivent par une périphrase ou sous un nom de maison, faute d'un nom générique établi. Elle ne dit donc pas, à elle seule, que le calibre n'a pas de balancier-spiral. Le Berner, qui donne en sous-vedette le « résonateur mécanique » (pendule, balancier-spiral), range à part le diapason et le quartz, résonateurs électromécaniques : chacun a sa valeur dans le schéma « Bases de temps »."@fr ;
+    skos:topConceptOf wav:time-bases .
+

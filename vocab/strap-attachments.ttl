@@ -1,0 +1,83 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:strapAttachment rdfs:label "strap attachment"@en,
+        "attache du bracelet"@fr ;
+    wao:valueScheme wav:strap-attachments .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:fixed-bars skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Fixed bars"@en,
+        "Barrettes fixes"@fr .
+
+wav:quick-release-spring-bars skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Quick-release spring bars"@en,
+        "Barrettes à dégagement rapide"@fr .
+
+wav:removable-spring-bars skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Spring bars"@en,
+        "Barrettes à ressort"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:drilled-lugs skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Drilled lugs"@en,
+        "Cornes percées"@fr ;
+    skos:topConceptOf wav:strap-attachments .
+
+wav:flat-lugs skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Flat lugs"@en,
+        "Anses plates"@fr ;
+    skos:topConceptOf wav:strap-attachments .
+
+wav:hidden-attachment skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Hidden lugs"@en,
+        "Attache dissimulée sous la boîte"@fr ;
+    skos:topConceptOf wav:strap-attachments .
+
+wav:integrated-attachment skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Integrated attachment"@en,
+        "Attache intégrée"@fr ;
+    skos:topConceptOf wav:strap-attachments .
+
+wav:strap-attachment skos:prefLabel "Strap attachment"@en,
+        "Attache du bracelet"@fr .
+
+wav:strap-bars skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Strap bars"@en,
+        "Barrettes"@fr ;
+    skos:topConceptOf wav:strap-attachments .
+
+wav:wire-lugs skos:inScheme wav:strap-attachments ;
+    skos:prefLabel "Wire lugs"@en,
+        "Anses à fil"@fr ;
+    skos:topConceptOf wav:strap-attachments .
+
+wav:strap-attachments a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:drilled-lugs,
+        wav:flat-lugs,
+        wav:hidden-attachment,
+        wav:integrated-attachment,
+        wav:strap-bars,
+        wav:wire-lugs ;
+    skos:prefLabel "Strap attachments"@en,
+        "Attaches du bracelet"@fr ;
+    skos:scopeNote "Classifies the ways in which the strap or bracelet is fixed to the case: bars (spring bars, quick-release spring bars, fixed bars), lugs of the wire or flat kind, integrated attachment, hidden lugs, and one feature of the lugs, drilling (drilled lugs). The bars and the wire and flat lugs are also members of the 'Watch parts' thesaurus, where they name the part. The shape of the lugs belongs to the 'Lug shapes' scheme. The 'strap attachment' property takes its values from this scheme. Cumulative values: the kind of attachment and a feature of the lugs may apply to the same case."@en,
+        "Classe les manières dont le bracelet se fixe à la boîte : barrettes (à ressort, à dégagement rapide, fixes), anses (à fil, plates), attache intégrée, attache dissimulée sous la boîte, et une particularité des cornes, le perçage (cornes percées). Les barrettes et les anses sont aussi des membres du thésaurus « Composants de la montre », où elles désignent la pièce. La forme des cornes relève du schéma « Formes des cornes ». La propriété « attache du bracelet » y prend ses valeurs. Valeurs cumulatives : le genre d'attache et une particularité des cornes peuvent se dire de la même boîte."@fr ;
+    wao:aboutPart wav:strap-attachment .
+

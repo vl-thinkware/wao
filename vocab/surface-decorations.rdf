@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/snailing">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Snailing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Colimaçonnage</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/azurage">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Azurage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Azuré</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/anglage"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/azurage"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cotes-de-geneve"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/engraving"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/guilloche"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/horizontal-grooves"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/linen-pattern"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/perlage"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/snailing"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/wave-pattern"/>
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies decorations, that is, the patterns and ornaments carried by a surface, whatever the part: Côtes de Genève, perlage, snailing, azurage, guilloché and its patterns (flinqué, Clous de Paris, barleycorn), waves, linen, horizontal grooves, engraving, anglage. The criterion is what is seen: a design whose elements can be told apart (bands, repeated circles, curved rays, cut grooves, relief), whatever the process that produced it. One pattern may be engine-turned by hand, machined or stamped; the process is given separately, by a concept of the 'Decoration processes' scheme. Anglage, the ornament of an edge and not of a surface, is placed here by usage. The state given to a whole surface (polished, satin, grained, matt), including the straight, circular or radiating lines of a satin finish, belongs to the 'Surface finishes' scheme; a deposited layer (gilding, lacquer, PVD) to the 'Surface treatments' scheme. Enamel, which often covers a decoration, is a material. The 'surface decoration' and 'dial decoration' properties take their values from this scheme. Cumulative values: several decorations may appear side by side on one part.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les décors, c'est-à-dire les motifs et les ornements que porte une surface, quelle que soit la pièce : Côtes de Genève, perlage, colimaçonnage, azuré, guilloché et ses motifs (flinqué, clous de Paris, grain d'orge), vagues, toilé, rainures horizontales, gravure, anglage. Le critère est ce que l'on voit : un dessin dont on distingue les éléments (bandes, cercles répétés, rayons arqués, sillons taillés, relief), sans préjuger du procédé qui l'a produit. Un même motif peut être guilloché à la main, usiné ou frappé ; le procédé se dit à part, par un concept du schéma « Procédés de décoration ». L'anglage, ornement d'une arête et non d'une surface, y est rangé par usage. L'état donné à toute une surface (poli, satiné, grené, mat), y compris les traits droits, circulaires ou rayonnants d'un satiné, relève du schéma « Finitions de surface » ; une couche déposée (dorure, laque, PVD) du schéma « Traitements de surface ». L'émail, qui recouvre souvent un décor, est une matière. Les propriétés « décor de surface » et « décor du cadran » y prennent leurs valeurs. Valeurs cumulatives : plusieurs décors peuvent se côtoyer sur une même pièce.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/horizontal-grooves">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Horizontal grooves</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rainures horizontales</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/grain-d-orge">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Barleycorn</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Grain d'orge</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/clous-de-paris">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Clous de Paris</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Clous de Paris</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guilloche">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Guilloché</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guilloché</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceDecoration">
+    <rdfs:label xml:lang="en">surface decoration</rdfs:label>
+    <rdfs:label xml:lang="fr">décor de surface</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/wave-pattern">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Wave pattern</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Motif de vagues</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cotes-de-geneve">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Côtes de Genève</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Côtes de Genève</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/linen-pattern">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Linen pattern</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Toilé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraving">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Engraving</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gravure</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/perlage">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Perlage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Perlage</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flinque">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Flinqué</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Flinqué</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/anglage">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Anglage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anglage</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#dialDecoration">
+    <rdfs:label xml:lang="en">dial decoration</rdfs:label>
+    <rdfs:label xml:lang="fr">décor du cadran</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

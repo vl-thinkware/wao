@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lacquering">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Lacquered</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Laqué</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-treatments">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/copper-plating"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dlc-coating"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gilding"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/heat-bluing"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/lacquering"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/nickel-plating"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pvd-coating"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/rhodium-plating"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/ruthenium-plating"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/silvering"/>
+    <skos:prefLabel xml:lang="en">Surface treatments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Traitements de surface</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the treatments that deposit a layer on a part or transform its surface: galvanic or chemical platings (gilded, silvered, nickel-plated, rhodium-plated, ruthenium-plated, copper-plated), fire gilding, vacuum coatings (PVD, DLC), lacquer, heat bluing of steel. They apply to the external parts as well as to the movement, and are added to the finish or the decoration the surface has received: a dial given a sunburst finish and then silvered, a bridge decorated with Côtes de Genève and then rhodium-plated. The surface state belongs to the 'Surface finishes' scheme, the pattern to the 'Surface decorations' scheme; the resulting colour is given by the 'colour' property or, for the dial of a watch, by its shortcut 'dial colour'. A plated metal, where the layer makes the part as it is named and sold (gold-plated case, gold-filled), is a material and belongs to the 'Materials' scheme, as does enamel, a vitrified material. The 'surface treatment', 'case treatment' and 'dial treatment' properties take their values from this scheme. Cumulative values: several treatments may be added on one part.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les traitements qui déposent une couche sur une pièce ou en transforment la surface : dépôts galvaniques ou chimiques (doré, argenté, nickelé, rhodié, ruthénié, cuivré), dorure au mercure, revêtements sous vide (PVD, DLC), laque, bleuissage de l'acier à la chaleur. Ils valent pour l'habillage comme pour le mouvement, et s'ajoutent à la finition ou au décor que la surface a reçus : un cadran satiné soleil puis argenté, un pont décoré de Côtes de Genève puis rhodié. L'état de surface relève du schéma « Finitions de surface », le motif du schéma « Décors de surface » ; la couleur obtenue se dit par la propriété « couleur » ou, pour le cadran d'une montre, par son raccourci « couleur du cadran ». Un métal plaqué, où la couche fait la pièce telle qu'elle est nommée et vendue (boîte plaquée or, en plaqué laminé), est une matière et relève du schéma « Matériaux », comme l'émail, matière vitrifiée. Les propriétés « traitement de surface », « traitement de la boîte » et « traitement du cadran » y prennent leurs valeurs. Valeurs cumulatives : plusieurs traitements peuvent s'ajouter sur une même pièce.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/copper-plating">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Copper-plated</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cuivré</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#dialTreatment">
+    <rdfs:label xml:lang="en">dial treatment</rdfs:label>
+    <rdfs:label xml:lang="fr">traitement du cadran</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dlc-coating">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">DLC coating</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Revêtement DLC</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceTreatment">
+    <rdfs:label xml:lang="en">surface treatment</rdfs:label>
+    <rdfs:label xml:lang="fr">traitement de surface</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/heat-bluing">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Heat-blued</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bleui</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gilding">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Gilded</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Doré</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fire-gilding">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Fire gilding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dorure au mercure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rhodium-plating">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Rhodium-plated</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rhodié</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nickel-plating">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Nickel-plated</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nickelé</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pvd-coating">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">PVD coating</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Revêtement PVD</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/silvering">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Silvered</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Argenté</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ruthenium-plating">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">Ruthenium-plated</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ruthénié</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseTreatment">
+    <rdfs:label xml:lang="en">case treatment</rdfs:label>
+    <rdfs:label xml:lang="fr">traitement de la boîte</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+</rdf:RDF>

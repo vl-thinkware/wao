@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guarded-case">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Case with crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/unguarded-case">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Case without crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte sans épaulements</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-guard-shapes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/guarded-case"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/unguarded-case"/>
+    <skos:prefLabel xml:lang="en">Crown and pusher guard shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes des épaulements</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies cases by their crown and pusher guards, the swellings of the middle that protect the crown and the pushers. Each value names a case: case without crown guards or case with crown guards and, for the latter, case with rounded, square or pointed crown guards, or asymmetrical case, whose middle widens on one side only. The 'crown and pusher guard shape' property takes its values from this scheme. Alternative value: only one per case, the most specific.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les boîtes selon leurs épaulements, les renflements de la carrure qui protègent la couronne et les poussoirs. Chaque valeur nomme une boîte : boîte sans épaulements ou boîte à épaulements, et, pour celle-ci, boîte à épaulements arrondis, carrés ou pointus, ou boîte asymétrique, dont la carrure s'élargit d'un seul côté. La propriété « forme des épaulements » y prend ses valeurs. Valeur alternative : une seule par boîte, la plus précise.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/crown-guard"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pointed-crown-guards">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Case with pointed crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements pointus</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/square-crown-guards">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Case with square crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements carrés</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#crownGuardShape">
+    <rdfs:label xml:lang="en">crown and pusher guard shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme des épaulements</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rounded-crown-guards">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Case with rounded crown guards</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte à épaulements arrondis</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/asymmetrical-guarded-case">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-guard-shapes"/>
+    <skos:prefLabel xml:lang="en">Asymmetrical case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte asymétrique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-guard">
+    <skos:prefLabel xml:lang="en">Crown guard</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Épaulement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,105 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:marker-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:square-markers"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour-marker types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'index"
+        }
+      ]
+    },
+    {
+      "@id": "wav:square-markers",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://revolutionwatch.com/the-pelagos-lhd-a-historical-perspective/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/dear-tudor-bring-back-the-oyster-prince-submariner-snowflake-ref-7016/"
+        },
+        {
+          "@id": "https://www.welovewatches.fr/nomos-ahoi-atlantique-des-montres-estivales-pour-toute-occasion.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Markers shaped as a square."
+        },
+        {
+          "@language": "fr",
+          "@value": "Index en forme de carré."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Tudor Pelagos (Fratello, Revolution); Nomos Ahoi Atlantique, whose small square markers are luminous (We Love Watches)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Tudor Pelagos (Fratello, Revolution) ; Nomos Ahoi Atlantique, dont les petits index carrés sont luminescents (We Love Watches)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:marker-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Square markers"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index carrés"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:marker-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

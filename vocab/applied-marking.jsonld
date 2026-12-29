@@ -1,0 +1,115 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:applied-marking",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 175",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=175&lang=fr"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"
+        },
+        {
+          "@id": "https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-145-022-68-transitional-a"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Markers, numerals or logo that stand in relief on the dial because each is a separate piece, cut from metal and held by riveted feet or by glue."
+        },
+        {
+          "@language": "fr",
+          "@value": "Index, chiffres ou logo en relief sur le cadran, parce que chacun est une pièce rapportée, de métal découpé, que tiennent des pieds rivés ou de la colle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:application-modes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applied"
+        },
+        {
+          "@language": "fr",
+          "@value": "Appliqué"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:applique"
+      },
+      "skos:topConceptOf": {
+        "@id": "wav:application-modes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:applique",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applique"
+        },
+        {
+          "@language": "fr",
+          "@value": "Applique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:applied-marking"
+      }
+    },
+    {
+      "@id": "wav:application-modes",
+      "skos:hasTopConcept": {
+        "@id": "wav:applied-marking"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Application modes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Modes d'application"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

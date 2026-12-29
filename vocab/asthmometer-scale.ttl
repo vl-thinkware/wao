@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pulsometer-scale skos:prefLabel "Pulsometer scale"@en,
+        "Échelle pulsométrique"@fr ;
+    skos:related wav:asthmometer-scale .
+
+wav:asthmometer-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 239" ;
+    dcterms:source <https://angelus-watches.com/collections/la-fabrique/chronographe-medical-x-massena-lab/>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=239&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=239&lang=fr>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "asthmometer"@en,
+        "asthmometric scale"@en,
+        "asthmomètre"@fr ;
+    skos:definition "Scale that gives the rate of respiration in breaths per minute: with the chronograph running, one counts the number of breaths for which the scale is calculated, its base, and reads the rate against the stopped hand."@en,
+        "Échelle qui donne la cadence de la respiration en respirations par minute : chronographe lancé, on compte le nombre de respirations pour lequel l'échelle est calculée, sa base, et on lit la cadence en regard de l'aiguille arrêtée."@fr ;
+    skos:example "Asthmometer scale of the Angelus Chronographe Médical, based on five breaths and graduated from 40 to 10 breaths per minute."@en,
+        "Échelle asthmométrique de l'Angelus Chronographe Médical, calculée sur cinq respirations et graduée de 40 à 10 respirations par minute."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Asthmometer scale"@en,
+        "Échelle asthmométrique"@fr ;
+    skos:related wav:pulsometer-scale ;
+    skos:scopeNote "Same principle as the pulsometer scale. The number of breaths to count is given by 'scale base'."@en,
+        "Même principe que l'échelle pulsométrique. Le nombre de respirations à compter se dit par « base de l'échelle »."@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:scales skos:hasTopConcept wav:asthmometer-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+

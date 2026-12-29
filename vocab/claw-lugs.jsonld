@@ -1,0 +1,136 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:claw-lugs"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dog-leg-lugs",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dog-leg lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes « dog-leg »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:claw-lugs"
+      }
+    },
+    {
+      "@id": "wav:claw-lugs",
+      "@type": "skos:Concept",
+      "dcterms:source": {
+        "@id": "https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Angular lugs that each stand clear of the middle and angle down sharply towards the wrist."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes anguleuses qui se détachent une à une de la carrure et plongent aussitôt vers le poignet."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The French label is composed on the English one: no French name of this lug was read. The Berner dictionary (entry 852) and the Horopedia page on lugs do not name it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé français est composé d'après l'anglais : aucun nom français de cette corne n'a été lu. Le Berner (entrée 852) et la page d'Horopedia sur les cornes ne la nomment pas."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Cuervo y Sobrinos Historiador; Tissot T-Complication Squelette."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuervo y Sobrinos Historiador ; Tissot T-Complication Squelette."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:lug-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Claw lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes en griffe"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:dog-leg-lugs"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Bent 'dog-leg' lugs are a distinct shape."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les cornes coudées dites « dog-leg » sont une forme distincte."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:lug-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

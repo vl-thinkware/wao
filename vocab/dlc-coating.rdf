@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dlc-coating">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1150</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1182</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1150&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1182&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/bracelets-metalliques/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/schwarz-etienne-1902-petite-seconde-heure-doree-black-dlc-titanium-review-price/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">DLC</skos:altLabel>
+    <skos:altLabel xml:lang="en">diamond-like carbon</skos:altLabel>
+    <skos:definition xml:lang="en">Black coating resistant to corrosion and wear: a very thin film of amorphous carbon, nearly as hard as diamond, deposited under vacuum.</skos:definition>
+    <skos:definition xml:lang="fr">Revêtement noir, résistant à la corrosion comme à l'usure : un film très mince de carbone amorphe, presque aussi dur que le diamant, déposé sous vide.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">DLC coating</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Revêtement DLC</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pvd-coating"/>
+    <skos:scopeNote xml:lang="en">The Berner dictionary describes this amorphous carbon as deposited by physical vapour deposition (entry 1150), yet sets it apart from PVD, which it calls more fragile (entry 1182): the two values remain distinct.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner dit ce carbone amorphe déposé par voie physique en phase vapeur (entrée 1150) et le distingue pourtant du PVD, qu'il dit plus fragile (entrée 1182) : les deux valeurs restent distinctes.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-treatments">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dlc-coating"/>
+    <skos:prefLabel xml:lang="en">Surface treatments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Traitements de surface</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pvd-coating">
+    <skos:prefLabel xml:lang="en">PVD coating</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Revêtement PVD</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dlc-coating"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,206 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escapements",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapements"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lever-escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:co-axial-escapement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1248",
+      "dcterms:source": [
+        {
+          "@id": "https://archive.horlogerie-suisse.com/2006/omega/nouveautes-omega.html"
+        },
+        {
+          "@id": "https://archive.horlogerie-suisse.com/Echappement/Chap11.htm"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        },
+        {
+          "@id": "https://fr.worldtempus.com/article/montres/innovation-et-technique/echappement-la-fuite-en-avant-17542.html"
+        },
+        {
+          "@id": "https://fr.worldtempus.com/article/omega-sur-le-chemin-des-etoiles-7192.html"
+        },
+        {
+          "@id": "https://monochrome-watches.com/omega-co-axial-escapement-technical-perspective"
+        },
+        {
+          "@id": "https://passion-horlogere.com/omega-presente-la-certification-master-chronometer/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2023/02/george-daniels-co-axial-fasoldt-chronometer-escapement.html"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:lever-escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Daniels co-axial escapement"
+        },
+        {
+          "@language": "en",
+          "@value": "coaxial escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "échappement coaxial"
+        },
+        {
+          "@language": "fr",
+          "@value": "échappement coaxial de Daniels"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:lever-escapement"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A lever escapement whose wheel, with two tiers of teeth on one arbor, gives the impulse directly to the balance roller in one direction and through the lever in the other; the lever carries three pallets, which separate locking from impulse. The impulse is given by pushing rather than sliding, which reduces friction."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre dont la roue, à deux étages de dents sur un même axe, donne l'impulsion directement au plateau du balancier dans un sens, et par l'intermédiaire de l'ancre dans l'autre ; l'ancre porte trois palettes, qui séparent le repos de l'impulsion. L'impulsion se fait par poussée plutôt que par glissement, ce qui réduit le frottement."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega calibres since 1999; watches by Roger W. Smith, whose single wheel carries two tiers of teeth (Watches by SJX)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibres Omega depuis 1999 ; montres de Roger W. Smith, dont la roue unique porte deux étages de dents (Watches by SJX)."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Invented by George Daniels, in 1974 according to Watches by SJX, in 1975 according to the Berner dictionary, which dates the escapement to 1977; designed to work without lubrication; produced industrially by Omega from 1999."
+        },
+        {
+          "@language": "fr",
+          "@value": "Inventé par George Daniels, en 1974 selon Watches by SJX, en 1975 selon le Berner, qui date l'échappement de 1977 ; conçu pour se passer de lubrification ; industrialisé par Omega à partir de 1999."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:escapements"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Co-axial escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement co-axial"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A principle of construction that has no other name: the concept applies whoever the maker is. 'Co-Axial' is also used as a trade name."
+        },
+        {
+          "@language": "fr",
+          "@value": "Principe de construction qui n'a pas d'autre nom : le concept vaut quel que soit le fabricant. « Co-Axial » est aussi employé comme nom commercial."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Co-Axial"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    }
+  ]
+}

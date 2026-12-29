@@ -1,0 +1,51 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:independent-dead-beat-seconds a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1595",
+        "Berner, éd. FH, entrée 3059",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1595&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1595&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://monochrome-watches.com/gronefeld-one-hertz-independent-deadbeat-seconds/>,
+        <https://quillandpad.com/2015/03/27/give-me-five-dead-beat-seconds-at-baselworld-2015-2/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Independent seconds"@en ;
+    skos:broader wav:dead-beat-seconds ;
+    skos:definition "Dead-beat seconds with a train of its own and a hand set at the centre of the dial: this hand can be stopped while the watch goes on running."@en,
+        "Seconde morte dotée de son propre rouage et d'une aiguille au centre du cadran : on peut arrêter cette aiguille pendant que la montre continue de marcher."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Independent dead-beat seconds"@en,
+        "Seconde morte indépendante"@fr ;
+    skos:scopeNote "The Berner dictionary describes its mechanism: the escape pinion holds back a flirt mounted on this train and, once a second, lets it make one turn, which moves the hand on by one step."@en,
+        "Le Berner en décrit le mécanisme : le pignon d'échappement retient un fouet monté sur ce rouage et, une fois par seconde, le laisse faire un tour, qui fait avancer l'aiguille d'un pas."@fr ;
+    wao:aboutPart wav:centre-seconds-hand .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:centre-seconds-hand skos:prefLabel "Centre seconds hand"@en,
+        "Aiguille de seconde au centre"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:dead-beat-seconds skos:prefLabel "Dead-beat seconds"@en,
+        "Seconde morte"@fr .
+

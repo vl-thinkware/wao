@@ -1,0 +1,145 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:small-seconds-at-3",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 3059",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3059&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/farer-automatic-chronograph-series-cobb-eldridge-and-segrave-price/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:small-seconds"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Small seconds shown in a sub-dial at 3 o'clock."
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde indiquée dans un cadran auxiliaire à 3 h."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Chronographs built on the ETA 2894-2, with the small seconds at 3 o'clock and the 30-minute counter at 9 o'clock."
+        },
+        {
+          "@language": "fr",
+          "@value": "Chronographes à calibre ETA 2894-2, à petite seconde à 3 h et compteur de 30 minutes à 9 h."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:subdial-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds at 3 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde à 3 h"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:subdial-layouts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions des compteurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-subdials-6-9-12-small-seconds-3",
+      "skos:member": {
+        "@id": "wav:small-seconds-at-3"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dials at 6, 9 and 12 o'clock, or small seconds at 3"
+        },
+        {
+          "@language": "fr",
+          "@value": "Compteurs à 6, 9 et 12 h, ou petite seconde à 3 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-small-seconds-positions",
+      "skos:member": {
+        "@id": "wav:small-seconds-at-3"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Position of the small seconds: at 3, at 6 or at 9 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Place de la petite seconde : à 3 h, à 6 h ou à 9 h"
+        }
+      ]
+    },
+    {
+      "@id": "wav:small-seconds",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Small seconds"
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite seconde"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

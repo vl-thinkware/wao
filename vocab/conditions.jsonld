@@ -1,0 +1,219 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:conditions",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:oxidised"
+        },
+        {
+          "@id": "wav:patinated"
+        },
+        {
+          "@id": "wav:spider-cracked"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Conditions"
+        },
+        {
+          "@language": "fr",
+          "@value": "États"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Physical condition of a part fitted to an individual watch, due to age or use. It is observed on an individual, never on a type (configuration, component). A human intervention (repainted dial, renewed luminous compound) is a matter of intervention status, not of condition. The 'condition' property takes its values from this scheme. Cumulative values: one part may be both patinated and crazed."
+        },
+        {
+          "@language": "fr",
+          "@value": "État physique d'une pièce montée sur un exemplaire, dû au temps ou à l'usage. Il se constate sur un individu, jamais sur un type (configuration, composant). Une intervention humaine (cadran repeint, matière luminescente refaite) relève de l'intervention subie, pas de l'état. La propriété « état » y prend ses valeurs. Valeurs cumulatives : une même pièce peut être patinée et craquelée."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:watch"
+      }
+    },
+    {
+      "@id": "wav:tropical",
+      "skos:inScheme": {
+        "@id": "wav:conditions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tropical"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tropical"
+        }
+      ]
+    },
+    {
+      "@id": "wav:faded",
+      "skos:inScheme": {
+        "@id": "wav:conditions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Faded"
+        },
+        {
+          "@language": "fr",
+          "@value": "Délavé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:spider-cracked",
+      "skos:inScheme": {
+        "@id": "wav:conditions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spider"
+        },
+        {
+          "@language": "fr",
+          "@value": "Craquelé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:conditions"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wao:condition",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "condition"
+        },
+        {
+          "@language": "fr",
+          "@value": "état"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:conditions"
+      }
+    },
+    {
+      "@id": "wav:oxidised",
+      "skos:inScheme": {
+        "@id": "wav:conditions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Oxidised"
+        },
+        {
+          "@language": "fr",
+          "@value": "Oxydé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:conditions"
+      }
+    },
+    {
+      "@id": "wav:patinated",
+      "skos:inScheme": {
+        "@id": "wav:conditions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Patinated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Patiné"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:conditions"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

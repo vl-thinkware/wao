@@ -1,0 +1,111 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:intervention-statuses",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Intervention statuses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Interventions subies"
+        }
+      ]
+    },
+    {
+      "@id": "wav:relumed",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://passion-horlogere.com/vulcain-diver-vintage/"
+        },
+        {
+          "@id": "https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/vintage-watch-terms-glossary/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:broader": {
+        "@id": "wav:reworked"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Status of a part fitted to an individual watch (dial, hands): the luminous compound it carried has been removed and replaced with new compound."
+        },
+        {
+          "@language": "fr",
+          "@value": "Statut d'une pièce montée sur un exemplaire (cadran, aiguilles) : la matière luminescente qu'elle portait a été retirée et remplacée par une nouvelle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:intervention-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Relumed"
+        },
+        {
+          "@language": "fr",
+          "@value": "Relumé"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:reworked",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Refinished, restored or modified"
+        },
+        {
+          "@language": "fr",
+          "@value": "Refait, restauré ou modifié"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

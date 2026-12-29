@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/control-device">
+    <skos:prefLabel xml:lang="en">Control device</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe de commande</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 900</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=900&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/jaeger-lecoultre-master-control-memovox-2020-hands-on-review-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/revisiting-an-icon-the-omega-flightmaster/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/control-device"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">winding crown</skos:altLabel>
+    <skos:altLabel xml:lang="fr">couronne de remontoir</skos:altLabel>
+    <skos:definition xml:lang="en">Knob on the outside of the case, usually knurled or fluted, that is turned to act on the movement, on an indication or on a bezel. The crown at the end of the winding stem winds a mechanical movement and, when pulled out, sets the time; an additional crown may set an inner bezel, a second time zone hand or an alarm. A crown may screw down onto its tube for water resistance or contain a push-piece.</skos:definition>
+    <skos:definition xml:lang="fr">Bouton placé à l'extérieur de la boîte, d'ordinaire moleté ou cannelé, que l'on tourne pour agir sur le mouvement, sur une indication ou sur une lunette. La couronne fixée au bout de la tige de remontoir remonte un mouvement mécanique et, tirée, met la montre à l'heure ; une couronne de plus peut régler une lunette intérieure, une aiguille de second fuseau ou un réveil. Une couronne peut se visser sur son tube pour l'étanchéité ou abriter un poussoir.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary defines the crown that winds the watch, « couronne de remontoir », in English 'winding crown'. Strictly, these two alternative labels name that crown only, which has no concept of its own. The knob of a helium escape valve, which the press also calls 'crown', is not one: it acts neither on the movement, nor on an indication, nor on a bezel.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner définit la couronne qui remonte la montre, « couronne de remontoir », en anglais « winding crown ». Au sens strict, ces deux libellés alternatifs ne nomment que cette couronne-là, qui n'a pas de concept à elle. Le bouton d'une valve à hélium, que la presse appelle aussi « couronne », n'en est pas une : il n'agit ni sur le mouvement, ni sur une indication, ni sur une lunette.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-positions">
+    <skos:prefLabel xml:lang="en">Crown positions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Positions de la couronne</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/crown"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-types">
+    <skos:prefLabel xml:lang="en">Crown types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de couronne</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/crown"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#crownType">
+    <rdfs:label xml:lang="en">crown type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de couronne</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/crown"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#crownPosition">
+    <rdfs:label xml:lang="en">crown position</rdfs:label>
+    <rdfs:label xml:lang="fr">position de la couronne</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/crown"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-tube">
+    <skos:prefLabel xml:lang="en">Crown tube</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tube de couronne</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/crown"/>
+  </rdf:Description>
+</rdf:RDF>

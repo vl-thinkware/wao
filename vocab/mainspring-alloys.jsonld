@@ -1,0 +1,188 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hairspring-alloys",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance-spring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour spiral"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:mainspring-alloys"
+      }
+    },
+    {
+      "@id": "wav:nivaflex",
+      "skos:broader": {
+        "@id": "wav:mainspring-alloys"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivaflex"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivaflex"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mainspring-alloys",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2346",
+        "Berner, éd. FH, entrée 2921",
+        "International Molybdenum Association, « What makes a watch tick? Moly! », MolyReview 2/2021"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2346&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2921&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2921&lang=fr"
+        },
+        {
+          "@id": "https://www.imoa.info/download_files/molyreview/excerpts/21-2/Watches.pdf"
+        },
+        {
+          "@id": "https://www.sii.co.jp/en/me/spron"
+        },
+        {
+          "@id": "https://www.watchtime.net/brands/wissen/was-ist-nivaflex"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "alliages pour ressort de barillet"
+      },
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Alloys from which the blade of the mainspring is made: at first hardened carbon steel, then special alloys, most often based on cobalt, nickel and chromium, rust-resistant, which take less permanent set and break less often than steel."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages dont on fait la lame du ressort de barillet : l'acier au carbone trempé d'abord, puis des alliages spéciaux, le plus souvent à base de cobalt, de nickel et de chrome, inoxydables, qui se déforment moins à la longue et cassent moins que l'acier."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Nivaflex; Seiko Instruments' SPRON 510; Bioflex."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivaflex ; SPRON 510 de Seiko Instruments ; Bioflex."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary gives carbon steel as the material of mainsprings from before 1945."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner donne l'acier au carbone pour matière des ressorts-moteurs antérieurs à 1945."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mainspring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour ressort-moteur"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hairspring-alloys"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The generic term for alloys known under a trade name, such as Nivaflex. One alloy may also serve for other springs: the Berner dictionary gives Nivaflex as used for balance springs."
+        },
+        {
+          "@language": "fr",
+          "@value": "Générique des alliages connus sous un nom commercial, comme le Nivaflex. Un même alliage peut servir aussi à d'autres ressorts : le Berner dit le Nivaflex employé pour des spiraux."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:half-hunter-case",
+      "skos:inScheme": {
+        "@id": "wav:case-openings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Half-hunter case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte demi-savonnette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-openings",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:hunter-case"
+        },
+        {
+          "@id": "wav:open-face-case"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case openings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ouvertures de boîte"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies pocket-watch cases by the way they cover the dial or leave it visible: open-face case, without a cover, hunter case, with a cover, half-hunter case, with a pierced cover. The open-face, hunter and half-hunter cases are also members of the 'Watch parts' thesaurus, where they name the part. The layout of the movement belongs to the 'Calibre layouts' scheme. The 'case opening' property takes its values from this scheme. Alternative value: only one per case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les boîtes de montre de poche selon la manière dont elles couvrent ou laissent voir le cadran : boîte lépine, sans couvercle, boîte savonnette, à couvercle, boîte demi-savonnette, à couvercle percé. Les boîtes lépine, savonnette et demi-savonnette sont aussi des membres du thésaurus « Composants de la montre », où elles désignent la pièce. La disposition du mouvement relève du schéma « Dispositions de calibre ». La propriété « ouverture de la boîte » y prend ses valeurs. Valeur alternative : une seule par boîte."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    },
+    {
+      "@id": "wao:caseOpening",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case opening"
+        },
+        {
+          "@language": "fr",
+          "@value": "ouverture de la boîte"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:case-openings"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:open-face-case",
+      "skos:inScheme": {
+        "@id": "wav:case-openings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Open-face case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte lépine"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-openings"
+      }
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hunter-case",
+      "skos:inScheme": {
+        "@id": "wav:case-openings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hunter case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte savonnette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-openings"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

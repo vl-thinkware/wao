@@ -1,0 +1,173 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:surface-treatments",
+      "skos:hasTopConcept": {
+        "@id": "wav:gilding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface treatments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitements de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gilding",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1024",
+        "Berner, éd. FH, entrée 1191",
+        "Berner, éd. FH, entrée 1192",
+        "Berner, éd. FH, entrée 1195",
+        "Berner, éd. FH, entrée 98"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1024&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1191&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1192&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1195&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=98&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/chopard-luc-qualite-fleurier-20th-anniversary-edition-yellow-gold-review-price/"
+        },
+        {
+          "@id": "https://www.vintagewatchstraps.com/movements.php"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "gilding"
+        },
+        {
+          "@language": "en",
+          "@value": "gilt"
+        },
+        {
+          "@language": "fr",
+          "@value": "dorage"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Covered with a thin layer of gold, deposited by electrolysis, chemically, as leaf, in a vacuum or, formerly, by an amalgam whose mercury was driven off by heat; a common treatment of the plates and bridges of old movements."
+        },
+        {
+          "@language": "fr",
+          "@value": "Recouvert d'une fine couche d'or, déposée par électrolyse, par voie chimique, à la feuille, sous vide ou, autrefois, par un amalgame dont le mercure était chassé par la chaleur ; traitement courant des platines et des ponts de mouvements anciens."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gilded"
+        },
+        {
+          "@language": "fr",
+          "@value": "Doré"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:gold-plated"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A treatment of a movement or exterior part. The process of so-called 'gilt' dials, in which the metal is left in reserve under a dark galvanic deposit, is not gilding: it is described separately."
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitement d'une pièce du mouvement ou de l'habillage. Le procédé des cadrans dits « gilt », où le métal est réservé sous un dépôt galvanique sombre, n'est pas une dorure : il se décrit à part."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:fire-gilding",
+      "skos:broader": {
+        "@id": "wav:gilding"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fire gilding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dorure au mercure"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:gold-plated",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold-plated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plaqué or galvanique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:gilding"
+      }
+    }
+  ]
+}

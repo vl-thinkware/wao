@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/centre-wheel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/going-train"/>
+    <skos:prefLabel xml:lang="en">Centre wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de centre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/going-train">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1536</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2991</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1536&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2991&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">gear train</skos:altLabel>
+    <skos:altLabel xml:lang="en">train</skos:altLabel>
+    <skos:altLabel xml:lang="fr">organe transmetteur</skos:altLabel>
+    <skos:altLabel xml:lang="fr">rouage</skos:altLabel>
+    <skos:altLabel xml:lang="fr">rouage de la montre</skos:altLabel>
+    <skos:definition xml:lang="en">The gear train that carries the energy of the barrel to the escapement while gearing up the speed: centre wheel, third wheel, fourth wheel and escape pinion.</skos:definition>
+    <skos:definition xml:lang="fr">Train d'engrenages qui conduit l'énergie du barillet jusqu'à l'échappement en multipliant la vitesse : roue de centre, roue moyenne, roue de seconde et pignon d'échappement.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Going train</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rouage de finissage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fourth-wheel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/going-train"/>
+    <skos:prefLabel xml:lang="en">Fourth wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de seconde</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/third-wheel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/going-train"/>
+    <skos:prefLabel xml:lang="en">Third wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue moyenne</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

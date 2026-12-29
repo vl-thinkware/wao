@@ -1,0 +1,107 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:lugShape rdfs:label "lug shape"@en,
+        "forme des cornes"@fr ;
+    wao:valueScheme wav:lug-shapes .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:articulated-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Articulated lugs"@en,
+        "Cornes articulées"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:claw-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Claw lugs"@en,
+        "Cornes en griffe"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:cow-horn-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Cow-horn lugs"@en,
+        "Cornes de vache"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:dog-leg-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Dog-leg lugs"@en,
+        "Cornes « dog-leg »"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:faceted-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Faceted lugs"@en,
+        "Cornes à facettes"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug skos:prefLabel "Lug"@en,
+        "Corne"@fr .
+
+wav:round-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Rounded lugs"@en,
+        "Cornes rondes"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:shrouded-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Shrouded lugs"@en,
+        "Cornes à couvre-anses"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:stepped-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Stepped lugs"@en,
+        "Cornes à gradins"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:straight-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Straight lugs"@en,
+        "Cornes droites"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:teardrop-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Teardrop lugs"@en,
+        "Cornes en goutte d'eau"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:twisted-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Twisted lugs"@en,
+        "Cornes torsadées"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:winged-lugs skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Winged lugs"@en,
+        "Cornes à ailettes"@fr ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug-shapes a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:articulated-lugs,
+        wav:claw-lugs,
+        wav:cow-horn-lugs,
+        wav:dog-leg-lugs,
+        wav:faceted-lugs,
+        wav:round-lugs,
+        wav:shrouded-lugs,
+        wav:stepped-lugs,
+        wav:straight-lugs,
+        wav:teardrop-lugs,
+        wav:twisted-lugs,
+        wav:winged-lugs ;
+    skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr ;
+    skos:scopeNote "Classifies the lugs of the case by their outline (straight, teardrop, claw, dog-leg, cow-horn, twisted, winged) and by their make or construction (rounded, faceted, stepped, shrouded, articulated). Rounded lugs, of rounded section, are the opposite of faceted lugs: this is a make, not an outline, unlike teardrop lugs, whose outline tapers. Winged lugs, which are narrow, are not to be confused with wire lugs and flat lugs, which state how the lug is made and belong, like the way the strap is attached, to the 'Strap attachments' scheme. The 'lug shape' property takes its values from this scheme. Cumulative values: an outline and a make may apply to the same lugs."@en,
+        "Classe les cornes de la boîte selon leur tracé (droites, en goutte d'eau, en griffe, coudées dites « dog-leg », incurvées et effilées dites « cornes de vache », torsadées, à ailettes) et selon leur façon ou leur construction (rondes, à facettes, à gradins, à couvre-anses, articulées). Les cornes rondes, de section arrondie, s'opposent aux cornes à facettes : c'est une façon, non un tracé, à la différence des cornes en goutte d'eau, dont le contour s'effile. Les cornes à ailettes, étroites, ne se confondent pas avec les anses à fil et les anses plates, qui disent comment la corne est faite et relèvent, comme la manière dont le bracelet s'y fixe, du schéma « Attaches du bracelet ». La propriété « forme des cornes » y prend ses valeurs. Valeurs cumulatives : un tracé et une façon peuvent se dire des mêmes cornes."@fr ;
+    wao:aboutPart wav:lug .
+

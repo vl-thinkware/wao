@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:exclusiveValues rdfs:label "mutually exclusive values"@en,
+        "valeurs qui s'excluent"@fr .
+
+wao:graduationMode rdfs:label "graduation mode"@en,
+        "mode de graduation"@fr ;
+    wao:exclusiveValues wav:exclusive-graduation-processes .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:engraved-filled-graduation skos:prefLabel "Engraved and filled scale"@en,
+        "Graduation gravée et remplie"@fr .
+
+wav:engraved-graduation skos:prefLabel "Engraved scale"@en,
+        "Graduation gravée"@fr .
+
+wav:exclusive-graduation-processes a skos:Collection ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:member wav:engraved-filled-graduation,
+        wav:engraved-graduation,
+        wav:printed-graduation ;
+    skos:prefLabel "Process of the graduation: printed or engraved"@en,
+        "Procédé de la graduation : imprimée ou gravée"@fr .
+
+wav:printed-graduation skos:prefLabel "Printed scale"@en,
+        "Graduation imprimée"@fr .
+

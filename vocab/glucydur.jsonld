@@ -1,0 +1,183 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:glucydur",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 351",
+        "Berner, éd. FH, entrée 464",
+        "Berner, éd. FH, entrée 956"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://deployant.com/review-iwc-da-vinci-perpetual-calendar-chronograph/"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=351&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=464&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=956&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/balancier/"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/blogglucydurbalances.php"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Glucidur"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glucidur"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A named kind of beryllium copper (beryllium bronze), hardened by heat treatment, hard and non-magnetic, used for monometallic balances."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sorte nommée de cuproberyllium (bronze au béryllium), durci par traitement thermique, dur et amagnétique, dont on fait des balanciers monométalliques."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The name comes from 'glucinium', an old name for beryllium, and 'dur', for durable. According to D. Boettcher (VintageWatchstraps), beryllium copper was invented in the 1920s by the metallurgists Georg Masing and Otto Dahl at Siemens & Halske."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le nom vient de « glucinium », ancien nom du béryllium, et de « dur », pour durable. Selon D. Boettcher (VintageWatchstraps), le cuproberyllium a été inventé dans les années 1920 par les métallurgistes Georg Masing et Otto Dahl, chez Siemens & Halske."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Glucydur"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glucydur"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bronze"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary spells it 'Glucidur'. A Glucydur balance is ordinarily paired with a self-compensating balance spring."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner écrit « Glucidur ». Le balancier en Glucydur s'associe d'ordinaire à un spiral autocompensateur."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Glucydur"
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:movement-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bronze",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bronze"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bronze"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:glucydur"
+      }
+    }
+  ]
+}

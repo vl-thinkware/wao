@@ -1,0 +1,141 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hand-engraving",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1739",
+        "Berner, éd. FH, entrée 1741"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1739&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1741&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/gravure/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"
+        },
+        {
+          "@id": "https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "hand-engraved"
+        },
+        {
+          "@language": "fr",
+          "@value": "gravé main"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Process in which the decoration is cut directly with a graver or a scorper, guided by the engraver's hand, without a mechanical template."
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédé où le décor est incisé directement au burin ou à l'échoppe, conduits par la main du graveur, sans gabarit mécanique."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:decoration-processes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand engraving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravure à la main"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Tells an engraving made in this way from one of the same design obtained by machine or by laser. Each piece differs slightly from the next."
+        },
+        {
+          "@language": "fr",
+          "@value": "Distingue une gravure faite ainsi d'une gravure de même dessin obtenue à la machine ou au laser. Chaque pièce diffère légèrement de la suivante."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:decoration-processes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:engraving",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Engraving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravure"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hand-engraving"
+      }
+    },
+    {
+      "@id": "wav:decoration-processes",
+      "skos:hasTopConcept": {
+        "@id": "wav:hand-engraving"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decoration processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés de décoration"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

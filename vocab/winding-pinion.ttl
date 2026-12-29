@@ -1,0 +1,61 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-wheel skos:prefLabel "Crown wheel"@en,
+        "Roue de couronne"@fr ;
+    skos:related wav:winding-pinion .
+
+wav:sliding-pinion skos:prefLabel "Sliding pinion"@en,
+        "Pignon coulant"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:winding-mechanism skos:prefLabel "Winding mechanism"@en,
+        "Mécanisme de remontage"@fr .
+
+wav:winding-pinion a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1350",
+        "Berner, éd. FH, entrée 2223",
+        "Berner, éd. FH, entrée 2575",
+        "Berner, éd. FH, entrée 2889",
+        "Berner, éd. FH, entrée 900" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1350&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1350&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2223&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2223&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2575&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2575&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=900&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=900&lang=fr>,
+        <https://timeandtidewatches.com/watch-movement-parts-watch-education/>,
+        <https://vintagewatchstraps.com/keylesswork.php> ;
+    iso-thes:broaderPartitive wav:winding-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A pinion of the winding mechanism, mounted free on the round part of the winding stem: the sliding pinion drives it through teeth cut on its end, and its second set of teeth meshes at right angles with the crown wheel, through which the turning of the crown reaches the ratchet wheel."@en,
+        "Pignon du mécanisme de remontage, monté libre sur la partie ronde de la tige de remontoir : le pignon coulant l'entraîne par une denture taillée en bout, et sa seconde denture engrène à angle droit avec la roue de couronne, par laquelle la rotation de la couronne gagne le rochet."@fr ;
+    skos:editorialNote "The usage followed, 'winding pinion' for this part and 'crown wheel' for the wheel that meshes with the ratchet wheel, is that of the press pages read."@en,
+        "L'usage suivi, « winding pinion » pour cette pièce et « crown wheel » pour la roue qui engrène avec le rochet, est celui des pages de presse lues."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Winding pinion"@en,
+        "Pignon de remontoir"@fr ;
+    skos:related wav:crown-wheel,
+        wav:sliding-pinion ;
+    skos:scopeNote "The English text of the Berner dictionary calls this part the 'crown wheel' under 'pinion', 'winding mechanism' and 'gear', where the crown wheel proper becomes the 'transmission wheel'; under 'time setting' it writes 'crown wheel (US: winding pinion)' and so gives 'winding pinion' as American usage; under 'crown' it says 'winding pinion' itself and keeps 'crown wheel' for the wheel that meshes with the ratchet wheel. This last usage is the one followed here."@en,
+        "L'anglais du Berner appelle cette pièce « crown wheel » aux entrées « pignon », « remontoir » et « engrenage », et nomme alors la roue de couronne « transmission wheel » ; à l'entrée « mise à l'heure », il écrit « crown wheel (US: winding pinion) » et donne donc « winding pinion » pour l'usage américain ; à l'entrée « couronne », il dit lui-même « winding pinion » et garde « crown wheel » pour la roue qui engrène avec le rochet. C'est ce dernier usage qui est suivi ici."@fr .
+

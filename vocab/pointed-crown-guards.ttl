@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:pointed-crown-guards a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/septmontres-racines-traditions-revolutionshorlogeres-eyquempons-excelsiorpark-junghans-magon-reservoir-seiko-tudor-versace>,
+        <https://revolutionwatch.com/square-crown-guard-submariner-reference-5512/>,
+        <https://www.fratellowatches.com/fratellos-top-5-tudor-submariner-references-ever-produced/>,
+        <https://www.lesrhabilleurs.com/2017/11/rolex-submariner-5512-steve-mcqueen/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "PCG"@en,
+        "eagle beak"@en,
+        "pointed crown guards"@en,
+        "protège-couronne pointus"@fr,
+        "épaulements pointus"@fr ;
+    skos:broader wav:guarded-case ;
+    skos:definition "Case with crown guards whose guards taper to a point on either side of the crown."@en,
+        "Boîte à épaulements dont les épaulements s'effilent en pointe de part et d'autre de la couronne."@fr ;
+    skos:example "Rolex Submariner 5512; Tudor Submariner 7928."@en,
+        "Rolex Submariner 5512 ; Tudor Submariner 7928."@fr ;
+    skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Case with pointed crown guards"@en,
+        "Boîte à épaulements pointus"@fr ;
+    skos:scopeNote "'Eagle beak' names, depending on the source, all pointed guards or only the earliest of them."@en,
+        "« Eagle beak » désigne, selon les sources, tous les épaulements pointus ou seulement les premiers d'entre eux."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-guard-shapes skos:prefLabel "Crown and pusher guard shapes"@en,
+        "Formes des épaulements"@fr .
+
+wav:guarded-case skos:prefLabel "Case with crown guards"@en,
+        "Boîte à épaulements"@fr .
+

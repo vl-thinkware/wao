@@ -1,0 +1,178 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:control-device"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pusher",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:control-device"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pusher"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poussoir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:corrector",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:control-device"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Corrector"
+        },
+        {
+          "@language": "fr",
+          "@value": "Correcteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:control-device",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1775",
+        "Berner, éd. FH, entrée 752"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1775&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=752&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/poussoirs-et-correcteurs/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "fr",
+          "@value": "commande"
+        },
+        {
+          "@language": "fr",
+          "@value": "élément de commande"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Device reachable from outside the case through which the wearer acts on the movement, on an indication or on a bezel: a crown, a pusher, a corrector, or a lever or lock that goes with them."
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe accessible de l'extérieur de la boîte, par lequel on agit sur le mouvement, sur une indication ou sur une lunette : couronne, poussoir, correcteur, ou levier et verrou qui les complètent."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Control device"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe de commande"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Meant here only of the devices of the external parts, operated from outside the case. The chronograph control (column wheel or cam system), a part of the movement that receives the commands of the pushers, is not a kind of it. The Berner dictionary gives 'organe de commande' (control device) only as an example, for levers and devices in general."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ne s'entend ici que des organes de l'habillage, que l'on manœuvre de l'extérieur de la boîte. La commande du chronographe (roue à colonnes ou système de cames), organe du mouvement qui reçoit les ordres des poussoirs, n'en est pas une sorte. Le Berner ne donne « organe de commande » qu'en exemple, pour des leviers et des dispositifs en général."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

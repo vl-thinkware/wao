@@ -1,0 +1,71 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:carrousel-carriage iso-thes:broaderPartitive wav:escapement-oscillator ;
+    skos:prefLabel "Carrousel carriage"@en,
+        "Cage de carrousel"@fr .
+
+wav:distributing-organ iso-thes:broaderPartitive wav:escapement-oscillator ;
+    skos:prefLabel "Power distribution organ"@en,
+        "Organe distributeur"@fr .
+
+wav:regulating-organ iso-thes:broaderPartitive wav:escapement-oscillator ;
+    skos:prefLabel "Regulating organ"@en,
+        "Organe réglant"@fr .
+
+wav:regulator-index iso-thes:broaderPartitive wav:escapement-oscillator ;
+    skos:prefLabel "Regulator index"@en,
+        "Raquette"@fr .
+
+wav:tourbillon-carriage iso-thes:broaderPartitive wav:escapement-oscillator ;
+    skos:prefLabel "Tourbillon carriage"@en,
+        "Cage de tourbillon"@fr .
+
+wav:tri-synchro-regulator iso-thes:broaderGeneric wav:escapement-oscillator ;
+    skos:prefLabel "Tri-synchro regulator"@en,
+        "Régulateur Tri-synchro"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:escapement-oscillator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 2414",
+        "Berner, éd. FH, entrée 2875",
+        "Berner, éd. FH, entrée 3317",
+        "Berner, éd. FH, entrée 686" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=686&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=686&lang=fr> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "escapement and balance assembly"@en,
+        "ensemble échappement-balancier"@fr ;
+    skos:definition "Grouping of the power distribution organ and the regulating organ, which together divide time: escapement and mechanical oscillator in a mechanical watch, integrated circuit and quartz resonator in a quartz watch. In a tourbillon or a carrousel, a moving carriage carries the escapement and the balance and balance spring."@en,
+        "Regroupement de l'organe distributeur et de l'organe réglant, qui ensemble divisent le temps : échappement et oscillateur mécanique dans une montre mécanique, circuit intégré et résonateur à quartz dans une montre à quartz. Dans un tourbillon ou un carrousel, une cage mobile porte l'échappement et le balancier-spiral."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Escapement and oscillator assembly"@en,
+        "Ensemble échappement-oscillateur"@fr ;
+    skos:scopeNote "A grouping node: its label is descriptive. The regulator index is placed here too: it acts on the balance spring and belongs to neither organ. The Berner dictionary names this assembly for the mechanical movement only, in two ways: 'regulator (escapement, oscillator)', among the functional sub-assemblies of a movement (entry 686), and 'escapement and balance assembly' (entry 3317), kept as an alternative label. 'Regulator' is not taken up as a label: the word also names a precision clock, a display and any device that regulates the working of something (entry 2875). Its entry 'organ' (2414) gives the two organs separately, integrated circuit and quartz included."@en,
+        "Nœud de regroupement : son libellé est descriptif. La raquette y est rangée aussi : elle agit sur le spiral et n'appartient à aucun des deux organes. Le Berner nomme cet ensemble pour le seul mouvement mécanique, de deux façons : « régulateur (échappement, oscillateur) », parmi les sous-ensembles fonctionnels d'un mouvement (entrée 686), et « ensemble échappement-balancier » (entrée 3317), gardé en libellé alternatif. « Régulateur » n'est pas repris en libellé : le mot désigne aussi une horloge de précision, un affichage et tout dispositif qui régularise un fonctionnement (entrée 2875). L'entrée « organe » (2414) donne les deux organes séparément, circuit intégré et quartz compris."@fr .
+

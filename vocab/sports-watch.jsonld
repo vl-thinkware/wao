@@ -1,0 +1,122 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:sports-watch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sports-watch",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2256",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/"
+        },
+        {
+          "@id": "https://www.chronotempus.com/gphg-2026-palmares/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Robust, water-resistant watch meant for an active life and the outdoors rather than for one specific task."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre robuste et étanche, pensée pour une vie active et le plein air plutôt que pour une tâche précise."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sports watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre sport"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary refers « montre de sport » (sports watch) to the sports timer, an instrument that measures intervals without showing the time of day: that is not the sense meant here."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner renvoie « montre de sport » au compteur de sport, instrument qui mesure des durées sans donner l'heure : ce n'est pas le sens retenu ici."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-styles"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:luxury-sports-watch",
+      "skos:broader": {
+        "@id": "wav:sports-watch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Luxury sports watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre sportive de luxe"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:teardrop-lugs"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:teardrop-lugs",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://businessmontres.com/article/septcritiques-ciblees-septnouvellesmontres-jacquespons-businessmontres-gregorypons-andersengeneve-doxa-eska-festina-luminox-parmigiani-ulyssenardin"
+        },
+        {
+          "@id": "https://fr.worldtempus.com/article/top-5/top-5-des-montres-vintage-jaeger-lecoultre-jaeger-lecoultre-82835.html"
+        },
+        {
+          "@id": "https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "cornes en goutte"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Rounded lugs that taper towards their tips like a drop of water, common on Art Deco and mid-century dress watches."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes arrondies qui s'effilent vers leur extrémité comme une goutte d'eau, fréquentes sur les montres habillées Art déco et du milieu du XXe siècle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:lug-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Teardrop lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes en goutte d'eau"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:lug-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

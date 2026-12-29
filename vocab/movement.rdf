@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shapes">
+    <skos:prefLabel xml:lang="en">Shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementFittingLengthMm">
+    <rdfs:label xml:lang="en">movement fitting length (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">longueur d'encageage du mouvement (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calibre-layouts">
+    <skos:prefLabel xml:lang="en">Calibre layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions de calibre</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-winding">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Automatic winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage automatique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceDecoration">
+    <rdfs:label xml:lang="en">surface decoration</rdfs:label>
+    <rdfs:label xml:lang="fr">décor de surface</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/going-train">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Going train</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rouage de finissage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decoration-processes">
+    <skos:prefLabel xml:lang="en">Decoration processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés de décoration</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complication-mechanisms">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Complication mechanisms</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanismes de complication</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#calibreLayout">
+    <rdfs:label xml:lang="en">calibre layout</rdfs:label>
+    <rdfs:label xml:lang="fr">disposition du calibre</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2282</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2282&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/watch"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">The working part of the watch, as opposed to the external parts: the mechanism that measures time by counting the repetitions of a periodic phenomenon, which it sets going and keeps going. In a mechanical watch, the mainspring, the gear train, the escapement and the oscillator belong to it.</skos:definition>
+    <skos:definition xml:lang="fr">Partie technique de la montre, par opposition à l'habillage : le mécanisme qui mesure le temps en comptant les répétitions d'un phénomène périodique, qu'il fait naître et entretient. Dans une montre mécanique, le ressort moteur, le rouage, l'échappement et l'oscillateur en font partie.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#poweredBy">
+    <rdfs:label xml:lang="en">powered by</rdfs:label>
+    <rdfs:label xml:lang="fr">animé par</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-module">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#Calibre">
+    <rdfs:label xml:lang="en">Calibre</rdfs:label>
+    <rdfs:label xml:lang="fr">Calibre</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bearing">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Bearing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Palier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#decorationProcess">
+    <rdfs:label xml:lang="en">decoration process</rdfs:label>
+    <rdfs:label xml:lang="fr">procédé de décoration</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-finishes">
+    <skos:prefLabel xml:lang="en">Surface finishes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Finitions de surface</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementShape">
+    <rdfs:label xml:lang="en">movement shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme du mouvement</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/electromechanical-transducer">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Electromechanical transducer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Transducteur électromécanique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/coil">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Coil</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bobine</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement-oscillator">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Escapement and oscillator assembly</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ensemble échappement-oscillateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/keyless-works">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Keyless works</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de remontoir et de mise à l'heure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/motion-works">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Motion works</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Minuterie (rouage)</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-types">
+    <skos:prefLabel xml:lang="en">Movement types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de mouvement</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-treatments">
+    <skos:prefLabel xml:lang="en">Surface treatments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Traitements de surface</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementHeightMm">
+    <rdfs:label xml:lang="en">movement height (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">hauteur du mouvement (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementType">
+    <rdfs:label xml:lang="en">movement type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de mouvement</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceTreatment">
+    <rdfs:label xml:lang="en">surface treatment</rdfs:label>
+    <rdfs:label xml:lang="fr">traitement de surface</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/electronic-display">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Electronic display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage électronique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementOverallDiameterMm">
+    <rdfs:label xml:lang="en">overall movement diameter (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">diamètre total du mouvement (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#ComponentDesign">
+    <rdfs:label xml:lang="en">Component design</rdfs:label>
+    <rdfs:label xml:lang="fr">Composant (type)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/frame">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Frame</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bâti</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#material">
+    <rdfs:label xml:lang="en">material</rdfs:label>
+    <rdfs:label xml:lang="fr">matériau</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/disc">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/motor-organ">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Motor organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe moteur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementFittingWidthMm">
+    <rdfs:label xml:lang="en">movement fitting width (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">largeur d'encageage du mouvement (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceFinish">
+    <rdfs:label xml:lang="en">surface finish</rdfs:label>
+    <rdfs:label xml:lang="fr">finition de surface</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#movementCasingDiameterMm">
+    <rdfs:label xml:lang="en">movement casing diameter (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">diamètre d'encageage du mouvement (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cam">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <skos:prefLabel xml:lang="en">Cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Came</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

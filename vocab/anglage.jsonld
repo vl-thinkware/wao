@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:surface-decorations",
+      "skos:hasTopConcept": {
+        "@id": "wav:anglage"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:anglage",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 128",
+        "Berner, éd. FH, entrée 365",
+        "Berner, éd. FH, entrée 367"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=128&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=365&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=367&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/anglage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"
+        },
+        {
+          "@id": "https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "bevelling"
+        },
+        {
+          "@language": "en",
+          "@value": "chamfering"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Ornament made of a bevel, flat or rounded, that replaces the sharp edge between two surfaces of a part, usually at 45°; when polished, it outlines the part with a line of light."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ornement fait d'un biseau, plat ou arrondi, qui remplace l'arête vive entre deux surfaces d'une pièce, le plus souvent à 45° ; poli, il borde la pièce d'un filet de lumière."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Anglage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anglage"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Placed among the decorations and not among the finishes: it is an ornament of the outline, not the state of a whole surface; the state of the bevel itself (polished, satin) is given by a finish. Common on the bridges, plates, springs and levers of the movement; of a case or a bezel, the Berner dictionary says that they are bevelled. Inward angles, which only the hand makes sharp, indicate hand-made anglage."
+        },
+        {
+          "@language": "fr",
+          "@value": "Rangé parmi les décors et non parmi les finitions : c'est un ornement du contour, non l'état de toute une surface ; l'état du biseau lui-même (poli, satiné) se dit par une finition. Fréquent sur les ponts, les platines, les ressorts et les bascules du mouvement ; d'une boîte ou d'une lunette, le Berner dit qu'elles sont biseautées. Les angles rentrants, que seule la main obtient vifs, signalent un anglage fait à la main."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

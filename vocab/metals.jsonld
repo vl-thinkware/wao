@@ -1,0 +1,243 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:tantalum",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tantalum"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tantale"
+        }
+      ]
+    },
+    {
+      "@id": "wav:metals",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2151",
+        "Berner, éd. FH, entrée 86"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2151&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=86&lang=fr"
+        },
+        {
+          "@id": "https://www.europastar.com/the-watch-files/those-who-innovate/1004090278-watchmaking-materials-a-historical-primer.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Metallic elements and their alloys used for movements, cases and bracelets: copper alloys (brass, bronze, German silver), steels, precious metals, titanium and others."
+        },
+        {
+          "@language": "fr",
+          "@value": "Corps simples métalliques et leurs alliages dont on fait les mouvements, les boîtes et les bracelets : alliages de cuivre (laiton, bronze, maillechort), aciers, métaux précieux, titane et d'autres."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:titanium",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Titanium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Titane"
+        }
+      ]
+    },
+    {
+      "@id": "wav:german-silver",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "German silver"
+        },
+        {
+          "@language": "fr",
+          "@value": "Maillechort"
+        }
+      ]
+    },
+    {
+      "@id": "wav:precious-metals",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Precious metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux précieux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:plated-metals",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plated and clad metals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Métaux plaqués"
+        }
+      ]
+    },
+    {
+      "@id": "wav:aluminium",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aluminium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aluminium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:steel",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:brass",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Brass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Laiton"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:hasTopConcept": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:bronze",
+      "skos:broader": {
+        "@id": "wav:metals"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bronze"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bronze"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/space-use">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"/>
+    <dcterms:source rdf:resource="https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Watch qualified for crewed spaceflight: a space agency has put it through qualification tests (extreme swings of temperature, a pure-oxygen atmosphere, shocks) and approved it for its missions.</skos:definition>
+    <skos:definition xml:lang="fr">Montre qualifiée pour le vol spatial habité : une agence spatiale l'a soumise à des essais de qualification (variations extrêmes de température, atmosphère d'oxygène pur, chocs) et l'a admise pour ses missions.</skos:definition>
+    <skos:example xml:lang="en">Omega Speedmaster, qualified by NASA in 1965 for all crewed missions and extravehicular activity; a privately owned one had flown as early as 1962, before any qualification.</skos:example>
+    <skos:example xml:lang="fr">Omega Speedmaster, qualifiée par la NASA en 1965 pour tous les vols habités et les sorties extravéhiculaires ; un exemplaire personnel avait volé dès 1962, avant toute qualification.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Spaceflight</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Vol spatial</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The use rests on qualification, not on having been worn in space: a watch taken along privately by an astronaut does not have this use on that ground alone, and the flight of a watch remains a fact about an individual watch. A qualification holds for the configurations it covers, not for those that came before them under the same name.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">L'usage tient à la qualification, non au fait d'avoir été portée dans l'espace : une montre emportée à titre personnel par un astronaute n'a pas cet usage de ce seul fait, et le vol d'une montre reste un fait sur un exemplaire. Une qualification vaut pour les configurations qu'elle vise, non pour celles qui les ont précédées sous le même nom.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-uses">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/space-use"/>
+    <skos:prefLabel xml:lang="en">Watch uses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Usages de la montre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

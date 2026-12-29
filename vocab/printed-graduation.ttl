@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-graduation-processes skos:member wav:printed-graduation ;
+    skos:prefLabel "Process of the graduation: printed or engraved"@en,
+        "Procédé de la graduation : imprimée ou gravée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:printed-marking skos:prefLabel "Printed"@en,
+        "Imprimé"@fr .
+
+wav:graduation-modes skos:hasTopConcept wav:printed-graduation ;
+    skos:prefLabel "Graduation modes"@en,
+        "Modes de graduation"@fr .
+
+wav:printed-graduation a skos:Concept ;
+    dcterms:source <https://aquastar.ch/journal/bezel-insert-materials/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Scale laid flat on the part that carries it (dial, flange, bezel or bezel insert), without recess or relief, usually in ink."@en,
+        "Échelle portée à plat sur la pièce qui la reçoit (cadran, réhaut, lunette ou insert de lunette), sans creux ni relief, le plus souvent à l'encre."@fr ;
+    skos:inScheme wav:graduation-modes ;
+    skos:prefLabel "Printed scale"@en,
+        "Graduation imprimée"@fr ;
+    skos:related wav:printed-marking ;
+    skos:scopeNote "A process value: it holds for a dial, a flange or a bezel as for a bezel insert, where it is added to the value that states the insert (aluminium insert with a printed scale; sapphire insert printed on its underside)."@en,
+        "Valeur de procédé : elle vaut pour un cadran, un réhaut ou une lunette comme pour un insert de lunette, où elle s'ajoute à la valeur qui dit l'insert (insert d'aluminium à échelle imprimée ; insert de saphir imprimé au revers)."@fr ;
+    skos:topConceptOf wav:graduation-modes .
+

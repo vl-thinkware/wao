@@ -1,0 +1,187 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:energy-sources",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Energy sources"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sources d'énergie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:accumulator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 14",
+        "Berner, éd. FH, entrée 2578",
+        "Berner, éd. FH, entrée 328",
+        "Berner, éd. FH, entrée 52"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=14&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2578&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=328&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=52&lang=fr"
+        },
+        {
+          "@id": "https://support.casio.com/global/en/wat/manual/3516_en/PJONSYlxewilhw.html"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:battery"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "rechargeable battery"
+        },
+        {
+          "@language": "en",
+          "@value": "secondary battery"
+        },
+        {
+          "@language": "en",
+          "@value": "secondary cell"
+        },
+        {
+          "@language": "fr",
+          "@value": "batterie rechargeable"
+        },
+        {
+          "@language": "fr",
+          "@value": "batterie secondaire"
+        },
+        {
+          "@language": "fr",
+          "@value": "pile secondaire"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:battery"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The rechargeable electrical power source of an electronic watch: it stores the electrical energy supplied by a solar cell, a generator or a charger outside the watch, and returns it to the movement; it is a secondary battery or, sometimes, a capacitor."
+        },
+        {
+          "@language": "fr",
+          "@value": "Source d'énergie électrique rechargeable d'une montre électronique : elle emmagasine l'énergie électrique que lui fournit une cellule solaire, une génératrice ou un chargeur extérieur à la montre, et la rend au mouvement ; c'est une batterie secondaire ou, parfois, un condensateur."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:energy-sources"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Accumulateur"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary gives the word a wider sense, any device that stores energy, the barrel included; the concept keeps only the accumulator of electrical energy. What charges it is stated separately: a solar cell or a generator is another energy source of the movement; an external charger, by cable or by induction, is not a part of the watch, and a movement recharged only from outside has its accumulator as its sole energy source. The converse cannot be read: an accumulator given alone does not state that the watch is recharged from outside, since a solar cell or a generator that is not mentioned is not thereby absent."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner donne au mot un sens plus large, tout dispositif qui emmagasine de l'énergie, le barillet compris ; le concept ne retient que l'accumulateur d'énergie électrique. Ce qui le charge se dit à part : une cellule solaire ou une génératrice est une autre source d'énergie du mouvement ; un chargeur extérieur, par câble ou par induction, n'est pas une pièce de la montre, et un mouvement que l'on ne recharge que de l'extérieur n'a pour source d'énergie que son accumulateur. L'inverse ne se lit pas : un accumulateur donné seul ne dit pas que la montre se recharge de l'extérieur, car une cellule solaire ou une génératrice non citée n'est pas une pièce absente."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:battery",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Battery or accumulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pile ou accumulateur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:coil",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Coil"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bobine"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:generator"
+      }
+    },
+    {
+      "@id": "wav:energy-sources",
+      "skos:hasTopConcept": {
+        "@id": "wav:generator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Energy sources"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sources d'énergie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:rotor",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Oscillating weight"
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:generator"
+      }
+    },
+    {
+      "@id": "wav:automatic-quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique à quartz"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:generator"
+      }
+    },
+    {
+      "@id": "wav:generator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1675",
+        "Berner, éd. FH, entrée 2181"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1675&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=fr"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/uk-en/about/movement/springdrive"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:motor-organ"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "microgenerator"
+        },
+        {
+          "@language": "fr",
+          "@value": "microgénératrice"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A miniature generator that turns mechanical motion into electric current, in effect a motor run backwards: it is driven by the oscillating weight in an automatic quartz movement, or by the going train in a spring-driven movement regulated by a quartz crystal."
+        },
+        {
+          "@language": "fr",
+          "@value": "Génératrice miniature qui transforme un mouvement mécanique en courant électrique, en somme un moteur fonctionnant à l'envers : elle est entraînée par la masse oscillante dans un mouvement automatique à quartz, ou par le rouage dans un mouvement à ressort régulé par un quartz."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary: Seiko's AGS (1988), renamed Kinetic in 1994, and ETA's Autoquartz (1996). In a Spring Drive movement, the glide wheel and the wire-wound stator form another (Grand Seiko)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner : l'AGS de Seiko (1988), rebaptisée Kinetic en 1994, et l'Autoquartz d'ETA (1996). Dans un mouvement Spring Drive, la roue glissante et le stator bobiné en forment une autre (Grand Seiko)."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:energy-sources"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Generator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Génératrice"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:rotor"
+      },
+      "skos:topConceptOf": {
+        "@id": "wav:energy-sources"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:motor-organ",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motor organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe moteur"
+        }
+      ]
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    }
+  ]
+}

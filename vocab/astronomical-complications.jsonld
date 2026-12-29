@@ -1,0 +1,311 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:moonrise-moonset",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moonrise and moonset"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lever et coucher de la lune"
+        }
+      ]
+    },
+    {
+      "@id": "wav:astronomical-complications",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 762",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Complication_(horology)"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Astronomical indications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indications astronomiques"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Complications that show an astronomical cycle, phenomenon or time: sunrise and sunset, day-night indication, equation of time, equinoxes and solstices, signs of the zodiac, moon phases, moonrise and moonset, tides, date of Easter, star chart, sidereal time."
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications qui indiquent un cycle, un phénomène ou un temps astronomique : lever et coucher du soleil, indication jour/nuit, équation du temps, équinoxes et solstices, signes du zodiaque, phases de lune, lever et coucher de la lune, marées, date de Pâques, voûte céleste, temps sidéral."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Astronomical complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications astronomiques"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The date of Easter is placed here, as in the Berner dictionary, although it comes from the computus and not from an observed phenomenon; so is the day-night indication. The hour angle (longitude), which the Berner dictionary also lists, is read in a watch on a bezel graduated in degrees: it is described by the hour-angle scale, not by a complication."
+        },
+        {
+          "@language": "fr",
+          "@value": "La date de Pâques y est rangée, comme dans le Berner, bien qu'elle relève du comput et non d'un phénomène observé ; l'indication jour/nuit aussi. L'angle horaire (longitude), que le Berner cite également, se lit dans une montre sur une lunette graduée en degrés : il se décrit par l'échelle d'angle horaire, non par une complication."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:true-solar-time",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "True solar time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Temps solaire vrai"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sky-chart",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Star chart"
+        },
+        {
+          "@language": "fr",
+          "@value": "Voûte céleste"
+        }
+      ]
+    },
+    {
+      "@id": "wav:easter-date",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date of Easter"
+        },
+        {
+          "@language": "fr",
+          "@value": "Date de Pâques"
+        }
+      ]
+    },
+    {
+      "@id": "wav:equation-of-time",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Equation of time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Équation du temps"
+        }
+      ]
+    },
+    {
+      "@id": "wav:moon-phase",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moon phase"
+        },
+        {
+          "@language": "fr",
+          "@value": "Phase de lune"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tide-indicator",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tide indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de marées"
+        }
+      ]
+    },
+    {
+      "@id": "wav:equinoxes-and-solstices",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Equinoxes and solstices"
+        },
+        {
+          "@language": "fr",
+          "@value": "Équinoxes et solstices"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sidereal-time",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sidereal time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Temps sidéral"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:complications",
+      "skos:hasTopConcept": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "wav:sunrise-sunset",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sunrise and sunset"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lever et coucher du soleil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:zodiac-sign",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Zodiac sign"
+        },
+        {
+          "@language": "fr",
+          "@value": "Signe du zodiaque"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-night-indicator",
+      "skos:broader": {
+        "@id": "wav:astronomical-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day-night indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication jour/nuit"
+        }
+      ]
+    }
+  ]
+}

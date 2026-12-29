@@ -1,0 +1,147 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:surface-decorations",
+      "skos:hasTopConcept": {
+        "@id": "wav:cotes-de-geneve"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cotes-de-geneve",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1024",
+        "Berner, éd. FH, entrée 870"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1024&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=870&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/cotes-de-geneve/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/"
+        },
+        {
+          "@id": "https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Geneva stripes"
+        },
+        {
+          "@language": "en",
+          "@value": "Geneva waves"
+        },
+        {
+          "@language": "fr",
+          "@value": "côtes droites"
+        },
+        {
+          "@language": "fr",
+          "@value": "fausses côtes"
+        },
+        {
+          "@language": "fr",
+          "@value": "vagues de Genève"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Decoration of parallel, more rarely concentric, bands traced with an abrasive and slightly overlapping: their curved lines recall waves."
+        },
+        {
+          "@language": "fr",
+          "@value": "Décor de bandes parallèles, plus rarement concentriques, tracées à l'abrasif et qui se chevauchent légèrement : leurs traits courbes rappellent des vagues."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "'Fausses côtes' is kept as an alternative label as a term of French-language catalogues; the Berner dictionary does not give it."
+        },
+        {
+          "@language": "fr",
+          "@value": "« Fausses côtes » est gardé en libellé alternatif comme terme de catalogues de langue française ; le Berner ne le donne pas."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Côtes de Genève"
+        },
+        {
+          "@language": "fr",
+          "@value": "Côtes de Genève"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Carried mostly by the bridges and plates of a movement, sometimes by an oscillating weight or a dial. Applied in Glashütte to German-silver plates, the same kind of decoration takes the name of Glashütte stripes or Glashütte ribbing: that name is not given here as an alternative label."
+        },
+        {
+          "@language": "fr",
+          "@value": "Porté surtout par les ponts et les platines d'un mouvement, parfois par une masse oscillante ou un cadran. Appliqué à Glashütte sur des platines de maillechort, le même genre de décor prend le nom de côtes de Glashütte (« Glashütte stripes », « Glashütte ribbing ») : ce nom n'est pas donné ici en libellé alternatif."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/openworked-movement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 66</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 67</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=66&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=67&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/ajourage-squelettage/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/first-look-glashutte-original-panomaticcalendar-skeleton-blue-of-dawn-limited-edition-calibre-92-11-in-house-review-specs-price-live-pics/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/openworked-movements-case-study-vaucher-skeleton/"/>
+    <dcterms:source rdf:resource="https://sellita.ch/images/documents/Catalogue2024_ENG.pdf"/>
+    <dcterms:source rdf:resource="https://sellita.ch/images/documents/Catalogue2024_FR.pdf"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/the-difference-between-openworked-and-skeletonized-watches/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A movement whose main plate, or at least one bridge, is cut through its whole thickness with openings made so that what lies behind can be seen.</skos:definition>
+    <skos:definition xml:lang="fr">Mouvement dont la platine, ou au moins un pont, est percé sur toute son épaisseur d'ouvertures faites pour laisser voir ce qui est derrière.</skos:definition>
+    <skos:example xml:lang="en">Glashütte Original 92-11, the openworked version of the 92-09: the top plate is cut away, the reverse side is not (Monochrome).</skos:example>
+    <skos:example xml:lang="en">Sellita SW200-1 AJ, whose main plate is cut away to show the balance and the escapement from the dial side (Sellita).</skos:example>
+    <skos:example xml:lang="fr">Glashütte Original 92-11, version ajourée du 92-09 : la platine supérieure est ajourée, l'autre face ne l'est pas (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">Sellita SW200-1 AJ, dont la platine est ajourée pour rendre visibles le balancier et l'échappement du côté du cadran (Sellita).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/movement-architectures"/>
+    <skos:prefLabel xml:lang="en">Openworked movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement ajouré</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The generic value: it says neither how much of the metal is cut away nor which part is. An opening that the working or the assembly of the movement requires, for a wheel, a jewel or a screw, does not count. The names vary: some makers and magazines call skeleton movements 'openworked', others keep the word for a movement opened in part, which Sellita calls 'partially skeletonized', and it is also said of a watch whose dial alone is open or absent. Here, neither an opening in the dial alone nor an openworked oscillating weight makes an openworked movement.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La valeur générique : elle ne dit ni combien de métal est enlevé, ni de quelle pièce. Une ouverture que demande le fonctionnement ou l'assemblage du mouvement, pour une roue, un rubis ou une vis, ne compte pas. Les noms varient : des fabricants et des revues appellent « ajourés » des mouvements squelettes, d'autres gardent le mot pour un mouvement ouvert en partie, que Sellita dit « partiellement squeletté », et l'anglais « openworked » se dit aussi d'une montre dont seul le cadran est ouvert ou absent. Ici, ni une ouverture dans le seul cadran, ni une masse oscillante ajourée ne font un mouvement ajouré.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-architectures"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/skeleton-movement">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/openworked-movement"/>
+    <skos:prefLabel xml:lang="en">Skeleton movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement squelette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-architectures">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/openworked-movement"/>
+    <skos:prefLabel xml:lang="en">Movement architectures</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Architectures de mouvement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

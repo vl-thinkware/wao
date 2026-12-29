@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:automatic-quartz-movement skos:prefLabel "Automatic quartz movement"@en,
+        "Mouvement automatique à quartz"@fr ;
+    wao:definingValue wav:quartz-resonator .
+
+wav:quartz-movement skos:prefLabel "Quartz movement"@en,
+        "Mouvement à quartz"@fr ;
+    wao:definingValue wav:quartz-resonator .
+
+wav:solar-quartz-movement skos:prefLabel "Solar quartz movement"@en,
+        "Mouvement à quartz solaire"@fr ;
+    wao:definingValue wav:quartz-resonator .
+
+wav:tri-synchro-regulator skos:prefLabel "Tri-synchro regulator"@en,
+        "Régulateur Tri-synchro"@fr ;
+    skos:related wav:quartz-resonator .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:regulating-organ skos:prefLabel "Regulating organ"@en,
+        "Organe réglant"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:time-bases skos:hasTopConcept wav:quartz-resonator ;
+    skos:prefLabel "Time bases"@en,
+        "Bases de temps"@fr .
+
+wav:quartz-resonator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1157",
+        "Berner, éd. FH, entrée 2919" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1157&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2919&lang=fr>,
+        <https://www.grand-seiko.com/uk-en/about/movement/springdrive> ;
+    iso-thes:broaderGeneric wav:regulating-organ ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "quartz crystal"@en ;
+    skos:definition "A small blade of quartz, most often cut as a tuning fork vibrating at 32,768 Hz; kept vibrating by the watch's circuit, it provides its time base."@en,
+        "Petite lame de quartz, le plus souvent découpée en diapason et vibrant à 32 768 Hz ; entretenue par le circuit de la montre, elle en fournit la base de temps."@fr ;
+    skos:inScheme wav:time-bases,
+        wav:watch-parts ;
+    skos:prefLabel "Quartz resonator"@en,
+        "Résonateur à quartz"@fr ;
+    skos:topConceptOf wav:time-bases .
+

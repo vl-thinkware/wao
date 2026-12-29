@@ -1,0 +1,157 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:cam-regulator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2826",
+        "Berner, éd. FH, entrée 2875"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2826&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2875&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/regulator/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US129197A/en"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US3745763A/en"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/regulators.php"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "cam index regulator"
+        },
+        {
+          "@language": "en",
+          "@value": "cam-based micro regulator"
+        },
+        {
+          "@language": "en",
+          "@value": "eccentric regulator"
+        },
+        {
+          "@language": "en",
+          "@value": "snail cam adjuster"
+        },
+        {
+          "@language": "en",
+          "@value": "snail index adjuster"
+        },
+        {
+          "@language": "fr",
+          "@value": "régulateur de raquette à came"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:index-regulation"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A fine-adjustment device in which the index is moved slightly by turning a cam against its tail; the cam, spiral or eccentric in shape, pivots on the bridge."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositif de réglage fin où l'on déplace un peu la raquette en tournant une came contre sa queue ; la came, en spirale ou excentrique, pivote sur le pont."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The English label is composed, on the pattern of 'Swan-neck regulator'. Vintage Watch Straps, in passing, speaks of a 'cam based micro regulator', whatever the cam; its 'snail cam adjuster' and the 'snail index adjuster' of the Berner dictionary (entry 2875, whose English is a translation) fit the spiral cam only. Patent US3745763 and Horopedia speak of an 'eccentric' that acts on the index, patent US129197 of an 'adjusting-cam'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé anglais est composé, sur le modèle de « Swan-neck regulator ». Vintage Watch Straps parle en passant d'un « cam based micro regulator », quelle que soit la came ; son « snail cam adjuster » et le « snail index adjuster » du Berner (entrée 2875, dont l'anglais est une traduction) ne conviennent qu'à la came en spirale. Le brevet US3745763 et Horopedia parlent d'un « eccentric » qui agit sur la raquette, le brevet US129197 d'une « adjusting-cam »."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:regulator-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette à came"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:index-regulation",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Index regulation"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réglage par raquette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulator-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes de réglage"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

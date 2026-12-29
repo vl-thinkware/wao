@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:originality-statuses",
+      "skos:hasTopConcept": {
+        "@id": "wav:service-part"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Originality statuses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Statuts d'originalité"
+        }
+      ]
+    },
+    {
+      "@id": "wav:service-part",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/vintage-corner-case-study-on-original-condition-for-vintage-watches-omega-seamaster-300"
+        },
+        {
+          "@id": "https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/"
+        },
+        {
+          "@id": "https://speedmaster101.com/blog/why-dont-we-want-service-parts-a-quick-guide-for-a-newcomer/"
+        },
+        {
+          "@id": "https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "service dial"
+        },
+        {
+          "@language": "en",
+          "@value": "service hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "aiguilles de service"
+        },
+        {
+          "@language": "fr",
+          "@value": "cadran de service"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Status of a part fitted to an individual watch: a replacement part supplied by the manufacturer, made later than the watch and fitted during a service; being of a later execution, it may differ from the original one."
+        },
+        {
+          "@language": "fr",
+          "@value": "Statut d'une pièce montée sur un exemplaire : pièce de rechange fournie par le fabricant, de fabrication postérieure à l'exemplaire, montée lors d'une révision ; d'une exécution plus tardive, elle peut différer de celle d'origine."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:originality-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Service part"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce de service"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:originality-statuses"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

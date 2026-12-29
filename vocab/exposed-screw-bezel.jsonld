@@ -1,0 +1,192 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exposed-screw-bezel",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://apchronicles.audemarspiguet.com/en/article/the-first-royal-oak-cases"
+        },
+        {
+          "@id": "https://passion-horlogere.com/t/royal-oak/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/opinion-we-need-to-talk-about-bezel-screws/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "bezel secured by visible screws"
+        },
+        {
+          "@language": "en",
+          "@value": "exposed-screw bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "lunette fixée par vis apparentes"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:fixed-bezel"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Fixed bezel held against the case by screws, or by through-bolts tightened by nuts on the caseback side, whose heads remain visible on its face and are part of the watch's design."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette fixe tenue contre la boîte par des vis, ou par des tiges traversantes serrées par des écrous côté fond, dont les têtes restent visibles sur sa face et font partie du dessin de la montre."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Audemars Piguet Royal Oak (1972), whose eight hexagonal fasteners are tightened from the back; Hublot; Bell & Ross."
+        },
+        {
+          "@language": "fr",
+          "@value": "Audemars Piguet Royal Oak (1972), dont les huit pièces hexagonales sont serrées depuis le fond ; Hublot ; Bell & Ross."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel with exposed screws"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette à vis apparentes"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:bezel-screw"
+        },
+        {
+          "@id": "wav:screw-down-bezel"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Not to be confused with a screw-down bezel, which itself screws onto a thread of the middle and shows no screws. Screws hidden on the flanks of the case do not fall under this value either."
+        },
+        {
+          "@language": "fr",
+          "@value": "À ne pas confondre avec une lunette vissée, qui se visse elle-même sur un filetage de la carrure et ne montre aucune vis. Des vis cachées sur les flancs de la boîte ne relèvent pas non plus de cette valeur."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:bezel-screw",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel screw"
+        },
+        {
+          "@language": "fr",
+          "@value": "Vis de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:exclusive-bezel-fittings",
+      "skos:member": {
+        "@id": "wav:exposed-screw-bezel"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fitting of a fixed bezel: exposed screws, or screwed onto the middle"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tenue d'une lunette fixe : vis apparentes, ou vissée sur la carrure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fixed-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fixed bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette fixe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de lunette"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:screw-down-bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Screw-down bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette vissée"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:exposed-screw-bezel"
+      }
+    }
+  ]
+}

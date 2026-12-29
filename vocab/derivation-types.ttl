@@ -1,0 +1,76 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:derivationType rdfs:label "derivation type"@en,
+        "type de dérivation"@fr ;
+    wao:valueScheme wav:derivation-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:calibre-clone skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Clone by another maker"@en,
+        "Clone par un autre fabricant"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:calibre-evolution skos:inScheme wav:derivation-types ;
+    skos:prefLabel "In-house evolution"@en,
+        "Évolution maison"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:calibre-execution skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Execution of a calibre"@en,
+        "Exécution d'un calibre"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:calibre-modification skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Modification of a calibre"@en,
+        "Modification d'un calibre"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:calibre-version skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Version of a calibre"@en,
+        "Version d'un calibre"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:finished-ebauche skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Ébauche finished by the brand"@en,
+        "Ébauche finie par la marque"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:supplied-movement skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Supplied movement under the brand's own number"@en,
+        "Mouvement fourni sous numéro de la marque"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:unbranded-calibre skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Unbranded version sold to other brands"@en,
+        "Version sans marque vendue à d'autres marques"@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:derivation-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:calibre-clone,
+        wav:calibre-evolution,
+        wav:calibre-execution,
+        wav:calibre-modification,
+        wav:calibre-version,
+        wav:finished-ebauche,
+        wav:supplied-movement,
+        wav:unbranded-calibre ;
+    skos:prefLabel "Derivation types"@en,
+        "Types de dérivation"@fr ;
+    skos:scopeNote "Classifies the ways in which one calibre derives from another: version or execution under the same number, evolution under another number, modification, movement supplied under the brand's own number, ébauche finished by the brand, unbranded version, clone by another maker. The criterion is what changes (the function, the number, the construction, the finish) and who makes the change or has it made (the original maker, the client brand, a third party). The maker of a calibre is the company that designates it, the one under whose name and number it is known: when a supplier produces a movement under a brand's number, the maker of that calibre is the brand, and the supplier is the maker of the source calibre if it gives it a designation of its own. Two companies of one group that each designate their calibres are two makers, except that a company of the group which sells an unbranded version counts as the maker. Two calibres that one supplier produces for two brands do not derive from each other for that reason alone. A company that takes over a calibre and continues it under its own name is treated as the same maker, even within one group. The function is what the calibre does and shows: each indication (hour, minute, centre seconds or small seconds, date, counter), automatic winding and any complication. A suffix is any mark added after the base designation, which stays legible: a figure after a hyphen, a letter joined to the number or set apart from it. A figure run directly into the number, before or after it, gives another number, not a suffix. When two types could apply, the order is as follows. The clone prevails as soon as another maker reproduces the calibre without being supplied with it. Otherwise the function comes before the number and before the author: an indication or a function added or removed makes a modification, even under the base number followed by a suffix, even by the original maker. With the same functions, the number and its holder decide: same maker and same base number, a version (successive states) or an execution (quality levels offered at the same time, or an openworked movement beside the one that is not); same maker and another number, an evolution, or an unbranded version if the maker, which fits the calibre to its own watches under one number, sells it to other brands under this other number, itself or through a company of its group; a brand's number on another maker's calibre, a supplied movement, or a finished ébauche if the brand itself finishes a movement delivered incomplete, or a modification if parts of that calibre are changed, by the brand or for it. The parts a brand adds to an ébauche delivered without them (the regulating organ, the mainspring) are not parts changed; as soon as a part of the ébauche itself is redesigned, the modification prevails over the finished ébauche. The 'derivation type' property takes its values from this scheme, on a calibre derivation. Alternative value: only one per derivation. The types 'Version of a calibre' and 'Execution of a calibre' are those used by the rule of versions and executions of the calibre."@en,
+        "Classe les manières dont un calibre dérive d'un autre : version ou exécution sous le même numéro, évolution sous un autre numéro, modification, mouvement fourni sous le numéro de la marque, ébauche finie par la marque, version sans marque, clone par un autre fabricant. Le critère tient à ce qui change (la fonction, le numéro, la construction, la finition) et à qui fait ou fait faire le changement (le fabricant d'origine, la marque cliente, un tiers). Le fabricant d'un calibre s'entend de l'entreprise qui le désigne, celle sous le nom et le numéro de laquelle il est connu : quand un fournisseur produit un mouvement sous le numéro d'une marque, le fabricant de ce calibre est la marque, et le fournisseur est le fabricant du calibre source s'il lui donne sa propre désignation. Deux sociétés d'un même groupe qui désignent chacune leurs calibres sont deux fabricants, sauf que la société du groupe qui vend une version sans marque compte pour le fabricant. Deux calibres qu'un même fournisseur produit pour deux marques ne dérivent pas l'un de l'autre de ce seul fait. L'entreprise qui reprend un calibre et le poursuit sous son propre nom est tenue pour le même fabricant, même au sein d'un groupe. La fonction s'entend de ce que le calibre fait et montre : chaque indication (heure, minute, seconde au centre ou petite seconde, quantième, compteur), le remontage automatique et toute complication. Un suffixe est toute marque ajoutée à la suite de la désignation de base, qui reste lisible : chiffre après un trait d'union, lettre accolée au numéro ou séparée de lui. Un chiffre accolé directement au numéro, devant ou derrière, donne un autre numéro, non un suffixe. Quand deux types pourraient convenir, l'ordre est le suivant. Le clone l'emporte dès qu'un autre fabricant reproduit le calibre sans en être fourni. Sinon la fonction passe avant le numéro et avant l'auteur : une indication ou une fonction ajoutée ou retirée fait une modification, même sous le numéro de base suivi d'un suffixe, même par le fabricant d'origine. À fonctions égales, le numéro et son titulaire décident : même fabricant et même numéro de base, version (états successifs) ou exécution (niveaux de qualité offerts en même temps, ou mouvement ajouré à côté de celui qui ne l'est pas) ; même fabricant et autre numéro, évolution, ou version sans marque si le fabricant, qui monte le calibre dans ses propres montres sous un numéro, le vend à d'autres marques sous cet autre numéro, lui-même ou par une société de son groupe ; numéro d'une marque sur le calibre d'un autre fabricant, mouvement fourni, ou ébauche finie si la marque termine elle-même un mouvement livré incomplet, ou modification si des organes de ce calibre sont changés, par la marque ou pour elle. Les parties que la marque ajoute à une ébauche livrée sans elles (l'organe réglant, le ressort moteur) ne sont pas des organes changés ; dès qu'une pièce de l'ébauche elle-même est redessinée, la modification l'emporte sur l'ébauche finie. La propriété « type de dérivation » y prend ses valeurs, sur une dérivation de calibre. Valeur alternative : une seule par dérivation. Les types « Version d'un calibre » et « Exécution d'un calibre » sont ceux qu'emploie la règle des versions et exécutions du calibre."@fr .
+

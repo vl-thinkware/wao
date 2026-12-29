@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/astronomical-complications">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Complication_(horology)"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Astronomical indications</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Indications astronomiques</skos:altLabel>
+    <skos:definition xml:lang="en">Complications that show an astronomical cycle, phenomenon or time: sunrise and sunset, day-night indication, equation of time, equinoxes and solstices, signs of the zodiac, moon phases, moonrise and moonset, tides, date of Easter, star chart, sidereal time.</skos:definition>
+    <skos:definition xml:lang="fr">Complications qui indiquent un cycle, un phénomène ou un temps astronomique : lever et coucher du soleil, indication jour/nuit, équation du temps, équinoxes et solstices, signes du zodiaque, phases de lune, lever et coucher de la lune, marées, date de Pâques, voûte céleste, temps sidéral.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Astronomical complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications astronomiques</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The date of Easter is placed here, as in the Berner dictionary, although it comes from the computus and not from an observed phenomenon; so is the day-night indication. The hour angle (longitude), which the Berner dictionary also lists, is read in a watch on a bezel graduated in degrees: it is described by the hour-angle scale, not by a complication.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La date de Pâques y est rangée, comme dans le Berner, bien qu'elle relève du comput et non d'un phénomène observé ; l'indication jour/nuit aussi. L'angle horaire (longitude), que le Berner cite également, se lit dans une montre sur une lunette graduée en degrés : il se décrit par l'échelle d'angle horaire, non par une complication.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/equation-of-time">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Equation of time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Équation du temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/moonrise-moonset">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Moonrise and moonset</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lever et coucher de la lune</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/true-solar-time">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">True solar time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Temps solaire vrai</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sunrise-sunset">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Sunrise and sunset</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lever et coucher du soleil</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-night-indicator">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Day-night indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication jour/nuit</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sky-chart">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Star chart</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Voûte céleste</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/moon-phase">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Moon phase</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Phase de lune</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tide-indicator">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Tide indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de marées</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/equinoxes-and-solstices">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Equinoxes and solstices</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Équinoxes et solstices</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/easter-date">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Date of Easter</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Date de Pâques</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sidereal-time">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Sidereal time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Temps sidéral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/zodiac-sign">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Zodiac sign</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Signe du zodiaque</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

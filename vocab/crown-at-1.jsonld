@@ -1,0 +1,121 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-at-1",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/buhlmann-decompression-02-mechanical-dive-watch-decompression-stops-for-dives-review"
+        },
+        {
+          "@id": "https://monochrome-watches.com/vacheron-constantin-historique-american-1921-drivers-watch/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/vacheron-constantin-historiques-american-1921-40mm-white-gold-review-price/"
+        },
+        {
+          "@id": "https://www.gphg.org/en/watches/historiques-american-1921"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crown at about one o'clock, to the right of the top of the case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne placée vers 1 h, à droite du haut de la boîte."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Vacheron Constantin Historiques American 1921, whose crown is in the upper right-hand corner of the cushion-shaped case (Monochrome); Bühlmann Decompression 02, which has three crowns, at 11, 12 and 1 o'clock: the one at 1 o'clock works the decompression dial (Monochrome)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Vacheron Constantin Historiques American 1921, dont la couronne est dans l'angle supérieur droit de la boîte coussin (Monochrome) ; Bühlmann Decompression 02, qui a trois couronnes, à 11 h, 12 h et 1 h : celle de 1 h commande le cadran de décompression (Monochrome)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 1 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 1 h"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The dial of the American 1921 is turned in the case, so that its twelve faces the crown. The position is counted on the case: sources put this crown at 1 o'clock or half-way between 1 and 2, at 1:30."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le cadran de l'American 1921 est tourné dans la boîte, de sorte que son midi est en face de la couronne. La position se compte sur la boîte : les sources placent cette couronne à 1 h ou à mi-chemin entre 1 h et 2 h, à 1 h 30."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crown-positions",
+      "skos:hasTopConcept": {
+        "@id": "wav:crown-at-1"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Positions de la couronne"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

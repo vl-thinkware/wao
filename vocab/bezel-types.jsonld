@@ -1,0 +1,273 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exposed-screw-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel with exposed screws"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette à vis apparentes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:smooth-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Smooth bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette lisse"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:bezel-types"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bidirectional-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante bidirectionnelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fluted-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fluted bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette cannelée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:bezel-types"
+      }
+    },
+    {
+      "@id": "wav:unidirectional-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Unidirectional rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante unidirectionnelle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:fixed-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fixed bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette fixe"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:bezel-types"
+      }
+    },
+    {
+      "@id": "wav:rotating-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rotating bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette tournante"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:bezel-types"
+      }
+    },
+    {
+      "@id": "wav:bezel-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:fixed-bezel"
+        },
+        {
+          "@id": "wav:fluted-bezel"
+        },
+        {
+          "@id": "wav:rotating-bezel"
+        },
+        {
+          "@id": "wav:smooth-bezel"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de lunette"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies bezels by two criteria that combine: mobility (fixed, rotating in one direction or in both) and make (smooth, fluted). A smooth bezel with a domed profile remains a smooth bezel. Two kinds of fixed bezel also state how it is held on the case: with exposed screws, or screwed onto the middle. The shape of the bezel seen from the front belongs to the 'Shapes' scheme, the scale it carries to the 'Scales' scheme. The 'bezel type' property takes its values from this scheme. Mixed reading: one mobility value and one value for the make may apply to the same bezel; fixed and rotating exclude each other, as do one direction and both, smooth and fluted, exposed screws and a bezel screwed onto the middle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les lunettes selon deux critères qui se combinent : la mobilité (fixe, tournante dans un sens ou dans les deux) et la façon (lisse, cannelée). Une lunette lisse au profil bombé reste une lunette lisse. Deux sortes de lunette fixe disent en outre comment elle tient sur la boîte : à vis apparentes, ou vissée sur la carrure. La forme de la lunette vue de face relève du schéma « Formes », l'échelle qu'elle porte du schéma « Échelles ». La propriété « type de lunette » y prend ses valeurs. Lecture mixte : une valeur de mobilité et une valeur de façon peuvent se dire de la même lunette ; fixe et tournante s'excluent, comme un sens et les deux, lisse et cannelée, à vis apparentes et vissée sur la carrure."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:bezel"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wao:bezelType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "bezel type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de lunette"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:bezel-types"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:screw-down-bezel",
+      "skos:inScheme": {
+        "@id": "wav:bezel-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Screw-down bezel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette vissée"
+        }
+      ]
+    }
+  ]
+}

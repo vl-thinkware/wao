@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:sapphire a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3024",
+        "Berner, éd. FH, entrée 851" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3024&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=851&lang=fr>,
+        <https://monochrome-watches.com/glossary/sapphire-crystal/>,
+        <https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons>,
+        <https://watchesbysjx.com/2014/03/baselworld-2014-introducing-the-rolex-milgauss-with-an-electric-blue-dial-and-green-sapphire-crystal-with-specs-and-price.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Sapphire crystal"@en,
+        "sapphire"@en,
+        "saphir"@fr,
+        "verre saphir"@fr ;
+    skos:broader wav:crystal-materials ;
+    skos:definition "Synthetic corundum (monocrystalline aluminium oxide), colourless when pure, grown at very high temperature; with a hardness of 9 on the Mohs scale, it is the most scratch-resistant crystal material."@en,
+        "Corindon synthétique (oxyde d'aluminium monocristallin), incolore quand il est pur, obtenu à très haute température ; de dureté 9 sur l'échelle de Mohs, c'est le plus résistant aux rayures des matériaux de glace."@fr ;
+    skos:example "Rolex Milgauss 116400GV, with a green-tinted sapphire crystal (SJX)."@en,
+        "Rolex Milgauss 116400GV, à glace saphir teintée en vert (SJX)."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Synthetic sapphire"@en,
+        "Saphir synthétique"@fr ;
+    skos:scopeNote "Also used for exhibition casebacks and, rarely, for whole cases. A tinted sapphire crystal, green for example, is still synthetic sapphire: the tint does not change the material."@en,
+        "Sert aussi à des fonds transparents et, rarement, à des boîtes entières. Une glace saphir teintée, verte par exemple, reste du saphir synthétique : la teinte ne change pas la matière."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crystal-materials skos:prefLabel "Crystal materials"@en,
+        "Matériaux de glace"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+

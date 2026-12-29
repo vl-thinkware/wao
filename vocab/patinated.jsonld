@@ -1,0 +1,144 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:conditions",
+      "skos:hasTopConcept": {
+        "@id": "wav:patinated"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Conditions"
+        },
+        {
+          "@language": "fr",
+          "@value": "États"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tropical",
+      "skos:broader": {
+        "@id": "wav:patinated"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tropical"
+        },
+        {
+          "@language": "fr",
+          "@value": "Tropical"
+        }
+      ]
+    },
+    {
+      "@id": "wav:faded",
+      "skos:broader": {
+        "@id": "wav:patinated"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Faded"
+        },
+        {
+          "@language": "fr",
+          "@value": "Délavé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:patinated",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2488",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2488&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/"
+        },
+        {
+          "@id": "https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-ref-105-002-62-sc-a-stainless"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Condition of a part fitted to an individual watch whose tint or surface has changed slowly and naturally over time: yellowed or browned luminous compound, darkened dial or metal."
+        },
+        {
+          "@language": "fr",
+          "@value": "État d'une pièce montée sur un exemplaire dont la teinte ou la surface s'est modifiée lentement et naturellement avec le temps : matière luminescente jaunie ou brunie, cadran ou métal assombri."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:conditions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Patinated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Patiné"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "General term: faded and tropical name particular forms of it. A patina produced on purpose is not a condition: given to the part when it was made, it is a surface treatment; given to it afterwards, it is an intervention."
+        },
+        {
+          "@language": "fr",
+          "@value": "Terme général : délavé et tropical en nomment des formes particulières. Une patine obtenue à dessein n'est pas un état : donnée à la pièce lors de sa fabrication, c'est un traitement de surface ; donnée après coup, c'est une intervention."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:conditions"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:removable-spring-bars",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spring bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes à ressort"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:strap-attachments",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attaches du bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quick-release-spring-bars",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://ablogtowatch.com/how-to-make-sure-you-choose-the-right-spring-bars"
+        },
+        {
+          "@id": "https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/doxa-reinvente-le-sub-600t-equipee-de-bracelets-nato/"
+        },
+        {
+          "@id": "https://prestigetemps.fr/blog/comment-changer-un-bracelet-de-montre"
+        },
+        {
+          "@id": "https://www8.garmin.com/manuals/webhelp/GUID-C144B465-A0C8-4FE9-AFE6-41A3FE3F1D9A/FR-FR/GUID-D12DCA82-FE5B-40EC-864D-235493FB8AF8.html"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:removable-spring-bars"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "pompes flash"
+      },
+      "skos:broader": {
+        "@id": "wav:removable-spring-bars"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Spring bars with a small lever that retracts the pivot by hand, so the strap can be changed without a tool; widespread since about 2015."
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes munies d'un petit levier qui rétracte le pivot à la main, pour changer de bracelet sans outil ; répandues depuis 2015 environ."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:strap-attachments"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quick-release spring bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes à dégagement rapide"
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

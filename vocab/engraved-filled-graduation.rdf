@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraved-filled-graduation">
+    <dcterms:source rdf:resource="https://aquastar.ch/journal/bezel-insert-materials/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/omega-seamaster-diver-300m-co-axial-master-chronometer-42mm-underwater-dive-review-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/rolex-daytona-116500ln-steel-cerachrom-black-bezel-live-photos-price/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/introducing-the-speedmaster-321-canopus-gold/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/engraved-graduation"/>
+    <skos:definition xml:lang="en">Engraved scale whose recesses are filled with lacquer, paint, enamel, luminous material or a deposited metal, so that it stands out from the ground.</skos:definition>
+    <skos:definition xml:lang="fr">Échelle gravée dont les creux sont remplis de laque, de peinture, d'émail, de matière luminescente ou d'un métal déposé, pour qu'elle se détache du fond.</skos:definition>
+    <skos:example xml:lang="en">Bezel of the Omega Speedmaster Calibre 321 Canopus Gold: engraved tachymeter scale filled with black grand feu enamel (Revolution).</skos:example>
+    <skos:example xml:lang="en">Monobloc ceramic bezel of the Rolex Cosmograph Daytona 116500LN: numerals and scale engraved, then filled with platinum by a PVD process (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">Lunette de l'Omega Speedmaster Calibre 321 Canopus Gold : échelle tachymétrique gravée, remplie d'émail noir grand feu (Revolution).</skos:example>
+    <skos:example xml:lang="fr">Lunette monobloc en céramique de la Rolex Cosmograph Daytona 116500LN : chiffres et échelle gravés, puis remplis de platine par un dépôt PVD (Monochrome).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/graduation-modes"/>
+    <skos:prefLabel xml:lang="en">Engraved and filled scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduation gravée et remplie</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A process value: it holds for the filled engraving of a one-piece bezel as for that of a bezel insert, where it is added to the value that states the insert.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Valeur de procédé : elle vaut pour la gravure remplie d'une lunette d'une seule pièce comme pour celle d'un insert de lunette, où elle s'ajoute à la valeur qui dit l'insert.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/graduation-modes">
+    <skos:prefLabel xml:lang="en">Graduation modes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Modes de graduation</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/engraved-graduation">
+    <skos:prefLabel xml:lang="en">Engraved scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduation gravée</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-graduation-processes">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/engraved-filled-graduation"/>
+    <skos:prefLabel xml:lang="en">Process of the graduation: printed or engraved</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédé de la graduation : imprimée ou gravée</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

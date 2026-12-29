@@ -1,0 +1,95 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wao:watchUse rdfs:label "watch use"@en,
+        "usage de la montre"@fr ;
+    wao:valueScheme wav:watch-uses .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:aviation-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Aviation"@en,
+        "Aviation"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:diving-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Diving"@en,
+        "Plongée"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:exploration-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Exploration"@en,
+        "Exploration"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:marine-navigation-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Marine navigation"@en,
+        "Navigation maritime"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:medical-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Medical care"@en,
+        "Soins médicaux"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:motor-racing-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Motor racing"@en,
+        "Course automobile"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:railway-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Railway service"@en,
+        "Service ferroviaire"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:sailing-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Sailing"@en,
+        "Voile"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:space-use skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Spaceflight"@en,
+        "Vol spatial"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:use-by-blind-people skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Use by blind people"@en,
+        "Usage par les personnes aveugles"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:watch-uses a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    skos:hasTopConcept wav:aviation-use,
+        wav:diving-use,
+        wav:exploration-use,
+        wav:marine-navigation-use,
+        wav:medical-use,
+        wav:motor-racing-use,
+        wav:railway-use,
+        wav:sailing-use,
+        wav:space-use,
+        wav:use-by-blind-people ;
+    skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr ;
+    skos:scopeNote "Use the watch is designed for, distinct from its style. The value names the use (diving, aviation, sailing); its definition describes the watch made for it, and its alternative labels, where it has any, name that watch. The use states what or whom the watch is intended for, not the device that answers it: that is stated by another facet (a scale, a complication, a display type). 'Military' is not a use: it is a matter of who commissioned the watch. 'Racing chronograph' is expressed by the complication (chronograph) and by the use (motor racing). The 'watch use' property takes its values from this scheme. Cumulative values: a watch may be designed for several uses."@en,
+        "Usage pour lequel la montre est conçue, distinct de son style. La valeur nomme l'usage (plongée, aviation, voile) ; sa définition décrit la montre faite pour lui, et ses libellés alternatifs, quand elle en a, nomment cette montre. L'usage dit à quoi ou à qui la montre est destinée, non le dispositif qui y répond : celui-ci se dit par une autre facette (une échelle, une complication, un type d'affichage). « Militaire » n'est pas un usage : c'est le fait d'un commanditaire. « Chronographe de course » se dit par la complication (chronographe) et par l'usage (course automobile). La propriété « usage de la montre » y prend ses valeurs. Valeurs cumulatives : une montre peut être conçue pour plusieurs usages."@fr ;
+    wao:aboutPart wav:watch .
+

@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:applique skos:prefLabel "Applique"@en,
+        "Applique"@fr ;
+    skos:related wav:applied-marking .
+
+wav:application-modes skos:hasTopConcept wav:applied-marking ;
+    skos:prefLabel "Application modes"@en,
+        "Modes d'application"@fr .
+
+wav:applied-marking a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 175" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=175&lang=fr>,
+        <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html>,
+        <https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-145-022-68-transitional-a> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Markers, numerals or logo that stand in relief on the dial because each is a separate piece, cut from metal and held by riveted feet or by glue."@en,
+        "Index, chiffres ou logo en relief sur le cadran, parce que chacun est une pièce rapportée, de métal découpé, que tiennent des pieds rivés ou de la colle."@fr ;
+    skos:inScheme wav:application-modes ;
+    skos:prefLabel "Applied"@en,
+        "Appliqué"@fr ;
+    skos:related wav:applique ;
+    skos:topConceptOf wav:application-modes .
+

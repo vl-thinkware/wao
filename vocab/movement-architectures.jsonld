@@ -1,0 +1,225 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:skeleton-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Skeleton movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement squelette"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:full-plate",
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Full plate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pleine platine"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-architectures"
+      }
+    },
+    {
+      "@id": "wav:openworked-movement",
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Openworked movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement ajouré"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-architectures"
+      }
+    },
+    {
+      "@id": "wav:bridge-calibre",
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bridge movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre à ponts"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-architectures"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:frame",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Frame"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bâti"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:movementArchitecture",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement architecture"
+        },
+        {
+          "@language": "fr",
+          "@value": "architecture du mouvement"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:movement-architectures"
+      }
+    },
+    {
+      "@id": "wav:movement-architectures",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:bridge-calibre"
+        },
+        {
+          "@id": "wav:full-plate"
+        },
+        {
+          "@id": "wav:openworked-movement"
+        },
+        {
+          "@id": "wav:three-quarter-plate"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement architectures"
+        },
+        {
+          "@language": "fr",
+          "@value": "Architectures de mouvement"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies calibres by their frame, under two questions. The first is its construction, that is, the way the wheels are held on the bridge side: full plate, three-quarter plate, bridge movement. The second is whether the frame is cut away: openworked movement and its kind, the skeleton movement, which are added to one of the three constructions and do not change it. A calibre in which one bridge holds several wheels of the train (a shared train bridge), without covering three quarters of the movement, comes under 'Bridge movement'. The three-quarter plate is also a member of the 'Watch parts' thesaurus, where it names the part. Several sources present skeletonisation as a technique of decoration; here a decoration is what a surface carries ('Surface decorations' scheme), and a frame that is cut away is not one. The 'movement architecture' property takes its values from this scheme. Mixed reading: alternative value for the construction, only one of the three per calibre; the openworked movement and the skeleton movement are the only values that may be added to it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les calibres selon leur bâti, sous deux questions. La première est sa construction, c'est-à-dire la manière dont les mobiles sont tenus du côté des ponts : pleine platine, platine trois-quarts, calibre à ponts. La seconde est de savoir si le bâti est ajouré : mouvement ajouré et sa sorte, le mouvement squelette, qui s'ajoutent à l'une des trois constructions et ne la changent pas. Un calibre dont un même pont tient plusieurs mobiles du rouage (pont de rouage commun), sans couvrir les trois quarts du mouvement, se range sous « Calibre à ponts ». La platine trois-quarts est aussi un membre du thésaurus « Composants de la montre », où elle désigne la pièce. Plusieurs sources présentent le squelettage comme une technique de décoration ; ici, un décor est ce que porte une surface (schéma « Décors de surface »), et un bâti ajouré n'en est pas un. La propriété « architecture du mouvement » y prend ses valeurs. Lecture mixte : valeur alternative pour la construction, une seule des trois par calibre ; le mouvement ajouré et le mouvement squelette sont les seules valeurs qui peuvent s'y ajouter."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:frame"
+      }
+    },
+    {
+      "@id": "wav:three-quarter-plate",
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Three-quarter plate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Platine trois-quarts"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-architectures"
+      }
+    }
+  ]
+}

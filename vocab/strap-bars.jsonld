@@ -1,0 +1,198 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:removable-spring-bars",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:strap-bars"
+      },
+      "skos:broader": {
+        "@id": "wav:strap-bars"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spring bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes à ressort"
+        }
+      ]
+    },
+    {
+      "@id": "wav:strap-attachment",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachment"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attache du bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bracelet-or-strap",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bracelet or strap"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:fixed-bars",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:strap-bars"
+      },
+      "skos:broader": {
+        "@id": "wav:strap-bars"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fixed bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes fixes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:strap-attachments",
+      "skos:hasTopConcept": {
+        "@id": "wav:strap-bars"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attaches du bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:strap-bars",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 314",
+        "Berner, éd. FH, entrée 434"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=314&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/watch-strap-review-70-straps-for-fixed-lugs-by-glc/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:strap-attachment"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Small rods spanning the lugs, around which the end of the strap or bracelet passes. Usually spring-loaded, with ends that retract for fitting and then engage holes in the lugs, they can also be soldered in place."
+        },
+        {
+          "@language": "fr",
+          "@value": "Petites tiges tendues entre les cornes, autour desquelles passe l'extrémité du bracelet. Le plus souvent à ressort, avec des pivots qui se rétractent au montage puis s'engagent dans les trous des cornes, elles peuvent aussi être soudées."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:strap-attachments"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:bracelet-or-strap"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Generic of spring bars and fixed bars. In English 'spring bar' is said only of the spring-loaded bar."
+        },
+        {
+          "@language": "fr",
+          "@value": "Générique des barrettes à ressort et des barrettes fixes. En anglais, « spring bar » ne se dit que de la barrette à ressort."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:strap-attachments"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

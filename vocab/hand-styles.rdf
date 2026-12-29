@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/leaf-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Leaf hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles feuille</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cathedral-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Cathedral hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles cathédrale</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-pear-hand">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Double-pear hour hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille à double poire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/skeleton-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Skeleton hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles squelette</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-styles">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/alpha-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/arrow-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/baton-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/breguet-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dauphine-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fleur-de-lys-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/lance-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/leaf-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/lollipop-chronograph-seconds-hand"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/louis-xv-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/lozenge-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mercedes-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pear-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/plongeur-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/skeleton-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sword-hands"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/syringe-hands"/>
+    <skos:prefLabel xml:lang="en">Hand styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles d'aiguilles</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies hands by their design. Four kinds of values: a shape, which describes each hand (dauphine, sword, baton and its pencil kind, alpha, lance, leaf, Breguet, spade, syringe…); piercing (skeleton hands, including cathedral hands), which combines with a shape; a named set, which describes the hour and minute hands together, of different shapes (Mercedes hands, plongeur hands); the shape of a single hand (double-pear hour hand, 'lollipop' chronograph seconds hand). The material, colour and luminous material of the hands are outside this scheme. The 'hand style' property takes its values from this scheme: stated of a watch, it is read of the hour and minute hands, except for values specific to another hand. Cumulative values: the hands of one watch may be of different styles, and a shape may be pierced.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les aiguilles selon leur dessin. Quatre sortes de valeurs : une forme, qui décrit chaque aiguille (dauphine, glaive, bâton et sa sorte crayon, alpha, lance, feuille, Breguet, poire, seringue…) ; l'ajourage (aiguilles squelette, dont les aiguilles cathédrale), qui se cumule avec une forme ; un jeu nommé, qui décrit ensemble les aiguilles des heures et des minutes, de formes différentes (aiguilles Mercedes, aiguilles plongeur) ; la forme d'une seule aiguille (aiguille des heures à double poire, trotteuse de chronographe « lollipop »). La matière, la couleur et la matière luminescente des aiguilles ne relèvent pas de ce schéma. La propriété « style d'aiguilles » y prend ses valeurs : dite d'une montre, elle se lit des aiguilles des heures et des minutes, sauf pour les valeurs propres à une autre aiguille. Valeurs cumulatives : les aiguilles d'une même montre peuvent être de styles différents, et une forme peut être ajourée.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/louis-xv-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Louis XV hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles Louis XV</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/plongeur-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Plongeur hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles plongeur</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fleur-de-lys-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Fleur-de-lys hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles fleur de lys</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dauphine-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Dauphine hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles dauphine</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lozenge-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Lozenge hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles losange</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/baton-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Baton hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles bâton</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#handStyle">
+    <rdfs:label xml:lang="en">hand style</rdfs:label>
+    <rdfs:label xml:lang="fr">style d'aiguilles</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand">
+    <skos:prefLabel xml:lang="en">Hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/breguet-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Breguet hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles Breguet</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mercedes-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Mercedes hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles Mercedes</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/alpha-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Alpha hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles alpha</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lance-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Lance hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles lance</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/syringe-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Syringe hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles seringue</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/arrow-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Arrow hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles flèche</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pear-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Spade hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles poire</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pencil-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Pencil hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles crayon</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sword-hands">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">Sword hands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguilles glaive</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lollipop-chronograph-seconds-hand">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+    <skos:prefLabel xml:lang="en">'Lollipop' chronograph seconds hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Trotteuse de chronographe « lollipop »</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

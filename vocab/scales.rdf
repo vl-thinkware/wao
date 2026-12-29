@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/productometer-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Productometer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Productomètre</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/asthmometer-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/compass-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/countdown-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/decimal-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/decompression-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hour-angle-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hour-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/logarithmic-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/minute-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/productometer-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pulsometer-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/seconds-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tachymeter-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/telemeter-scale"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/world-time-city-ring"/>
+    <skos:prefLabel xml:lang="en">Scales</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelles</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the scales carried by a dial, a flange, a bezel, an insert, a disc or a cover, by what they allow to be read or calculated: the hours, the minutes and the seconds (hour scale, of 12 or 24 hours, minute scale, dive scale, seconds scale), a speed (tachymeter scale), a distance (telemeter scale), the pulse (pulsometer scale), a time remaining (countdown scale), the time in the time zones (city ring), a calculation (logarithmic scale)… The criterion is what the scale allows to be read, whatever its support: the part that carries it is described separately, and the way it is put on that part belongs to the 'Graduation modes' scheme. The minute track, which the 'Watch parts' thesaurus describes as a part with its forms (dots, strokes, railway track), carries a minute scale: the part is stated by the thesaurus, what it gives to read by this scheme. The two kinds of tachymeter scale depend one on the inscription, the other on the layout: these criteria are not exclusive. Three properties complete the concept: 'scale base', the quantity for which the scale is calculated, 'highest value of the scale', and 'scale unit', the unit in which it is read. The 'scale' property takes its values from this scheme. Cumulative values: one support, and all the more one watch, may carry several scales.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les échelles que portent un cadran, un réhaut, une lunette, un insert, un disque ou un couvercle, selon ce qu'elles donnent à lire ou à calculer : les heures, les minutes et les secondes (échelle des heures, de 12 ou de 24 heures, échelle des minutes, échelle de plongée, échelle des secondes), une vitesse (échelle tachymétrique), une distance (échelle télémétrique), le pouls (échelle pulsométrique), un temps restant (échelle de compte à rebours), l'heure des fuseaux horaires (anneau des villes), un calcul (échelle logarithmique)… Le critère est ce que l'échelle donne à lire, quel que soit son support : la pièce qui la porte se décrit à part, et la manière dont elle y est portée relève du schéma « Modes de graduation ». La minuterie, que le thésaurus « Composants de la montre » décrit comme une pièce avec ses formes (points, traits, chemin de fer), porte une échelle des minutes : la pièce se dit par le thésaurus, ce qu'elle donne à lire par ce schéma. Les deux sortes d'échelle tachymétrique tiennent l'une à l'inscription, l'autre au tracé : ces critères ne s'excluent pas. Trois propriétés complètent le concept : « base de l'échelle », la grandeur pour laquelle l'échelle est calculée, « valeur la plus haute de l'échelle », et « unité de l'échelle », l'unité dans laquelle elle se lit. La propriété « échelle » prend ses valeurs dans ce schéma. Valeurs cumulatives : un même support, et plus encore une même montre, peut porter plusieurs échelles.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/scales-and-graduations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/world-time-city-ring">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">City ring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Anneau des villes</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pulsometer-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Pulsometer scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle pulsométrique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-angle-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Hour-angle scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle d'angle horaire</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decompression-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Decompression scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de décompression</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">24-hour scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de 24 heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/compass-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Compass scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de boussole</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Minute scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle des minutes</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/first-15-minutes-dive-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Dive scale graduated minute by minute over the first 15 minutes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de plongée graduée minute par minute sur les 15 premières minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#scale">
+    <rdfs:label xml:lang="en">scale</rdfs:label>
+    <rdfs:label xml:lang="fr">échelle</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/seconds-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Seconds scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle des secondes</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decimal-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Decimal scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle décimale</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dive-60-minute-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">60-minute dive scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de plongée 60 minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tachymeter-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Tachymeter scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle tachymétrique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/spiral-tachymeter-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Spiral tachymeter scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle tachymétrique en colimaçon</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/base-1000-tachymeter-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Tachymeter scale marked 'Base 1000'</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle tachymétrique « Base 1000 »</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales-and-graduations">
+    <skos:prefLabel xml:lang="en">Scales and graduations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduations et échelles</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/asthmometer-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Asthmometer scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle asthmométrique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/countdown-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Countdown scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de compte à rebours</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Hour scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle des heures</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fully-graduated-dive-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Dive scale graduated minute by minute over 60 minutes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de plongée graduée minute par minute sur 60 minutes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regatta-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Regatta scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de régate</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/12-hour-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">12-hour scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de 12 heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/logarithmic-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Logarithmic scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle logarithmique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/telemeter-scale">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/scales"/>
+    <skos:prefLabel xml:lang="en">Telemeter scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle télémétrique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+</rdf:RDF>

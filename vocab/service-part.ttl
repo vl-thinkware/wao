@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:service-part a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/vintage-corner-case-study-on-original-condition-for-vintage-watches-omega-seamaster-300>,
+        <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://speedmaster101.com/blog/why-dont-we-want-service-parts-a-quick-guide-for-a-newcomer/>,
+        <https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "service dial"@en,
+        "service hands"@en,
+        "aiguilles de service"@fr,
+        "cadran de service"@fr ;
+    skos:definition "Status of a part fitted to an individual watch: a replacement part supplied by the manufacturer, made later than the watch and fitted during a service; being of a later execution, it may differ from the original one."@en,
+        "Statut d'une pièce montée sur un exemplaire : pièce de rechange fournie par le fabricant, de fabrication postérieure à l'exemplaire, montée lors d'une révision ; d'une exécution plus tardive, elle peut différer de celle d'origine."@fr ;
+    skos:inScheme wav:originality-statuses ;
+    skos:prefLabel "Service part"@en,
+        "Pièce de service"@fr ;
+    skos:topConceptOf wav:originality-statuses .
+
+wav:originality-statuses skos:hasTopConcept wav:service-part ;
+    skos:prefLabel "Originality statuses"@en,
+        "Statuts d'originalité"@fr .
+

@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:domed-dial a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 401",
+        "Berner, éd. FH, entrée 511" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=401&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr>,
+        <https://monochrome-watches.com/elka-watch-co-launches-a-vintage-looking-series-with-the-tour-des-chavannes/>,
+        <https://www.chronotempus.com/tissot-presente-3-elegantes-visodate-lelegance-dune-icone-horlogere-suisse/>,
+        <https://www.fratellowatches.com/hands-on-the-glashutte-original-sixties-chronograph-annual-edition/>,
+        <https://www.gphg.org/en/watches/elka-x-02>,
+        <https://www.gphg.org/fr/watches/clifton-1830> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "spherical dial"@en,
+        "cadran sphérique"@fr ;
+    skos:definition "Convex dial, higher at the centre than at the edge."@en,
+        "Cadran convexe, plus haut au centre qu'au bord."@fr ;
+    skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Domed dial"@en,
+        "Cadran bombé"@fr ;
+    skos:scopeNote "The Berner dictionary (entry 511) lists this shape as a 'spherical' dial (round or square spherical)."@en,
+        "Le Berner (entrée 511) donne cette forme sous le nom de cadran « sphérique » (rond ou carré sphérique)."@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:dial-profiles skos:hasTopConcept wav:domed-dial ;
+    skos:prefLabel "Dial profiles"@en,
+        "Profils de cadran"@fr .
+

@@ -1,0 +1,167 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:yellow-gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2405",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/yellow-gold/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/"
+        },
+        {
+          "@id": "https://www.montres-passion.fr/les-materiaux-de-l-horlogerie/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A yellow-coloured gold alloy, in which the gold is hardened most often with copper and silver or zinc."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage d'or de couleur jaune, où l'or est durci le plus souvent par du cuivre et de l'argent ou du zinc."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Colour says nothing of the fineness, which stays unspecified when the colour is stated alone. '18-carat yellow gold', '14-carat yellow gold' and '9-carat yellow gold', which give both, are kinds of it."
+        },
+        {
+          "@language": "fr",
+          "@value": "La couleur ne dit rien du titre, qui reste non précisé quand la couleur est dite seule. « Or jaune 18 carats », « Or jaune 14 carats » et « Or jaune 9 carats », qui donnent les deux, en sont des sortes."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:18k-yellow-gold",
+      "skos:broader": {
+        "@id": "wav:yellow-gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "18-carat yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune 18 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:9k-yellow-gold",
+      "skos:broader": {
+        "@id": "wav:yellow-gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "9-carat yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune 9 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:14k-yellow-gold",
+      "skos:broader": {
+        "@id": "wav:yellow-gold"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "14-carat yellow gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or jaune 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or"
+        }
+      ]
+    }
+  ]
+}

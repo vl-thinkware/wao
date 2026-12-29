@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/recessed-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Recessed crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne encastrée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cabochon-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/conical-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/faceted-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fluted-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/onion-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/push-pull-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pusher-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/recessed-crown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/screw-down-crown"/>
+    <skos:prefLabel xml:lang="en">Crown types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de couronne</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies crowns by three criteria that combine: shape (fluted, conical, onion, faceted, hexagonal, cabochon, recessed), locking (screw-down, push-pull) and an added function (with pusher). The push-pull crown is not here every crown that is not screwed down, but the crown that is simply pushed back against the case: a crown that a device other than a thread locks there, such as the lever of a crown-protecting bridge, is neither screw-down nor push-pull. The crown with pusher says nothing of the locking: it houses a pusher, which works another mechanism. The position of the crown belongs to the 'Crown positions' scheme. The 'crown type' property takes its values from this scheme. Mixed reading: the values may apply to the same crown (screw-down and fluted), except the screw-down crown and the push-pull crown, which exclude each other.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les couronnes selon trois critères qui se combinent : la forme (cannelée, conique, oignon, à facettes, hexagonale, à cabochon, encastrée), le verrouillage (vissée, non vissée) et une fonction ajoutée (à poussoir). « Couronne non vissée » ne désigne pas ici toute couronne qui ne se visse pas, mais celle qu'on repousse simplement contre la boîte : une couronne qu'un autre dispositif qu'un filetage y verrouille, comme le levier d'un pont protège-couronne, ne relève ni de « Couronne vissée » ni de « Couronne non vissée ». La couronne à poussoir ne dit rien du verrouillage : elle renferme un poussoir, qui commande un autre mécanisme. La position de la couronne relève du schéma « Positions de la couronne ». La propriété « type de couronne » y prend ses valeurs. Lecture mixte : les valeurs peuvent se dire de la même couronne (vissée et cannelée), sauf la couronne vissée et la couronne non vissée, qui s'excluent.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/crown"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/onion-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Onion crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne oignon</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Screw-down crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne vissée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/push-pull-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Push-pull crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne non vissée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/faceted-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Faceted crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à facettes</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fluted-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Fluted crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne cannelée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown">
+    <skos:prefLabel xml:lang="en">Crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#crownType">
+    <rdfs:label xml:lang="en">crown type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de couronne</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pusher-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Crown with pusher</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à poussoir</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cabochon-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Cabochon crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à cabochon</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hexagonal-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Hexagonal crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne hexagonale</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/conical-crown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+    <skos:prefLabel xml:lang="en">Conical crown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne conique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
+  </rdf:Description>
+</rdf:RDF>

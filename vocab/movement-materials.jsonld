@@ -1,0 +1,231 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:silicon",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silicon"
+        },
+        {
+          "@language": "fr",
+          "@value": "Silicium"
+        }
+      ]
+    },
+    {
+      "@id": "wav:german-silver",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "German silver"
+        },
+        {
+          "@language": "fr",
+          "@value": "Maillechort"
+        }
+      ]
+    },
+    {
+      "@id": "wav:diamond",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Diamond"
+        },
+        {
+          "@language": "fr",
+          "@value": "Diamant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:glucydur",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Glucydur"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glucydur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:synthetic-ruby",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Synthetic ruby"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rubis synthétique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:brass",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Brass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Laiton"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:hasTopConcept": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hairspring-alloys",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance-spring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour spiral"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:movement-materials",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2921",
+        "Berner, éd. FH, entrée 3102",
+        "Berner, éd. FH, entrée 3140"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2921&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3102&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr"
+        },
+        {
+          "@id": "https://www.europastar.com/the-watch-files/those-who-innovate/1004090278-watchmaking-materials-a-historical-primer.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Materials of movement parts: brass or German silver for plates and bridges, steels for pinions and springs, special alloys for balance springs, balances and mainsprings, ruby for jewels, silicon for balance springs and escapement parts."
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières des pièces du mouvement : laiton ou maillechort des platines et des ponts, aciers des pignons et des ressorts, alliages spéciaux des spiraux, des balanciers et des ressorts-moteurs, rubis des pierres, silicium de spiraux et de pièces d'échappement."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:materials"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:mainspring-alloys",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mainspring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour ressort-moteur"
+        }
+      ]
+    }
+  ]
+}

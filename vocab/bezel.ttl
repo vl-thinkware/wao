@@ -1,0 +1,71 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:bezelShape rdfs:label "bezel shape"@en,
+        "forme de la lunette"@fr ;
+    wao:aboutPart wav:bezel .
+
+wao:bezelType rdfs:label "bezel type"@en,
+        "type de lunette"@fr ;
+    wao:aboutPart wav:bezel .
+
+wao:printColour rdfs:label "print colour"@en,
+        "couleur des impressions"@fr ;
+    wao:aboutPart wav:bezel .
+
+wav:bezel-insert iso-thes:broaderPartitive wav:bezel ;
+    skos:prefLabel "Bezel insert"@en,
+        "Insert de lunette"@fr .
+
+wav:bezel-screw iso-thes:broaderPartitive wav:bezel ;
+    skos:prefLabel "Bezel screw"@en,
+        "Vis de lunette"@fr .
+
+wav:bezel-types skos:prefLabel "Bezel types"@en,
+        "Types de lunette"@fr ;
+    wao:aboutPart wav:bezel .
+
+wav:flange skos:prefLabel "Flange"@en,
+        "Réhaut"@fr ;
+    skos:related wav:bezel .
+
+wav:scales-and-graduations skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr ;
+    skos:related wav:bezel .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:case skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:bezel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2047" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2047&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule> ;
+    iso-thes:broaderPartitive wav:case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "lunette de boîte de montre"@fr ;
+    skos:definition "The ring of the case that frames the dial and generally holds the crystal. Pressed, snapped or screwed onto the middle, it may be fixed or rotating and may carry a scale (dive minutes, 24 hours, tachymeter)."@en,
+        "Anneau de la boîte qui entoure le cadran et, en général, porte la glace. Chassé, encliqueté ou vissé sur la carrure, il peut être fixe ou tournant et porter une échelle (minutes de plongée, 24 heures, tachymètre)."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bezel"@en,
+        "Lunette"@fr .
+

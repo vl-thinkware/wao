@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-profiles">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sunken-subdials"/>
+    <skos:prefLabel xml:lang="en">Dial profiles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Profils de cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sunken-subdials">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/tudor-presente-le-nouveau-modele-black-bay-chrono-carbon-25/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/stunning-sub-dials-longines-zenith-omega-more/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">recessed sub-dials</skos:altLabel>
+    <skos:altLabel xml:lang="fr">compteurs creusés</skos:altLabel>
+    <skos:definition xml:lang="en">Dial whose sub-dials (counters, small seconds) are set below the main plane, leaving a step around them.</skos:definition>
+    <skos:definition xml:lang="fr">Cadran dont les cadrans auxiliaires (compteurs, petite seconde) sont abaissés sous le plan principal, ce qui forme une marche à leur pourtour.</skos:definition>
+    <skos:example xml:lang="en">Omega Speedmaster.</skos:example>
+    <skos:example xml:lang="fr">Omega Speedmaster.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+    <skos:prefLabel xml:lang="en">Sunken sub-dials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadrans auxiliaires creusés</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-profiles"/>
+  </rdf:Description>
+</rdf:RDF>

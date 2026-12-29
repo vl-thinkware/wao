@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionInfo "0.1.0" .
+
+wav:depth-gauge skos:prefLabel "Depth gauge"@en,
+        "Profondimètre"@fr .
+
+wav:dive-60-minute-scale skos:prefLabel "60-minute dive scale"@en,
+        "Échelle de plongée 60 minutes"@fr .
+
+wav:diving-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://cdn.standards.iteh.ai/samples/12772/6347d5e3b2234df7b44d4f03cd5581b8/ISO-6425-1982.pdf>,
+        <https://committee.iso.org/standard/12774.html>,
+        <https://committee.iso.org/standard/66517.html>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/rolex-submariner-date-126610lv-in-depth-review-specs-price/>,
+        <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "dive watch"@en,
+        "montre de plongée"@fr ;
+    skos:definition "Watch designed and presented for underwater diving: water-resistant for that use, with a means of measuring or presetting a dive time, and legible in the dark."@en,
+        "Montre conçue et présentée pour la plongée sous-marine : étanche pour cet usage, munie d'un moyen de mesurer ou de présélectionner un temps de plongée, et lisible dans l'obscurité."@fr ;
+    skos:example "Rolex Submariner Date: according to the specialist press, it has no longer been certified to ISO 6425 since the 2018 revision, for lack of a luminous element next to the date window; it remains a divers' watch all the same."@en,
+        "Rolex Submariner Date : selon la presse spécialisée, elle n'est plus certifiée ISO 6425 depuis la révision de 2018, faute d'élément luminescent près du guichet de date ; elle n'en reste pas moins une montre de plongée."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Diving"@en,
+        "Plongée"@fr ;
+    skos:related wav:depth-gauge,
+        wav:dive-60-minute-scale,
+        wav:helium-escape-valve ;
+    skos:scopeNote "The use does not depend on conformity to a standard: it applies to divers' watches older than ISO 6425 (first edition in 1982) and to those that are not, or no longer, certified to it. Conformity to the standard is a separate fact. A watch that is merely water-resistant, in the sense of ISO 22810, does not have this use."@en,
+        "L'usage ne dépend pas de la conformité à une norme : il vaut pour les montres de plongée antérieures à la norme ISO 6425 (première édition en 1982) et pour celles qui n'y sont pas, ou plus, certifiées. La conformité à la norme est un fait distinct. Une montre seulement étanche, au sens de la norme ISO 22810, n'a pas cet usage."@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:helium-escape-valve skos:prefLabel "Helium escape valve"@en,
+        "Valve à hélium"@fr .
+
+wav:watch-uses skos:hasTopConcept wav:diving-use ;
+    skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr .
+

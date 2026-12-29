@@ -1,0 +1,407 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:dlc-coating",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "DLC coating"
+        },
+        {
+          "@language": "fr",
+          "@value": "Revêtement DLC"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:copper-plating",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Copper-plated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuivré"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:rhodium-plating",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Rhodium-plated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rhodié"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:heat-bluing",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Heat-blued"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bleui"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pvd-coating",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "PVD coating"
+        },
+        {
+          "@language": "fr",
+          "@value": "Revêtement PVD"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:nickel-plating",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nickel-plated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nickelé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:gilding",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gilded"
+        },
+        {
+          "@language": "fr",
+          "@value": "Doré"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:ruthenium-plating",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Ruthenium-plated"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ruthénié"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:silvering",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Silvered"
+        },
+        {
+          "@language": "fr",
+          "@value": "Argenté"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:lacquering",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lacquered"
+        },
+        {
+          "@language": "fr",
+          "@value": "Laqué"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wao:caseTreatment",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case treatment"
+        },
+        {
+          "@language": "fr",
+          "@value": "traitement de la boîte"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wao:dialTreatment",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial treatment"
+        },
+        {
+          "@language": "fr",
+          "@value": "traitement du cadran"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:fire-gilding",
+      "skos:inScheme": {
+        "@id": "wav:surface-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fire gilding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dorure au mercure"
+        }
+      ]
+    },
+    {
+      "@id": "wao:surfaceTreatment",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "surface treatment"
+        },
+        {
+          "@language": "fr",
+          "@value": "traitement de surface"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:surface-treatments"
+      }
+    },
+    {
+      "@id": "wav:surface-treatments",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:copper-plating"
+        },
+        {
+          "@id": "wav:dlc-coating"
+        },
+        {
+          "@id": "wav:gilding"
+        },
+        {
+          "@id": "wav:heat-bluing"
+        },
+        {
+          "@id": "wav:lacquering"
+        },
+        {
+          "@id": "wav:nickel-plating"
+        },
+        {
+          "@id": "wav:pvd-coating"
+        },
+        {
+          "@id": "wav:rhodium-plating"
+        },
+        {
+          "@id": "wav:ruthenium-plating"
+        },
+        {
+          "@id": "wav:silvering"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface treatments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitements de surface"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the treatments that deposit a layer on a part or transform its surface: galvanic or chemical platings (gilded, silvered, nickel-plated, rhodium-plated, ruthenium-plated, copper-plated), fire gilding, vacuum coatings (PVD, DLC), lacquer, heat bluing of steel. They apply to the external parts as well as to the movement, and are added to the finish or the decoration the surface has received: a dial given a sunburst finish and then silvered, a bridge decorated with Côtes de Genève and then rhodium-plated. The surface state belongs to the 'Surface finishes' scheme, the pattern to the 'Surface decorations' scheme; the resulting colour is given by the 'colour' property or, for the dial of a watch, by its shortcut 'dial colour'. A plated metal, where the layer makes the part as it is named and sold (gold-plated case, gold-filled), is a material and belongs to the 'Materials' scheme, as does enamel, a vitrified material. The 'surface treatment', 'case treatment' and 'dial treatment' properties take their values from this scheme. Cumulative values: several treatments may be added on one part."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les traitements qui déposent une couche sur une pièce ou en transforment la surface : dépôts galvaniques ou chimiques (doré, argenté, nickelé, rhodié, ruthénié, cuivré), dorure au mercure, revêtements sous vide (PVD, DLC), laque, bleuissage de l'acier à la chaleur. Ils valent pour l'habillage comme pour le mouvement, et s'ajoutent à la finition ou au décor que la surface a reçus : un cadran satiné soleil puis argenté, un pont décoré de Côtes de Genève puis rhodié. L'état de surface relève du schéma « Finitions de surface », le motif du schéma « Décors de surface » ; la couleur obtenue se dit par la propriété « couleur » ou, pour le cadran d'une montre, par son raccourci « couleur du cadran ». Un métal plaqué, où la couche fait la pièce telle qu'elle est nommée et vendue (boîte plaquée or, en plaqué laminé), est une matière et relève du schéma « Matériaux », comme l'émail, matière vitrifiée. Les propriétés « traitement de surface », « traitement de la boîte » et « traitement du cadran » y prennent leurs valeurs. Valeurs cumulatives : plusieurs traitements peuvent s'ajouter sur une même pièce."
+        }
+      ],
+      "wao:aboutPart": [
+        {
+          "@id": "wav:external-parts"
+        },
+        {
+          "@id": "wav:movement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

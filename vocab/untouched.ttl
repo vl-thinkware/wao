@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-interventions skos:member wav:untouched ;
+    skos:prefLabel "'Untouched', 'Intervention undetermined' or 'Refinished, restored or modified': each excludes the others"@en,
+        "« Non retravaillé », « Intervention non déterminée » ou « Refait, restauré ou modifié » : chacun exclut les autres"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:intervention-statuses skos:hasTopConcept wav:untouched ;
+    skos:prefLabel "Intervention statuses"@en,
+        "Interventions subies"@fr .
+
+wav:untouched a skos:Concept ;
+    dcterms:source <https://quillandpad.com/2018/09/22/why-i-pimped-my-rolex-archive/>,
+        <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
+        <https://wornandwound.com/opinion-fake-watches-arent-the-problem-you-think-they-are/>,
+        <https://wornandwound.com/talking-vintage-watch-restoration-ethics-with-james-lamdin-eric-ku-and-eric-wind/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Status of a part fitted to an individual watch: a part that has not been reworked since it was made, neither refinished, nor relumed, nor restored, nor modified."@en,
+        "Statut d'une pièce montée sur un exemplaire : pièce qui n'a pas été retravaillée depuis sa fabrication, ni refaite, ni relumée, ni restaurée, ni modifiée."@fr ;
+    skos:editorialNote "The French label is composed on the definition. One French page was read, that of a dealer: it says « jamais touché » (never touched) of a dial that it calls original."@en,
+        "Le libellé français est composé sur la définition. Une page française a été lue, celle d'un marchand : elle dit « jamais touché » d'un cadran qu'elle appelle original."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Untouched"@en,
+        "Non retravaillé"@fr ;
+    skos:scopeNote "It says nothing of wear: an untouched part may be worn, patinated or damaged. Nor does it say where the part comes from: a service dial may be untouched. 'Unpolished', said of a case, says less: it rules out the polishing only. The specialist press reports a dealer's objection to the word: whoever has not owned the watch since new cannot be certain of it."@en,
+        "Ce statut ne dit rien de l'usure : une pièce non retravaillée peut être usée, patinée ou abîmée. Il ne dit pas non plus d'où elle vient : un cadran de service peut être non retravaillé. « Unpolished » (non poli), dit d'une boîte, dit moins : il n'exclut que le polissage. La presse spécialisée rapporte l'objection d'un marchand à ce mot : qui n'a pas possédé la montre depuis qu'elle est neuve ne peut en être certain."@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+

@@ -1,0 +1,59 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:regulatorType rdfs:label "regulating system"@en,
+        "système de réglage"@fr ;
+    wao:valueScheme wav:regulator-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:cam-regulator skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Cam regulator"@en,
+        "Raquette à came"@fr .
+
+wav:etachron skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Etachron regulator system"@en,
+        "Raquetterie Etachron"@fr .
+
+wav:swan-neck-regulator skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Swan-neck regulator"@en,
+        "Raquette à col de cygne"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:free-sprung skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Free-sprung"@en,
+        "Réglage sans raquette"@fr ;
+    skos:topConceptOf wav:regulator-types .
+
+wav:index-regulation skos:inScheme wav:regulator-types ;
+    skos:prefLabel "Index regulation"@en,
+        "Réglage par raquette"@fr ;
+    skos:topConceptOf wav:regulator-types .
+
+wav:regulator-index skos:prefLabel "Regulator index"@en,
+        "Raquette"@fr .
+
+wav:regulator-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:free-sprung,
+        wav:index-regulation ;
+    skos:prefLabel "Regulating systems"@en,
+        "Systèmes de réglage"@fr ;
+    skos:scopeNote "Classifies the devices used to regulate the rate of a calibre: index regulation (including the swan-neck regulator, the cam regulator and the Etachron regulator system) or free-sprung, without an index, regulated by the inertia of the balance. The 'regulating system' property takes its values from this scheme. Alternative value: only one per calibre, the most specific."@en,
+        "Classe les dispositifs qui servent à régler la marche d'un calibre : réglage par raquette (dont la raquette à col de cygne, la raquette à came et la raquetterie Etachron) ou réglage sans raquette, par l'inertie du balancier. La propriété « système de réglage » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise."@fr ;
+    wao:aboutPart wav:regulator-index .
+

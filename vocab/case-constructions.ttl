@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:caseConstruction rdfs:label "case construction"@en,
+        "construction de la boîte"@fr ;
+    wao:valueScheme wav:case-constructions .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:case skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:monocoque-case skos:inScheme wav:case-constructions ;
+    skos:prefLabel "Monocoque case"@en,
+        "Boîte monocoque"@fr ;
+    skos:topConceptOf wav:case-constructions .
+
+wav:three-piece-case skos:inScheme wav:case-constructions ;
+    skos:prefLabel "Three-piece case"@en,
+        "Boîte trois pièces"@fr ;
+    skos:topConceptOf wav:case-constructions .
+
+wav:two-piece-case skos:inScheme wav:case-constructions ;
+    skos:prefLabel "Two-piece case"@en,
+        "Boîte deux pièces"@fr ;
+    skos:topConceptOf wav:case-constructions .
+
+wav:case-constructions a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:monocoque-case,
+        wav:three-piece-case,
+        wav:two-piece-case ;
+    skos:prefLabel "Case constructions"@en,
+        "Constructions de boîte"@fr ;
+    skos:scopeNote "Classifies cases by the number and assembly of their main parts (middle, bezel, back): monocoque, two-piece, three-piece. The criterion is which parts are made in one. The 'case construction' property takes its values from this scheme. Alternative value: only one per case."@en,
+        "Classe les boîtes selon le nombre et l'assemblage de leurs pièces principales (carrure, lunette, fond) : monocoque, deux pièces, trois pièces. Le critère est de savoir quelles pièces font corps. La propriété « construction de la boîte » y prend ses valeurs. Valeur alternative : une seule par boîte."@fr ;
+    wao:aboutPart wav:case .
+

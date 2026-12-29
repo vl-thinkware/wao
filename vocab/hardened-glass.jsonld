@@ -1,0 +1,137 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hardened-glass",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"
+        },
+        {
+          "@id": "https://www.welovewatches.fr/seiko-5-sports-srpd61k1-test-avis.html"
+        },
+        {
+          "@id": "https://www.welovewatches.fr/seiko-prospex-sne535p1-test-avis.html"
+        },
+        {
+          "@id": "https://www.welovewatches.fr/urban-tropical-undone.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "tempered glass"
+        },
+        {
+          "@language": "fr",
+          "@value": "verre trempé"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Mineral glass hardened by heat tempering or chemical treatment, which resists knocks and scratches better: from about 5 on the Mohs scale for ordinary glass, it reaches 6 or 7."
+        },
+        {
+          "@language": "fr",
+          "@value": "Verre minéral durci par trempe thermique ou par traitement chimique, qui résiste mieux aux chocs et aux rayures : de 5 environ sur l'échelle de Mohs pour le verre ordinaire, il passe à 6 ou 7."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crystal-treatments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hardened glass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Verre durci"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:mineral-glass"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The material remains mineral glass; this concept only states the treatment."
+        },
+        {
+          "@language": "fr",
+          "@value": "La matière reste le verre minéral ; ce concept dit seulement le traitement."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crystal-treatments"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crystal-treatments",
+      "skos:hasTopConcept": {
+        "@id": "wav:hardened-glass"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal treatments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitements de glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mineral-glass",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mineral glass"
+        },
+        {
+          "@language": "fr",
+          "@value": "Verre minéral"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

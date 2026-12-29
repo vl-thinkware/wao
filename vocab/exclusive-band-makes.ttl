@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:braceletType rdfs:label "bracelet or strap construction"@en,
+        "construction du bracelet"@fr ;
+    wao:exclusiveValues wav:exclusive-band-makes .
+
+wao:exclusiveValues rdfs:label "mutually exclusive values"@en,
+        "valeurs qui s'excluent"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bangle-bracelet skos:prefLabel "Bangle"@en,
+        "Bracelet jonc"@fr .
+
+wav:exclusive-band-makes a skos:Collection ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:member wav:bangle-bracelet,
+        wav:link-bracelet,
+        wav:mesh-bracelet ;
+    skos:prefLabel "Make of the band: links, mesh or bangle"@en,
+        "Façon de la bande : à maillons, à maille ou jonc"@fr .
+
+wav:link-bracelet skos:prefLabel "Link bracelet"@en,
+        "Bracelet à maillons"@fr .
+
+wav:mesh-bracelet skos:prefLabel "Mesh bracelet"@en,
+        "Bracelet à maille"@fr .
+

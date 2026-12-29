@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/adjustable-mass-balance">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2114</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 298</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Britten, The Watch &amp; Clock Makers' Handbook, 1896, p. 92 et 143</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://archive.org/details/watchclockmaker01britgoog"/>
+    <dcterms:source rdf:resource="https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2114&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=298&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Gyromax"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/balancier/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/rolex-datejust-complete-history/"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/pressreleases/en/2011_PatekPhilippe_Ref_Oscillomax.pdf"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2025/03/rate-regulators-mechanical-movement.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">variable-inertia balance</skos:altLabel>
+    <skos:altLabel xml:lang="fr">balancier à inertie réglable</skos:altLabel>
+    <skos:definition xml:lang="en">A balance on whose rim masses are turned in place to regulate the rate, so that no index is needed (free-sprung): as they turn, they change the moment of inertia, on which the rate depends.</skos:definition>
+    <skos:definition xml:lang="fr">Balancier sur la serge duquel des masselottes se tournent sur place pour régler la marche, ce qui dispense de raquette (réglage sans raquette) : en tournant, elles changent le moment d'inertie, dont la marche dépend.</skos:definition>
+    <skos:example xml:lang="en">Patek Philippe's Gyromax balance, with C-shaped masses; Rolex's Microstella balance, with timing nuts set inside the rim (Watches by SJX).</skos:example>
+    <skos:example xml:lang="fr">Balancier Gyromax de Patek Philippe, à masselottes en C ; balancier Microstella de Rolex, à écrous de réglage logés à l'intérieur de la serge (Watches by SJX).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/balance-types"/>
+    <skos:prefLabel xml:lang="en">Adjustable-mass balance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier à masselottes</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/free-sprung"/>
+    <skos:scopeNote xml:lang="en">It says nothing of the metal of the balance or of its compensation: such masses are found on balances of a single alloy, such as that of Rolex's calibre 3135, in Glucydur, and on the cut compensation balance of marine chronometers, whose rate is regulated by nuts, without an index (Britten, 1896). A nut or a screw is such a mass when it is turned in place to regulate the rate instead of an index. The mean-time screws of a balance whose watch has an index are not, nor are the weights shifted along a cut rim to adjust the temperature compensation. The Berner dictionary gives 'balancier à inertie variable' to a compensation balance whose rim opens and closes with temperature (entry 298): that French label is therefore not used here.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Ne dit rien du métal du balancier ni de sa compensation : de telles masselottes se trouvent sur des balanciers d'un seul alliage, comme celui du calibre 3135 de Rolex, en Glucydur, et sur le balancier compensateur coupé des chronomètres de marine, dont la marche se règle par des écrous, sans raquette (Britten, 1896). Un écrou ou une vis est une telle masselotte quand on le tourne sur place pour régler la marche, au lieu d'une raquette. Les vis de réglage d'un balancier dont la montre a une raquette n'en sont pas, non plus que les masses déplacées le long d'une serge coupée pour régler la compensation thermique. Le Berner appelle « balancier à inertie variable » un balancier compensateur dont la serge s'ouvre et se ferme avec la température (entrée 298) : ce libellé n'est donc pas repris ici en français.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/balance-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/adjustable-mass-balance"/>
+    <skos:prefLabel xml:lang="en">Balance types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de balancier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/free-sprung">
+    <skos:prefLabel xml:lang="en">Free-sprung</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réglage sans raquette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/adjustable-mass-balance"/>
+  </rdf:Description>
+</rdf:RDF>

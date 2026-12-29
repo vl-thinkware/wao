@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:logarithmic-scale a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1250" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1250&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales>,
+        <https://osgalleries.org/journal/pdf_files/24.1/V24.1P10.pdf>,
+        <https://www.breitling.com/bs-en/icons/navitimer> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "slide rule"@en,
+        "slide-rule scale"@en,
+        "règle à calcul"@fr,
+        "échelle de règle à calcul"@fr ;
+    skos:definition "Circular scale whose divisions follow the logarithm of the numbers and which forms a slide rule with a second scale of the same kind, one fixed and the other rotating: by setting two values against each other, one multiplies, divides, converts units, and works out a speed, a distance or a fuel consumption."@en,
+        "Échelle circulaire dont les divisions suivent le logarithme des nombres et qui forme, avec une seconde échelle semblable, l'une fixe et l'autre tournante, une règle à calcul : en mettant deux valeurs en regard, on multiplie, on divise, on convertit des unités, on calcule une vitesse, une distance ou une consommation."@fr ;
+    skos:example "Logarithmic slide rule of the Breitling Chronomat of the 1940s, taken up on the rotating bezel of the Navitimer; Sinn 903."@en,
+        "Règle à calcul logarithmique des Breitling Chronomat des années 1940, reprise sur la lunette tournante de la Navitimer ; Sinn 903."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "Logarithmic scale"@en,
+        "Échelle logarithmique"@fr ;
+    skos:scopeNote "The concept names one scale, not the pair. A circular slide rule needs two: one on the rotating bezel, the other, fixed, inside it; each support carries its own. The Berner dictionary lists the 'logarithmic scale' among the scales."@en,
+        "Le concept nomme une échelle, non la paire. Une règle à calcul circulaire en demande deux : l'une sur la lunette tournante, l'autre, fixe, à l'intérieur de celle-ci ; chaque support porte la sienne. Le Berner cite l'« échelle logarithmique » parmi les échelles."@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:scales skos:hasTopConcept wav:logarithmic-scale ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+

@@ -1,0 +1,97 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:crown-at-6",
+      "@type": "skos:Concept",
+      "dcterms:source": {
+        "@id": "https://quillandpad.com/2021/03/21/corum-golden-bridge-rectangle-40th-anniversary-a-bridge-engineered-to-span-horological-history/"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Crown at six o'clock, at the bottom of the case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne placée à 6 h, au bas de la boîte."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Corum Golden Bridge: crown at 6 o'clock, the winding being at the bottom of the watch, opposite the balance (Quill & Pad)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Corum Golden Bridge : couronne à 6 h, le remontage étant au bas de la montre, à l'opposé du balancier (Quill & Pad)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:crown-positions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown at 6 o'clock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à 6 h"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-positions"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crown-positions",
+      "skos:hasTopConcept": {
+        "@id": "wav:crown-at-6"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown positions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Positions de la couronne"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:grande-sonnerie skos:broader wav:passing-strike ;
+    skos:prefLabel "Grande sonnerie"@en,
+        "Grande sonnerie"@fr .
+
+wav:petite-sonnerie skos:broader wav:passing-strike ;
+    skos:prefLabel "Petite sonnerie"@en,
+        "Petite sonnerie"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:sound-complications skos:prefLabel "Sound complications"@en,
+        "Complications sonores"@fr .
+
+wav:striking-mechanism skos:prefLabel "Striking mechanism"@en,
+        "Mécanisme de sonnerie"@fr .
+
+wav:passing-strike a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3122",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3122&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)>,
+        <https://en.wikipedia.org/wiki/Repeater_(horology)>,
+        <https://horopedia.org/petite-sonnerie/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Automatic strike"@en,
+        "Sonnerie au passage"@fr ;
+    skos:broader wav:sound-complications ;
+    skos:definition "Striking mechanism that sounds the hours, and often the quarters, by itself as they pass, without being triggered by the wearer."@en,
+        "Sonnerie qui marque d'elle-même les heures, et souvent les quarts, au moment où elles passent, sans que le porteur la déclenche."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Passing strike"@en,
+        "Sonnerie en passant"@fr ;
+    skos:scopeNote "Among the sound complications, the Berner dictionary lists the passing strike beside the grande and the petite sonnerie; under 'striking work' its French text gives « sonnerie au passage » as a synonym of grande sonnerie. The term is taken here in the broad sense: generic of grande and petite sonnerie, it also designates, on its own, a strike that sounds only the hours in passing."@en,
+        "Parmi les complications sonores, le Berner cite la sonnerie en passant à côté de la grande et de la petite sonnerie ; à l'entrée « sonnerie », il donne « sonnerie au passage » pour synonyme de grande sonnerie. Le terme est pris ici au sens large : générique de la grande et de la petite sonnerie, il désigne aussi, seul, une sonnerie qui ne marque que les heures en passant."@fr ;
+    wao:aboutPart wav:striking-mechanism .
+

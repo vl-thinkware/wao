@@ -1,0 +1,165 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:windingDirection",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "winding direction"
+        },
+        {
+          "@language": "fr",
+          "@value": "sens du remontage"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:winding-directions"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:unidirectional-winding",
+      "skos:inScheme": {
+        "@id": "wav:winding-directions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Unidirectional winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage unidirectionnel"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:winding-directions"
+      }
+    },
+    {
+      "@id": "wav:bidirectional-winding",
+      "skos:inScheme": {
+        "@id": "wav:winding-directions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bidirectional winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage bidirectionnel"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:winding-directions"
+      }
+    },
+    {
+      "@id": "wav:automatic-winding",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage automatique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-directions",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:bidirectional-winding"
+        },
+        {
+          "@id": "wav:unidirectional-winding"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding directions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Sens du remontage"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies automatic winding by the direction in which the oscillating weight winds the mainspring: in both directions of rotation (bidirectional winding) or in one only (unidirectional winding). The device that brings the rotation to a single direction belongs to the 'Reverser types' scheme. The 'winding direction' property takes its values from this scheme. Alternative value: only one per calibre."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les remontages automatiques selon le sens dans lequel la masse oscillante arme le ressort : dans les deux sens de rotation (remontage bidirectionnel) ou dans un seul (remontage unidirectionnel). Le dispositif qui ramène la rotation à un seul sens relève du schéma « Types d'inverseur ». La propriété « sens du remontage » y prend ses valeurs. Valeur alternative : une seule par calibre."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:automatic-winding"
+      }
+    }
+  ]
+}

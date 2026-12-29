@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exposed-screw-bezel skos:prefLabel "Bezel with exposed screws"@en,
+        "Lunette à vis apparentes"@fr ;
+    skos:related wav:bezel-screw .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bezel skos:prefLabel "Bezel"@en,
+        "Lunette"@fr .
+
+wav:bezel-screw a skos:Concept ;
+    dcterms:source <https://apchronicles.audemarspiguet.com/en/article/the-first-royal-oak-cases>,
+        <https://horopedia.org/fr/lunette/>,
+        <https://quillandpad.com/2019/10/16/bell-ross-br-05-for-a-week-on-the-wrist-how-it-measures-up/>,
+        <https://timeandtidewatches.com/?p=2621> ;
+    iso-thes:broaderPartitive wav:bezel ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Fastener visible on the bezel which, with its fellows, holds it to the case: a screw, or a through-bolt secured by a nut on the caseback side. By clamping the bezel, these fasteners can also compress the gasket that seals the case."@en,
+        "Fixation apparente sur la lunette qui, avec ses semblables, la tient à la boîte : une vis, ou une tige traversante tenue par un écrou côté fond. En serrant la lunette, ces fixations peuvent aussi comprimer le joint qui rend la boîte étanche."@fr ;
+    skos:example "Audemars Piguet Royal Oak (1972): eight hexagonal pieces held in the bezel pass through the gasket and the case and are tightened from the caseback side. Hublot and Bell & Ross use ordinary screws."@en,
+        "Audemars Piguet Royal Oak (1972) : huit pièces hexagonales tenues dans la lunette traversent le joint et la boîte et se serrent côté fond. Hublot et Bell & Ross emploient des vis ordinaires."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Bezel screw"@en,
+        "Vis de lunette"@fr ;
+    skos:related wav:caseback .
+
+wav:caseback skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

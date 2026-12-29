@@ -1,0 +1,172 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:black-polish",
+      "skos:broader": {
+        "@id": "wav:mirror-polish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Black polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli noir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:zaratsu-polish",
+      "skos:broader": {
+        "@id": "wav:mirror-polish"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Zaratsu polishing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polissage Zaratsu"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mirror-polish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1679",
+        "Berner, éd. FH, entrée 2659",
+        "Berner, éd. FH, entrée 279",
+        "Berner, éd. FH, entrée 383"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2659&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2659&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=279&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=383&lang=fr"
+        },
+        {
+          "@id": "https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "mirror finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "poli glace"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:polished-finish"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Polish carried so far that no line or haze remains, in which an image is reflected sharply, as in a mirror."
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli poussé jusqu'à ne laisser ni trait ni voile, où une image se reflète avec netteté, comme dans un miroir."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mirror polish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli miroir"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Said of any part; buffing with a cloth or cotton wheel gives the mirror polish of a case. The Berner dictionary (entry 2659) gives mirror polish, specular polish, 'poli glace', black polish and block polish as equivalents, and some makers do the same; black polish is kept here as a kind, the mirror polish of a flat surface."
+        },
+        {
+          "@language": "fr",
+          "@value": "Se dit de toute pièce ; l'avivage au disque de toile ou de coton donne le poli miroir d'une boîte. Le Berner (entrée 2659) donne poli miroir, poli spéculaire, poli glace, poli noir et poli bloqué pour équivalents, et des fabricants font de même ; le poli noir est gardé ici comme une sorte, le poli miroir d'une surface plane."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:polished-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polished finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Poli"
+        }
+      ]
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

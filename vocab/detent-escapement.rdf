@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapements">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/detent-escapement"/>
+    <skos:prefLabel xml:lang="en">Escapements</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/detent-escapement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1132</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Britten, The Watch &amp; Clock Makers' Handbook, 1896, p. 73 à 76</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Glasgow, Watch and Clock Making, 1885, § 98 et 99, p. 155 à 158</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Saunier, A Treatise on Modern Horology, trad. Tripplin et Rigg, 1887, § 800 à 802, p. 474 à 477</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Saunier, Traité d'horlogerie moderne, 1887, § 800 à 802, p. 474 à 477</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://archive.org/details/in.ernet.dli.2015.220719"/>
+    <dcterms:source rdf:resource="https://archive.org/details/traitdhorlogeri00saungoog"/>
+    <dcterms:source rdf:resource="https://archive.org/details/watchandclockma00glasgoog"/>
+    <dcterms:source rdf:resource="https://archive.org/details/watchclockmaker01britgoog"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1132&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=fr"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">chronometer escapement</skos:altLabel>
+    <skos:definition xml:lang="en">A detached escapement without a lever, used in precision timekeeping: a detent holds the escape wheel, the balance releases it in passing and receives its impulse directly from the wheel, on every other swing. Accurate but delicate and not self-starting, it was used mainly in marine chronometers.</skos:definition>
+    <skos:definition xml:lang="fr">Échappement libre, sans ancre, propre à la chronométrie : une détente retient la roue, le balancier la dégage au passage et reçoit l'impulsion directement de la roue, une alternance sur deux. Précis mais délicat et incapable de repartir seul après un arrêt, il a surtout équipé les chronomètres de marine.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Detent escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à détente</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/detent">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/detent-escapement"/>
+    <skos:prefLabel xml:lang="en">Detent</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Détente</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement">
+    <skos:prefLabel xml:lang="en">Escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

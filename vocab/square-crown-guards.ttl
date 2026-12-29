@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:square-crown-guards a skos:Concept ;
+    dcterms:source <https://revolutionwatch.com/square-crown-guard-submariner-reference-5512/>,
+        <https://www.fratellowatches.com/fratellos-top-5-tudor-submariner-references-ever-produced/>,
+        <https://www.lesrhabilleurs.com/2017/11/rolex-submariner-5512-steve-mcqueen/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "square crown guards"@en,
+        "protège-couronne carrés"@fr,
+        "épaulements carrés"@fr ;
+    skos:broader wav:guarded-case ;
+    skos:definition "Case with crown guards whose guards are square-shaped, with sharp corners, on either side of the crown."@en,
+        "Boîte à épaulements dont les épaulements sont de forme carrée, aux angles vifs, de part et d'autre de la couronne."@fr ;
+    skos:example "Earliest Rolex Submariner 5512 (1959); earliest Tudor Submariner 7928."@en,
+        "Premières Rolex Submariner 5512 (1959) ; premières Tudor Submariner 7928."@fr ;
+    skos:inScheme wav:crown-guard-shapes ;
+    skos:prefLabel "Case with square crown guards"@en,
+        "Boîte à épaulements carrés"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-guard-shapes skos:prefLabel "Crown and pusher guard shapes"@en,
+        "Formes des épaulements"@fr .
+
+wav:guarded-case skos:prefLabel "Case with crown guards"@en,
+        "Boîte à épaulements"@fr .
+

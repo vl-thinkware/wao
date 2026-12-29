@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:baguette-shape skos:broader wav:rectangular-shape ;
+    skos:prefLabel "Baguette"@en,
+        "Baguette"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:rectangular-shape a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2282",
+        "Berner, éd. FH, entrée 397",
+        "Berner, éd. FH, entrée 524" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr>,
+        <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Outline with four sides at right angles to one another, two opposite sides being longer than the other two; the corners may be cut. A case of this shape is most often taller than it is wide; it was widespread in the Art Deco period."@en,
+        "Contour à quatre côtés perpendiculaires entre eux, dont deux côtés opposés sont plus longs que les deux autres ; les coins peuvent être coupés. Une boîte de cette forme est le plus souvent plus haute que large ; elle était très répandue à l'époque Art déco."@fr ;
+    skos:example "Cartier Tank; Jaeger-LeCoultre Reverso (1931)."@en,
+        "Cartier Tank ; Jaeger-LeCoultre Reverso (1931)."@fr ;
+    skos:inScheme wav:shapes ;
+    skos:prefLabel "Rectangular"@en,
+        "Rectangulaire"@fr ;
+    skos:topConceptOf wav:shapes .
+
+wav:shapes skos:hasTopConcept wav:rectangular-shape ;
+    skos:prefLabel "Shapes"@en,
+        "Formes"@fr .
+

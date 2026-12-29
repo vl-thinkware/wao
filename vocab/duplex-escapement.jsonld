@@ -1,0 +1,167 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escapements",
+      "skos:hasTopConcept": {
+        "@id": "wav:duplex-escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapements"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappements"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:duplex-escapement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1214",
+        "Britten, Old Clocks and Watches and their Makers, 1899, p. viii et 476",
+        "Britten, The Watch & Clock Makers' Handbook, 1896, p. 125 à 128 et 208",
+        "Glasgow, Watch and Clock Making, 1885, p. 129 et § 90 à 94, p. 137 à 146",
+        "Reid, Treatise on Clock and Watch Making, Philadelphie, 1832, p. 225, 226 et 237 à 240",
+        "Saunier, Traité d'horlogerie moderne, 1887, § 513 à 515, p. 297 à 300"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://archive.org/details/frick-31072003413285"
+        },
+        {
+          "@id": "https://archive.org/details/traitdhorlogeri00saungoog"
+        },
+        {
+          "@id": "https://archive.org/details/treatiseonclock02reidgoog"
+        },
+        {
+          "@id": "https://archive.org/details/watchandclockma00glasgoog"
+        },
+        {
+          "@id": "https://archive.org/details/watchclockmaker01britgoog"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1214&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A frictional-rest escapement without a lever whose wheel carries two sets of teeth: the long ones rest on a small notched roller on the balance staff, usually of ruby, and escape through its notch; the short upright ones then push a pallet fixed to the same staff. The balance receives this impulse on every other swing."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à repos frottant, sans ancre, dont la roue porte deux séries de dents : les longues reposent sur un petit rouleau entaillé de l'axe du balancier, le plus souvent en rubis, et s'échappent par son entaille ; les courtes, dressées sur la roue, poussent alors une palette fixée au même axe. Le balancier reçoit cette impulsion une alternance sur deux."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Its origin is told in several ways. Reid derives it from an escapement of Robert Hooke with two balances, to which Jean-Baptiste Dutertre added a second escape wheel, in 1724 as is said; he adds that a 'Peter le Roy' described one with a single pallet in 1727 and that Dutertre claimed it. Glasgow gives the same year to Pierre Le Roy, whom Britten has born in 1717. Saunier gives the first idea to Dutertre and the true creation to Pierre Le Roy, about the middle of the eighteenth century. In England it was introduced under the name of Tyrer's escapement (Reid), after Thomas Tyrer, who patented it in 1782 (Britten). It first had two superposed wheels, from which Saunier and Glasgow derive its name. According to Glasgow (1885), it had been in great favour for fine watches thirty years earlier and was almost out of use."
+        },
+        {
+          "@language": "fr",
+          "@value": "Son origine est racontée de plusieurs façons. Reid le fait descendre d'un échappement de Robert Hooke à deux balanciers, auquel Jean-Baptiste Dutertre ajouta une seconde roue, en 1724 à ce qu'on dit ; il ajoute qu'un « Peter le Roy » en décrivit un à une seule palette en 1727 et que Dutertre le revendiqua. Glasgow donne la même année à Pierre Le Roy, que Britten fait naître en 1717. Saunier donne l'idée première à Dutertre et la véritable création à Pierre Le Roy, vers le milieu du XVIIIe siècle. En Angleterre, il fut introduit sous le nom d'échappement de Tyrer (Reid), d'après Thomas Tyrer, qui l'a breveté en 1782 (Britten). Il eut d'abord deux roues superposées, d'où Saunier et Glasgow tirent son nom. Selon Glasgow (1885), il avait été en grande faveur pour les montres soignées trente ans plus tôt et n'était presque plus employé."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:escapements"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Duplex escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement duplex"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The balance is never free: outside the impulse, a long tooth rubs on the roller. On the swing without impulse, the tooth only meets the notch and recoils slightly. On the other, it gives the edge of the notch a small impulse before the main one. The detent escapement also gives its impulse on every other swing, but its wheel rests on a detent, not on a part carried by the balance staff."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le balancier n'est jamais libre : hors de l'impulsion, une dent longue frotte sur le rouleau. À l'alternance sans impulsion, la dent ne fait que rencontrer l'entaille, avec un léger recul. À l'autre, elle donne au bord de l'entaille une petite impulsion avant la grande. L'échappement à détente donne lui aussi son impulsion une alternance sur deux, mais sa roue repose sur une détente et non sur une pièce portée par l'axe du balancier."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:escapements"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

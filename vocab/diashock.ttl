@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:tradeName rdfs:label "trade name"@en,
+        "nom commercial"@fr .
+
+wao:tradeNameHolder rdfs:label "trade name holder"@en,
+        "titulaire du nom commercial"@fr .
+
+wav:diashock a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/klo-co-alpesailer-hands-on/>,
+        <https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/>,
+        <https://unimatic.freshdesk.com/support/solutions/articles/77000578964-seiko-nh35a>,
+        <https://www.seikowatches.com/uk-en/special/heritage/> ;
+    iso-thes:broaderGeneric wav:shock-absorber ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Dia-Shock"@en ;
+    skos:broader wav:shock-absorber ;
+    skos:definition "A shock absorber with a spring-mounted bearing for the pivots of the balance: a retaining spring, roughly rectangular or shaped as a three-lobed clover, depending on the calibre, holds the bearing and brings it back into place after a shock."@en,
+        "Amortisseur à palier monté sur ressort pour les pivots du balancier : un ressort de retenue, de forme à peu près rectangulaire ou en trèfle à trois lobes selon les calibres, tient le palier et le ramène en place après un choc."@fr ;
+    skos:example "Seiko and Grand Seiko calibres, and Orient calibres, according to Monochrome; Seiko NH35 calibre supplied to other houses: KLO & CO Alpesailer, according to Monochrome, and the U1 references of Unimatic, according to that house's own support page."@en,
+        "Calibres Seiko et Grand Seiko, et calibres Orient, selon Monochrome ; calibre Seiko NH35 livré à d'autres maisons : KLO & CO Alpesailer, selon Monochrome, et références U1 d'Unimatic, selon la notice de cette maison."@fr ;
+    skos:historyNote "1956 according to Monochrome, with the Marvel watch; the maker dates its creation to 1958."@en,
+        "1956 selon Monochrome, avec la montre Marvel ; le fabricant date sa création de 1958."@fr ;
+    skos:inScheme wav:shock-protection-systems,
+        wav:watch-parts ;
+    skos:prefLabel "Diashock"@en,
+        "Diashock"@fr ;
+    skos:scopeNote "Close to the Incabloc in construction, according to Monochrome. Its maker presents it as a bearing, used in particular for the balance pivot."@en,
+        "De construction voisine de l'Incabloc, selon Monochrome. Son fabricant le présente comme un palier, employé notamment au pivot du balancier."@fr ;
+    wao:tradeName "Diashock" ;
+    wao:tradeNameHolder "Seiko" .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:shock-protection-systems skos:prefLabel "Shock absorber systems"@en,
+        "Systèmes d'amortisseur"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:shock-absorber skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr .
+

@@ -1,0 +1,288 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:day-of-week",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day of the week"
+        },
+        {
+          "@language": "fr",
+          "@value": "Jour de la semaine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:week-number",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Week number"
+        },
+        {
+          "@language": "fr",
+          "@value": "Numéro de la semaine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:semi-perpetual-calendar",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Semi-perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième semi-perpétuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:perpetual-calendar",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième perpétuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:annual-calendar",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Annual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième annuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:full-calendar",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Triple calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Triple quantième"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calendar-complications",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2789",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2789&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.wikipedia.org/wiki/Complication_(horology)"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-complications-watch-education/"
+        },
+        {
+          "@id": "https://www.patek.com/fr/glossaire"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar indications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indications calendaires"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Complications that give a calendar indication: date, day of the week, week number, month, year, up to the annual, perpetual and secular calendars, which allow by themselves for the unequal lengths of the months."
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications qui donnent une indication du calendrier : quantième, jour de la semaine, numéro de la semaine, mois, année, jusqu'aux quantièmes annuel, perpétuel et séculaire, qui tiennent compte d'eux-mêmes de la longueur inégale des mois."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications calendaires"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The moon phases, often combined with the calendar, are placed among the astronomical complications, as in the Berner dictionary."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les phases de lune, souvent jointes au quantième, sont rangées parmi les complications astronomiques, comme dans le Berner."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:complications"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:date",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième"
+        }
+      ]
+    },
+    {
+      "@id": "wav:month-indication",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication du mois"
+        }
+      ]
+    },
+    {
+      "@id": "wav:leap-year-indicator",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Leap-year indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de l'année bissextile"
+        }
+      ]
+    },
+    {
+      "@id": "wav:year-indication",
+      "skos:broader": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Year indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de l'année"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:complications",
+      "skos:hasTopConcept": {
+        "@id": "wav:calendar-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    }
+  ]
+}

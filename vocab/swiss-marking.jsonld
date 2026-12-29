@@ -1,0 +1,153 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:origin-and-lume-markings",
+      "skos:hasTopConcept": {
+        "@id": "wav:swiss-marking"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Origin and luminous-material markings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquages d'origine et de luminescence"
+        }
+      ]
+    },
+    {
+      "@id": "wav:t-swiss-t-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T SWISS T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T SWISS T »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:swiss-marking"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:swiss-made-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'SWISS MADE' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « SWISS MADE »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:swiss-marking"
+      }
+    },
+    {
+      "@id": "wav:swiss-marking",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Ordonnance du 23 décembre 1971 réglant l'utilisation du nom « Suisse » pour les montres (RS 232.119), art. 3 ; traduction anglaise non officielle diffusée par la Fédération de l'industrie horlogère suisse, état au 1er janvier 2017",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-how-watch-dials-are-illuminated/"
+        },
+        {
+          "@id": "https://www.fhs.swiss/documents/swiss-made/eng/swiss-made-ordinance.pdf"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Indication of origin 'SWISS' carried on its own by the dial of a watch, without the word 'MADE' and without a letter T. In Switzerland the use of the word 'Swiss' and of its translations is reserved for Swiss watches and Swiss movements, as defined by the Federal Council ordinance of 23 December 1971 governing the use of the name 'Swiss' for watches."
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de provenance « SWISS » portée seule par le cadran d'une montre, sans le mot « MADE » ni lettre T. En Suisse, l'emploi du nom « Suisse » et de ses traductions est réservé aux montres et aux mouvements suisses, tels que les définit l'ordonnance du Conseil fédéral du 23 décembre 1971 réglant l'utilisation du nom « Suisse » pour les montres."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex dials of the 1990s known as 'Swiss only', which Monochrome links to the change from tritium to LumiNova."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadrans Rolex des années 1990 dits « Swiss only », que Monochrome rattache au passage du tritium au LumiNova."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'SWISS' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « SWISS »"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:swiss-made-marking"
+        },
+        {
+          "@id": "wav:t-swiss-t-marking"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The value says that the dial bears this single word. 'SWISS MADE' and the forms in which a letter T stands on either side of the indication are separate values."
+        },
+        {
+          "@language": "fr",
+          "@value": "La valeur dit que le cadran porte ce seul mot. « SWISS MADE » et les formes où une lettre T encadre l'indication sont des valeurs distinctes."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

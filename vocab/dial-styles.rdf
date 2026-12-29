@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crosshair-dial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+    <skos:prefLabel xml:lang="en">Crosshair dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran à réticule</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/b-uhr-type-a-dial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+    <skos:prefLabel xml:lang="en">B-Uhr Type A dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran B-Uhr type A</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-styles">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/b-uhr-type-a-dial"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/b-uhr-type-b-dial"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/crosshair-dial"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/openworked-dial"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sector-dial"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/zoned-dial"/>
+    <skos:prefLabel xml:lang="en">Dial styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles de cadran</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies dials by the overall design of their layout: sector, crosshair, zoned, skeleton, B-Uhr Type A and Type B dials. The skeleton dial, a matter of construction as much as of layout, is placed here because it combines with a design. The relief (stepped, sandwich) belongs to the 'Dial profiles' scheme, the style of the numerals to the 'Numeral styles' scheme, the colour combination to the 'Colour schemes' scheme. The 'dial style' property takes its values from this scheme. Cumulative values: two designs may be superimposed (a sector dial with a crosshair).</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les cadrans selon le dessin d'ensemble de leur tracé : cadran secteur, à réticule, à zones, squelette, cadrans B-Uhr de type A et de type B. Le cadran squelette, qui tient à la construction autant qu'au tracé, y est rangé parce qu'il se cumule avec un dessin. Le relief (à trottoir, sandwich) relève du schéma « Profils de cadran », le style des chiffres du schéma « Styles de chiffres », la combinaison de couleurs du schéma « Combinaisons de couleurs ». La propriété « style de cadran » y prend ses valeurs. Valeurs cumulatives : deux dessins peuvent se superposer (un cadran secteur à réticule).</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/dial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#dialStyle">
+    <rdfs:label xml:lang="en">dial style</rdfs:label>
+    <rdfs:label xml:lang="fr">style de cadran</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/zoned-dial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+    <skos:prefLabel xml:lang="en">Dial with zones</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran à zones</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/openworked-dial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+    <skos:prefLabel xml:lang="en">Skeleton dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran squelette</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/b-uhr-type-b-dial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+    <skos:prefLabel xml:lang="en">B-Uhr Type B dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran B-Uhr type B</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sector-dial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+    <skos:prefLabel xml:lang="en">Sector dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran secteur</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/dial-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

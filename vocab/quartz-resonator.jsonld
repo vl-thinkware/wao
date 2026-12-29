@@ -1,0 +1,216 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:time-bases",
+      "skos:hasTopConcept": {
+        "@id": "wav:quartz-resonator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Time bases"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bases de temps"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulating-organ",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe réglant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quartz-resonator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1157",
+        "Berner, éd. FH, entrée 2919"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1157&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2919&lang=fr"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/uk-en/about/movement/springdrive"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:regulating-organ"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "quartz crystal"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A small blade of quartz, most often cut as a tuning fork vibrating at 32,768 Hz; kept vibrating by the watch's circuit, it provides its time base."
+        },
+        {
+          "@language": "fr",
+          "@value": "Petite lame de quartz, le plus souvent découpée en diapason et vibrant à 32 768 Hz ; entretenue par le circuit de la montre, elle en fournit la base de temps."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:time-bases"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz resonator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Résonateur à quartz"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:time-bases"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:quartz-resonator"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:automatic-quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement automatique à quartz"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:quartz-resonator"
+      }
+    },
+    {
+      "@id": "wav:tri-synchro-regulator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tri-synchro regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Régulateur Tri-synchro"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:quartz-resonator"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:solar-quartz-movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Solar quartz movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement à quartz solaire"
+        }
+      ],
+      "wao:definingValue": {
+        "@id": "wav:quartz-resonator"
+      }
+    },
+    {
+      "@id": "wao:definingValue",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "defining value"
+        },
+        {
+          "@language": "fr",
+          "@value": "valeur qui définit"
+        }
+      ]
+    }
+  ]
+}

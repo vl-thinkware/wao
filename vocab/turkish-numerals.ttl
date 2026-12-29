@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:turkish-numerals a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1799",
+        "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://timeandtidewatches.com/eastern-arabic-numeral-watches-buying-guide/>,
+        <https://watchesbysjx.com/2018/01/how-breguet-became-the-ottoman-empires-leading-watchmaker.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Eastern Arabic numerals"@en,
+        "chiffres arabes orientaux"@fr,
+        "heures turques"@fr ;
+    skos:definition "Hours marked with Eastern Arabic numerals, called 'Turkish' on watches made for the Ottoman market."@en,
+        "Heures marquées avec les chiffres arabes orientaux, dits « turcs » sur les montres faites pour le marché ottoman."@fr ;
+    skos:example "Watches sold by Breguet on the Ottoman market in the early 19th century."@en,
+        "Montres vendues par Breguet sur le marché ottoman au début du XIXe siècle."@fr ;
+    skos:inScheme wav:numeral-styles ;
+    skos:prefLabel "Turkish numerals"@en,
+        "Chiffres turcs"@fr ;
+    skos:topConceptOf wav:numeral-styles .
+
+wav:numeral-styles skos:hasTopConcept wav:turkish-numerals ;
+    skos:prefLabel "Numeral styles"@en,
+        "Styles de chiffres"@fr .
+

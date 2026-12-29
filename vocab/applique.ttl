@@ -1,0 +1,64 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:applicationMode rdfs:label "application mode"@en,
+        "mode d'application"@fr ;
+    wao:aboutPart wav:applique .
+
+wav:application-modes skos:prefLabel "Application modes"@en,
+        "Modes d'application"@fr ;
+    wao:aboutPart wav:applique .
+
+wav:dial-logo skos:prefLabel "Logo"@en,
+        "Logo"@fr ;
+    skos:related wav:applique .
+
+wav:hour-markers skos:prefLabel "Hour markers and numerals"@en,
+        "Index et chiffres"@fr ;
+    skos:related wav:applique .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:applied-marking skos:prefLabel "Applied"@en,
+        "Appliqué"@fr ;
+    skos:related wav:applique .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:applique a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 175" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=175&lang=fr>,
+        <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html> ;
+    iso-thes:broaderPartitive wav:dial ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Marker, numeral, logo or other sign added onto the dial: made separately in metal, it is riveted or glued in place and stands in relief, instead of being printed."@en,
+        "Index, chiffre, logo ou autre signe rapporté sur le cadran : façonné à part dans du métal, il y est fixé par rivets ou par collage et forme un relief, au lieu d'être imprimé."@fr ;
+    skos:hiddenLabel "applied index"@en,
+        "applied marker"@en,
+        "index appliqué"@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Applique"@en,
+        "Applique"@fr ;
+    skos:related wav:applied-marking ;
+    skos:scopeNote "The word says how the sign is made and put on, not what it is. An applied marker or numeral is also one of the 'Hour markers and numerals', an applied logo is also a 'Logo', and the part type of these components is the one that says what the sign is. 'Applique' is the part type of any other applied sign, and of an applique with nothing more specified."@en,
+        "Le mot dit comment le signe est fait et posé, non ce qu'il est. Un index ou un chiffre appliqué relève aussi d'« Index et chiffres », un logo appliqué est aussi un « Logo », et le type de ces composants est celui qui dit ce qu'est le signe. « Applique » est le type de tout autre signe appliqué, et d'une applique sans autre précision."@fr .
+

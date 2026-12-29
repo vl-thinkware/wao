@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:english-lever-escapement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1248" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr> ;
+    iso-thes:broaderGeneric wav:lever-escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "ancre anglaise"@fr ;
+    skos:broader wav:lever-escapement ;
+    skos:definition "A detached lever escapement in which each impulse is given on the pallets of the lever alone, the escape-wheel teeth being pointed. Nothing but this tooth form sets it apart from the Swiss lever escapement."@en,
+        "Échappement à ancre libre où chaque impulsion se fait sur les seules palettes de l'ancre, les dents de la roue étant pointues. Rien d'autre que cette denture ne le distingue de l'échappement à ancre suisse."@fr ;
+    skos:inScheme wav:escapements,
+        wav:watch-parts ;
+    skos:prefLabel "English lever escapement"@en,
+        "Échappement à ancre anglaise"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapements skos:prefLabel "Escapements"@en,
+        "Échappements"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:lever-escapement skos:prefLabel "Lever escapement"@en,
+        "Échappement à ancre"@fr .
+

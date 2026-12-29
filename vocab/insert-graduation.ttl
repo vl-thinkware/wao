@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bezel-insert skos:prefLabel "Bezel insert"@en,
+        "Insert de lunette"@fr .
+
+wav:insert-graduation a skos:Concept ;
+    dcterms:source <https://aquastar.ch/journal/bezel-insert-materials/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Scale carried by an insert, a separate and replaceable ring set into the bezel."@en,
+        "Échelle portée par un insert, anneau rapporté dans la lunette et remplaçable."@fr ;
+    skos:inScheme wav:graduation-modes ;
+    skos:prefLabel "Scale on an insert"@en,
+        "Graduation sur insert"@fr ;
+    skos:related wav:bezel-insert ;
+    skos:scopeNote "A support value: it states that the scale is on an insert, whatever the material of the insert, which is that of the part and is given on it by the 'material' property. The process of a given scale (printed, engraved, engraved and filled) is stated by another value of the scheme, which is added to this one. Of a component whose part type is 'Bezel insert', it states nothing more than the part type does."@en,
+        "Valeur de support : elle dit que l'échelle est sur un insert, quelle que soit la matière de l'insert, qui est celle de la pièce et se donne sur elle par la propriété « matériau ». Le procédé d'une échelle donnée (imprimée, gravée, gravée et remplie) se dit par une autre valeur du schéma, qui s'ajoute à celle-ci. D'un composant dont le type est « Insert de lunette », elle ne dit rien de plus que ce type."@fr ;
+    skos:topConceptOf wav:graduation-modes .
+
+wav:graduation-modes skos:hasTopConcept wav:insert-graduation ;
+    skos:prefLabel "Graduation modes"@en,
+        "Modes de graduation"@fr .
+

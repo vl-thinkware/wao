@@ -1,0 +1,61 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:casebackProfile rdfs:label "caseback profile"@en,
+        "profil du fond"@fr ;
+    wao:valueScheme wav:caseback-profiles .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:single-bevel-caseback skos:inScheme wav:caseback-profiles ;
+    skos:prefLabel "Single-bevel caseback"@en,
+        "Fond à simple biseau"@fr .
+
+wav:stepped-caseback skos:inScheme wav:caseback-profiles ;
+    skos:prefLabel "Stepped caseback"@en,
+        "Fond à biseaux en escalier"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bevelled-caseback skos:inScheme wav:caseback-profiles ;
+    skos:prefLabel "Bevelled caseback"@en,
+        "Fond à biseau"@fr ;
+    skos:topConceptOf wav:caseback-profiles .
+
+wav:caseback skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:domed-caseback skos:inScheme wav:caseback-profiles ;
+    skos:prefLabel "Domed caseback"@en,
+        "Fond bombé"@fr ;
+    skos:topConceptOf wav:caseback-profiles .
+
+wav:flat-caseback skos:inScheme wav:caseback-profiles ;
+    skos:prefLabel "Flat caseback"@en,
+        "Fond plat"@fr ;
+    skos:topConceptOf wav:caseback-profiles .
+
+wav:caseback-profiles a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bevelled-caseback,
+        wav:domed-caseback,
+        wav:flat-caseback ;
+    skos:prefLabel "Caseback profiles"@en,
+        "Profils du fond"@fr ;
+    skos:scopeNote "Classifies casebacks by their outer profile, seen from the side, by two criteria: the face of the back (flat, domed) and its edge (bevelled: single bevel, or stepped bevels). The fixing of the back is not the criterion: it belongs to the 'Caseback fixings' scheme. The 'caseback profile' property takes its values from this scheme. Mixed reading: one value for the face and one for the edge may apply to the same caseback (a flat back with a single bevel); two values for the face exclude each other, and the edge takes only one value, the most specific."@en,
+        "Classe les fonds selon leur profil extérieur, vu de côté, par deux critères : la face du fond (plate, bombée) et son bord (à biseau : à simple biseau, ou à biseaux en escalier). La fixation du fond n'est pas le critère : elle relève du schéma « Fixations du fond ». La propriété « profil du fond » y prend ses valeurs. Lecture mixte : une valeur pour la face et une valeur pour le bord peuvent se dire du même fond (un fond plat à simple biseau) ; deux valeurs de la face s'excluent, et le bord ne reçoit qu'une valeur, la plus précise."@fr ;
+    wao:aboutPart wav:caseback .
+

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-counter">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 663</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 768</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=663&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=663&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=768&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=768&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/?p=69217"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-lange-sohne-1815-chronograph-boutique-edition-full-review-with-tons-of-photos-specs-and-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/montblanc-nicolas-rieussec-automatic-reviewed/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-abcs-of-time-beyond-telling-time-the-important-additional-hands-on-a-mechanical-watch/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/chronography-3-counting-registers/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/montblanc-introduces-a-new-version-of-the-star-legacy-nicolas-rieussec-chronograph/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">hour counter</skos:altLabel>
+    <skos:altLabel xml:lang="en">minute counter</skos:altLabel>
+    <skos:altLabel xml:lang="fr">compteur d'heures</skos:altLabel>
+    <skos:altLabel xml:lang="fr">compteur de minutes</skos:altLabel>
+    <skos:altLabel xml:lang="fr">totalisateur</skos:altLabel>
+    <skos:definition xml:lang="en">The mechanism by which a chronograph keeps count of the minutes (the turns of the chronograph seconds hand) or of the hours measured, and shows their total, usually by a hand on a sub-dial, sometimes by a hand at the centre of the main dial. The range is usually 30, 45 or 60 minutes for the minute counter and 12 hours for the hour counter, which some chronographs have as well; according to the way its hand advances, a counter is continuous (dragging), semi-instantaneous or instantaneous.</skos:definition>
+    <skos:definition xml:lang="fr">Mécanisme par lequel un chronographe tient le compte des minutes (les tours de l'aiguille de seconde du chronographe) ou des heures mesurées, et en montre le total, d'ordinaire par une aiguille sur un cadran auxiliaire, parfois par une aiguille au centre du cadran principal. L'étendue est le plus souvent de 30, 45 ou 60 minutes pour le compteur des minutes et de 12 heures pour le compteur des heures, que certains chronographes ont en plus ; selon la manière dont son aiguille avance, un compteur est traînant, demi-instantané ou instantané.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Chronograph counter</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteur de chronographe</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/chronograph-counter-hand"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+    <skos:scopeNote xml:lang="en">The concept names the mechanism. The sub-dial on which it is usually displayed, which usage also calls a counter or a register, and the hand that moves over it each have their own concept: 'Sub-dial' and 'Chronograph counter hand'. In 'Two-register chronograph' and in 'Sub-dial layouts', the register is the sub-dial.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le concept désigne le mécanisme. Le cadran auxiliaire sur lequel il s'affiche d'ordinaire, que l'usage appelle aussi « compteur », et l'aiguille qui s'y déplace ont chacun leur concept : « Cadran auxiliaire » et « Aiguille de compteur ». Dans « Chronographe à deux compteurs » et dans « Dispositions des compteurs », le mot désigne le cadran auxiliaire.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial">
+    <skos:prefLabel xml:lang="en">Sub-dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran auxiliaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-counter-hand">
+    <skos:prefLabel xml:lang="en">Chronograph counter hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille de compteur</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/chronograph-counter"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-mechanism">
+    <skos:prefLabel xml:lang="en">Chronograph mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de chronographe</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

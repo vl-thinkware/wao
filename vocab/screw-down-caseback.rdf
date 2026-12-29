@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-caseback">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://catalog.antiquorum.swiss/en/lots/omega-ref-145-014-speedmaster-professional-mark-ii-lot-341-232"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/fond-de-boite/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"/>
+    <dcterms:source rdf:resource="https://www.christies.com.cn/en/lot/lot-6151303"/>
+    <dcterms:source rdf:resource="https://www.patek.com/fr/glossaire"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">screw-back</skos:altLabel>
+    <skos:altLabel xml:lang="en">screwed case-back</skos:altLabel>
+    <skos:definition xml:lang="en">Threaded back that itself screws into the middle against a gasket; a common fixing for water-resistant cases, those of dive watches in particular.</skos:definition>
+    <skos:definition xml:lang="fr">Fond fileté qui se visse lui-même dans la carrure en comprimant un joint ; fixation courante des boîtes étanches, celles des montres de plongée en particulier.</skos:definition>
+    <skos:example xml:lang="en">Rolex Oyster case (1926), whose back, bezel and crown screw down. Threaded backs already existed in the nineteenth century (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">Boîte Oyster de Rolex (1926), dont le fond, la lunette et la couronne se vissent. Des fonds filetés existaient dès le XIXe siècle (Monochrome).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+    <skos:prefLabel xml:lang="en">Screw-down caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond vissé</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A back held by a threaded ring, which does not itself screw in, has no value of its own in this scheme.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Un fond tenu par une bague vissée, qui ne se visse pas lui-même, n'a pas de valeur propre dans ce schéma.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/caseback-fixings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/compressor-caseback">
+    <skos:prefLabel xml:lang="en">Super Compressor caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond Super Compressor</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/screw-down-caseback"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback-fixings">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/screw-down-caseback"/>
+    <skos:prefLabel xml:lang="en">Caseback fixings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fixations du fond</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

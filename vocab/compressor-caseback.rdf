@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/compressor-caseback">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/alpina-seastrong-diver-heritage-plongeuse-style/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/guide-super-compressors/"/>
+    <dcterms:source rdf:resource="https://www.gearpatrol.com/watches/a55774/super-compressor-dive-watch/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2021/07/longines-super-compressor-legend-diver/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/caseback"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">compressor caseback</skos:altLabel>
+    <skos:altLabel xml:lang="en">spring-loaded caseback</skos:altLabel>
+    <skos:altLabel xml:lang="fr">fond Compressor</skos:altLabel>
+    <skos:definition xml:lang="en">Back mounted on a spring, which water pressure presses harder against the gasket as the watch goes deeper; at the surface the gasket is not fully compressed, which spares it.</skos:definition>
+    <skos:definition xml:lang="fr">Fond monté sur un ressort, que la pression de l'eau plaque davantage contre le joint à mesure que la montre descend ; en surface, le joint n'est pas comprimé à fond, ce qui le ménage.</skos:definition>
+    <skos:historyNote xml:lang="en">The principle of the 'Super Compressor' cases, patented in 1956 by the Swiss case maker Ervin Piquerez S.A. (EPSA), which made other variants of 'Compressor' cases; they were supplied to more than a hundred brands from the late 1950s to the early 1970s.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Principe des boîtes « Super Compressor », brevetées en 1956 par le fabricant de boîtes suisse Ervin Piquerez S.A. (EPSA), qui a produit d'autres variantes de boîtes « Compressor » ; elles ont été livrées à plus de cent marques de la fin des années 1950 au début des années 1970.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Super Compressor caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond Super Compressor</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/bayonet-caseback"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/screw-down-caseback"/>
+    <skos:scopeNote xml:lang="en">A kind of caseback, defined by the way it seals the case, not by its fixing: it is almost always threaded, but Enicar mounted it by bayonet, and the fixing is stated separately. It is not a caseback-fixing value: it is stated by 'part type' or by 'has part of type'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Sorte de fond, définie par la manière dont il assure l'étanchéité, non par sa fixation : il est presque toujours vissé, mais Enicar l'a monté à baïonnette, et la fixation se dit à part. Ce n'est pas une valeur de fixation du fond : il se dit par « type de composant » ou par « comporte une pièce de type ».</skos:scopeNote>
+    <wao:tradeName>Super Compressor</wao:tradeName>
+    <wao:tradeNameHolder>Ervin Piquerez S.A. (EPSA)</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
+    <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
+    <rdfs:label xml:lang="en">trade name holder</rdfs:label>
+    <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bayonet-caseback">
+    <skos:prefLabel xml:lang="en">Bayonet caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond à baïonnette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-caseback">
+    <skos:prefLabel xml:lang="en">Screw-down caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond vissé</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

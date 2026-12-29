@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-index">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2826</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2875</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 845</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2826&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2875&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=845&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/index-regulator/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-guide-regulating-organ/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-rolex-regulator-or-how-the-crown-makes-its-watches-superlative-chronometers/"/>
+    <dcterms:source rdf:resource="https://www.smallseconds.co/glossary/regulation"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">index</skos:altLabel>
+    <skos:altLabel xml:lang="en">regulator</skos:altLabel>
+    <skos:definition xml:lang="en">Part for regulating the daily rate of a watch: its position sets the active length of the balance spring. Fitted friction-tight on the upper endpiece of the balance or on the stud support, it usually has a long arm, the tail, which is moved against the fast and slow scale of the balance cock, and a short arm carrying two pins, or a pin and a wider piece, the regulator key or boot, on either side of the spring.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce de réglage de la marche diurne d'une montre : sa position fixe la longueur active du spiral. Montée à frottement gras sur le coqueret ou sur le porte-piton, elle a d'ordinaire un bras long, la queue ou flèche, que l'on déplace devant la graduation avance-retard du coq, et un bras court portant deux goupilles, ou une goupille et une pièce plus large, la clé de raquette, de part et d'autre du spiral.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Regulator index</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquette</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/balance-cock"/>
+    <skos:scopeNote xml:lang="en">In English the Berner dictionary calls this part the 'index'. That word alone also names the hour markers of a dial, and 'regulator' has several meanings in horology: hence the compound label.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">En anglais, le Berner appelle cette pièce « index ». Ce mot seul désigne aussi les index du cadran, et « régulateur » a plusieurs sens en horlogerie : d'où le libellé anglais composé.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement-oscillator">
+    <skos:prefLabel xml:lang="en">Escapement and oscillator assembly</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ensemble échappement-oscillateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#regulatorType">
+    <rdfs:label xml:lang="en">regulating system</rdfs:label>
+    <rdfs:label xml:lang="fr">système de réglage</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/regulator-index"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-cock">
+    <skos:prefLabel xml:lang="en">Balance cock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Coq de balancier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-types">
+    <skos:prefLabel xml:lang="en">Regulating systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes de réglage</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/regulator-index"/>
+  </rdf:Description>
+</rdf:RDF>

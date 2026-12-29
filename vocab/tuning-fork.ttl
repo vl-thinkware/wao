@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wav:tuning-fork-movement skos:prefLabel "Tuning fork movement"@en,
+        "Mouvement à diapason"@fr ;
+    wao:definingValue wav:tuning-fork .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:regulating-organ skos:prefLabel "Regulating organ"@en,
+        "Organe réglant"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:time-bases skos:hasTopConcept wav:tuning-fork ;
+    skos:prefLabel "Time bases"@en,
+        "Bases de temps"@fr .
+
+wav:tuning-fork a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1157",
+        "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1157&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    iso-thes:broaderGeneric wav:regulating-organ ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A two-pronged metal resonator whose vibrations are sustained electrically and serve as the time base of tuning fork watches; not to be confused with the quartz resonator cut as a tuning fork."@en,
+        "Résonateur métallique à deux branches, dont les vibrations sont entretenues électriquement et servent de base de temps aux montres à diapason ; à ne pas confondre avec le résonateur à quartz taillé en diapason."@fr ;
+    skos:example "Bulova Accutron (1960), with a 360 Hz tuning fork."@en,
+        "Bulova Accutron (1960), à diapason de 360 Hz."@fr ;
+    skos:historyNote "The Berner dictionary credits the Swiss engineer Max Hetzel with the first tuning fork for a wristwatch, in 1953; it adds that Hetzel fitted this fork, which vibrated at 360 Hz, to the Accutron, brought out by Bulova in 1960."@en,
+        "Le Berner attribue à l'ingénieur suisse Max Hetzel l'invention, en 1953, du premier diapason pour montre-bracelet ; il ajoute que Hetzel monta ce diapason, qui vibrait à 360 Hz, dans l'Accutron, que Bulova lança en 1960."@fr ;
+    skos:inScheme wav:time-bases,
+        wav:watch-parts ;
+    skos:prefLabel "Tuning fork"@en,
+        "Diapason"@fr ;
+    skos:topConceptOf wav:time-bases .
+

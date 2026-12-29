@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:perpetual-calendar skos:prefLabel "Perpetual calendar"@en,
+        "Quantième perpétuel"@fr ;
+    wao:aboutPart wav:perpetual-calendar-cam .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:calendar-mechanism skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+
+wav:cam skos:prefLabel "Cam"@en,
+        "Came"@fr .
+
+wav:perpetual-calendar-cam a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 535",
+        "Demande de brevet européen EP 1 818 738 A2, « Quantième perpétuel séculaire », publiée le 15 août 2007, § 0019 et 0020" ;
+    dcterms:source <https://data.epo.org/publication-server/rest/v1.2/patents/EP1818738NWA2/document.pdf>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr>,
+        <https://horopedia.org/fr/calendrier-perpetuel/> ;
+    iso-thes:broaderGeneric wav:cam ;
+    iso-thes:broaderPartitive wav:calendar-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "came calendrier perpétuel"@fr,
+        "came de programmation du quantième perpétuel"@fr,
+        "came des mois"@fr ;
+    skos:definition "Cam that carries the programme of a perpetual calendar: its rim has one step for each month, whose depth tells the length of the month, and a follower riding on it governs the jump of the date at the end of months shorter than thirty-one days."@en,
+        "Came qui porte le programme d'un quantième perpétuel : son pourtour compte un échelon par mois, dont la profondeur dit la longueur du mois, et un palpeur qui le suit règle le saut du quantième à la fin des mois de moins de trente et un jours."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Perpetual calendar cam"@en,
+        "Came de quantième perpétuel"@fr ;
+    skos:scopeNote "A part peculiar to the perpetual calendar. In the construction that the Berner dictionary lists among the cams commonly found in complicated watches, it has forty-eight divisions, one for each month of the four-year cycle, and turns once in four years. Another construction uses a month cam with twelve steps, which turns once a year, and a satellite cam for the month of February, which advances a quarter of a turn each year."@en,
+        "Pièce propre au quantième perpétuel. Dans la construction que le Berner compte parmi les cames courantes des montres à complication, elle a quarante-huit divisions, une par mois du cycle de quatre ans, et fait un tour en quatre ans. Une autre construction emploie une came des mois de douze échelons, qui fait un tour par an, et une came satellite pour le mois de février, qui avance d'un quart de tour par an."@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

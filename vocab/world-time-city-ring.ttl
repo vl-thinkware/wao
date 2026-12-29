@@ -1,0 +1,64 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:24-hour-scale skos:prefLabel "24-hour scale"@en,
+        "Échelle de 24 heures"@fr ;
+    skos:related wav:world-time-city-ring .
+
+wav:city-disc skos:prefLabel "City disc"@en,
+        "Disque des villes"@fr ;
+    skos:related wav:world-time-city-ring .
+
+wav:world-time skos:prefLabel "World time"@en,
+        "Heure universelle"@fr ;
+    skos:related wav:world-time-city-ring .
+
+wav:scales skos:hasTopConcept wav:world-time-city-ring ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr .
+
+wav:world-time-city-ring a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2047",
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 3402" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2047&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3402&lang=fr>,
+        <https://en.worldtempus.com/article/patek-philippe-reference-5230-world-time-24988.html>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://patents.google.com/patent/CH703258A2/en>,
+        <https://static.patek.com/pdf/pressreleases/en/2024_PatekPhilippe_World_Time_Date_5330G_001.pdf>,
+        <https://static.patek.com/pdf/pressreleases/fr/2024_PatekPhilippe_World_Time_Date_5330G_001.pdf>,
+        <https://timex.com/blogs/the-timex-blog/the-timex-world-time-1972-reissue-is-your-first-class-ticket-to-1970s-style>,
+        <https://twobrokewatchsnobs.com/best-world-timer-watches/>,
+        <https://wornandwound.com/complications-gmt-world-time/>,
+        <https://www.fratellowatches.com/the-world-time-in-your-palm-unique-worldtimers-by-ball-montblanc-and-more/>,
+        <https://www.t3.com/luxury/watches/this-new-timex-is-a-throwback-to-the-1970s-jet-age> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Series of names of cities or regions, one for each time zone, usually twenty-four, set in a circle against an hour scale, most often of 24 hours: the time in a zone is read on that scale, opposite the name that stands for it."@en,
+        "Suite de noms de villes ou de régions, un par fuseau horaire, d'ordinaire vingt-quatre, disposée en cercle en regard d'une échelle des heures, le plus souvent de 24 heures : on lit l'heure d'un fuseau sur cette échelle, face au nom qui le représente."@fr ;
+    skos:example "Mobile city disc of the Patek Philippe World Time watches, coupled with a 24-hour disc; rotating bezel with city names of the Delma Cayman Worldtimer."@en,
+        "Disque des villes mobile des Patek Philippe World Time, couplé à un disque des 24 heures ; lunette tournante à noms de villes de la Delma Cayman Worldtimer."@fr ;
+    skos:inScheme wav:scales ;
+    skos:prefLabel "City ring"@en,
+        "Anneau des villes"@fr ;
+    skos:related wav:24-hour-scale,
+        wav:city-disc,
+        wav:world-time ;
+    skos:scopeNote "'Ring' names the circular arrangement of the names, whatever carries them: the dial, a mobile disc or a rotating bezel. That part is described separately: by the 'City disc' when it is a mobile disc, by the dial or by the bezel otherwise. The city ring serves world time. Read against a 24-hour scale, it also tells day from night. On some rotating bezels the names go in pairs, twelve hours apart, around an ordinary twelve-hour dial: the wearer sets the name of the local zone against the hour hand, and the hours of the dial give the time elsewhere, without saying which half of the day it is. The Berner dictionary shows a bezel with such pairs (entry 2047)."@en,
+        "« Anneau » dit la disposition en cercle des noms, quel que soit ce qui les porte : le cadran, un disque mobile ou une lunette tournante. Cette pièce se décrit à part : par le « Disque des villes » quand c'est un disque mobile, par le cadran ou par la lunette dans les autres cas. L'anneau des villes sert l'heure universelle. Lu sur une échelle de 24 heures, il distingue aussi le jour de la nuit. Sur certaines lunettes tournantes, les noms vont par paires, à douze heures d'écart, autour d'un cadran ordinaire de douze heures : on place le nom du lieu où l'on se trouve face à l'aiguille des heures, et les heures du cadran donnent l'heure des autres lieux, sans dire de quelle moitié du jour il s'agit. Le Berner montre une lunette à paires de ce genre (entrée 2047)."@fr ;
+    skos:topConceptOf wav:scales .
+

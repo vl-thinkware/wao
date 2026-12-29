@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/snailing">
+    <skos:prefLabel xml:lang="en">Snailing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Colimaçonnage</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/azurage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/azurage">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 285</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 286</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 734</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=285&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=285&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=286&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=734&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/omega-speedmaster-38mm-milano-cortina-2026-olympic-winter-games-100-days-countdown-review-price/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2026/12/20/the-new-glashutte-original-senator-chronographs-reveal-a-technical-pragmatic-character/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-finishing-techniques/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">azuré</skos:altLabel>
+    <skos:altLabel xml:lang="fr">azurage</skos:altLabel>
+    <skos:definition xml:lang="en">Decoration of fine, very close grooves, cut as a spiral or as concentric circles.</skos:definition>
+    <skos:definition xml:lang="fr">Décor de sillons fins et très serrés, tracés en spirale ou en cercles concentriques.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+    <skos:prefLabel xml:lang="en">Azurage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Azuré</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/circular-satin-finish"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/guilloche"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/snailing"/>
+    <skos:scopeNote xml:lang="en">Common on sub-dials. For the Berner dictionary, its lines are spirals set close together, made on a rose engine or an azurage machine; for English-language writing, they are concentric circles. Distinct from snailing, whose curved rays run outwards to the edge instead of circling the centre, and from the circular satin finish, whose lines are not cut grooves. The English of the Berner dictionary renders 'azuré' and 'colimaçonné' by the same word, 'snailed'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Fréquent sur les cadrans auxiliaires. Pour le Berner, ses traits sont des spirales rapprochées, faites sur un tour à guillocher ou une machine à azurer ; pour la presse de langue anglaise, ce sont des cercles concentriques. À distinguer du colimaçonnage, dont les rayons arqués vont vers le bord au lieu de tourner autour du centre, et du satiné circulaire, dont les traits ne sont pas des sillons taillés. L'anglais du Berner rend azuré et colimaçonné par le même mot, « snailed ».</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/azurage"/>
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/circular-satin-finish">
+    <skos:prefLabel xml:lang="en">Circular satin finish</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Satiné circulaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guilloche">
+    <skos:prefLabel xml:lang="en">Guilloché</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guilloché</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

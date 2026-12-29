@@ -1,0 +1,89 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:pusherType rdfs:label "pusher type"@en,
+        "type de poussoirs"@fr ;
+    wao:valueScheme wav:pusher-types .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:capacitive-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Capacitive keys"@en,
+        "Touches capacitives"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:inverted-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Inverted pushers"@en,
+        "Poussoirs inversés"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:magnetic-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Magnetic pushers"@en,
+        "Poussoirs magnétiques"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:mushroom-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Mushroom pushers"@en,
+        "Poussoirs champignon"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:olive-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Olive pushers"@en,
+        "Poussoirs olive"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:onion-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Onion pushers"@en,
+        "Poussoirs oignon"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pump-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Pump pushers"@en,
+        "Poussoirs à pompe"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pusher skos:prefLabel "Pusher"@en,
+        "Poussoir"@fr .
+
+wav:rectangular-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Rectangular pushers"@en,
+        "Poussoirs rectangulaires"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:screw-down-pushers skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Screw-down pushers"@en,
+        "Poussoirs vissés"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pusher-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:capacitive-pushers,
+        wav:inverted-pushers,
+        wav:magnetic-pushers,
+        wav:mushroom-pushers,
+        wav:olive-pushers,
+        wav:onion-pushers,
+        wav:pump-pushers,
+        wav:rectangular-pushers,
+        wav:screw-down-pushers ;
+    skos:prefLabel "Pusher types"@en,
+        "Types de poussoirs"@fr ;
+    skos:scopeNote "Classifies the pushers of a case by their shape (pump, inverted, mushroom, olive, onion, rectangular) and by the way they work (screw-down, magnetic). Capacitive keys are also included: the Berner dictionary counts capacitive buttons, with magnetic ones, among the solutions other than mechanical or electrical; having no moving part, they lie under the crystal or in the middle of an electronic watch. The 'pusher type' property takes its values from this scheme. Cumulative values: a shape and a way of working may apply to the same pushers."@en,
+        "Classe les poussoirs d'une boîte selon leur forme (à pompe, inversés, champignon, olive, oignon, rectangulaires) et selon leur fonctionnement (vissés, magnétiques). Les touches capacitives y figurent aussi : le Berner compte les poussoirs capacitifs, avec les poussoirs magnétiques, parmi les solutions autres que mécaniques ou électriques ; sans pièce mobile, elles sont placées sous la glace ou dans la carrure d'une montre électronique. La propriété « type de poussoirs » y prend ses valeurs. Valeurs cumulatives : une forme et un fonctionnement peuvent se dire des mêmes poussoirs."@fr ;
+    wao:aboutPart wav:pusher .
+

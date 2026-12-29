@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:exclusiveValues rdfs:label "mutually exclusive values"@en,
+        "valeurs qui s'excluent"@fr .
+
+wao:subdialLayout rdfs:label "sub-dial layout"@en,
+        "disposition des compteurs"@fr ;
+    wao:exclusiveValues wav:exclusive-small-seconds-positions .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:exclusive-small-seconds-positions a skos:Collection ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:member wav:small-seconds,
+        wav:small-seconds-at-3,
+        wav:small-seconds-at-6,
+        wav:small-seconds-at-9 ;
+    skos:prefLabel "Position of the small seconds: at 3, at 6 or at 9 o'clock"@en,
+        "Place de la petite seconde : à 3 h, à 6 h ou à 9 h"@fr .
+
+wav:small-seconds skos:prefLabel "Small seconds"@en,
+        "Petite seconde"@fr .
+
+wav:small-seconds-at-3 skos:prefLabel "Small seconds at 3 o'clock"@en,
+        "Petite seconde à 3 h"@fr .
+
+wav:small-seconds-at-6 skos:prefLabel "Small seconds at 6 o'clock"@en,
+        "Petite seconde à 6 h"@fr .
+
+wav:small-seconds-at-9 skos:prefLabel "Small seconds at 9 o'clock"@en,
+        "Petite seconde à 9 h"@fr .
+

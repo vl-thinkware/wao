@@ -1,0 +1,97 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+wao:windingDirection rdfs:label "winding direction"@en,
+        "sens du remontage"@fr ;
+    wao:aboutPart wav:automatic-winding .
+
+wao:windingSystem rdfs:label "winding system"@en,
+        "remontage"@fr ;
+    wao:aboutPart wav:automatic-winding .
+
+wav:automatic-module skos:prefLabel "Automatic winding module"@en,
+        "Module automatique"@fr ;
+    skos:related wav:automatic-winding .
+
+wav:automatic-movement skos:prefLabel "Automatic movement"@en,
+        "Mouvement automatique"@fr ;
+    wao:definingValue wav:automatic-winding .
+
+wav:click skos:prefLabel "Click"@en,
+        "Cliquet"@fr ;
+    skos:related wav:automatic-winding .
+
+wav:ratchet-wheel skos:prefLabel "Ratchet wheel"@en,
+        "Rochet"@fr ;
+    skos:related wav:automatic-winding .
+
+wav:reverser iso-thes:broaderPartitive wav:automatic-winding ;
+    skos:prefLabel "Reverser"@en,
+        "Inverseur"@fr .
+
+wav:rotor iso-thes:broaderPartitive wav:automatic-winding ;
+    skos:prefLabel "Oscillating weight"@en,
+        "Masse oscillante"@fr .
+
+wav:winding-directions skos:prefLabel "Winding directions"@en,
+        "Sens du remontage"@fr ;
+    wao:aboutPart wav:automatic-winding .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:winding-systems skos:hasTopConcept wav:automatic-winding ;
+    skos:prefLabel "Winding systems"@en,
+        "Remontages"@fr ;
+    wao:aboutPart wav:automatic-winding .
+
+wav:automatic-winding a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1889",
+        "Berner, éd. FH, entrée 2232",
+        "Berner, éd. FH, entrée 2889",
+        "Berner, éd. FH, entrée 2990" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1889&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2990&lang=fr>,
+        <https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Automatic"@en,
+        "Automatic winding mechanism"@en,
+        "self-winding"@en,
+        "Automatique"@fr,
+        "remontoir automatique"@fr ;
+    skos:definition "The device that winds the mainspring from the movements of the wrist: an oscillating weight drives the barrel ratchet through a reduction train. A reverser may make both directions of rotation of the weight wind the spring (bidirectional winding); otherwise only one direction does (unidirectional winding)."@en,
+        "Dispositif qui arme le ressort de barillet grâce aux mouvements du poignet : une masse oscillante entraîne le rochet du barillet par un rouage de réduction. Un inverseur peut faire servir les deux sens de rotation de la masse (remontage bidirectionnel) ; sinon un seul sens arme le ressort (remontage unidirectionnel)."@fr ;
+    skos:inScheme wav:watch-parts,
+        wav:winding-systems ;
+    skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr ;
+    skos:scopeNote "Two readings of one concept. As a value of the 'winding system' property ('Winding systems' scheme), it states that the mainspring of a calibre is wound by the movements of the wearer; the labels « Automatique » and 'Automatic' name this reading. As a part in the 'Watch parts' thesaurus, it is the device itself, which the Berner dictionary calls 'automatic winding mechanism' (entry 2889), of which the oscillating weight and the reverser are parts and to which the 'winding system' and 'winding direction' properties refer. The two readings go together: a calibre that carries the value has the device. A borderline case: in an automatic quartz movement the oscillating weight serves to produce current through a generator; that is not automatic winding in the sense of the value, and the energy source of such a calibre states the generator."@en,
+        "Deux lectures d'un même concept. Valeur de la propriété « remontage » (schéma « Remontages ») : elle dit d'un calibre que son ressort de barillet s'arme par les mouvements du porteur ; les libellés « Automatique » et « Automatic » nomment cette lecture. Pièce du thésaurus « Composants de la montre » : le dispositif lui-même, que le Berner appelle « remontoir automatique » (entrée 2889), dont la masse oscillante et l'inverseur sont des parties et sur lequel portent les propriétés « remontage » et « sens du remontage ». Les deux lectures vont ensemble : un calibre qui porte la valeur comporte le dispositif. Cas limite : dans un mouvement automatique à quartz, la masse oscillante sert à produire du courant par une génératrice ; ce n'est pas un remontage automatique au sens de la valeur, et la source d'énergie de ce calibre dit la génératrice."@fr ;
+    skos:topConceptOf wav:winding-systems .
+

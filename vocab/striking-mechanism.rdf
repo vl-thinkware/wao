@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/repeater">
+    <skos:prefLabel xml:lang="en">Repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-mechanism">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2130</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3122</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2130&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3122&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/CH714380A2/fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/complication-mechanisms"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">striking work</skos:altLabel>
+    <skos:altLabel xml:lang="fr">sonnerie</skos:altLabel>
+    <skos:definition xml:lang="en">The mechanism that sounds the time, on demand (repeater) or automatically in passing (grande and petite sonnerie), with hammers striking gongs.</skos:definition>
+    <skos:definition xml:lang="fr">Mécanisme qui fait sonner l'heure, à la demande (répétition) ou automatiquement en passant (grande et petite sonnerie), par des marteaux qui frappent des timbres.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Striking mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-snail">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <skos:prefLabel xml:lang="en">Striking snail</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Limaçon de sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dumb-repeater">
+    <skos:prefLabel xml:lang="en">Dumb repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à toc</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complication-mechanisms">
+    <skos:prefLabel xml:lang="en">Complication mechanisms</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanismes de complication</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/five-minute-repeater">
+    <skos:prefLabel xml:lang="en">Five-minute repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à cinq minutes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surprise-piece">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <skos:prefLabel xml:lang="en">Surprise piece</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Surprise</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/westminster-chime">
+    <skos:prefLabel xml:lang="en">Westminster chime</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carillon Westminster</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-repeater">
+    <skos:prefLabel xml:lang="en">Minute repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à minutes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quarter-repeater">
+    <skos:prefLabel xml:lang="en">Quarter repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à quarts</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/grande-sonnerie">
+    <skos:prefLabel xml:lang="en">Grande sonnerie</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Grande sonnerie</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tact-strike">
+    <skos:prefLabel xml:lang="en">Tact</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tact</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/all-or-nothing-piece">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <skos:prefLabel xml:lang="en">All-or-nothing piece</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tout-ou-rien</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-power-reserve-indicator">
+    <skos:prefLabel xml:lang="en">Striking power reserve indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur de réserve de marche de la sonnerie</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-hammer">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <skos:prefLabel xml:lang="en">Striking hammer</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marteau de sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/carillon">
+    <skos:prefLabel xml:lang="en">Carillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carillon</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/alarm-mechanism">
+    <skos:prefLabel xml:lang="en">Alarm mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de réveil</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/passing-strike">
+    <skos:prefLabel xml:lang="en">Passing strike</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sonnerie en passant</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/petite-sonnerie">
+    <skos:prefLabel xml:lang="en">Petite sonnerie</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Petite sonnerie</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-rack">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <skos:prefLabel xml:lang="en">Striking rack</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Râteau de sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/half-quarter-repeater">
+    <skos:prefLabel xml:lang="en">Half-quarter repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à demi-quarts</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gong">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <skos:prefLabel xml:lang="en">Gong</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Timbre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

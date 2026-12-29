@@ -1,0 +1,35 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:colour-slate a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 198" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=198&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "ardoise"@fr ;
+    skos:broader wav:colour-grey ;
+    skos:definition "Dark bluish grey, that of slate."@en,
+        "Gris foncé tirant sur le bleu, celui de l'ardoise."@fr ;
+    skos:inScheme wav:colours ;
+    skos:prefLabel "Slate grey"@en,
+        "Gris ardoise"@fr ;
+    skos:scopeNote "The Berner dictionary has a 'slate' type of dial, whose slate greys, of various shades, come from a galvanic treatment; the treatment is described separately, as a surface treatment."@en,
+        "Le Berner connaît un genre de cadran « ardoise », dont les gris d'ardoise, de plusieurs nuances, viennent d'un traitement galvanique ; le traitement se décrit à part, comme traitement de surface."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:colour-grey skos:prefLabel "Grey"@en,
+        "Gris"@fr .
+
+wav:colours skos:prefLabel "Colours"@en,
+        "Couleurs"@fr .
+

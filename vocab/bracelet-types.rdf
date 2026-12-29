@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bangle-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Bangle</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet jonc</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mesh-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Mesh bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maille</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/bangle-bracelet"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/link-bracelet"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mesh-bracelet"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/one-piece-strap"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/two-piece-strap"/>
+    <skos:prefLabel xml:lang="en">Bracelet and strap constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de bracelet</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies bracelets and straps by their construction. Three criteria: the make of the band, with links (three or five per row; solid, folded or riveted…), in mesh (Milanese, shark) or as a bangle; for a supple band, the number of pieces by which it holds to the case, two pieces or a single piece threaded under the case back (including the NATO strap); and, for links, their number per row, their make and their assembly. Material is not the criterion: it is given by the 'material' property; the clasp belongs to the 'Clasps and buckles' scheme. The 'bracelet or strap construction' property takes its values from this scheme. Mixed reading: values combine when they state different features (three links per row and solid links; folded and riveted links, as on the first riveted bracelets; mesh and two pieces); two values of the same criterion that exclude each other (links, mesh and bangle; three and five links per row; two pieces and one piece) do not add up, and neither do a number of pieces and links or a bangle, the number of pieces being a criterion of the supple band alone.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les bracelets selon leur construction. Trois critères : la façon de la bande, à maillons (trois rangs, cinq rangs, maillons pleins, pliés, rivetés…), à maille (milanaise, requin) ou en jonc ; pour une bande souple, le nombre de pièces par lesquelles elle tient à la boîte, en deux pièces ou d'une seule pièce glissée sous le fond (dont le bracelet NATO) ; et, pour les maillons, leur nombre par rang, leur façon et leur assemblage. La matière n'est pas le critère : elle se dit par la propriété « matériau » ; le fermoir relève du schéma « Fermoirs et boucles ». La propriété « construction du bracelet » y prend ses valeurs. Lecture mixte : les valeurs se cumulent quand elles disent des caractères différents (trois rangs et maillons pleins ; maillons pliés et rivetés, comme sur les premiers bracelets rivetés ; à maille et en deux pièces) ; deux valeurs d'un même critère qui s'excluent (à maillons, à maille et jonc ; trois rangs et cinq rangs ; en deux pièces et d'une seule pièce) ne se cumulent pas, non plus qu'un nombre de pièces avec des maillons ou un jonc, le nombre de pièces étant un critère de la seule bande souple.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/bracelet-or-strap"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/beads-of-rice-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Beads-of-rice bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet grains de riz</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/h-link-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">H-link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maillons en H</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/two-piece-strap">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Two-piece strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet deux pièces</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/milanese-mesh-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Milanese mesh</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Maille milanaise</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ladder-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Ladder bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet échelle</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/solid-link-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Solid-link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maillons pleins</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/link-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maillons</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/three-piece-link-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Three-link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à trois rangs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/expanding-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Expanding bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet extensible</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shark-mesh-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Shark mesh</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Maille requin</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nato-strap">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">NATO strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet NATO</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/riveted-link-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Riveted bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet riveté</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/one-piece-strap">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">One-piece strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet d'une seule pièce</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/folded-link-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Folded-link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à maillons pliés</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/five-piece-link-bracelet">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+    <skos:prefLabel xml:lang="en">Five-link bracelet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet à cinq rangs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#braceletType">
+    <rdfs:label xml:lang="en">bracelet or strap construction</rdfs:label>
+    <rdfs:label xml:lang="fr">construction du bracelet</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/bracelet-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-or-strap">
+    <skos:prefLabel xml:lang="en">Bracelet or strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

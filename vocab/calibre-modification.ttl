@@ -1,0 +1,58 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:calibre-evolution skos:prefLabel "In-house evolution"@en,
+        "Évolution maison"@fr ;
+    skos:related wav:calibre-modification .
+
+wav:calibre-modification a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2232",
+        "Berner, éd. FH, entrée 524" ;
+    dcterms:source <https://ablogtowatch.com/truth-watch-movement-advertising-defining-watch-caliber-origins>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr>,
+        <https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/>,
+        <https://monochrome-watches.com/tudor-breitling-alliance-movements-exchange-opinion/>,
+        <https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/>,
+        <https://wornandwound.com/watchmakers-bench-are-all-chronographs-created-equal-integrated-versus-modular-chronographs/>,
+        <https://www.fratellowatches.com/sunday-morning-showdown-tudor-vs-breitling/>,
+        <https://www.patek.com/en/collection/movements/240> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A derivation in which the derived calibre takes the architecture of the source calibre and differs from it in what it does or in its parts, not in its finish alone: an indication or a function is added or removed (a module, a counter, a date, a small seconds), or else parts of the source calibre are changed (the regulating organ, the escapement, the bridges) on behalf of a company other than its maker, which changes them itself or has them changed."@en,
+        "Dérivation dans laquelle le calibre dérivé reprend l'architecture du calibre source et en diffère par ce qu'il fait ou par ses organes, et non par sa seule finition : une indication ou une fonction est ajoutée ou retirée (un module, un compteur, un quantième, une petite seconde), ou bien des organes du calibre source sont changés (l'organe réglant, l'échappement, les ponts) pour le compte d'une entreprise autre que son fabricant, laquelle les change elle-même ou les fait changer."@fr ;
+    skos:example "ETA 2894-2: a 2892 to which a chronograph module is added (Worn & Wound)."@en,
+        "FHF 691N with centre seconds, a derivative of the 69N without seconds, by the same maker (Berner dictionary)."@en,
+        "Panerai OP I: a simplified variant of the ETA 6497-2, without small seconds, which the brand designates apart from the OP II, which keeps it (Monochrome)."@en,
+        "Patek Philippe 240 Q: a perpetual calendar in the family of the calibre 240, whose number it keeps followed by a suffix (Patek Philippe)."@en,
+        "Tudor MT5813: the Breitling B01, produced by Breitling, with a regulating organ developed by Tudor in place of its own (Monochrome, Fratello)."@en,
+        "Valjoux 72 (1938): the architecture of the Valjoux 23 with a 12-hour counter added (Revolution)."@en,
+        "ETA 2894-2 : un 2892 auquel est ajouté un module de chronographe (Worn & Wound)."@fr,
+        "FHF 691N à seconde au centre, dérivé du 69N sans seconde, par le même fabricant (Berner)."@fr,
+        "Panerai OP I : variante simplifiée de l'ETA 6497-2, sans petite seconde, que la marque désigne à part de l'OP II, qui la garde (Monochrome)."@fr,
+        "Patek Philippe 240 Q : un quantième perpétuel dans la famille du calibre 240, dont il garde le numéro suivi d'un suffixe (Patek Philippe)."@fr,
+        "Tudor MT5813 : le Breitling B01, produit par Breitling, avec un organe réglant développé par Tudor à la place du sien (Monochrome, Fratello)."@fr,
+        "Valjoux 72 (1938) : l'architecture du Valjoux 23, avec un compteur de 12 heures en plus (Revolution)."@fr ;
+    skos:inScheme wav:derivation-types ;
+    skos:prefLabel "Modification of a calibre"@en,
+        "Modification d'un calibre"@fr ;
+    skos:related wav:calibre-evolution ;
+    skos:scopeNote "The function comes before the number and before the author: as soon as an indication or a function is added or removed, it is a modification, whether made by the maker of the source calibre, by a client brand or by a third party, and whether the derived calibre bears another number or the base number followed by a suffix. With the same functions, the number of the derived calibre decides, whoever carries out the change: under another number of the maker of the source calibre, it is an evolution, even if the regulating organ or the escapement is redesigned, and under the same number a version or an execution; under the number of another company, a change of parts is a modification, and cutting away the plate and the bridges is a change of parts, not a finish. The same holds for a movement that another company openworks on its own account without giving it a number of its own. A supplied movement from which the brand removes an indication is a modification, not a supplied movement. An indication that the calibre still drives but that a watch does not display, for want of a hand or a window, is not removed from the calibre: it belongs to the description of the watch, not to the derivation."@en,
+        "La fonction passe avant le numéro et avant l'auteur : dès qu'une indication ou une fonction est ajoutée ou retirée, c'est une modification, qu'elle soit faite par le fabricant du calibre source, par une marque cliente ou par un tiers, et que le calibre dérivé porte un autre numéro ou le numéro de base suivi d'un suffixe. À fonctions égales, c'est le numéro du calibre dérivé qui décide, quel que soit celui qui exécute le changement : sous un autre numéro du fabricant du calibre source, c'est une évolution, même si l'organe réglant ou l'échappement est redessiné, et sous le même numéro une version ou une exécution ; sous le numéro d'une autre entreprise, un changement d'organes est une modification, et ajourer la platine et les ponts est un changement d'organes, non une finition. Il en va de même d'un mouvement qu'une autre entreprise ajoure pour son propre compte sans lui donner de numéro à elle. Un mouvement fourni dont la marque retire une indication est une modification, non un mouvement fourni. Une indication que le calibre entraîne toujours mais qu'une montre n'affiche pas, faute d'aiguille ou de guichet, n'est pas retirée du calibre : elle relève de la description de la montre, non de la dérivation."@fr ;
+    skos:topConceptOf wav:derivation-types .
+
+wav:derivation-types skos:hasTopConcept wav:calibre-modification ;
+    skos:prefLabel "Derivation types"@en,
+        "Types de dérivation"@fr .
+

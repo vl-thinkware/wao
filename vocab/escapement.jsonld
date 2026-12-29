@@ -1,0 +1,297 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escapements",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapements"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappements"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:escapement"
+      }
+    },
+    {
+      "@id": "wao:escapementType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "escapement type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type d'échappement"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:escapement"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cylinder-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cylinder escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à cylindre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:double-virgule-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Double virgule escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à double virgule"
+        }
+      ]
+    },
+    {
+      "@id": "wav:virgule-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Virgule escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à virgule"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lever-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lever escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à ancre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escape-wheel",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escape wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue d'échappement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:verge-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Verge escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à verge"
+        }
+      ]
+    },
+    {
+      "@id": "wav:duplex-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Duplex escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement duplex"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escapement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 124",
+        "Berner, éd. FH, entrée 1248"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=124&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:distributing-organ"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The mechanism that links the going train to the regulating organ: it gives it the impulses that keep it oscillating and lets the train advance only step by step, at their rhythm."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme qui relie le rouage à l'organe réglant : il lui donne les impulsions qui entretiennent ses oscillations et ne laisse avancer le rouage que pas à pas, au rythme de celles-ci."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:distributing-organ",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power distribution organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe distributeur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:constant-force-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Constant-force escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à force constante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:detent-escapement",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Detent escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement à détente"
+        }
+      ]
+    }
+  ]
+}

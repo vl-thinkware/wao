@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:azurage skos:prefLabel "Azurage"@en,
+        "Azuré"@fr ;
+    skos:related wav:snailing .
+
+wav:sunburst-finish skos:prefLabel "Sunburst finish"@en,
+        "Satiné soleil"@fr ;
+    skos:related wav:snailing .
+
+wav:surface-decorations skos:hasTopConcept wav:snailing ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+
+wav:snailing a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1024",
+        "Berner, éd. FH, entrée 733",
+        "Berner, éd. FH, entrée 734",
+        "Berner, éd. FH, entrée 735" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1024&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=733&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=734&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=734&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=735&lang=fr>,
+        <https://horopedia.org/fr/colimaconnage/>,
+        <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
+        <https://timeandtidewatches.com/watch-finishing-techniques/>,
+        <https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "snailed"@en,
+        "colimaçon (décor)"@fr,
+        "colimaçonné"@fr ;
+    skos:definition "Decoration of fine rays, all curved the same way, that run from the centre of a round surface, or from the inner edge of a ring-shaped one, to its outer edge; they are usually traced by an abrasive on the turning part, sometimes cut with a diamond tool."@en,
+        "Décor de fins rayons, tous arqués dans le même sens, qui vont du centre d'une surface ronde, ou du bord intérieur d'une surface annulaire, à son bord extérieur ; ils sont le plus souvent tracés par un abrasif sur la pièce en rotation, parfois taillés à l'outil diamant."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Snailing"@en,
+        "Colimaçonnage"@fr ;
+    skos:related wav:azurage,
+        wav:sunburst-finish ;
+    skos:scopeNote "Carried mostly by ratchet wheels, crown wheels and barrels, sometimes by bridges, oscillating weights or parts of a dial. Distinct from the sunburst finish, whose lines are straight, and from azurage, made of close grooves cut as a spiral or as concentric circles: the English of the Berner dictionary renders 'azuré' and 'colimaçonné' by the same word, 'snailed'. Some makers call it 'solarisation'."@en,
+        "Porté surtout par les rochets, les roues de couronne et les barillets, parfois par des ponts, des masses oscillantes ou des parties d'un cadran. À distinguer du satiné soleil, dont les traits sont droits, et de l'azuré, fait de sillons serrés en spirale ou en cercles concentriques : l'anglais du Berner rend azuré et colimaçonné par le même mot, « snailed ». Certains fabricants l'appellent « solarisation »."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+

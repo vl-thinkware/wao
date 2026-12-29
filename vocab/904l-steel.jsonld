@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:904l-steel",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://horopedia.org/fr/bracelets-metalliques/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/rolex-daytona-116500ln-steel-cerachrom-black-bezel-live-photos-price/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-stainless-steel-grades-explained/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "904L steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "acier inoxydable 904L"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:stainless-steel"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A stainless-steel grade richer than 316L in chromium, nickel and molybdenum, with a little copper added; it resists corrosion better but is costlier to produce and harder to machine."
+        },
+        {
+          "@language": "fr",
+          "@value": "Nuance d'acier inoxydable plus riche que le 316L en chrome, en nickel et en molybdène, additionnée d'un peu de cuivre ; elle résiste mieux à la corrosion, mais coûte plus cher à produire et s'usine plus difficilement."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Rolex's Oystersteel belongs to the 904L family of steels (Fratello)."
+        },
+        {
+          "@language": "fr",
+          "@value": "L'Oystersteel de Rolex appartient à la famille des aciers 904L (Fratello)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "904L stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier 904L"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:stainless-steel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stainless steel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acier inoxydable"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

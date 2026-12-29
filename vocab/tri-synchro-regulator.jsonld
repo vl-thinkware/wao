@@ -1,0 +1,243 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:quartz-resonator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quartz resonator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Résonateur à quartz"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tri-synchro-regulator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 317",
+      "dcterms:source": [
+        {
+          "@id": "https://cdn.ocp.richemont.com/api/public/content/pdf__ldgPlOy47dvLCHnfky1jnYh6GdY85Y75"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=317&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-technical-perspective-defining-and-understanding-hybrid-watches/"
+        },
+        {
+          "@id": "https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_sihh-and-basel/1467286"
+        },
+        {
+          "@id": "https://passion-horlogere.com/sbge201-baroudeuse-grand-seiko/"
+        },
+        {
+          "@id": "https://quillandpad.com/?p=22454"
+        },
+        {
+          "@id": "https://thewatchobserver.ouest-france.fr/dossiers-montres/acheter-une-montre-de-luxe-grand-seiko-part-2-des-mouvements-robustes-et-precis-live-from-japan-6-87/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2015/12/pre-sihh-2016-piaget-introduces-hybrid-mechanical-watch-with-quartz-regulator.html"
+        },
+        {
+          "@id": "https://www.europastar.com/magazine/features/1002116453-with-the-spring-drive-44-seiko-launches-an.html"
+        },
+        {
+          "@id": "https://www.europastar.com/magazine/features/1004088440-sihh-innovation-piaget-s-mechanical-quartz-hybrid.html"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/fr-fr/about/movement/springdrive"
+        },
+        {
+          "@id": "https://www.grand-seiko.com/uk-en/about/movement/springdrive"
+        },
+        {
+          "@id": "https://www.my-watchsite.fr/blog/sihh-2016-piaget-emperador-coussin-xl-700p-n1823/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Spring Drive regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "régulateur Spring Drive"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A regulating device that takes the place of escapement and balance in a spring-driven movement: the last wheel of the train, called the glide wheel, turns continuously and generates in a coil the current that powers a quartz crystal and an integrated circuit; the circuit compares the speed of the wheel with the frequency of the quartz and brakes it electromagnetically."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositif de régulation qui tient lieu d'échappement et de balancier dans un mouvement à ressort : la dernière roue du rouage, dite roue glissante, tourne en continu et produit dans une bobine le courant qui alimente un quartz et un circuit intégré ; le circuit compare la vitesse de la roue à la fréquence du quartz et la freine par voie électromagnétique."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "For the regulating device of the Piaget calibre 700P, the sources read have several names and none in common: 'electromechanical regulator' (SJX), 'quartz regulator' (Quill & Pad), 'quartz generator escapement' (Piaget). Openers names the rotor of its generator, at the end of the going train; 'glide wheel' was read only of the Seiko construction."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pour le dispositif réglant du calibre 700P de Piaget, les sources lues ont plusieurs noms et aucun en commun : « electromechanical regulator » (SJX), « quartz regulator » (Quill & Pad), « échappement quartz » (Piaget). Openers nomme le rotor de sa génératrice, au bout du rouage ; « roue glissante » n'a été lu que de la construction de Seiko."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to Europa Star, the idea came from the engineer Yoshikazu Akahane, of Seiko Epson, whose first sketches date from 1977 and first prototype from 1982; a hand-wound prototype was shown in Basel in 1998."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon Europa Star, l'idée revient à l'ingénieur Yoshikazu Akahane, de Seiko Epson, dont les premiers croquis datent de 1977 et le premier prototype de 1982 ; un prototype à remontage manuel a été montré à Bâle en 1998."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tri-synchro regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Régulateur Tri-synchro"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:integrated-circuit"
+        },
+        {
+          "@id": "wav:quartz-resonator"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A principle of construction designated by its trade name, which is Seiko's. The Piaget calibre 700P (2016) works on a similar principle: its going train drives a generator whose speed a quartz controls through a braking system. The sources read do not give it this name. The time base of a movement regulated in this way is its quartz resonator, and its energy source the barrel: the regulator is not itself a time base."
+        },
+        {
+          "@language": "fr",
+          "@value": "Principe de construction désigné par son nom commercial, qui est celui de Seiko. Le calibre 700P de Piaget (2016) fonctionne selon un principe semblable : son rouage entraîne une génératrice dont un quartz commande la vitesse par un système de freinage. Les sources lues ne lui donnent pas ce nom. La base de temps d'un mouvement ainsi régulé est son résonateur à quartz, et sa source d'énergie le barillet : le régulateur n'est pas lui-même une base de temps."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": [
+        "Spring Drive",
+        "Tri-synchro Regulator"
+      ],
+      "wao:tradeNameHolder": "Seiko"
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:integrated-circuit",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Integrated circuit"
+        },
+        {
+          "@language": "fr",
+          "@value": "Circuit intégré"
+        }
+      ]
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ]
+    }
+  ]
+}

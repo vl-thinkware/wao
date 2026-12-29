@@ -1,0 +1,69 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:aluminium skos:broader wav:metals ;
+    skos:prefLabel "Aluminium"@en,
+        "Aluminium"@fr .
+
+wav:brass skos:broader wav:metals ;
+    skos:prefLabel "Brass"@en,
+        "Laiton"@fr .
+
+wav:bronze skos:broader wav:metals ;
+    skos:prefLabel "Bronze"@en,
+        "Bronze"@fr .
+
+wav:german-silver skos:broader wav:metals ;
+    skos:prefLabel "German silver"@en,
+        "Maillechort"@fr .
+
+wav:plated-metals skos:broader wav:metals ;
+    skos:prefLabel "Plated and clad metals"@en,
+        "Métaux plaqués"@fr .
+
+wav:precious-metals skos:broader wav:metals ;
+    skos:prefLabel "Precious metals"@en,
+        "Métaux précieux"@fr .
+
+wav:steel skos:broader wav:metals ;
+    skos:prefLabel "Steel"@en,
+        "Acier"@fr .
+
+wav:tantalum skos:broader wav:metals ;
+    skos:prefLabel "Tantalum"@en,
+        "Tantale"@fr .
+
+wav:titanium skos:broader wav:metals ;
+    skos:prefLabel "Titanium"@en,
+        "Titane"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:hasTopConcept wav:metals ;
+    skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:metals a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2151",
+        "Berner, éd. FH, entrée 86" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2151&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=86&lang=fr>,
+        <https://www.europastar.com/the-watch-files/those-who-innovate/1004090278-watchmaking-materials-a-historical-primer.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Metallic elements and their alloys used for movements, cases and bracelets: copper alloys (brass, bronze, German silver), steels, precious metals, titanium and others."@en,
+        "Corps simples métalliques et leurs alliages dont on fait les mouvements, les boîtes et les bracelets : alliages de cuivre (laiton, bronze, maillechort), aciers, métaux précieux, titane et d'autres."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Metals"@en,
+        "Métaux"@fr ;
+    skos:topConceptOf wav:materials .
+

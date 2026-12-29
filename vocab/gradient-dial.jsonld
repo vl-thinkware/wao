@@ -1,0 +1,106 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:gradient-dial",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://quillandpad.com/2022/01/15/5-of-the-coolest-gray-dials-from-breguet-iwc-chopard-glashutte-original-and-tutima-to-celebrate-ultimate-gray-as-a-pantone-2021-color-of-the-year-reprise/"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/dial-finishing-techniques/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "fumé"
+        },
+        {
+          "@language": "en",
+          "@value": "smoked"
+        },
+        {
+          "@language": "fr",
+          "@value": "fumé"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Colour that changes gradually across the dial, usually darkening towards the edge."
+        },
+        {
+          "@language": "fr",
+          "@value": "Couleur qui varie progressivement sur le fond du cadran, le plus souvent en fonçant vers le bord."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:colour-schemes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gradient"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dégradé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:colour-schemes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:colour-schemes",
+      "skos:hasTopConcept": {
+        "@id": "wav:gradient-dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Colour schemes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Combinaisons de couleurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

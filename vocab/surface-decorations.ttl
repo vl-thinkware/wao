@@ -1,0 +1,115 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:dialDecoration rdfs:label "dial decoration"@en,
+        "décor du cadran"@fr ;
+    wao:valueScheme wav:surface-decorations .
+
+wao:surfaceDecoration rdfs:label "surface decoration"@en,
+        "décor de surface"@fr ;
+    wao:valueScheme wav:surface-decorations .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:clous-de-paris skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Clous de Paris"@en,
+        "Clous de Paris"@fr .
+
+wav:flinque skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Flinqué"@en,
+        "Flinqué"@fr .
+
+wav:grain-d-orge skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Barleycorn"@en,
+        "Grain d'orge"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:anglage skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Anglage"@en,
+        "Anglage"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:azurage skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Azurage"@en,
+        "Azuré"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:cotes-de-geneve skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Côtes de Genève"@en,
+        "Côtes de Genève"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:engraving skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Engraving"@en,
+        "Gravure"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:guilloche skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Guilloché"@en,
+        "Guilloché"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:horizontal-grooves skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Horizontal grooves"@en,
+        "Rainures horizontales"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:linen-pattern skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Linen pattern"@en,
+        "Toilé"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:perlage skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Perlage"@en,
+        "Perlage"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:snailing skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Snailing"@en,
+        "Colimaçonnage"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:wave-pattern skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Wave pattern"@en,
+        "Motif de vagues"@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:surface-decorations a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:anglage,
+        wav:azurage,
+        wav:cotes-de-geneve,
+        wav:engraving,
+        wav:guilloche,
+        wav:horizontal-grooves,
+        wav:linen-pattern,
+        wav:perlage,
+        wav:snailing,
+        wav:wave-pattern ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr ;
+    skos:scopeNote "Classifies decorations, that is, the patterns and ornaments carried by a surface, whatever the part: Côtes de Genève, perlage, snailing, azurage, guilloché and its patterns (flinqué, Clous de Paris, barleycorn), waves, linen, horizontal grooves, engraving, anglage. The criterion is what is seen: a design whose elements can be told apart (bands, repeated circles, curved rays, cut grooves, relief), whatever the process that produced it. One pattern may be engine-turned by hand, machined or stamped; the process is given separately, by a concept of the 'Decoration processes' scheme. Anglage, the ornament of an edge and not of a surface, is placed here by usage. The state given to a whole surface (polished, satin, grained, matt), including the straight, circular or radiating lines of a satin finish, belongs to the 'Surface finishes' scheme; a deposited layer (gilding, lacquer, PVD) to the 'Surface treatments' scheme. Enamel, which often covers a decoration, is a material. The 'surface decoration' and 'dial decoration' properties take their values from this scheme. Cumulative values: several decorations may appear side by side on one part."@en,
+        "Classe les décors, c'est-à-dire les motifs et les ornements que porte une surface, quelle que soit la pièce : Côtes de Genève, perlage, colimaçonnage, azuré, guilloché et ses motifs (flinqué, clous de Paris, grain d'orge), vagues, toilé, rainures horizontales, gravure, anglage. Le critère est ce que l'on voit : un dessin dont on distingue les éléments (bandes, cercles répétés, rayons arqués, sillons taillés, relief), sans préjuger du procédé qui l'a produit. Un même motif peut être guilloché à la main, usiné ou frappé ; le procédé se dit à part, par un concept du schéma « Procédés de décoration ». L'anglage, ornement d'une arête et non d'une surface, y est rangé par usage. L'état donné à toute une surface (poli, satiné, grené, mat), y compris les traits droits, circulaires ou rayonnants d'un satiné, relève du schéma « Finitions de surface » ; une couche déposée (dorure, laque, PVD) du schéma « Traitements de surface ». L'émail, qui recouvre souvent un décor, est une matière. Les propriétés « décor de surface » et « décor du cadran » y prennent leurs valeurs. Valeurs cumulatives : plusieurs décors peuvent se côtoyer sur une même pièce."@fr ;
+    wao:aboutPart wav:external-parts,
+        wav:movement .
+

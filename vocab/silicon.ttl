@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hairspring-alloys skos:prefLabel "Balance-spring alloys"@en,
+        "Alliages pour spiral"@fr ;
+    skos:related wav:silicon .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:movement-materials skos:prefLabel "Movement alloys and materials"@en,
+        "Alliages et matériaux du mouvement"@fr .
+
+wav:silicon a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3102" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3102&lang=fr>,
+        <https://monochrome-watches.com/glossary/silicon/>,
+        <https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:movement-materials ;
+    skos:definition "A metalloid used since the 2000s for balance springs and escapement parts: light, non-magnetic and wear-resistant, it needs little or no lubrication."@en,
+        "Métalloïde dont on fait, depuis les années 2000, des spiraux et des pièces d'échappement : léger, amagnétique et résistant à l'usure, il demande peu ou pas de lubrification."@fr ;
+    skos:historyNote "First silicon escapement in the Ulysse Nardin Freak (2001); patent for the self-compensating silicon balance spring filed in 2002 (SJX)."@en,
+        "Premier échappement en silicium dans la Freak d'Ulysse Nardin (2001) ; brevet du spiral en silicium autocompensé déposé en 2002 (SJX)."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Silicon"@en,
+        "Silicium"@fr ;
+    skos:related wav:hairspring-alloys ;
+    skos:scopeNote "Not to be confused with silicone, the elastomer of straps and gaskets."@en,
+        "Ne pas confondre avec le silicone, élastomère des bracelets et des joints."@fr .
+

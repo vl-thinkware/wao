@@ -1,0 +1,211 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:shock-absorber",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:novodiac",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Novodiac"
+        },
+        {
+          "@language": "fr",
+          "@value": "Novodiac"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:etachoc"
+      }
+    },
+    {
+      "@id": "wav:etachoc",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/aramar-walrus-dive-watch-value-proposition-kickstarter/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/incabloc-a-look-behind-the-scenes-of-the-watch-industry/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"
+        },
+        {
+          "@id": "https://wornandwound.com/caliber-spec-eta-2824-automatic-people/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/aramar-walrus-200m-a-vintage-inspired-dive-watch/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A simplified shock absorber, of the same kind as the Novodiac, that its maker produces for its own calibres."
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur simplifié, du même genre que le Novodiac, que son fabricant produit pour ses propres calibres."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The sources read show the Etachoc only on the ETA 2824 and do not agree on its executions. No document of the maker bearing this name has been read: the Etachoc's own construction remains to be described."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les sources lues ne montrent l'Etachoc que sur l'ETA 2824 et ne s'accordent pas sur ses exécutions. Aucun document du fabricant portant ce nom n'a été lu : la construction propre de l'Etachoc reste à décrire."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Standard-execution ETA 2824-2 announced for the Aramar Walrus (2019), according to Monochrome and Fratello."
+        },
+        {
+          "@language": "fr",
+          "@value": "ETA 2824-2 d'exécution Standard annoncé pour l'Aramar Walrus (2019), selon Monochrome et Fratello."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:shock-protection-systems"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Etachoc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Etachoc"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:novodiac"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Monochrome describes it as a copy of the Novodiac, whose three-pronged wire spring is held by friction. It is found on the ETA 2824; the sources do not agree on the executions that receive it: according to Worn & Wound, the two lowest executions of that calibre receive it, and the rest of its family the Incabloc; according to Monochrome, the Standard and Elaborated executions usually receive the Novodiac or the Etachoc. Again according to Monochrome, this calibre was widely used across the industry, outside its maker's group, before its production was reserved, from 2022, for the brands of that group."
+        },
+        {
+          "@language": "fr",
+          "@value": "Monochrome le décrit comme une copie du Novodiac, dont le ressort en fil à trois branches tient par friction. Il se rencontre sur l'ETA 2824 ; les sources ne s'accordent pas sur les exécutions qui le reçoivent : selon Worn & Wound, les deux exécutions les plus simples de ce calibre le reçoivent, et le reste de sa famille l'Incabloc ; selon Monochrome, les exécutions Standard et Élaborée reçoivent d'ordinaire le Novodiac ou l'Etachoc. Selon Monochrome encore, ce calibre a été largement employé dans l'industrie, hors du groupe de son fabricant, avant que sa production ne soit réservée, depuis 2022, aux marques de ce groupe."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Etachoc",
+      "wao:tradeNameHolder": "ETA"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-protection-systems",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes d'amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    }
+  ]
+}

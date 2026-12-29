@@ -1,0 +1,65 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:cylinder iso-thes:broaderPartitive wav:cylinder-escapement ;
+    skos:prefLabel "Cylinder"@en,
+        "Cylindre"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapement skos:prefLabel "Escapement"@en,
+        "Échappement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:cylinder-escapement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 968",
+        "Britten, Old Clocks and Watches and their Makers, 1899, p. 172, 177 et 183",
+        "Britten, The Watch & Clock Makers' Handbook, 1896, p. 98 et 99",
+        "Encyclopédie, t. V, 1755, art. ÉCHAPPEMENT, p. 232 à 239",
+        "Glasgow, Watch and Clock Making, 1885, § 17, p. 20, et § 85, p. 126 à 130",
+        "Lepaute, Traité d'horlogerie, éd. de 1767, p. 171 à 173",
+        "Reid, Treatise on Clock and Watch Making, Philadelphie, 1832, p. 226 et 227",
+        "Saunier, Traité d'horlogerie moderne, 1887, § 192 à 195, p. 94 à 97" ;
+    dcterms:source <https://archive.org/details/frick-31072003413285>,
+        <https://archive.org/details/traitdhorlogeri00saungoog>,
+        <https://archive.org/details/traitedhorlogeri00lepa>,
+        <https://archive.org/details/treatiseonclock02reidgoog>,
+        <https://archive.org/details/watchandclockma00glasgoog>,
+        <https://archive.org/details/watchclockmaker01britgoog>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=968&lang=fr>,
+        <https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ECHAPPEMENT>,
+        <https://www.vintagewatchstraps.com/blogcylinder.php> ;
+    iso-thes:broaderGeneric wav:escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "horizontal escapement"@en ;
+    skos:definition "A frictional-rest escapement without a lever: the escape wheel acts directly, with its teeth, on the cylinder, a small notched tube that takes the place of the balance staff."@en,
+        "Échappement à repos frottant, sans ancre : la roue agit directement, par ses dents, sur le cylindre, petit tube échancré qui tient lieu d'axe du balancier."@fr ;
+    skos:historyNote "A first form of it dates from about 1695: it is credited to Thomas Tompion (Reid, Berner dictionary), or to Edward Booth, known as Barlow, who patented it that year with Tompion and William Houghton (Britten, 1899). George Graham gave it its lasting form, with a hollow cylinder (Reid): about 1700 according to Glasgow (1885), in 1720 according to the Berner dictionary, in 1725 according to Britten (1899). Its brass wheels wore the cylinder and English makers gave it up; the Swiss made both parts of hardened steel, and in 1896 they and the French alone produced it, at a very low price, for the lower grades of watches (Britten, 1896). The Berner dictionary places it between the verge escapement, whose place it took, and the detached escapements, which took its own."@en,
+        "Une première forme date de 1695 environ : elle est attribuée à Thomas Tompion (Reid, Berner), ou à Edward Booth, dit Barlow, qui la breveta cette année-là avec Tompion et William Houghton (Britten, 1899). George Graham lui donna sa forme durable, à cylindre creux (Reid) : vers 1700 selon Glasgow (1885), en 1720 selon le Berner, en 1725 selon Britten (1899). Ses roues en laiton usaient le cylindre et les horlogers anglais l'abandonnèrent ; les Suisses firent les deux pièces en acier trempé, et en 1896 eux et les Français étaient seuls à le produire, à très bas prix, pour les montres de qualité inférieure (Britten, 1896). Le Berner le situe entre l'échappement à verge, dont il a pris la place, et les échappements libres, qui ont pris la sienne."@fr ;
+    skos:inScheme wav:escapements,
+        wav:watch-parts ;
+    skos:prefLabel "Cylinder escapement"@en,
+        "Échappement à cylindre"@fr ;
+    skos:scopeNote "One tooth gives both impulses: it rests on the outside of the cylinder, pushes the first lip as it enters, rests on the inside, then pushes the second lip as it leaves. The balance thus receives an impulse at every swing. The English name 'horizontal escapement' comes from the wheel, which lies flat in the watch, unlike that of the verge escapement (Britten, 1896). In Lepaute (1767), « échappement de Graham » is this escapement; in the Berner dictionary, it is the deadbeat escapement of clocks."@en,
+        "Une même dent donne les deux impulsions : elle repose sur l'extérieur du cylindre, pousse la première lèvre en entrant, repose à l'intérieur, puis pousse la seconde lèvre en sortant. Le balancier reçoit ainsi une impulsion à chaque alternance. Le nom anglais « horizontal escapement » vient de la roue, qui est à plat dans la montre, à la différence de celle de l'échappement à verge (Britten, 1896). Chez Lepaute (1767), l'« échappement de Graham » est cet échappement ; dans le Berner, c'est l'échappement à ancre sans recul des pendules."@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:escapements skos:hasTopConcept wav:cylinder-escapement ;
+    skos:prefLabel "Escapements"@en,
+        "Échappements"@fr .
+

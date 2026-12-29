@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-formats">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/brooch-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/chatelaine-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dashboard-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/easel-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pendant-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pocket-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/ring-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/wristwatch"/>
+    <skos:prefLabel xml:lang="en">Watch formats</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formats de montre</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies watches by the way they are worn, fixed or set down: wristwatch, pocket watch, pendant watch, chatelaine watch, brooch watch, ring watch, dashboard watch, portfolio watch. The smartwatch is included as a kind of wristwatch, although it differs from it by its technology and not by the way it is worn. Clocks and boxed marine chronometers are not watches and are not included. The 'watch format' property takes its values from this scheme. Alternative value: only one per type of watch, the most specific.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les montres selon la manière dont elles se portent, se fixent ou se posent : montre-bracelet, montre de poche, montre-pendentif, montre châtelaine, montre-broche, montre-bague, montre de tableau de bord, montre-chevalet. La montre connectée y figure comme une sorte de montre-bracelet, bien qu'elle s'en distingue par sa technique et non par la manière de la porter. Les pendules, les horloges et les chronomètres de marine en boîte ne sont pas des montres et n'y figurent pas. La propriété « format de montre » y prend ses valeurs. Valeur alternative : une seule par type de montre, la plus précise.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ring-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Ring watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre-bague</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pendant-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Pendant watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre-pendentif</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chatelaine-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Chatelaine watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre châtelaine</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#watchFormat">
+    <rdfs:label xml:lang="en">watch format</rdfs:label>
+    <rdfs:label xml:lang="fr">format de montre</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/easel-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Portfolio watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre-chevalet</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/brooch-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Brooch watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre-broche</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pocket-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Pocket watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre de poche</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dashboard-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Dashboard watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre de tableau de bord</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/wristwatch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Wristwatch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre-bracelet</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/smartwatch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+    <skos:prefLabel xml:lang="en">Smartwatch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre connectée</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

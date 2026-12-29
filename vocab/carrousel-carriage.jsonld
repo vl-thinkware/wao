@@ -1,0 +1,154 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:carrousel-carriage",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3317",
+        "Berner, éd. FH, entrée 556"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3317&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=556&lang=fr"
+        },
+        {
+          "@id": "https://swisswatches-magazine.com/blancpain-villeret-carrousel-incline/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement-oscillator"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "carrousel cage"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The rotating carriage of a carrousel: the escapement and the balance and spring go round with it, as with that of a tourbillon, but there is no fixed wheel, and the wheel that drives it is not the one that drives the escapement."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cage rotative du carrousel : l'échappement et le balancier-spiral tournent avec elle, comme avec celle du tourbillon, mais il n'y a pas de roue fixe, et le mobile qui l'entraîne n'est pas celui qui anime l'échappement."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary, which dates the carrousel to 1892 and names Bahne Bonniksen as its author, has the carriage driven by the third wheel and gives it nearly an hour for one turn, where that of a tourbillon generally takes a minute. Blancpain's carrousel makes its turn in a minute (Swisswatches)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner, qui date le carrousel de 1892 et lui donne pour auteur Bahne Bonniksen, fait entraîner la cage par la roue moyenne et compte pour un tour près d'une heure, là où celle d'un tourbillon met en général une minute. Le carrousel de Blancpain fait son tour en une minute (Swisswatches)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carrousel carriage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cage de carrousel"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:carrousel",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Carrousel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Carrousel"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:carrousel-carriage"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ]
+    }
+  ]
+}

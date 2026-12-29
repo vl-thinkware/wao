@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-crown-lockings skos:member wav:push-pull-crown ;
+    skos:prefLabel "Locking of the crown: screw-down or push-pull"@en,
+        "Verrouillage de la couronne : vissée ou non vissée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-types skos:hasTopConcept wav:push-pull-crown ;
+    skos:prefLabel "Crown types"@en,
+        "Types de couronne"@fr .
+
+wav:push-pull-crown a skos:Concept ;
+    dcterms:source <https://en.webchronos.net/features/143255/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/>,
+        <https://revolutionwatch.com/bottom-time-with-the-panerai-luminor-submersible-1950-3-days/>,
+        <https://www.grand-seiko.com/instructions/html/GS_9SA4_9SA5_9SC5_fr/BONDSYdolnxytq.html>,
+        <https://www.lesrhabilleurs.com/2016/07/royal-oak-audemars-piguet-ma-tuer/>,
+        <https://www.seikowatches.com/instructions/html/SEIKO_4R35_4R36_4R37_4R38_4R39_4R71_4R72_FR/WMVESYmryqvurp>,
+        <https://www.universalgeneve.com/fr-fr/watches/polerouter/the-polerouter-date/UGPO002/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "couronne normale"@fr ;
+    skos:definition "Crown with no locking thread, pulled out to its setting positions and simply pushed back against the case; its gaskets can nevertheless make it highly water-resistant."@en,
+        "Couronne sans filetage de verrouillage, qu'on tire pour la mettre en position de réglage et qu'on repousse simplement contre la boîte ; ses joints peuvent pourtant la rendre très étanche."@fr ;
+    skos:editorialNote "The French preferred label is descriptive: Universal Genève writes « couronne : acier, non vissée » in the specifications of its Polerouter. The French manuals of Seiko and Grand Seiko call this crown « couronne normale », as opposed to « couronne vissée ». « Couronne push-pull » was read neither in a maker's document nor in the specialist press."@en,
+        "Le libellé préféré français est descriptif : Universal Genève écrit « couronne : acier, non vissée » dans la fiche de sa Polerouter. Les notices françaises de Seiko et de Grand Seiko appellent cette couronne « couronne normale », par opposition à « couronne vissée ». « Couronne push-pull » n'a été lu ni dans un document de fabricant ni dans la presse spécialisée."@fr ;
+    skos:inScheme wav:crown-types ;
+    skos:prefLabel "Push-pull crown"@en,
+        "Couronne non vissée"@fr ;
+    skos:scopeNote "The concept is not every crown that is not screwed down. It does not cover a crown that a device other than a thread locks against the case: the lever of a crown-protecting bridge, for example, presses the crown against the case and holds it there, and is lifted to free it."@en,
+        "Le concept n'est pas toute couronne qui ne se visse pas. Il ne couvre pas la couronne qu'un autre dispositif qu'un filetage verrouille contre la boîte : le levier d'un pont protège-couronne, par exemple, presse la couronne contre la boîte et l'y maintient, et se relève pour la libérer."@fr ;
+    skos:topConceptOf wav:crown-types .
+

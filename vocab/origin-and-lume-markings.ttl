@@ -1,0 +1,73 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:dialMarking rdfs:label "dial marking"@en,
+        "marquage du cadran"@fr ;
+    wao:valueScheme wav:origin-and-lume-markings .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:circled-t-marking skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "Circled 'T' marking"@en,
+        "Marquage « T » cerclé"@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:swiss-made-marking skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "'SWISS MADE' marking"@en,
+        "Marquage « SWISS MADE »"@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+
+wav:swiss-marking skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "'SWISS' marking"@en,
+        "Marquage « SWISS »"@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+
+wav:t-25-marking skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "'T 25' marking"@en,
+        "Marquage « T 25 »"@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+
+wav:t-swiss-made-t-marking skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "'T SWISS MADE T' marking"@en,
+        "Marquage « T SWISS MADE T »"@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+
+wav:t-swiss-t-marking skos:inScheme wav:origin-and-lume-markings ;
+    skos:prefLabel "'T SWISS T' marking"@en,
+        "Marquage « T SWISS T »"@fr ;
+    skos:topConceptOf wav:origin-and-lume-markings .
+
+wav:origin-and-lume-markings a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:hasTopConcept wav:circled-t-marking,
+        wav:swiss-made-marking,
+        wav:swiss-marking,
+        wav:t-25-marking,
+        wav:t-swiss-made-t-marking,
+        wav:t-swiss-t-marking ;
+    skos:prefLabel "Origin and luminous-material markings"@en,
+        "Marquages d'origine et de luminescence"@fr ;
+    skos:scopeNote "Inscriptions and signs on the dial that state the origin of the watch or the nature of its luminous material. A value names what is marked (the text, the sign), not its typography, its ink or its place on the dial. The 'dial marking' property takes its values from this scheme. Cumulative values: several values can be found on the same dial."@en,
+        "Mentions et signes du cadran qui disent l'origine de la montre ou la nature de sa matière luminescente. Une valeur nomme ce qui est marqué (le texte, le signe), non sa typographie, son encre ou sa place sur le cadran. La propriété « marquage du cadran » y prend ses valeurs. Valeurs cumulatives : plusieurs valeurs peuvent se trouver sur un même cadran."@fr ;
+    wao:aboutPart wav:dial .
+

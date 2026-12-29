@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lepine-calibre">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1986</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 524</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1986&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=524&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">open-face calibre</skos:altLabel>
+    <skos:altLabel xml:lang="fr">calibre verre</skos:altLabel>
+    <skos:definition xml:lang="en">A layout intended for open-face cases: the winding stem, the centre of the movement and the seconds hand are in line (in a pocket watch: crown at twelve, small seconds at six).</skos:definition>
+    <skos:definition xml:lang="fr">Disposition prévue pour une boîte ouverte : la tige de remontoir, le centre du mouvement et l'aiguille des secondes sont alignés (en montre de poche : couronne à midi, petite seconde à 6 h).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/calibre-layouts"/>
+    <skos:prefLabel xml:lang="en">Lépine calibre</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Calibre lépine</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The 'Lépine calibre' in the historical sense, the construction with bridges and without a fusee due to Jean-Antoine Lépine, is not meant here.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le « calibre Lépine » au sens historique, la construction à ponts et sans fusée due à Jean-Antoine Lépine, n'est pas visé ici.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/calibre-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calibre-layouts">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/lepine-calibre"/>
+    <skos:prefLabel xml:lang="en">Calibre layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions de calibre</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

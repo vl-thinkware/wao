@@ -1,0 +1,127 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:intervention-statuses",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Intervention statuses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Interventions subies"
+        }
+      ]
+    },
+    {
+      "@id": "wav:redial",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/"
+        },
+        {
+          "@id": "https://verygoodlord.com/comment-bien-acheter-une-montre-vintage-occasion/"
+        },
+        {
+          "@id": "https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/"
+        },
+        {
+          "@id": "https://wornandwound.com/opinion-fake-watches-arent-the-problem-you-think-they-are/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/vintage-watches-the-iwc-309-brings-calatrava-looks-at-a-fraction-of-the-price/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/"
+        },
+        {
+          "@id": "https://www.vintagewatchstraps.com/dialsandhands.php"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/individual"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "repainted dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "cadran refait"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:reworked"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Status of a dial fitted to an individual watch: its original finish has been stripped, then it has been repainted and its markings reprinted."
+        },
+        {
+          "@language": "fr",
+          "@value": "Statut d'un cadran monté sur un exemplaire : sa finition d'origine a été retirée, puis il a été repeint et ses inscriptions réimprimées."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:intervention-statuses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Redial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran repeint"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:reworked",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Refinished, restored or modified"
+        },
+        {
+          "@language": "fr",
+          "@value": "Refait, restauré ou modifié"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/individual"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

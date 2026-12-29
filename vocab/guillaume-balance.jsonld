@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bimetallic-balance",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bimetallic compensation balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier bimétallique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:guillaume-balance",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1874",
+        "Berner, éd. FH, entrée 298"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1874&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "integral balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "balancier intégral"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:bimetallic-balance"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A cut bimetallic balance in which the middle temperature error is greatly reduced: its rim joins brass to a nickel steel, anibal. Fitted with screws or masses that can be moved, it has been used in high-precision timekeepers."
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier bimétallique coupé où l'erreur secondaire de compensation est fortement réduite : la serge y unit au laiton un acier au nickel, l'anibal. Muni de vis ou de masses que l'on peut déplacer, il a servi aux garde-temps de haute précision."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guillaume balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier Guillaume"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

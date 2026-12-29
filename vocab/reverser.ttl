@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:reverserType rdfs:label "reverser type"@en,
+        "type d'inverseur"@fr ;
+    wao:aboutPart wav:reverser .
+
+wav:reverser-types skos:prefLabel "Reverser types"@en,
+        "Types d'inverseur"@fr ;
+    wao:aboutPart wav:reverser .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:automatic-winding skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:reverser a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1321",
+        "Berner, éd. FH, entrée 1889",
+        "Berner, éd. FH, entrée 294" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1321&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1889&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=294&lang=fr> ;
+    iso-thes:broaderPartitive wav:automatic-winding ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "inverseur mécanique"@fr ;
+    skos:definition "The device of automatic winding that turns the rotations of the weight in both directions into a rotation in the winding direction only (a pinion that shifts between two wheels, click wheels or roller wheels)."@en,
+        "Dispositif du remontage automatique qui transforme les rotations de la masse dans les deux sens en une rotation dans le seul sens de l'armage (pignon baladeur, roues à cliquets ou à galets)."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Reverser"@en,
+        "Inverseur"@fr .
+

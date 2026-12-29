@@ -1,0 +1,48 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-register-layouts skos:member wav:subdials-3-6-9 ;
+    skos:prefLabel "Layout of the registers: their number and their positions"@en,
+        "Disposition des compteurs : leur nombre et leurs places"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:subdial-layouts skos:prefLabel "Sub-dial layouts"@en,
+        "Dispositions des compteurs"@fr .
+
+wav:subdials-6-9-12 skos:prefLabel "Sub-dials at 6, 9 and 12 o'clock"@en,
+        "Compteurs à 6, 9 et 12 h"@fr ;
+    skos:related wav:subdials-3-6-9 .
+
+wav:three-register skos:prefLabel "Three-register chronograph"@en,
+        "Chronographe à trois compteurs"@fr .
+
+wav:subdials-3-6-9 a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/a-technical-perspective-the-latest-evolution-of-the-iconic-valjoux-7750-chronograph-by-tissot/>,
+        <https://monochrome-watches.com/frederique-constant-flyback-chronograph-manufacture-panda-navy-price/>,
+        <https://www.fratellowatches.com/how-watches-work-bi-compax-vs-tri-compax/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "3-6-9 layout"@en,
+        "disposition 3-6-9"@fr ;
+    skos:broader wav:three-register ;
+    skos:definition "Three-register chronograph whose sub-dials sit at 3, 6 and 9 o'clock."@en,
+        "Chronographe à trois compteurs dont les cadrans auxiliaires sont à 3, 6 et 9 h."@fr ;
+    skos:example "Chronographs built on the ETA (Valjoux) 7753; Frederique Constant Flyback Chronograph Manufacture: 30-minute counter at 3, date at 6 and small seconds at 9 o'clock (Monochrome)."@en,
+        "Chronographes à calibre ETA (Valjoux) 7753 ; Frederique Constant Flyback Chronograph Manufacture : compteur de 30 minutes à 3 h, date à 6 h et petite seconde à 9 h (Monochrome)."@fr ;
+    skos:inScheme wav:subdial-layouts ;
+    skos:prefLabel "Sub-dials at 3, 6 and 9 o'clock"@en,
+        "Compteurs à 3, 6 et 9 h"@fr ;
+    skos:related wav:subdials-6-9-12 ;
+    skos:scopeNote "The position of the small seconds varies from one calibre to another: it is given by one of the values 'Small seconds at 3 o'clock', 'Small seconds at 6 o'clock' or 'Small seconds at 9 o'clock'."@en,
+        "La place de la petite seconde varie d'un calibre à l'autre : elle se dit par l'une des valeurs « Petite seconde à 3 h », « Petite seconde à 6 h » ou « Petite seconde à 9 h »."@fr .
+

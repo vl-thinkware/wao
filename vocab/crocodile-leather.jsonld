@@ -1,0 +1,152 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:leather",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alligator-leather",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alligator leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir d'alligator"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crocodile-leather"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:crocodile-leather",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 941",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=941&lang=fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/jean-rousseau-and-the-art-of-strap-making/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "crocodile"
+        },
+        {
+          "@language": "fr",
+          "@value": "crocodile"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:leather"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Leather made from crocodile skin; watch straps take large quantities of it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir tiré de la peau du crocodile ; les bracelets de montre en demandent de grandes quantités."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary, the CITES convention made it illegal in 1976, for some twenty years, to kill crocodiles; their skins are still traded only under control and with a permit."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner, la convention CITES a défendu en 1976, pour quelque vingt ans, d'abattre le crocodile ; ses peaux ne se vendent encore que sous contrôle et avec une autorisation."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crocodile leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir de crocodile"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:alligator-leather"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In the trade, 'croc' often covers any crocodilian leather, alligator included; this concept covers crocodile leather proper only."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans le commerce, « croco » désigne souvent tout cuir de crocodilien, alligator compris ; ce concept ne couvre que le cuir de crocodile proprement dit."
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

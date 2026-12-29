@@ -1,0 +1,50 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:elastomers skos:broader wav:soft-materials ;
+    skos:prefLabel "Elastomers"@en,
+        "Élastomères"@fr .
+
+wav:flexible-pvc skos:broader wav:soft-materials ;
+    skos:prefLabel "Flexible PVC"@en,
+        "PVC souple"@fr .
+
+wav:leather skos:broader wav:soft-materials ;
+    skos:prefLabel "Leather"@en,
+        "Cuir"@fr .
+
+wav:textile skos:broader wav:soft-materials ;
+    skos:prefLabel "Textile"@en,
+        "Textile"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:hasTopConcept wav:soft-materials ;
+    skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:soft-materials a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2669",
+        "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2669&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "flexible materials"@en,
+        "matériaux souples"@fr ;
+    skos:definition "Flexible, non-metallic materials used mainly for straps: leathers, rubbers and other elastomers, textiles, flexible PVC."@en,
+        "Matières non métalliques et flexibles dont on fait surtout les bracelets : cuirs, caoutchoucs et autres élastomères, textiles, PVC souple."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Soft materials"@en,
+        "Matières souples"@fr ;
+    skos:topConceptOf wav:materials .
+

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/supplied-movement">
+    <dcterms:source rdf:resource="https://ablogtowatch.com/truth-watch-movement-advertising-defining-watch-caliber-origins"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A derivation in which the derived calibre is the source calibre itself, supplied complete to a brand that gives it its own calibre number, with no technical change.</skos:definition>
+    <skos:definition xml:lang="fr">Dérivation dans laquelle le calibre dérivé est le calibre source lui-même, livré complet à une marque qui lui donne son propre numéro de calibre, sans changement technique.</skos:definition>
+    <skos:editorialNote xml:lang="en">No example is given: no source read says of a given calibre that it was supplied complete and left without technical change. The nearest case read is the ETA 2824 used by TAG Heuer under the name Calibre 5 (Monochrome); the source does not say in what state the movement was delivered.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Aucun exemple n'est donné : aucune source lue ne dit d'un calibre précis qu'il a été livré complet et laissé sans changement technique. Le cas lu le plus proche est l'ETA 2824 employé par TAG Heuer sous le nom Calibre 5 (Monochrome) ; la source ne dit pas dans quel état le mouvement était livré.</skos:editorialNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+    <skos:prefLabel xml:lang="en">Supplied movement under the brand's own number</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement fourni sous numéro de la marque</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/finished-ebauche"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/unbranded-calibre"/>
+    <skos:scopeNote xml:lang="en">Neither the decoration, nor the engraving of the brand's name, nor the level of adjustment is a technical change. If the brand receives the movement incomplete and finishes it, it is an ébauche finished by the brand. If the function changes or if parts are changed, by the brand or for it, it is a modification. The source is the calibre as its own maker designates it, in the version or execution supplied; the derived calibre is the same one under the brand's number, whichever came first.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Ni la décoration, ni la gravure de la marque, ni le niveau de réglage ne sont des changements techniques. Si la marque reçoit le mouvement incomplet et le termine, c'est une ébauche finie par la marque. Si la fonction change ou si des organes sont changés, par la marque ou pour elle, c'est une modification. La source est le calibre tel que son propre fabricant le désigne, dans la version ou l'exécution livrée ; le calibre dérivé est le même sous le numéro de la marque, quel que soit le premier apparu.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/unbranded-calibre">
+    <skos:prefLabel xml:lang="en">Unbranded version sold to other brands</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Version sans marque vendue à d'autres marques</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/supplied-movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/derivation-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/supplied-movement"/>
+    <skos:prefLabel xml:lang="en">Derivation types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de dérivation</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/finished-ebauche">
+    <skos:prefLabel xml:lang="en">Ébauche finished by the brand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ébauche finie par la marque</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/supplied-movement"/>
+  </rdf:Description>
+</rdf:RDF>

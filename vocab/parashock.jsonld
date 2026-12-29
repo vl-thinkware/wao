@@ -1,0 +1,202 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:shock-absorber",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-protection-systems",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes d'amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:parashock",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://citizenwatch-global.com/promaster/brand_history/index.html"
+        },
+        {
+          "@id": "https://miyotamovement.com/technology/parashock.html"
+        },
+        {
+          "@id": "https://monochrome-watches.com/miyota-9015-automatic-movement-deconstruction-history-miyota-manufacture-technical-perspective"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"
+        },
+        {
+          "@id": "https://wornandwound.com/making-an-impression-with-the-boldr-odyssey-freediver/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A shock absorber with an endstone and a spiral spring: under a vertical shock, the endstone moves up and down; under a lateral shock, the spiral spring moves sideways; the spring then brings the balance staff back to the centre."
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur à contre-pivot et ressort en spirale : sous un choc vertical, le contre-pivot monte et descend ; sous un choc latéral, le ressort en spirale se déplace de côté ; le ressort ramène ensuite l'axe du balancier au centre."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The maker does not say in relation to what the shock is 'vertical'; it is understood as the direction of the balance staff, the watch lying flat."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le fabricant ne dit pas par rapport à quoi le choc est « vertical » ; on l'entend du sens de l'axe du balancier, la montre posée à plat."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Miyota mechanical calibres, which their maker also supplies to other houses: calibre 9015 of the BOLDR Odyssey Freediver, according to Worn & Wound. According to Monochrome, the movements of HMT watches received it too, through an agreement with Citizen."
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibres mécaniques Miyota, que leur fabricant livre aussi à d'autres maisons : calibre 9015 de la BOLDR Odyssey Freediver, selon Worn & Wound. Selon Monochrome, les mouvements des montres HMT l'ont aussi reçu, par un accord avec Citizen."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Introduced in 1956 on a watch of the same name, which the maker presents as Japan's first wristwatch with a shock-resistance mechanism."
+        },
+        {
+          "@language": "fr",
+          "@value": "Présenté en 1956 sur une montre du même nom, que le fabricant donne pour la première montre-bracelet japonaise dotée d'un mécanisme antichoc."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:shock-protection-systems"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Parashock"
+        },
+        {
+          "@language": "fr",
+          "@value": "Parashock"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The description, with the words 'vertical' and 'lateral', is the maker's own. Monochrome calls it close in construction to the Diashock and the Incabloc, with minor variations."
+        },
+        {
+          "@language": "fr",
+          "@value": "La description, avec les mots « vertical » et « latéral », est celle du fabricant. Monochrome le dit de construction voisine du Diashock et de l'Incabloc, à des variantes mineures près."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Parashock",
+      "wao:tradeNameHolder": "Citizen"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    }
+  ]
+}

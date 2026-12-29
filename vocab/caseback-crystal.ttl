@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:caseback-crystal a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1679" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1679&lang=fr>,
+        <https://horopedia.org/fr/fond-de-boite/>,
+        <https://horopedia.org/fr/glaces/>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/>,
+        <https://www.fratellowatches.com/are-case-backs-the-unsung-heroes-of-watch-design/> ;
+    iso-thes:broaderPartitive wav:caseback ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A crystal set into the caseback so that the movement can be seen; like the front crystal, it is made of sapphire, mineral glass or a transparent synthetic material."@en,
+        "Glace montée dans le fond pour laisser voir le mouvement ; comme la glace du dessus, elle est en saphir, en verre minéral ou en matière synthétique transparente."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Caseback crystal"@en,
+        "Glace de fond"@fr ;
+    skos:scopeNote "The concept names the crystal, not the back that holds it. A back fitted with such a crystal is called an exhibition caseback or display back (in French 'fond transparent'); it has no value of its own: it is stated by 'has part of type'."@en,
+        "Le concept désigne la glace, non le fond qui la porte. Un fond muni d'une telle glace est dit fond transparent (en anglais « exhibition caseback » ou « display back ») ; il n'a pas de valeur propre : il se dit par « comporte une pièce de type »."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:caseback skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

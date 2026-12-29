@@ -1,0 +1,230 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:tritium-luminous-paint",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2808",
+        "Berner, éd. FH, entrée 3369",
+        "ISO 17514:2024, Instruments de mesure du temps — Dépôts photoluminescents — Méthodes d'essais et exigences, aperçu public, introduction",
+        "ISO 3157:1991, Radioluminescence for time measurement instruments — Specifications, aperçu public, § 2, 3.3 et 3.7"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://cdn.standards.iteh.ai/samples/78645/d3c47672ed764832a22e9dd6774e943e/ISO-17514-2024.pdf"
+        },
+        {
+          "@id": "https://cdn.standards.iteh.ai/samples/8330/b6c9072311874d95b22af387b827ce4c/ISO-3157-1991.pdf"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2808&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3369&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/collectors-corner-omega-seamaster-professional-diver-smp-300-bond-watch/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/glossary/tritium/"
+        },
+        {
+          "@id": "https://www.bfs.de/EN/topics/ion/daily-life/watches/watches_node.html"
+        },
+        {
+          "@id": "https://www.montres-passion.fr/quelle-difference-entre-radium-tritium-et-super-luminova/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "tritium paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "peinture au tritium"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:radioluminescent-materials"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Luminous paint whose luminescent powder is excited by tritium, a radioactive isotope of hydrogen with a half-life of about 12.3 years; it succeeded radium paint."
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse dont la poudre luminescente est excitée par le tritium, isotope radioactif de l'hydrogène d'une demi-vie d'environ 12,3 ans ; elle a succédé à la peinture au radium."
+        }
+      ],
+      "skos:hiddenLabel": [
+        {
+          "@language": "en",
+          "@value": "tritium"
+        },
+        {
+          "@language": "fr",
+          "@value": "tritium"
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary, tritium replaced radium in Switzerland from 1959; according to the German Federal Office for Radiation Protection, tritium paints were used on dials until the mid-1990s."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner, le tritium remplace le radium en Suisse à partir de 1959 ; selon l'Office fédéral allemand de radioprotection, les peintures au tritium ont marqué les cadrans jusqu'au milieu des années 1990."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tritium luminous paint"
+        },
+        {
+          "@language": "fr",
+          "@value": "Peinture lumineuse au tritium"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "ISO 3157:1991, since withdrawn (according to the introduction of ISO 17514:2024), authorised only tritium and promethium-147 for the radioluminescent deposits of time-measuring instruments; it designated tritium by the marking T. Tritium gas sealed in glass tubes is a different material."
+        },
+        {
+          "@language": "fr",
+          "@value": "La norme ISO 3157:1991, retirée depuis (selon l'introduction de l'ISO 17514:2024), n'autorisait, pour les dépôts radioluminescents des instruments horaires, que le tritium et le prométhium 147 ; elle désignait le tritium par le marquage T. Le tritium gazeux enfermé dans des tubes de verre est une autre matière."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:t-swiss-t-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T SWISS T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T SWISS T »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:tritium-luminous-paint"
+      }
+    },
+    {
+      "@id": "wav:circled-t-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Circled 'T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T » cerclé"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:tritium-luminous-paint"
+      }
+    },
+    {
+      "@id": "wav:t-swiss-made-t-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T SWISS MADE T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T SWISS MADE T »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:tritium-luminous-paint"
+      }
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:t-25-marking",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T 25' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T 25 »"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:tritium-luminous-paint"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:radioluminescent-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Radioluminescent materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières radioluminescentes"
+        }
+      ]
+    }
+  ]
+}

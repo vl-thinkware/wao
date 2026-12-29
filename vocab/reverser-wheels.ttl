@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:reverser-wheels a skos:Concept ;
+    dcterms:source <https://archive.horlogerie-suisse.com/Complications/Rolex/3135.html>,
+        <https://monochrome-watches.com/in-depth-history-eta-2892-a2-thin-automatic-movement-top-range-eta-review/>,
+        <https://revolutionwatch.com/a-guide-to-the-automatic-winding-system>,
+        <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "reversing wheels"@en,
+        "roues d'inverseur"@fr ;
+    skos:definition "A reverser made of wheels each combining a hollow outer wheel, an inner wheel with wolf teeth and two small pawls; fitted in pairs, meshed or stacked, one drives the winding while the other idles, depending on the direction in which the weight turns."@en,
+        "Inverseur fait de roues dont chacune réunit une roue extérieure creuse, une roue intérieure à dents de loup et deux petits cliquets ; montées par paire, engrenées ou superposées, l'une entraîne le remontage pendant que l'autre tourne à vide, selon le sens de rotation de la masse."@fr ;
+    skos:example "Rolex calibres with two meshed reversers; ETA 2824 and Sellita SW200 (Watches by SJX)."@en,
+        "Calibres Rolex à deux inverseurs engrenés ; ETA 2824 et Sellita SW200 (Watches by SJX)."@fr ;
+    skos:inScheme wav:reverser-types ;
+    skos:prefLabel "Reverser wheels"@en,
+        "Roues d'inversion"@fr ;
+    skos:topConceptOf wav:reverser-types .
+
+wav:reverser-types skos:hasTopConcept wav:reverser-wheels ;
+    skos:prefLabel "Reverser types"@en,
+        "Types d'inverseur"@fr .
+

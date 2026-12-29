@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shapes">
+    <skos:prefLabel xml:lang="en">Shapes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Formes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colours">
+    <skos:prefLabel xml:lang="en">Colours</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couleurs</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decoration-processes">
+    <skos:prefLabel xml:lang="en">Decoration processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés de décoration</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#colour">
+    <rdfs:label xml:lang="en">colour</rdfs:label>
+    <rdfs:label xml:lang="fr">couleur</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceTreatment">
+    <rdfs:label xml:lang="en">surface treatment</rdfs:label>
+    <rdfs:label xml:lang="fr">traitement de surface</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceDecoration">
+    <rdfs:label xml:lang="en">surface decoration</rdfs:label>
+    <rdfs:label xml:lang="fr">décor de surface</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#luminescentMaterial">
+    <rdfs:label xml:lang="en">luminescent material</rdfs:label>
+    <rdfs:label xml:lang="fr">matière luminescente</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1775</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1775&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/watch"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">All the parts that surround the movement: the case, which houses and protects it, with its crystal and its controls; the dial and the hands, on which the time is read; and the bracelet or strap. The look of the watch, its materials and the type it belongs to depend on them.</skos:definition>
+    <skos:definition xml:lang="fr">Ensemble des pièces qui entourent le mouvement : la boîte, qui le loge et le protège, avec sa glace et ses organes de commande ; le cadran et les aiguilles, où se lit l'heure ; et le bracelet. L'aspect de la montre, ses matières et le genre auquel elle appartient en dépendent.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The Berner dictionary lists the crystal and the crown beside the case; here they are placed under the case, of which they are parts. The bracelet or strap, which the Berner definition does not name, is attached to the external parts.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le Berner cite la glace et la couronne à côté de la boîte ; elles sont rangées ici sous la boîte, dont elles sont des parties. Le bracelet, que la définition du Berner ne nomme pas, est rattaché à l'habillage.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <skos:prefLabel xml:lang="en">Hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales-and-graduations">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <skos:prefLabel xml:lang="en">Scales and graduations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Graduations et échelles</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-finishes">
+    <skos:prefLabel xml:lang="en">Surface finishes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Finitions de surface</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-or-strap">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <skos:prefLabel xml:lang="en">Bracelet or strap</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#decorationProcess">
+    <rdfs:label xml:lang="en">decoration process</rdfs:label>
+    <rdfs:label xml:lang="fr">procédé de décoration</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#surfaceFinish">
+    <rdfs:label xml:lang="en">surface finish</rdfs:label>
+    <rdfs:label xml:lang="fr">finition de surface</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#material">
+    <rdfs:label xml:lang="en">material</rdfs:label>
+    <rdfs:label xml:lang="fr">matériau</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#ComponentDesign">
+    <rdfs:label xml:lang="en">Component design</rdfs:label>
+    <rdfs:label xml:lang="fr">Composant (type)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/aperture">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <skos:prefLabel xml:lang="en">Aperture</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guichet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-treatments">
+    <skos:prefLabel xml:lang="en">Surface treatments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Traitements de surface</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
+    <skos:prefLabel xml:lang="en">Surface decorations</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Décors de surface</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+</rdf:RDF>

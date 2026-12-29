@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement-oscillator">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2414</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2875</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3317</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 686</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2414&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2875&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3317&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3317&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=686&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=686&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">escapement and balance assembly</skos:altLabel>
+    <skos:altLabel xml:lang="fr">ensemble échappement-balancier</skos:altLabel>
+    <skos:definition xml:lang="en">Grouping of the power distribution organ and the regulating organ, which together divide time: escapement and mechanical oscillator in a mechanical watch, integrated circuit and quartz resonator in a quartz watch. In a tourbillon or a carrousel, a moving carriage carries the escapement and the balance and balance spring.</skos:definition>
+    <skos:definition xml:lang="fr">Regroupement de l'organe distributeur et de l'organe réglant, qui ensemble divisent le temps : échappement et oscillateur mécanique dans une montre mécanique, circuit intégré et résonateur à quartz dans une montre à quartz. Dans un tourbillon ou un carrousel, une cage mobile porte l'échappement et le balancier-spiral.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Escapement and oscillator assembly</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ensemble échappement-oscillateur</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A grouping node: its label is descriptive. The regulator index is placed here too: it acts on the balance spring and belongs to neither organ. The Berner dictionary names this assembly for the mechanical movement only, in two ways: 'regulator (escapement, oscillator)', among the functional sub-assemblies of a movement (entry 686), and 'escapement and balance assembly' (entry 3317), kept as an alternative label. 'Regulator' is not taken up as a label: the word also names a precision clock, a display and any device that regulates the working of something (entry 2875). Its entry 'organ' (2414) gives the two organs separately, integrated circuit and quartz included.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Nœud de regroupement : son libellé est descriptif. La raquette y est rangée aussi : elle agit sur le spiral et n'appartient à aucun des deux organes. Le Berner nomme cet ensemble pour le seul mouvement mécanique, de deux façons : « régulateur (échappement, oscillateur) », parmi les sous-ensembles fonctionnels d'un mouvement (entrée 686), et « ensemble échappement-balancier » (entrée 3317), gardé en libellé alternatif. « Régulateur » n'est pas repris en libellé : le mot désigne aussi une horloge de précision, un affichage et tout dispositif qui régularise un fonctionnement (entrée 2875). L'entrée « organe » (2414) donne les deux organes séparément, circuit intégré et quartz compris.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulating-organ">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <skos:prefLabel xml:lang="en">Regulating organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe réglant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-index">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <skos:prefLabel xml:lang="en">Regulator index</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/distributing-organ">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <skos:prefLabel xml:lang="en">Power distribution organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe distributeur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/carrousel-carriage">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <skos:prefLabel xml:lang="en">Carrousel carriage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cage de carrousel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tourbillon-carriage">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <skos:prefLabel xml:lang="en">Tourbillon carriage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cage de tourbillon</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tri-synchro-regulator">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <skos:prefLabel xml:lang="en">Tri-synchro regulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Régulateur Tri-synchro</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

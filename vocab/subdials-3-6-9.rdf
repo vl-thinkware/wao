@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-3-6-9">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/a-technical-perspective-the-latest-evolution-of-the-iconic-valjoux-7750-chronograph-by-tissot/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/frederique-constant-flyback-chronograph-manufacture-panda-navy-price/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/how-watches-work-bi-compax-vs-tri-compax/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">3-6-9 layout</skos:altLabel>
+    <skos:altLabel xml:lang="fr">disposition 3-6-9</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/three-register"/>
+    <skos:definition xml:lang="en">Three-register chronograph whose sub-dials sit at 3, 6 and 9 o'clock.</skos:definition>
+    <skos:definition xml:lang="fr">Chronographe à trois compteurs dont les cadrans auxiliaires sont à 3, 6 et 9 h.</skos:definition>
+    <skos:example xml:lang="en">Chronographs built on the ETA (Valjoux) 7753; Frederique Constant Flyback Chronograph Manufacture: 30-minute counter at 3, date at 6 and small seconds at 9 o'clock (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">Chronographes à calibre ETA (Valjoux) 7753 ; Frederique Constant Flyback Chronograph Manufacture : compteur de 30 minutes à 3 h, date à 6 h et petite seconde à 9 h (Monochrome).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 3, 6 and 9 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 3, 6 et 9 h</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/subdials-6-9-12"/>
+    <skos:scopeNote xml:lang="en">The position of the small seconds varies from one calibre to another: it is given by one of the values 'Small seconds at 3 o'clock', 'Small seconds at 6 o'clock' or 'Small seconds at 9 o'clock'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La place de la petite seconde varie d'un calibre à l'autre : elle se dit par l'une des valeurs « Petite seconde à 3 h », « Petite seconde à 6 h » ou « Petite seconde à 9 h ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial-layouts">
+    <skos:prefLabel xml:lang="en">Sub-dial layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions des compteurs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-register-layouts">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/subdials-3-6-9"/>
+    <skos:prefLabel xml:lang="en">Layout of the registers: their number and their positions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disposition des compteurs : leur nombre et leurs places</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-6-9-12">
+    <skos:prefLabel xml:lang="en">Sub-dials at 6, 9 and 12 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 6, 9 et 12 h</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/subdials-3-6-9"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/three-register">
+    <skos:prefLabel xml:lang="en">Three-register chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à trois compteurs</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

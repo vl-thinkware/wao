@@ -1,0 +1,152 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications"
+        }
+      ]
+    },
+    {
+      "@id": "wav:function-indicator",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3254",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3254&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://richardmille.com/collections/rm-17-02-tourbillon"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Function indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de fonction"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:watch-management-complications"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Indication of the function selected or of the state of a function of the watch, rather than of a quantity: for instance the position of the crown (winding, neutral, hand-setting), or the indicator showing that the strike or the alarm is set."
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de la fonction sélectionnée ou de l'état d'une fonction de la montre, et non d'une grandeur : par exemple la position de la couronne (remontage, point mort, mise à l'heure), ou le témoin qui montre que la sonnerie ou le réveil est enclenché."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The definition is not taken as such from any source."
+        },
+        {
+          "@language": "fr",
+          "@value": "La définition n'est tirée telle quelle d'aucune source."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Richard Mille RM 17-02: a hand shows the position of the crown (winding, neutral, hand-setting)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Richard Mille RM 17-02 : une aiguille indique la position de la couronne (remontage, point mort, mise à l'heure)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Function indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de fonction"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary lists the function indication among the watch management complications without defining it; it gives an entry to the alarm set indicator. At least one manufacturer calls ‘function indicator’ the display of the crown position. The definition brings these two uses together."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner cite l'indication de fonction parmi les complications de gestion de la montre sans la définir ; il donne une entrée au témoin de sonnerie. Un fabricant au moins nomme « function indicator » l'affichage de la position de la couronne. La définition réunit ces deux emplois."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-management-complications",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch management complications"
+        },
+        {
+          "@language": "fr",
+          "@value": "Complications de gestion de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

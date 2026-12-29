@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial">
+    <skos:prefLabel xml:lang="en">Sub-dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran auxiliaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-indicator">
+    <dcterms:source rdf:resource="https://api.ecom.longines.com/media/manual/pdf/mode_emploi_l687_en.pdf"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Complication_(horology)"/>
+    <dcterms:source rdf:resource="https://miyotamovement.com/product/9100/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/chronography-4-lemania-5100/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2016/03/zeppelin-lz129-hindenburg/"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2018/03/baselworld-2018-patek-philippe-nautilus-aquanaut/"/>
+    <dcterms:source rdf:resource="https://www.patek.com/fr/glossaire"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">24-hour display</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Affichage 24 heures</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/time-measurement-and-display-complications"/>
+    <skos:definition xml:lang="en">Indication of the hour on a twenty-four-hour basis by an auxiliary hand, usually in a sub-dial, that turns once a day in step with the main time; it shows whether the time read on the twelve-hour dial is a.m. or p.m.</skos:definition>
+    <skos:definition xml:lang="fr">Indication de l'heure sur vingt-quatre heures par une aiguille auxiliaire, le plus souvent dans un cadran auxiliaire, qui fait un tour par jour en suivant l'heure principale ; elle montre si l'heure lue sur douze heures est du matin ou de l'après-midi.</skos:definition>
+    <skos:example xml:lang="en">24-hour sub-dial of chronographs with the Lemania 5100 calibre; ‘24H AM/PM indicator’ of the Longines L687 chronograph.</skos:example>
+    <skos:example xml:lang="fr">Cadran auxiliaire de 24 heures des chronographes à calibre Lemania 5100 ; « 24H AM/PM indicator » du chronographe Longines L687.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">24-hour indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indicateur 24 heures</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/day-night-indicator"/>
+    <skos:scopeNote xml:lang="en">Distinct from the day-night indication, which only tells day from night, with no hour graduation; from a second time zone hand, which is set independently of the main time; and from a watch whose hour hand itself turns once in twenty-four hours, which is described by the 24-hour scale.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">À distinguer de l'indication jour/nuit, qui dit seulement s'il fait jour ou nuit, sans graduation des heures ; de l'aiguille d'un second fuseau horaire, qui se règle indépendamment de l'heure principale ; et de la montre dont l'aiguille des heures fait elle-même un tour en vingt-quatre heures, qui se décrit par l'échelle de 24 heures.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/24-hour-hand"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/subdial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-scale">
+    <skos:prefLabel xml:lang="en">24-hour scale</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échelle de 24 heures</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/24-hour-indicator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-night-indicator">
+    <skos:prefLabel xml:lang="en">Day-night indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication jour/nuit</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/24-hour-indicator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-hand">
+    <skos:prefLabel xml:lang="en">24-hour hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille des 24 heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-measurement-and-display-complications">
+    <skos:prefLabel xml:lang="en">Complications measuring and displaying time</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications de mesure et d'affichage du temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

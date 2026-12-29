@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:setting-wheel skos:prefLabel "Setting wheel"@en,
+        "Renvoi"@fr ;
+    skos:related wav:minute-wheel .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:minute-wheel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2223",
+        "Berner, éd. FH, entrée 2228",
+        "Berner, éd. FH, entrée 2284",
+        "Berner, éd. FH, entrée 2575" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2223&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2228&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2284&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2284&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2575&lang=fr> ;
+    iso-thes:broaderPartitive wav:motion-works ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "roue et pignon de minuterie"@fr ;
+    skos:definition "The wheel of the motion works, riveted to its pinion: driven by the cannon pinion, it drives in turn the hour wheel, and it is the wheel the setting wheel turns when the hands are set."@en,
+        "Roue de la minuterie, rivée sur son pignon : entraînée par la chaussée, elle entraîne à son tour la roue des heures, et c'est elle que le renvoi fait tourner à la mise à l'heure."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Minute wheel"@en,
+        "Roue de minuterie"@fr ;
+    skos:scopeNote "Not to be confused with the French « roue des minutes »: the Berner dictionary gives that name to the centre wheel (entries 1723, 2284 and 2991), and its English version calls the centre wheel 'minute wheel' in entry 2284. Here « roue de minuterie » and 'minute wheel' name the wheel of the motion works."@en,
+        "À ne pas confondre avec la « roue des minutes » : le Berner donne ce nom à la roue de centre (entrées 1723, 2284 et 2991), et sa version anglaise appelle « minute wheel » la roue de centre à l'entrée 2284. Ici, « roue de minuterie » et « minute wheel » désignent la roue du rouage de minuterie."@fr .
+
+wav:motion-works skos:prefLabel "Motion works"@en,
+        "Minuterie (rouage)"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

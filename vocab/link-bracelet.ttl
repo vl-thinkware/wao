@@ -1,0 +1,79 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:beads-of-rice-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Beads-of-rice bracelet"@en,
+        "Bracelet grains de riz"@fr .
+
+wav:exclusive-band-makes skos:member wav:link-bracelet ;
+    skos:prefLabel "Make of the band: links, mesh or bangle"@en,
+        "Façon de la bande : à maillons, à maille ou jonc"@fr .
+
+wav:exclusive-links-bangle-strap-pieces skos:member wav:link-bracelet ;
+    skos:prefLabel "Links, bangle, two-piece strap or one-piece strap: each excludes the others"@en,
+        "À maillons, jonc, en deux pièces ou d'une seule pièce : chacun exclut les autres"@fr .
+
+wav:expanding-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Expanding bracelet"@en,
+        "Bracelet extensible"@fr .
+
+wav:five-piece-link-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Five-link bracelet"@en,
+        "Bracelet à cinq rangs"@fr .
+
+wav:folded-link-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Folded-link bracelet"@en,
+        "Bracelet à maillons pliés"@fr .
+
+wav:h-link-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "H-link bracelet"@en,
+        "Bracelet à maillons en H"@fr .
+
+wav:ladder-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Ladder bracelet"@en,
+        "Bracelet échelle"@fr .
+
+wav:riveted-link-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Riveted bracelet"@en,
+        "Bracelet riveté"@fr .
+
+wav:solid-link-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Solid-link bracelet"@en,
+        "Bracelet à maillons pleins"@fr .
+
+wav:three-piece-link-bracelet skos:broader wav:link-bracelet ;
+    skos:prefLabel "Three-link bracelet"@en,
+        "Bracelet à trois rangs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-types skos:hasTopConcept wav:link-bracelet ;
+    skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr .
+
+wav:link-bracelet a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2065",
+        "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2065&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr>,
+        <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/>,
+        <https://www.chanel.com/us/watches/the-j12-watch/>,
+        <https://www.fratellowatches.com/hands-on-with-three-striking-rado-anatom-models-with-high-tech-ceramic-bracelets/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Bracelet made of links jointed together, in metal or in another rigid material such as ceramic."@en,
+        "Bracelet fait de maillons articulés entre eux, en métal ou dans une autre matière rigide, comme la céramique."@fr ;
+    skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Link bracelet"@en,
+        "Bracelet à maillons"@fr ;
+    skos:topConceptOf wav:bracelet-types .
+

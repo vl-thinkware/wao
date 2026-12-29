@@ -1,0 +1,255 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:origin-and-lume-markings",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:circled-t-marking"
+        },
+        {
+          "@id": "wav:swiss-made-marking"
+        },
+        {
+          "@id": "wav:swiss-marking"
+        },
+        {
+          "@id": "wav:t-25-marking"
+        },
+        {
+          "@id": "wav:t-swiss-made-t-marking"
+        },
+        {
+          "@id": "wav:t-swiss-t-marking"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Origin and luminous-material markings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquages d'origine et de luminescence"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Inscriptions and signs on the dial that state the origin of the watch or the nature of its luminous material. A value names what is marked (the text, the sign), not its typography, its ink or its place on the dial. The 'dial marking' property takes its values from this scheme. Cumulative values: several values can be found on the same dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mentions et signes du cadran qui disent l'origine de la montre ou la nature de sa matière luminescente. Une valeur nomme ce qui est marqué (le texte, le signe), non sa typographie, son encre ou sa place sur le cadran. La propriété « marquage du cadran » y prend ses valeurs. Valeurs cumulatives : plusieurs valeurs peuvent se trouver sur un même cadran."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:dialMarking",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "marquage du cadran"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      }
+    },
+    {
+      "@id": "wav:t-swiss-t-marking",
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T SWISS T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T SWISS T »"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      }
+    },
+    {
+      "@id": "wav:circled-t-marking",
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Circled 'T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T » cerclé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      }
+    },
+    {
+      "@id": "wav:t-swiss-made-t-marking",
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T SWISS MADE T' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T SWISS MADE T »"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:t-25-marking",
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'T 25' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « T 25 »"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:swiss-made-marking",
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'SWISS MADE' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « SWISS MADE »"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      }
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:swiss-marking",
+      "skos:inScheme": {
+        "@id": "wav:origin-and-lume-markings"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "'SWISS' marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquage « SWISS »"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:origin-and-lume-markings"
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
+    <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-winding">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1889</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2232</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2889</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2232&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2889&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://lenouveaureveil.com/mouvement-automatiques-remontage-manuel/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/movement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Automatic</skos:altLabel>
+    <skos:altLabel xml:lang="en">Automatic winding mechanism</skos:altLabel>
+    <skos:altLabel xml:lang="en">self-winding</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Automatique</skos:altLabel>
+    <skos:altLabel xml:lang="fr">remontoir automatique</skos:altLabel>
+    <skos:definition xml:lang="en">The device that winds the mainspring from the movements of the wrist: an oscillating weight drives the barrel ratchet through a reduction train. A reverser may make both directions of rotation of the weight wind the spring (bidirectional winding); otherwise only one direction does (unidirectional winding).</skos:definition>
+    <skos:definition xml:lang="fr">Dispositif qui arme le ressort de barillet grâce aux mouvements du poignet : une masse oscillante entraîne le rochet du barillet par un rouage de réduction. Un inverseur peut faire servir les deux sens de rotation de la masse (remontage bidirectionnel) ; sinon un seul sens arme le ressort (remontage unidirectionnel).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+    <skos:prefLabel xml:lang="en">Automatic winding</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontage automatique</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Two readings of one concept. As a value of the 'winding system' property ('Winding systems' scheme), it states that the mainspring of a calibre is wound by the movements of the wearer; the labels « Automatique » and 'Automatic' name this reading. As a part in the 'Watch parts' thesaurus, it is the device itself, which the Berner dictionary calls 'automatic winding mechanism' (entry 2889), of which the oscillating weight and the reverser are parts and to which the 'winding system' and 'winding direction' properties refer. The two readings go together: a calibre that carries the value has the device. A borderline case: in an automatic quartz movement the oscillating weight serves to produce current through a generator; that is not automatic winding in the sense of the value, and the energy source of such a calibre states the generator.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Deux lectures d'un même concept. Valeur de la propriété « remontage » (schéma « Remontages ») : elle dit d'un calibre que son ressort de barillet s'arme par les mouvements du porteur ; les libellés « Automatique » et « Automatic » nomment cette lecture. Pièce du thésaurus « Composants de la montre » : le dispositif lui-même, que le Berner appelle « remontoir automatique » (entrée 2889), dont la masse oscillante et l'inverseur sont des parties et sur lequel portent les propriétés « remontage » et « sens du remontage ». Les deux lectures vont ensemble : un calibre qui porte la valeur comporte le dispositif. Cas limite : dans un mouvement automatique à quartz, la masse oscillante sert à produire du courant par une génératrice ; ce n'est pas un remontage automatique au sens de la valeur, et la source d'énergie de ce calibre dit la génératrice.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#windingDirection">
+    <rdfs:label xml:lang="en">winding direction</rdfs:label>
+    <rdfs:label xml:lang="fr">sens du remontage</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-module">
+    <skos:prefLabel xml:lang="en">Automatic winding module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module automatique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#windingSystem">
+    <rdfs:label xml:lang="en">winding system</rdfs:label>
+    <rdfs:label xml:lang="fr">remontage</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-systems">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+    <skos:prefLabel xml:lang="en">Winding systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Remontages</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reverser">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+    <skos:prefLabel xml:lang="en">Reverser</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Inverseur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-movement">
+    <skos:prefLabel xml:lang="en">Automatic movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rotor">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+    <skos:prefLabel xml:lang="en">Oscillating weight</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Masse oscillante</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/click">
+    <skos:prefLabel xml:lang="en">Click</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cliquet</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/winding-directions">
+    <skos:prefLabel xml:lang="en">Winding directions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sens du remontage</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/ratchet-wheel">
+    <skos:prefLabel xml:lang="en">Ratchet wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rochet</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/automatic-winding"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

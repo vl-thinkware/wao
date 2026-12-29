@@ -1,0 +1,545 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:colour-schemes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Colour schemes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Combinaisons de couleurs"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:applique",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Applique"
+        },
+        {
+          "@language": "fr",
+          "@value": "Applique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:subdial",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sub-dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran auxiliaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:origin-and-lume-markings",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Origin and luminous-material markings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Marquages d'origine et de luminescence"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:applicationMode",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "application mode"
+        },
+        {
+          "@language": "fr",
+          "@value": "mode d'application"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wao:dialFinish",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "finition du cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:printedText",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "printed text"
+        },
+        {
+          "@language": "fr",
+          "@value": "texte imprimé"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:dialMarking",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial marking"
+        },
+        {
+          "@language": "fr",
+          "@value": "marquage du cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:dial-plate",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial plate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Plaque de cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:dial-profiles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils de cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:dial-logo",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Logo"
+        },
+        {
+          "@language": "fr",
+          "@value": "Logo"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lume-plot",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lume plot"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pastille luminescente"
+        }
+      ]
+    },
+    {
+      "@id": "wao:dialColour",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial colour"
+        },
+        {
+          "@language": "fr",
+          "@value": "couleur du cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:dialTreatment",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial treatment"
+        },
+        {
+          "@language": "fr",
+          "@value": "traitement du cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:solar-cell",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Solar cell"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cellule solaire"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:dialStyle",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial style"
+        },
+        {
+          "@language": "fr",
+          "@value": "style de cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:aperture",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aperture"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guichet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:printing-processes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Printing processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés d'impression"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:printingProcess",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "printing process"
+        },
+        {
+          "@language": "fr",
+          "@value": "procédé d'impression"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:scales-and-graduations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales and graduations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduations et échelles"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:hour-markers",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:dial"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour markers and numerals"
+        },
+        {
+          "@language": "fr",
+          "@value": "Index et chiffres"
+        }
+      ]
+    },
+    {
+      "@id": "wav:application-modes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Application modes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Modes d'application"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:dialDecoration",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial decoration"
+        },
+        {
+          "@language": "fr",
+          "@value": "décor du cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:printColour",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "print colour"
+        },
+        {
+          "@language": "fr",
+          "@value": "couleur des impressions"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wav:dial-styles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:dialProfile",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial profile"
+        },
+        {
+          "@language": "fr",
+          "@value": "profil du cadran"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:dial",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 511",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=511&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:external-parts"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Plate between the movement and the hands, bearing what serves to read the time (numerals, markers, scales) and, often, the indications of additional functions. Its shape, material and finish vary widely."
+        },
+        {
+          "@language": "fr",
+          "@value": "Plaque située entre le mouvement et les aiguilles, qui porte ce qui sert à lire l'heure (chiffres, index, graduations) et, souvent, les indications de fonctions additionnelles. Sa forme, sa matière et son décor varient beaucoup."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:colourScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "colour scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "combinaison de couleurs"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:balanceMaterial rdfs:label "balance material"@en,
+        "matière du balancier"@fr ;
+    wao:aboutPart wav:balance .
+
+wao:balanceType rdfs:label "balance type"@en,
+        "type de balancier"@fr ;
+    wao:aboutPart wav:balance .
+
+wav:balance-types skos:prefLabel "Balance types"@en,
+        "Types de balancier"@fr ;
+    wao:aboutPart wav:balance .
+
+wav:shock-absorber skos:prefLabel "Shock absorber"@en,
+        "Amortisseur"@fr ;
+    skos:related wav:balance .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:balance-spring-oscillator skos:prefLabel "Balance and balance spring"@en,
+        "Balancier-spiral"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:balance a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 298" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr>,
+        <https://horopedia.org/watch-movement/>,
+        <https://www.vintagewatchstraps.com/watchmovement.php> ;
+    iso-thes:broaderPartitive wav:balance-spring-oscillator ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "balance wheel"@en ;
+    skos:definition "An inertia wheel, with a rim and two to four arms, that the balance spring makes oscillate about its staff; the rim may carry screws or weights, which are used to adjust its inertia."@en,
+        "Roue d'inertie, à serge et à bras (deux à quatre), que le spiral fait osciller autour de son axe ; la serge peut porter des vis ou des masselottes, qui servent à en ajuster l'inertie."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Balance"@en,
+        "Balancier"@fr .
+

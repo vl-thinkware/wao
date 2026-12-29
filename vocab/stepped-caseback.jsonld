@@ -1,0 +1,159 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:stepped-caseback",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 397",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/2021-omega-speedmaster-moonwatch-professional-master-chronometer-3861-review-price/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2021/01/omega-speedmaster-moonwatch-master-chronometer-3861.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "double-bevel caseback"
+        },
+        {
+          "@language": "en",
+          "@value": "double-step caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "fond à double biseau"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:bevelled-caseback"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Back whose edge steps down to the middle through stepped bevels."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond dont le bord descend vers la carrure par des biseaux en escalier."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Omega Speedmaster Moonwatch Professional of 2021 (calibre 3861), whose caseback Monochrome calls 'double-step', in line with that of the ST 105.012, where earlier generations had a single step."
+        },
+        {
+          "@language": "fr",
+          "@value": "Omega Speedmaster Moonwatch Professional de 2021 (calibre 3861), dont Monochrome dit le fond « double-step », dans la ligne de celui de la ST 105.012, quand les générations précédentes n'avaient qu'un gradin."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:caseback-profiles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stepped caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à biseaux en escalier"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The so-called 'double-bevel' caseback, whose edge steps down in two successive bevels, is one form of it; it is the opposite of the single-bevel caseback."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le fond dit « à double biseau », dont le bord descend par deux biseaux successifs, en est une forme ; il s'oppose au fond à simple biseau."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:caseback-profiles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils du fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bevelled-caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bevelled caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à biseau"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:exclusive-caseback-edges",
+      "skos:member": {
+        "@id": "wav:stepped-caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Edge of the caseback: single bevel or stepped bevels"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bord du fond : simple biseau ou biseaux en escalier"
+        }
+      ]
+    }
+  ]
+}

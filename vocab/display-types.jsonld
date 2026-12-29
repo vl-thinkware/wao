@@ -1,0 +1,305 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:led-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "LED display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à LED"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hybrid-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hybrid analogue-digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage hybride"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:display-types"
+      }
+    },
+    {
+      "@id": "wav:lcd-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Liquid-crystal display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à cristaux liquides"
+        }
+      ]
+    },
+    {
+      "@id": "wav:analogue-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Analogue display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage analogique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:display-types"
+      }
+    },
+    {
+      "@id": "wav:oled-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "OLED display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage OLED"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tactile-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tactile display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à lecture tactile"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:display-types"
+      }
+    },
+    {
+      "@id": "wav:watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:mechanical-digital-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique mécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wao:displayType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "display type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type d'affichage"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:display-types"
+      }
+    },
+    {
+      "@id": "wav:roller-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roller display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage à rouleau"
+        }
+      ]
+    },
+    {
+      "@id": "wav:digital-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Digital display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage numérique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:display-types"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:linear-display",
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Linear display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage linéaire"
+        }
+      ]
+    },
+    {
+      "@id": "wav:display-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:analogue-display"
+        },
+        {
+          "@id": "wav:digital-display"
+        },
+        {
+          "@id": "wav:hybrid-display"
+        },
+        {
+          "@id": "wav:tactile-display"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Display types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'affichage"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies watches by the way the time is read: analogue display, by a pointer moving over a scale, usually hands; digital, by figures, mechanical or electronic (liquid crystal, LED, OLED); hybrid, which combines the two; tactile. A watch made to be read by touch, even with hands like the watch for the blind, is classed under 'Tactile display', not under 'Analogue display': the value states the reading device, and the use 'Use by blind people' states for whom the watch is intended. Of the displays that the Berner dictionary lists with the complications, two have a value here: the roller display, a kind of mechanical digital display, and the linear display, a kind of analogue display; the tape and fluid displays have none. A particular way of advancing the indication (jumping hour, retrograde display) is a complication, not a display type. The 'display type' property takes its values from this scheme. Alternative value: only one per type of watch or per calibre, the most specific; a display that combines hands and figures has its own value."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les montres selon la manière dont l'heure se lit : affichage analogique, par un repère mobile sur une échelle, en général des aiguilles ; numérique, par des chiffres, mécanique ou électronique (cristaux liquides, LED, OLED) ; hybride, qui réunit les deux ; à lecture tactile. Une montre faite pour être lue au toucher, eût-elle des aiguilles comme la montre pour aveugle, se range sous « Affichage à lecture tactile », non sous « Affichage analogique » : la valeur dit le dispositif de lecture, et l'usage « Usage par les personnes aveugles » dit à qui la montre est destinée. Parmi les affichages que le Berner cite avec les complications, deux ont une valeur ici : l'affichage à rouleau, sorte d'affichage numérique mécanique, et l'affichage linéaire, sorte d'affichage analogique ; l'affichage à ruban et l'affichage fluidique n'en ont pas. Une manière particulière de faire avancer l'indication (heure sautante, affichage rétrograde) est une complication, non un type d'affichage. La propriété « type d'affichage » y prend ses valeurs. Valeur alternative : une seule par type de montre ou par calibre, la plus précise ; l'affichage qui réunit aiguilles et chiffres a sa propre valeur."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:watch"
+      }
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:scales-and-graduations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales and graduations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Graduations et échelles"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:disc"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:jumping-hour",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Jumping hour"
+        },
+        {
+          "@language": "fr",
+          "@value": "Heure sautante"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:disc"
+      }
+    },
+    {
+      "@id": "wav:sky-chart",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Star chart"
+        },
+        {
+          "@language": "fr",
+          "@value": "Voûte céleste"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:disc"
+      }
+    },
+    {
+      "@id": "wav:24-hour-disc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:disc"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:disc",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1172",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=fr"
+        },
+        {
+          "@id": "https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/disc"
+        },
+        {
+          "@id": "https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/disque"
+        },
+        {
+          "@id": "https://www.patek.com/en/glossary"
+        },
+        {
+          "@id": "https://www.patek.com/fr/glossaire"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "disk"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Round, flat, thin part, solid or ring-shaped, that turns under the dial or at its surface and carries an indication, read through an aperture or against a fixed mark or scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce ronde, plate et mince, pleine ou en anneau, qui tourne sous le cadran ou à sa surface et porte une indication ; celle-ci se lit à travers un guichet, ou en regard d'un repère ou d'une graduation fixes."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Generic term for the discs named after their function: date disc, day disc, month disc, moon-phase disc, 24-hour disc, city disc. The term also covers a disc with no name of its own: that of the day-night indicator, that of a tide indicator, that carrying the starry sky of a star chart. Does not cover tool discs (polishing disc, dividing plate), which the Berner dictionary places under the same headword."
+        },
+        {
+          "@language": "fr",
+          "@value": "Générique des disques nommés par leur fonction : disque des quantièmes, disque des jours, disque des mois, disque de phase de lune, disque des 24 heures, disque des villes. Le terme couvre aussi un disque qui n'a pas de nom propre : celui de l'indication jour/nuit, celui d'un indicateur de marées, celui qui porte le ciel étoilé d'une voûte céleste. Ne couvre pas les disques d'outillage (disque à polir, disque diviseur), que le Berner range sous la même vedette."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:day-disc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:disc"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des jours"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tide-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tide indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur de marées"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:disc"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:city-disc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:disc"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "City disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des villes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:aperture",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aperture"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guichet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:disc"
+      }
+    },
+    {
+      "@id": "wav:date-disc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:disc"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des quantièmes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:moon-phase-disc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:disc"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moon-phase disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque de phase de lune"
+        }
+      ]
+    },
+    {
+      "@id": "wav:month-disc",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:disc"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des mois"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-night-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day-night indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication jour/nuit"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:disc"
+      }
+    }
+  ]
+}

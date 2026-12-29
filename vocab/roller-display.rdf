@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-digital-display">
+    <skos:prefLabel xml:lang="en">Mechanical digital display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage numérique mécanique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/roller-display">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/mechanical-digital-display"/>
+    <skos:definition xml:lang="en">A mechanical digital display whose numerals are carried on the circumference of rollers, cylinders that turn on their axis and are read on their side.</skos:definition>
+    <skos:definition xml:lang="fr">Affichage numérique mécanique dont les chiffres sont portés par le pourtour de rouleaux, des cylindres qui tournent sur leur axe et dont on lit le flanc.</skos:definition>
+    <skos:example xml:lang="en">Cabestan Winch Tourbillon, whose hours, minutes and seconds are read on rollers; Rebellion Weap-One; Hysek Colossal (WorldTempus).</skos:example>
+    <skos:example xml:lang="fr">Cabestan Winch Tourbillon, dont les heures, les minutes et les secondes se lisent sur des rouleaux ; Rebellion Weap-One ; Hysek Colossal (WorldTempus).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Roller display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage à rouleau</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/display-types">
+    <skos:prefLabel xml:lang="en">Display types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'affichage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+</rdf:RDF>

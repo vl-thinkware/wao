@@ -1,0 +1,171 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:asthmometer-scale",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Asthmometer scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle asthmométrique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:pulsometer-scale"
+      }
+    },
+    {
+      "@id": "wav:scales",
+      "skos:hasTopConcept": {
+        "@id": "wav:pulsometer-scale"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pulsometer-scale",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 768",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        },
+        {
+          "@id": "https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "pulsometer"
+        },
+        {
+          "@language": "en",
+          "@value": "pulsometric scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "pulsomètre"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Scale that gives the pulse in beats per minute: with the chronograph running, one counts the number of beats for which the scale is calculated, its base, and reads the rate against the stopped hand."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle qui donne le pouls en pulsations par minute : chronographe lancé, on compte le nombre de battements pour lequel l'échelle est calculée, sa base, et on lit la fréquence en regard de l'aiguille arrêtée."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Pulsometer bezel offered as an option on the Omega Speedmaster CK 2998-2 and ST 105.003-65."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette pulsométrique proposée en option sur les Omega Speedmaster CK 2998-2 et ST 105.003-65."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pulsometer scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle pulsométrique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:asthmometer-scale"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The number of pulsations to count, stated on the scale, is its base: 10, 15, 20 or 30 according to the Berner dictionary, most often 15 or 30. It is given by 'scale base'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le nombre de pulsations à compter, indiqué sur l'échelle, est sa base : 10, 15, 20 ou 30 selon le Berner, le plus souvent 15 ou 30. Il se dit par « base de l'échelle »."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:scales"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:medical-use",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Medical care"
+        },
+        {
+          "@language": "fr",
+          "@value": "Soins médicaux"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:pulsometer-scale"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

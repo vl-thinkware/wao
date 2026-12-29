@@ -1,0 +1,137 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:tri-synchro-regulator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tri-synchro regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Régulateur Tri-synchro"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:integrated-circuit"
+      }
+    },
+    {
+      "@id": "wav:distributing-organ",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Power distribution organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe distributeur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:integrated-circuit",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2414",
+        "Berner, éd. FH, entrée 316",
+        "Berner, éd. FH, entrée 686"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2414&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=316&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=686&lang=fr"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:distributing-organ"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "chip"
+        },
+        {
+          "@language": "fr",
+          "@value": "puce"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A miniaturised electronic circuit on a silicon chip that, in a quartz watch, keeps the resonator oscillating, divides its frequency and sends the pulses to the motor; it is the power distribution organ of electronic watches."
+        },
+        {
+          "@language": "fr",
+          "@value": "Circuit électronique miniaturisé sur une plaquette de silicium qui, dans une montre à quartz, entretient le résonateur, divise sa fréquence et envoie les impulsions au moteur ; c'est l'organe distributeur des montres électroniques."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Integrated circuit"
+        },
+        {
+          "@language": "fr",
+          "@value": "Circuit intégré"
+        }
+      ],
+      "vs:term_status": "testing"
+    }
+  ]
+}

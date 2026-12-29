@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-link-row-counts skos:member wav:three-piece-link-bracelet ;
+    skos:prefLabel "Number of links per row: three or five"@en,
+        "Nombre de maillons par rang : trois ou cinq"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bracelet-types skos:prefLabel "Bracelet and strap constructions"@en,
+        "Constructions de bracelet"@fr .
+
+wav:link-bracelet skos:prefLabel "Link bracelet"@en,
+        "Bracelet à maillons"@fr .
+
+wav:three-piece-link-bracelet a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/septmontres-atouts-exprimer-originalite-gregorypons-businessmontres-jacquespons-eberhard-ferragamo-oris-ressence-speakemarin-venezianico-zenith>,
+        <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/>,
+        <https://passion-horlogere.com/baume-mercier-clifton-club/>,
+        <https://revolutionwatch.com/were-all-one-the-integrated-bracelet-sports-watch-story/>,
+        <https://teddybaldassarre.com/blogs/watches/watch-bracelet-types>,
+        <https://www.bobswatches.com/rolex-blog/watch-101/rolex-bracelets-official-guide.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "three-piece link bracelet"@en ;
+    skos:broader wav:link-bracelet ;
+    skos:definition "Link bracelet in which each row has three pieces, a centre link between two outer links."@en,
+        "Bracelet à maillons dont chaque rangée compte trois éléments, un maillon central entre deux maillons latéraux."@fr ;
+    skos:inScheme wav:bracelet-types ;
+    skos:prefLabel "Three-link bracelet"@en,
+        "Bracelet à trois rangs"@fr .
+

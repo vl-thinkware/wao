@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/primary-cell">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 14</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2578</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 328</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=14&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=14&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2578&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2578&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=328&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=328&amp;lang=fr"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">button battery</skos:altLabel>
+    <skos:altLabel xml:lang="en">cell</skos:altLabel>
+    <skos:altLabel xml:lang="en">primary battery</skos:altLabel>
+    <skos:altLabel xml:lang="fr">batterie primaire</skos:altLabel>
+    <skos:altLabel xml:lang="fr">pile bouton</skos:altLabel>
+    <skos:altLabel xml:lang="fr">pile primaire</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/battery"/>
+    <skos:definition xml:lang="en">The non-rechargeable electrical power source of an electric or electronic watch: its current comes from a chemical reaction, and it is replaced once exhausted; in a wristwatch it is most often a silver-oxide or lithium button battery.</skos:definition>
+    <skos:definition xml:lang="fr">Source d'énergie électrique non rechargeable d'une montre électrique ou électronique : son courant naît d'une réaction chimique, et on la remplace une fois épuisée ; dans une montre-bracelet, c'est le plus souvent une pile bouton à l'oxyde d'argent ou au lithium.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Primary cell</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">For the Berner dictionary a cell cannot, by definition, be recharged, and to speak of a rechargeable cell is a misuse of words: what is recharged is an accumulator. Everyday usage nevertheless says 'pile' in French, like 'battery' in English, of either: in that usage the word names a 'Battery or accumulator', not a primary cell in the sense of this concept. The Berner dictionary gives 'cell' as the English headword.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Pour le Berner, la pile n'est pas rechargeable par définition, et « pile rechargeable » est un abus de langage : ce que l'on recharge est un accumulateur. L'usage courant dit pourtant « pile », comme l'anglais « battery », de l'une comme de l'autre : dans cet usage, le mot nomme une « Pile ou accumulateur », non une pile au sens de ce concept. L'anglais du Berner donne « cell » en vedette.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/battery">
+    <skos:prefLabel xml:lang="en">Battery or accumulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pile ou accumulateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/energy-sources">
+    <skos:prefLabel xml:lang="en">Energy sources</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sources d'énergie</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

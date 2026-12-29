@@ -1,0 +1,97 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:handStyle rdfs:label "hand style"@en,
+        "style d'aiguilles"@fr ;
+    wao:aboutPart wav:hand .
+
+wav:24-hour-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "24-hour hand"@en,
+        "Aiguille des 24 heures"@fr .
+
+wav:alarm-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Alarm hand"@en,
+        "Aiguille de sonnerie"@fr .
+
+wav:centre-seconds-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Centre seconds hand"@en,
+        "Aiguille de seconde au centre"@fr .
+
+wav:chronograph-counter-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Chronograph counter hand"@en,
+        "Aiguille de compteur"@fr .
+
+wav:chronograph-seconds-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Chronograph seconds hand"@en,
+        "Aiguille de seconde de chronographe"@fr .
+
+wav:date-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Date hand"@en,
+        "Aiguille de quantième"@fr .
+
+wav:hand-styles skos:prefLabel "Hand styles"@en,
+        "Styles d'aiguilles"@fr ;
+    wao:aboutPart wav:hand .
+
+wav:hour-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Hour hand"@en,
+        "Aiguille des heures"@fr .
+
+wav:minute-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Minute hand"@en,
+        "Aiguille des minutes"@fr .
+
+wav:power-reserve-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Power reserve hand"@en,
+        "Aiguille de réserve de marche"@fr .
+
+wav:retrograde-display skos:prefLabel "Retrograde display"@en,
+        "Affichage rétrograde"@fr ;
+    wao:aboutPart wav:hand .
+
+wav:second-time-zone-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Second time zone hand"@en,
+        "Aiguille de second fuseau"@fr .
+
+wav:small-seconds-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Small seconds hand"@en,
+        "Aiguille de petite seconde"@fr .
+
+wav:split-seconds-hand iso-thes:broaderGeneric wav:hand ;
+    skos:prefLabel "Split-seconds hand"@en,
+        "Aiguille de rattrapante"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:external-parts skos:prefLabel "External parts"@en,
+        "Habillage"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:hand a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 55" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=55&lang=fr> ;
+    iso-thes:broaderPartitive wav:external-parts ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Thin metal pointer turning above the dial, whose tip points on a scale to the hour, minutes, seconds or another indication; hands come in a wide variety of shapes and colours."@en,
+        "Fine pièce de métal qui tourne au-dessus du cadran et dont la pointe désigne sur une graduation l'heure, les minutes, les secondes ou une autre indication ; les aiguilles ont des formes et des couleurs très variées."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hand"@en,
+        "Aiguille"@fr .
+

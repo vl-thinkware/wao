@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-red">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Red</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rouge</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colours">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-black"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-blue"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-brown"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-cream"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-gold"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-green"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-grey"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-orange"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-red"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-salmon"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-silver"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-white"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-yellow"/>
+    <skos:prefLabel xml:lang="en">Colours</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couleurs</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies single colours by their usual name in watchmaking: black, white, blue, silver, champagne, salmon… Three properties take their values from this scheme: 'colour', for the main or background colour of a part (alternative value: only one per part), its shortcut 'dial colour', for the dial of a watch, and 'print colour', for that of printed markers, text and scales (cumulative values). A named combination (panda, black and gold) belongs to the 'Colour schemes' scheme. The scheme names the colour of a part as it is produced; a shade acquired with age (tropical brown, yellowed white) is a fact about an individual watch, not a colour of the type.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les couleurs simples par leur nom usuel en horlogerie : noir, blanc, bleu, argent, champagne, saumon… Trois propriétés y prennent leurs valeurs : « couleur », pour la couleur principale ou la couleur de fond d'une pièce (valeur alternative : une seule par pièce), son raccourci « couleur du cadran », pour le cadran d'une montre, et « couleur des impressions », pour celle des index, des textes et des échelles imprimés (valeurs cumulatives). Une combinaison nommée (panda, noir et or) relève du schéma « Combinaisons de couleurs ». Le schéma nomme la couleur d'une pièce telle qu'elle est produite ; une teinte acquise avec l'âge (brun tropical, blanc jauni) est un fait sur un exemplaire, non une couleur du type.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-grey">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Grey</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gris</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-brown">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Brown</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Brun</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-blue">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Blue</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bleu</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-white">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">White</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Blanc</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-gold">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Gold (colour)</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or (couleur)</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#colour">
+    <rdfs:label xml:lang="en">colour</rdfs:label>
+    <rdfs:label xml:lang="fr">couleur</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-orange">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Orange</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Orange</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-green">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Green</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Vert</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#dialColour">
+    <rdfs:label xml:lang="en">dial colour</rdfs:label>
+    <rdfs:label xml:lang="fr">couleur du cadran</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-black">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Black</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Noir</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-yellow">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Yellow</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Jaune</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-slate">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Slate grey</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gris ardoise</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-salmon">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Salmon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Saumon</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-silver">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Silver (colour)</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Argent (couleur)</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#printColour">
+    <rdfs:label xml:lang="en">print colour</rdfs:label>
+    <rdfs:label xml:lang="fr">couleur des impressions</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-champagne">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Champagne</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Champagne</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-cream">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Cream</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Crème</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

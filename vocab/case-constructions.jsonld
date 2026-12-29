@@ -1,0 +1,187 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:three-piece-case",
+      "skos:inScheme": {
+        "@id": "wav:case-constructions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Three-piece case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte trois pièces"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-constructions"
+      }
+    },
+    {
+      "@id": "wao:caseConstruction",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "case construction"
+        },
+        {
+          "@language": "fr",
+          "@value": "construction de la boîte"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:case-constructions"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:two-piece-case",
+      "skos:inScheme": {
+        "@id": "wav:case-constructions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Two-piece case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte deux pièces"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-constructions"
+      }
+    },
+    {
+      "@id": "wav:monocoque-case",
+      "skos:inScheme": {
+        "@id": "wav:case-constructions"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Monocoque case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte monocoque"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:case-constructions"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-constructions",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:monocoque-case"
+        },
+        {
+          "@id": "wav:three-piece-case"
+        },
+        {
+          "@id": "wav:two-piece-case"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case constructions"
+        },
+        {
+          "@language": "fr",
+          "@value": "Constructions de boîte"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies cases by the number and assembly of their main parts (middle, bezel, back): monocoque, two-piece, three-piece. The criterion is which parts are made in one. The 'case construction' property takes its values from this scheme. Alternative value: only one per case."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les boîtes selon le nombre et l'assemblage de leurs pièces principales (carrure, lunette, fond) : monocoque, deux pièces, trois pièces. Le critère est de savoir quelles pièces font corps. La propriété « construction de la boîte » y prend ses valeurs. Valeur alternative : une seule par boîte."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:case"
+      }
+    }
+  ]
+}

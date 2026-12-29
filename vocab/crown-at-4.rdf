@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-at-4">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/seiko-skx007-vs-citizen-ny0040/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Crown at about four o'clock. It may be the only crown of the watch; on a two-crown watch it is usually the one for the movement, the other, at two, working the inner bezel.</skos:definition>
+    <skos:definition xml:lang="fr">Couronne placée vers 4 h. Ce peut être la seule couronne de la montre ; sur une montre à deux couronnes, c'est en général celle du mouvement, l'autre, à 2 h, commandant la lunette intérieure.</skos:definition>
+    <skos:example xml:lang="en">Seiko SKX007, whose single crown sits at 4 o'clock (Fratello).</skos:example>
+    <skos:example xml:lang="fr">Seiko SKX007, dont l'unique couronne est à 4 h (Fratello).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-positions"/>
+    <skos:prefLabel xml:lang="en">Crown at 4 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Couronne à 4 h</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-positions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-positions">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/crown-at-4"/>
+    <skos:prefLabel xml:lang="en">Crown positions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Positions de la couronne</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

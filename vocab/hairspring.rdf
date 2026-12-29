@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2593</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3140</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3459</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2593&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3140&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3459&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/balance-spring-oscillator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">hairspring</skos:altLabel>
+    <skos:altLabel xml:lang="fr">ressort-spiral</skos:altLabel>
+    <skos:definition xml:lang="en">A very fine spring wound as a spiral (most often flat, sometimes as a helix or a sphere), whose inner end is held on the balance staff by the collet and whose outer end is held on the cock by the stud; it is the elastic return that, with the balance, sets the rate.</skos:definition>
+    <skos:definition xml:lang="fr">Ressort très fin, enroulé en spirale (à plat le plus souvent, parfois en hélice ou en sphère), dont le bout intérieur tient à l'axe du balancier par la virole et le bout extérieur au coq par le piton ; c'est le rappel élastique qui, avec le balancier, fixe la marche.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stud">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/hairspring"/>
+    <skos:prefLabel xml:lang="en">Stud</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Piton</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-spring-oscillator">
+    <skos:prefLabel xml:lang="en">Balance and balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier-spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-types">
+    <skos:prefLabel xml:lang="en">Balance spring types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de spiral</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hairspring"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#hairspringType">
+    <rdfs:label xml:lang="en">balance spring type</rdfs:label>
+    <rdfs:label xml:lang="fr">type de spiral</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hairspring"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#hairspringMaterial">
+    <rdfs:label xml:lang="en">balance spring material</rdfs:label>
+    <rdfs:label xml:lang="fr">matière du spiral</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hairspring"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/collet">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/hairspring"/>
+    <skos:prefLabel xml:lang="en">Collet</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Virole</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

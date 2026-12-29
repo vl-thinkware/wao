@@ -1,0 +1,150 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:nivachron",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://lenouveaureveil.com/rado-anatom-montres-colorees/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-technical-perspective-the-latest-evolution-of-the-iconic-valjoux-7750-chronograph-by-tissot/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2018/08/swatch-group-and-audemars-piguet-develop-non-magnetic-balance-spring-alloy.html"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:hairspring-alloys"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A named kind of titanium-based balance-spring alloy, very little affected by magnetic fields."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sorte nommée d'alliage pour spiral à base de titane, très peu sensible aux champs magnétiques."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Announced in 2018 by the Swatch Group, which developed it with Audemars Piguet; its makers claim a sensitivity to magnetism reduced by a factor of 10 to 20. According to Watches by SJX, which reports these facts, the registrations of the name found in 2018 were in the names of Nivarox-FAR and the Swatch Group."
+        },
+        {
+          "@language": "fr",
+          "@value": "Annoncé en 2018 par le Swatch Group, qui l'a développé avec Audemars Piguet ; ses auteurs annoncent une sensibilité au magnétisme réduite d'un facteur 10 à 20. Selon Watches by SJX, qui rapporte ces faits, les enregistrements du nom trouvés en 2018 étaient au nom de Nivarox-FAR et du Swatch Group."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivachron"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivachron"
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Nivachron",
+      "wao:tradeNameHolder": [
+        "Nivarox-FAR",
+        "Swatch Group"
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hairspring-alloys",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance-spring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour spiral"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    }
+  ]
+}

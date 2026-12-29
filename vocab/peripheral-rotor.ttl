@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:peripheral-rotor a skos:Concept ;
+    dcterms:source <https://fr.worldtempus.com/article/carl-f-bucherer-un-rotor-peripherique-5459.html>,
+        <https://lenouveaureveil.com/rotor-central-micro-rotor-peripherique/>,
+        <https://monochrome-watches.com/technical-perspective-peripheral-rotor-automatic-winding/>,
+        <https://passion-horlogere.com/jaeger-lecoultre-hybris-mechanica-11/>,
+        <https://passion-horlogere.com/perrelet-enrichit-sa-collection-lab-peripheral/>,
+        <https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "masse oscillante périphérique"@fr,
+        "rotor périphérique"@fr ;
+    skos:definition "A ring-shaped or ring-segment weight that swings around the movement instead of over it: the movement stays visible and can be thinner."@en,
+        "Masse en forme d'anneau ou de segment d'anneau qui oscille autour du mouvement au lieu de passer au-dessus : le mouvement reste visible et peut être plus mince."@fr ;
+    skos:historyNote "According to Monochrome, Paul Gosteli filed the patent for it in 1955; Patek Philippe filed its own in 1965 and used it in its calibre 350; Carl F. Bucherer made it in series from the A1000 calibre, introduced in 2009."@en,
+        "Selon Monochrome, Paul Gosteli en a déposé le brevet en 1955 ; Patek Philippe a déposé le sien en 1965 et l'a employé dans son calibre 350 ; Carl F. Bucherer l'a produit en série à partir du calibre A1000, présenté en 2009."@fr ;
+    skos:inScheme wav:rotor-types ;
+    skos:prefLabel "Peripheral rotor"@en,
+        "Masse périphérique"@fr ;
+    skos:topConceptOf wav:rotor-types .
+
+wav:rotor-types skos:hasTopConcept wav:peripheral-rotor ;
+    skos:prefLabel "Rotor types"@en,
+        "Types de masse oscillante"@fr .
+

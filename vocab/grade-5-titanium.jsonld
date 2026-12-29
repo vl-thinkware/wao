@@ -1,0 +1,131 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:titanium",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Titanium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Titane"
+        }
+      ]
+    },
+    {
+      "@id": "wav:grade-5-titanium",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://fratellowatches.com/back-to-basics-watch-case-materials-explained-from-aluminum-to-zirconium-dioxide"
+        },
+        {
+          "@id": "https://horopedia.org/fr/polissage/"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/micromilspec-milgraph-t5-gmt-swiss-made/"
+        },
+        {
+          "@id": "https://lenouveaureveil.com/singer-reimagined-caballero-titanium/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/unusual-materials-used-for-watch-cases-beyond-steel-gold-titanium-the-abcs-of-time"
+        },
+        {
+          "@id": "https://passion-horlogere.com/richard-mille-rm-07-01/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Ti-6Al-4V"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ti-6Al-4V"
+        },
+        {
+          "@language": "fr",
+          "@value": "titane grade 5"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:titanium"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A titanium alloy with 6% aluminium and 4% vanadium (Ti-6Al-4V), the commonest titanium alloy; brighter than grade 2 titanium, which is practically pure and a dull grey, it takes a polish well."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage de titane à 6 % d'aluminium et 4 % de vanadium (Ti-6Al-4V), le plus courant des alliages de titane ; plus brillant que le titane de grade 2, pratiquement pur et d'un gris terne, il prend bien le poli."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Grade 5 titanium"
+        },
+        {
+          "@language": "fr",
+          "@value": "Titane de grade 5"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-interventions skos:member wav:undetermined-intervention ;
+    skos:prefLabel "'Untouched', 'Intervention undetermined' or 'Refinished, restored or modified': each excludes the others"@en,
+        "« Non retravaillé », « Intervention non déterminée » ou « Refait, restauré ou modifié » : chacun exclut les autres"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:intervention-statuses skos:hasTopConcept wav:undetermined-intervention ;
+    skos:prefLabel "Intervention statuses"@en,
+        "Interventions subies"@fr .
+
+wav:undetermined-intervention a skos:Concept ;
+    dcterms:source <https://speedmaster101.com/blog/aq-auction-november-2021/>,
+        <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
+        <https://www.getty.edu/publications/categories-description-works-art/general-guidelines/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:definition "Status of a part fitted to an individual watch: examination and the available sources do not allow one to say whether it has been reworked since it was made."@en,
+        "Statut d'une pièce montée sur un exemplaire : l'examen et les sources disponibles ne permettent pas de dire si elle a été retravaillée depuis sa fabrication."@fr ;
+    skos:editorialNote "The label is composed in both languages, on that of 'Undetermined' among the originality statuses."@en,
+        "Le libellé est composé dans les deux langues, sur celui de « Non déterminé » parmi les statuts d'originalité."@fr ;
+    skos:inScheme wav:intervention-statuses ;
+    skos:prefLabel "Intervention undetermined"@en,
+        "Intervention non déterminée"@fr ;
+    skos:scopeNote "A state-of-knowledge value, like 'Undetermined' among the originality statuses: it says that the question has been asked and remains open, which the absence of a status does not say. An established status replaces it. The specialist press notes that some restorations have become hard, sometimes impossible, to detect."@en,
+        "Valeur d'état des connaissances, comme « Non déterminé » parmi les statuts d'originalité : elle dit que la question a été posée et reste ouverte, ce que l'absence de statut ne dit pas. Un statut établi la remplace. La presse spécialisée relève que certaines restaurations sont devenues difficiles, parfois impossibles, à déceler."@fr ;
+    skos:topConceptOf wav:intervention-statuses .
+

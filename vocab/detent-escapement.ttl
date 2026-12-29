@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:detent iso-thes:broaderPartitive wav:detent-escapement ;
+    skos:prefLabel "Detent"@en,
+        "Détente"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:escapement skos:prefLabel "Escapement"@en,
+        "Échappement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:detent-escapement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1132",
+        "Berner, éd. FH, entrée 1248",
+        "Britten, The Watch & Clock Makers' Handbook, 1896, p. 73 à 76",
+        "Glasgow, Watch and Clock Making, 1885, § 98 et 99, p. 155 à 158",
+        "Saunier, A Treatise on Modern Horology, trad. Tripplin et Rigg, 1887, § 800 à 802, p. 474 à 477",
+        "Saunier, Traité d'horlogerie moderne, 1887, § 800 à 802, p. 474 à 477" ;
+    dcterms:source <https://archive.org/details/in.ernet.dli.2015.220719>,
+        <https://archive.org/details/traitdhorlogeri00saungoog>,
+        <https://archive.org/details/watchandclockma00glasgoog>,
+        <https://archive.org/details/watchclockmaker01britgoog>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1132&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr> ;
+    iso-thes:broaderGeneric wav:escapement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "chronometer escapement"@en ;
+    skos:definition "A detached escapement without a lever, used in precision timekeeping: a detent holds the escape wheel, the balance releases it in passing and receives its impulse directly from the wheel, on every other swing. Accurate but delicate and not self-starting, it was used mainly in marine chronometers."@en,
+        "Échappement libre, sans ancre, propre à la chronométrie : une détente retient la roue, le balancier la dégage au passage et reçoit l'impulsion directement de la roue, une alternance sur deux. Précis mais délicat et incapable de repartir seul après un arrêt, il a surtout équipé les chronomètres de marine."@fr ;
+    skos:inScheme wav:escapements,
+        wav:watch-parts ;
+    skos:prefLabel "Detent escapement"@en,
+        "Échappement à détente"@fr ;
+    skos:topConceptOf wav:escapements .
+
+wav:escapements skos:hasTopConcept wav:detent-escapement ;
+    skos:prefLabel "Escapements"@en,
+        "Échappements"@fr .
+

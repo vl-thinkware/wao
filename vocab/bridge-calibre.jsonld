@@ -1,0 +1,156 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:exclusive-frame-constructions",
+      "skos:member": {
+        "@id": "wav:bridge-calibre"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Construction of the frame: full plate, three-quarter plate or bridges"
+        },
+        {
+          "@language": "fr",
+          "@value": "Construction du bâti : pleine platine, platine trois-quarts ou ponts"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bridge-calibre",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2686",
+        "Berner, éd. FH, entrée 524"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://antique-pocket-watch.com/pocket-watch-movements.html"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2686&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr"
+        },
+        {
+          "@id": "https://goodoldtimes.ca/the-different-types-of-mechanical-movements-and-how-they-work"
+        },
+        {
+          "@id": "https://www.vintagewatchstraps.com/lepine.php"
+        },
+        {
+          "@id": "https://www.vintagewatchstraps.com/movements.php"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "bar calibre"
+        },
+        {
+          "@language": "en",
+          "@value": "bar movement"
+        },
+        {
+          "@language": "en",
+          "@value": "bridge calibre"
+        },
+        {
+          "@language": "en",
+          "@value": "separate bridges"
+        },
+        {
+          "@language": "fr",
+          "@value": "ponts séparés"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A construction in which the wheels of the train are held by separate bridges, in principle one per wheel, fixed to the main plate."
+        },
+        {
+          "@language": "fr",
+          "@value": "Construction où les mobiles du rouage sont tenus par des ponts séparés, en principe un par mobile, fixés sur la platine."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:movement-architectures"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bridge movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre à ponts"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary (entry 524) gives each wheel its own bridge. The value also holds for the common calibre in which a shared train bridge holds several wheels: it is a construction with bridges, as opposed to the full plate and the three-quarter plate."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner (entrée 524) donne à chaque mobile son pont. La valeur vaut aussi pour le calibre courant dont un pont de rouage commun tient plusieurs mobiles : c'est une construction à ponts, que l'on oppose à la pleine platine et à la platine trois-quarts."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:movement-architectures"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:movement-architectures",
+      "skos:hasTopConcept": {
+        "@id": "wav:bridge-calibre"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement architectures"
+        },
+        {
+          "@language": "fr",
+          "@value": "Architectures de mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

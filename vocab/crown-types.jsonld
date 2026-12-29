@@ -1,0 +1,335 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:fluted-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Fluted crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne cannelée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:screw-down-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Screw-down crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne vissée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wao:crownType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "crown type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de couronne"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wav:crown",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:crown-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:cabochon-crown"
+        },
+        {
+          "@id": "wav:conical-crown"
+        },
+        {
+          "@id": "wav:faceted-crown"
+        },
+        {
+          "@id": "wav:fluted-crown"
+        },
+        {
+          "@id": "wav:onion-crown"
+        },
+        {
+          "@id": "wav:push-pull-crown"
+        },
+        {
+          "@id": "wav:pusher-crown"
+        },
+        {
+          "@id": "wav:recessed-crown"
+        },
+        {
+          "@id": "wav:screw-down-crown"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de couronne"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies crowns by three criteria that combine: shape (fluted, conical, onion, faceted, hexagonal, cabochon, recessed), locking (screw-down, push-pull) and an added function (with pusher). The push-pull crown is not here every crown that is not screwed down, but the crown that is simply pushed back against the case: a crown that a device other than a thread locks there, such as the lever of a crown-protecting bridge, is neither screw-down nor push-pull. The crown with pusher says nothing of the locking: it houses a pusher, which works another mechanism. The position of the crown belongs to the 'Crown positions' scheme. The 'crown type' property takes its values from this scheme. Mixed reading: the values may apply to the same crown (screw-down and fluted), except the screw-down crown and the push-pull crown, which exclude each other."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les couronnes selon trois critères qui se combinent : la forme (cannelée, conique, oignon, à facettes, hexagonale, à cabochon, encastrée), le verrouillage (vissée, non vissée) et une fonction ajoutée (à poussoir). « Couronne non vissée » ne désigne pas ici toute couronne qui ne se visse pas, mais celle qu'on repousse simplement contre la boîte : une couronne qu'un autre dispositif qu'un filetage y verrouille, comme le levier d'un pont protège-couronne, ne relève ni de « Couronne vissée » ni de « Couronne non vissée ». La couronne à poussoir ne dit rien du verrouillage : elle renferme un poussoir, qui commande un autre mécanisme. La position de la couronne relève du schéma « Positions de la couronne ». La propriété « type de couronne » y prend ses valeurs. Lecture mixte : les valeurs peuvent se dire de la même couronne (vissée et cannelée), sauf la couronne vissée et la couronne non vissée, qui s'excluent."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:crown"
+      }
+    },
+    {
+      "@id": "wav:faceted-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Faceted crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à facettes"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wav:pusher-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crown with pusher"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à poussoir"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wav:onion-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Onion crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne oignon"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wav:cabochon-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cabochon crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne à cabochon"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hexagonal-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hexagonal crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne hexagonale"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:conical-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Conical crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne conique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wav:push-pull-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Push-pull crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne non vissée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    },
+    {
+      "@id": "wav:recessed-crown",
+      "skos:inScheme": {
+        "@id": "wav:crown-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Recessed crown"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couronne encastrée"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:crown-types"
+      }
+    }
+  ]
+}

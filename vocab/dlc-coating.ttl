@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:pvd-coating skos:prefLabel "PVD coating"@en,
+        "Revêtement PVD"@fr ;
+    skos:related wav:dlc-coating .
+
+wav:dlc-coating a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1150",
+        "Berner, éd. FH, entrée 1182" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1150&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1182&lang=fr>,
+        <https://horopedia.org/fr/bracelets-metalliques/>,
+        <https://monochrome-watches.com/schwarz-etienne-1902-petite-seconde-heure-doree-black-dlc-titanium-review-price/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "DLC"@en,
+        "diamond-like carbon"@en ;
+    skos:definition "Black coating resistant to corrosion and wear: a very thin film of amorphous carbon, nearly as hard as diamond, deposited under vacuum."@en,
+        "Revêtement noir, résistant à la corrosion comme à l'usure : un film très mince de carbone amorphe, presque aussi dur que le diamant, déposé sous vide."@fr ;
+    skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "DLC coating"@en,
+        "Revêtement DLC"@fr ;
+    skos:related wav:pvd-coating ;
+    skos:scopeNote "The Berner dictionary describes this amorphous carbon as deposited by physical vapour deposition (entry 1150), yet sets it apart from PVD, which it calls more fragile (entry 1182): the two values remain distinct."@en,
+        "Le Berner dit ce carbone amorphe déposé par voie physique en phase vapeur (entrée 1150) et le distingue pourtant du PVD, qu'il dit plus fragile (entrée 1182) : les deux valeurs restent distinctes."@fr ;
+    skos:topConceptOf wav:surface-treatments .
+
+wav:surface-treatments skos:hasTopConcept wav:dlc-coating ;
+    skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr .
+

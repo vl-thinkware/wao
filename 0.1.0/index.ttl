@@ -1,0 +1,20 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/wao/> a owl:Ontology ;
+    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:issued "2026-12-29"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Watch Anatomy Ontology"@en ;
+    rdfs:comment "The whole of the Watch Anatomy Ontology: this file only imports the others. The SHACL shapes are apart."@en,
+        "L'ensemble de la Watch Anatomy Ontology : ce fichier ne fait qu'importer les autres. Les formes SHACL sont à part."@fr ;
+    rdfs:seeAlso <https://watchanatomyontology.org/> ;
+    owl:imports <https://w3id.org/wao/0.1.0/individual>,
+        <https://w3id.org/wao/0.1.0/taxonomy> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/> ;
+    owl:versionInfo "0.1.0" .
+

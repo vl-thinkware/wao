@@ -1,0 +1,130 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:shrouded-lugs"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shrouded-lugs",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 908",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=908&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/famous-lug-styles-that-have-defined-modern-day-watch-design/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "hooded lugs"
+        },
+        {
+          "@language": "en",
+          "@value": "lug covers"
+        },
+        {
+          "@language": "fr",
+          "@value": "couvre-anses"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Lugs hidden from view, together with the bars and the end of the strap or bracelet, by an element of the case, the lug cover."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes que l'on ne voit pas : un élément de la boîte, le couvre-anses, les cache, avec les barrettes et l'extrémité du bracelet."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "IWC Da Vinci Perpetual Calendar (ref. 3750, 1985), according to Monochrome."
+        },
+        {
+          "@language": "fr",
+          "@value": "IWC Da Vinci à quantième perpétuel (réf. 3750, 1985), selon Monochrome."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:lug-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shrouded lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes à couvre-anses"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In the Berner dictionary, 'lug covers' (couvre-anses) is the name of the covering element itself, under which the lugs, the bars and the end of the bracelet disappear. There are fixed and hinged ones, some of them richly decorated or gem-set."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans le Berner, « couvre-anses » est le nom de l'élément qui couvre, sous lequel disparaissent les cornes, les barrettes et l'extrémité du bracelet. Il y en a de fixes et d'articulés, certains richement ornés ou sertis."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:lug-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

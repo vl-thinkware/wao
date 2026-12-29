@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-absorber">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 107</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=107&amp;lang=fr"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/bearing"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">shock protection</skos:altLabel>
+    <skos:altLabel xml:lang="fr">antichoc</skos:altLabel>
+    <skos:definition xml:lang="en">Balance bearing whose jewel and endstone are not fixed but held by a spring: under a shock they give way, axially or sideways, then settle back exactly where they were, and the pivots of the staff are thus spared.</skos:definition>
+    <skos:definition xml:lang="fr">Palier du balancier dont la pierre et le contre-pivot, au lieu d'être fixes, sont tenus par un ressort : sous un choc, ils cèdent, dans l'axe ou de côté, puis se remettent exactement en place, et les pivots de l'axe sont ainsi épargnés.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Shock absorber</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Amortisseur</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/balance"/>
+    <skos:scopeNote xml:lang="en">As a value, it states a shock absorber and nothing more: what 'shock absorber', 'shock-resistant' or 'shock protection' say of a calibre, without naming the system. A named system (Incabloc, KIF…) is a named kind of it, which is more specific.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Comme valeur, il dit un amortisseur et rien de plus : ce que « amortisseur », « antichoc » ou « shock protection » disent d'un calibre, sans nommer le système. Un système nommé (Incabloc, KIF…) en est une sorte nommée, plus précise.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/shock-protection-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/novodiac">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Novodiac</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Novodiac</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance">
+    <skos:prefLabel xml:lang="en">Balance</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diashock">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Diashock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Diashock</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/etachoc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Etachoc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Etachoc</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/incabloc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Incabloc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Incabloc</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivachoc">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Nivachoc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nivachoc</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/shock-protection-systems">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Shock absorber systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes d'amortisseur</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#shockProtection">
+    <rdfs:label xml:lang="en">shock absorber system</rdfs:label>
+    <rdfs:label xml:lang="fr">système d'amortisseur</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/parashock">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Parashock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Parashock</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bearing">
+    <skos:prefLabel xml:lang="en">Bearing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Palier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pare-chute">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">Pare-chute</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pare-chute</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/kif">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/shock-absorber"/>
+    <skos:prefLabel xml:lang="en">KIF</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">KIF</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

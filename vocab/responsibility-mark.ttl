@@ -1,0 +1,52 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:responsibility-mark a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2638",
+        "Hallmarking Act 1973 (Royaume-Uni, 1973 c. 43), art. 3" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2638&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2638&lang=fr>,
+        <https://hallmarkingconvention.org/en/about-how-is-the-convention-working>,
+        <https://revolutionwatch.com/early-passion-long-journey-the-search-for-a-1994-lange-1/>,
+        <https://www.assayoffice.co.uk/the-library-and-the-silver-collection/mark-identification>,
+        <https://www.bazg.admin.ch/en/collective-responsibility-mark-precious-metal-control>,
+        <https://www.bazg.admin.ch/en/responsibility-mark-precious-metal-control>,
+        <https://www.bazg.admin.ch/fr/faq-controle-metaux-precieux>,
+        <https://www.bazg.admin.ch/fr/poincon-de-maitre-collectif-controle-metaux-precieux>,
+        <https://www.douane.gouv.fr/demarche/marquer-vos-ouvrages-dun-poincon-de-maitre-ou-de-responsabilite>,
+        <https://www.gov.uk/government/publications/hallmarking-guidance-notes/hallmarking-is-the-law-guidance-summary>,
+        <https://www.legislation.gov.uk/ukpga/1973/43/section/3>,
+        <https://www.rmg.co.uk/collections/objects/rmgc-object-36374>,
+        <https://www.rmg.co.uk/collections/objects/rmgc-object-79622>,
+        <https://www.theassayoffice.co.uk/register-sponsor-mark/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Responsibility mark"@en,
+        "Sponsor's mark"@en,
+        "Poinçon de responsabilité"@fr ;
+    skos:definition "Mark, registered with an official body, that identifies the person who answers for the composition of a case made wholly or partly of precious metal, or plated with it: its maker, its importer or whoever submits it for hallmarking."@en,
+        "Marque, enregistrée auprès d'un organisme officiel, qui identifie la personne répondant de la composition d'une boîte faite en tout ou en partie de métal précieux, ou plaquée : son fabricant, son importateur ou celui qui la présente au poinçonnement."@fr ;
+    skos:example "The letters 'CO' inside the caseback of a Lange 1 of 1994, read by the author of its description as the mark of the case maker Centror; 'FH' over 'PM' on the gold case of a pocket watch by John Cross, for Frederick Humbert and Philibert Mathey; 'DW' on the gold case of a watch by J. Gartly, of 1810."@en,
+        "Les lettres « CO » à l'intérieur du fond d'une Lange 1 de 1994, où l'auteur de sa description lit la marque du fabricant de boîtes Centror ; « FH » au-dessus de « PM » sur la boîte en or d'une montre de poche de John Cross, pour Frederick Humbert et Philibert Mathey ; « DW » sur la boîte en or d'une montre de J. Gartly, de 1810."@fr ;
+    skos:inScheme wav:case-markings ;
+    skos:prefLabel "Maker's mark"@en,
+        "Poinçon de maître"@fr ;
+    skos:scopeNote "The value says that the case bears such a mark, not whose it is. The mark does not prove who made the case: a wholesaler, a retailer or an importer may register one (GOV.UK). The names vary: 'responsibility mark' for the Swiss authority and the Hallmarking Convention, 'sponsor's mark' in the British Act of 1973, 'maker's mark' in the Berner dictionary and, beside 'sponsor's mark', on GOV.UK. The Sheffield Assay Office says that 'sponsor's mark' has replaced 'maker's mark' as the name. French customs reserve « poinçon de maître » for makers and call the mark of importers « poinçon de responsabilité »; the Swiss authority uses « poinçon de maître » alone. The collective responsibility mark, a Swiss mark reserved for watch cases and shared by several makers, each with its number, is a kind of it."@en,
+        "La valeur dit que la boîte porte un tel poinçon, non de qui il est. Il ne prouve pas qui a fait la boîte : un grossiste, un détaillant ou un importateur peut en faire enregistrer un (GOV.UK). Les noms varient en anglais : « responsibility mark » pour l'autorité suisse et la Convention de Vienne, « sponsor's mark » dans la loi britannique de 1973, « maker's mark » dans le Berner et, à côté de « sponsor's mark », sur GOV.UK. Le bureau de contrôle de Sheffield dit que « sponsor's mark » a remplacé « maker's mark ». La douane française réserve « poinçon de maître » aux fabricants et appelle « poinçon de responsabilité » celui des importateurs ; l'autorité suisse n'emploie que « poinçon de maître ». Le poinçon de maître collectif, poinçon suisse réservé aux boîtes de montres et commun à plusieurs fabricants, chacun ayant son numéro, en est une sorte."@fr ;
+    skos:topConceptOf wav:case-markings .
+
+wav:case-markings skos:hasTopConcept wav:responsibility-mark ;
+    skos:prefLabel "Case markings"@en,
+        "Marquages de la boîte"@fr .
+

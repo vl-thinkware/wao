@@ -1,0 +1,187 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:super-luminova",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super-LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "Super-LumiNova"
+        }
+      ]
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:luminova",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2043",
+        "Berner, éd. FH, entrée 3182"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2043&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3182&lang=fr"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-watch-face-lume/"
+        },
+        {
+          "@id": "https://www.nemoto.co.jp/wp-content/uploads/2021/09/pamphlet_en.pdf"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "Luminova"
+        },
+        {
+          "@language": "fr",
+          "@value": "Luminova"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:photoluminescent-pigments"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A named kind of photoluminescent pigment based on strontium aluminate, free of radioactive substances, which charges in light and gives it back slowly in the dark."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sorte nommée de pigment photoluminescent à base d'aluminate de strontium, exempt de substance radioactive, qui se charge à la lumière et la restitue lentement dans l'obscurité."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to its brochure, the Japanese company Nemoto & Co. developed LumiNova in 1993. The Berner dictionary gives the same year for the Japanese patent and says that LumiNova was meant to take the place of radium and tritium luminous paints."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon sa brochure, la société japonaise Nemoto & Co. a mis au point le LumiNova en 1993. Le Berner donne la même année pour le brevet japonais et dit le LumiNova destiné à prendre la place des peintures lumineuses au radium et au tritium."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "LumiNova"
+        },
+        {
+          "@language": "fr",
+          "@value": "LumiNova"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:super-luminova"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The name designates Nemoto's own pigment; Super-LumiNova is the pigment produced in Switzerland under its patents. Sources also write 'Luminova'."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le nom désigne le pigment de Nemoto ; le Super-LumiNova est le pigment produit en Suisse sous ses brevets. Les sources écrivent aussi « Luminova »."
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "LumiNova",
+      "wao:tradeNameHolder": "Nemoto & Co., Ltd."
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "wav:photoluminescent-pigments",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Photoluminescent pigments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pigments photoluminescents"
+        }
+      ]
+    }
+  ]
+}

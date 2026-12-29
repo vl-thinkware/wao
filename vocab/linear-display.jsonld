@@ -1,0 +1,158 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:linear-display",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/harry-winston-opus-9-5405.html"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/innovation-and-technology/harry-winston-the-road-to-opus-14--part-3-20301.html"
+        },
+        {
+          "@id": "https://lacotedesmontres.com/La-montre-Harry-Winston-Opus-9-un-projet-developpe-avec-Jean-Marc-Wiederrecht-Eric-Giroud-No_6995.htm"
+        },
+        {
+          "@id": "https://monochrome-watches.com/urwerk-ur-cc1-and-a-vintage-patek-philippe-prototype/"
+        },
+        {
+          "@id": "https://urwerk.com/sites/default/files/press/docs/ur-cc1.pdf"
+        },
+        {
+          "@id": "https://urwerk.com/sites/default/files/press/docs/ur-cc1_fr_1.pdf"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:broader": {
+        "@id": "wav:analogue-display"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Analogue display in which the hours and the minutes are each read on a straight scale, at the point that a mark or a line has reached along it, and not by hands turning over a dial."
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage analogique où les heures et les minutes se lisent chacune sur une échelle droite, au point qu'y a atteint un repère ou un trait, et non par des aiguilles tournant sur un cadran."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Harry Winston Opus 9: two parallel chains of diamonds, one for the hours and one for the minutes, on which a garnet serves as pointer (WorldTempus)."
+        },
+        {
+          "@language": "en",
+          "@value": "Urwerk UR-CC1: hours and minutes read linearly on two horizontal cylinders; the seconds are shown both in figures and linearly (maker's press document)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Harry Winston Opus 9 : deux chaînes parallèles de diamants, l'une pour les heures, l'autre pour les minutes, où un grenat sert de repère (WorldTempus)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Urwerk UR-CC1 : heures et minutes à lecture linéaire sur deux cylindres horizontaux ; les secondes s'affichent à la fois en chiffres et linéairement (dossier de presse de la maison)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:display-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Linear display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage linéaire"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "It concerns the hours and the minutes, both read in this way, however the seconds are shown. Not covered: a display in which only one of the two is read in this way, the other being read in numerals or on a disc; a straight scale that serves another indication (seconds, date, power reserve). The value does not say whether the indication jumps back at the end of its scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "Il s'agit des heures et des minutes, lues toutes deux de cette façon, quelle que soit la manière dont les secondes s'affichent. Ne sont pas visés : l'affichage où une seule des deux se lit ainsi, l'autre se lisant en chiffres ou sur un disque ; l'échelle droite qui sert à une autre indication (secondes, date, réserve de marche). La valeur ne dit pas si l'indication revient d'un saut au bout de son échelle."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:analogue-display",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Analogue display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage analogique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:display-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Display types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'affichage"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

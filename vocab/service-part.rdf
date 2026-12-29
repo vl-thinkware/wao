@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/service-part">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/vintage-corner-case-study-on-original-condition-for-vintage-watches-omega-seamaster-300"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/"/>
+    <dcterms:source rdf:resource="https://speedmaster101.com/blog/why-dont-we-want-service-parts-a-quick-guide-for-a-newcomer/"/>
+    <dcterms:source rdf:resource="https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">service dial</skos:altLabel>
+    <skos:altLabel xml:lang="en">service hands</skos:altLabel>
+    <skos:altLabel xml:lang="fr">aiguilles de service</skos:altLabel>
+    <skos:altLabel xml:lang="fr">cadran de service</skos:altLabel>
+    <skos:definition xml:lang="en">Status of a part fitted to an individual watch: a replacement part supplied by the manufacturer, made later than the watch and fitted during a service; being of a later execution, it may differ from the original one.</skos:definition>
+    <skos:definition xml:lang="fr">Statut d'une pièce montée sur un exemplaire : pièce de rechange fournie par le fabricant, de fabrication postérieure à l'exemplaire, montée lors d'une révision ; d'une exécution plus tardive, elle peut différer de celle d'origine.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+    <skos:prefLabel xml:lang="en">Service part</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pièce de service</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/originality-statuses">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/service-part"/>
+    <skos:prefLabel xml:lang="en">Originality statuses</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Statuts d'originalité</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

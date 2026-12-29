@@ -1,0 +1,34 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:helical-hairspring a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3140" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr>,
+        <https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/john-arnold> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "cylindrical balance spring"@en ;
+    skos:definition "A balance spring wound as a helix, which marine chronometers use without an index. Each of its ends is curved, one to reach the balance staff, the other the stud."@en,
+        "Spiral enroulé en hélice, que les chronomètres de marine emploient sans raquette. Chacun de ses bouts se recourbe, l'un pour rejoindre l'axe du balancier, l'autre le piton."@fr ;
+    skos:historyNote "The Berner dictionary says it was applied by John Arnold and dates it to 1782; the encyclopedia of the Fondation de la Haute Horlogerie dates to 1775 Arnold's patent for a helical balance spring with terminal curves."@en,
+        "Le Berner le dit appliqué par John Arnold et le date de 1782 ; l'encyclopédie de la Fondation de la Haute Horlogerie date de 1775 le brevet d'Arnold pour un spiral en hélice à courbes terminales."@fr ;
+    skos:inScheme wav:hairspring-types ;
+    skos:prefLabel "Helical balance spring"@en,
+        "Spiral cylindrique"@fr ;
+    skos:topConceptOf wav:hairspring-types .
+
+wav:hairspring-types skos:hasTopConcept wav:helical-hairspring ;
+    skos:prefLabel "Balance spring types"@en,
+        "Types de spiral"@fr .
+

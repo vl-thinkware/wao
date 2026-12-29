@@ -1,0 +1,57 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:rotorType rdfs:label "rotor type"@en,
+        "type de masse oscillante"@fr ;
+    wao:aboutPart wav:rotor .
+
+wav:rotor-types skos:prefLabel "Rotor types"@en,
+        "Types de masse oscillante"@fr ;
+    wao:aboutPart wav:rotor .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:automatic-winding skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr .
+
+wav:generator skos:prefLabel "Generator"@en,
+        "Génératrice"@fr ;
+    skos:related wav:rotor .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:rotor a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2113",
+        "Berner, éd. FH, entrée 2191",
+        "Berner, éd. FH, entrée 2990" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2113&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2191&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2990&lang=fr> ;
+    iso-thes:broaderPartitive wav:automatic-winding ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "rotor"@en,
+        "rotor"@fr,
+        "volant"@fr ;
+    skos:definition "The unbalanced weight of automatic winding: made of heavy metal and pivoted in the movement, it turns or swings as the wrist moves, and in doing so winds the mainspring. Its pivot is at the centre of the movement or, for a micro-rotor, away from the centre, the weight then lying within the thickness of the movement."@en,
+        "Masse à balourd du remontage automatique : faite d'un métal lourd et pivotée dans le mouvement, elle tourne ou oscille au gré des gestes du poignet et arme ainsi le ressort-moteur. Son pivot est au centre du mouvement ou, pour un microrotor, à l'écart du centre, la masse étant alors logée dans l'épaisseur du mouvement."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Oscillating weight"@en,
+        "Masse oscillante"@fr ;
+    skos:related wav:generator .
+

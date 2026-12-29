@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-movement">
+    <skos:prefLabel xml:lang="en">Mechanical movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement mécanique</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-oscillator">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2422</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2919</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2256&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2422&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2422&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2919&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2919&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/frederique-constant-slimline-monolithic-manufacture-video-review-technical-guide-specs-price/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-flexure-revolution-compliant-mechanisms-applied-watchmaking"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2021/03/frederique-constant-slimline-monolithic-manufacture-40hz-silicon.html"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/regulating-organ"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">mechanical resonator</skos:altLabel>
+    <skos:altLabel xml:lang="fr">résonateur mécanique</skos:altLabel>
+    <skos:definition xml:lang="en">Regulating organ made of a mass and a restoring force, spring or gravity, whose to-and-fro motion sets the frequency: the balance and balance spring is its usual form in a watch, the pendulum in a clock. The tuning fork and the quartz resonator, which are electromechanical resonators, do not come under it in this vocabulary.</skos:definition>
+    <skos:definition xml:lang="fr">Organe réglant fait d'une masse et d'un rappel, ressort ou pesanteur, dont le va-et-vient fixe la fréquence : le balancier-spiral en est la forme courante dans la montre, le pendule dans l'horloge. Le diapason et le résonateur à quartz, résonateurs électromécaniques, n'en relèvent pas dans ce vocabulaire.</skos:definition>
+    <skos:example xml:lang="en">Frederique Constant calibre FC-810, whose one-piece silicon oscillator beats at 40 Hz.</skos:example>
+    <skos:example xml:lang="fr">Calibre FC-810 de Frederique Constant, dont l'oscillateur en silicium d'une seule pièce bat à 40 Hz.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Mechanical oscillator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Oscillateur mécanique</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A generic value: it states that the oscillator of the calibre is mechanical, without saying which. The balance and balance spring, which the Berner dictionary calls a mechanical oscillator, has its own value, a kind of this one and more specific. A mechanical oscillator of another kind has none and comes under this value alone: for instance the flexible one-piece silicon oscillator that takes the place of balance and balance spring, which the sources describe by a circumlocution or under a house name, for want of an established generic name. The value therefore does not say, by itself, that the calibre has no balance and balance spring. The Berner dictionary, which gives 'mechanical resonator' (pendulum, sprung balance) as a sub-headword, sets apart the tuning fork and the quartz crystal, as electromechanical resonators: each has its own value in the 'Time bases' scheme.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Valeur générique : elle dit que l'oscillateur du calibre est mécanique, sans dire lequel. Le balancier-spiral, que le Berner dit un oscillateur mécanique, a sa propre valeur, sorte de celle-ci et plus précise. Un oscillateur mécanique d'un autre genre n'en a pas et ne relève que de celle-ci : ainsi l'oscillateur flexible en silicium, d'une seule pièce, qui tient lieu de balancier et de spiral, que les sources décrivent par une périphrase ou sous un nom de maison, faute d'un nom générique établi. Elle ne dit donc pas, à elle seule, que le calibre n'a pas de balancier-spiral. Le Berner, qui donne en sous-vedette le « résonateur mécanique » (pendule, balancier-spiral), range à part le diapason et le quartz, résonateurs électromécaniques : chacun a sa valeur dans le schéma « Bases de temps ».</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/time-bases"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/time-bases">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+    <skos:prefLabel xml:lang="en">Time bases</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bases de temps</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/balance-spring-oscillator">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+    <skos:prefLabel xml:lang="en">Balance and balance spring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Balancier-spiral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulating-organ">
+    <skos:prefLabel xml:lang="en">Regulating organ</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe réglant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-wound-movement">
+    <skos:prefLabel xml:lang="en">Hand-wound movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement à remontage manuel</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
+    <rdfs:label xml:lang="en">defining value</rdfs:label>
+    <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-movement">
+    <skos:prefLabel xml:lang="en">Automatic movement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mouvement automatique</skos:prefLabel>
+    <wao:definingValue rdf:resource="https://w3id.org/wao/vocab/mechanical-oscillator"/>
+  </rdf:Description>
+</rdf:RDF>

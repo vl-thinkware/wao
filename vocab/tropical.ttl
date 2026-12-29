@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:tropical a skos:Concept ;
+    dcterms:source <https://catalog.antiquorum.swiss/en/lots/tudor-ref-7924-oyster-prince-submariner-lot-377-134>,
+        <https://timeandtidewatches.com/how-does-a-watch-dial-turn-tropical/>,
+        <https://www.fratellowatches.com/speedmaster-tropical-dial-parade/>,
+        <https://www.lesrhabilleurs.com/2017/07/montre-cadran-tropical/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "testing" ;
+    skos:altLabel "tropical dial"@en,
+        "cadran tropical"@fr ;
+    skos:broader wav:patinated ;
+    skos:definition "Condition of a part fitted to an individual watch, most often a dial, whose original black has turned brown, chiefly under ultraviolet light, sometimes with humidity as well."@en,
+        "État d'une pièce montée sur un exemplaire, le plus souvent un cadran, dont le noir d'origine a viré au brun, surtout sous l'effet des rayons ultraviolets, parfois aussi de l'humidité."@fr ;
+    skos:inScheme wav:conditions ;
+    skos:prefLabel "Tropical"@en,
+        "Tropical"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:conditions skos:prefLabel "Conditions"@en,
+        "États"@fr .
+
+wav:patinated skos:prefLabel "Patinated"@en,
+        "Patiné"@fr .
+

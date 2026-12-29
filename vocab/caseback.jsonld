@@ -1,0 +1,279 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:aperture",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aperture"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guichet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:bezel-screw",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bezel screw"
+        },
+        {
+          "@language": "fr",
+          "@value": "Vis de lunette"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wav:caseback-profiles",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback profiles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Profils du fond"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wao:casebackFixing",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "caseback fixing"
+        },
+        {
+          "@language": "fr",
+          "@value": "fixation du fond"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wao:casebackProfile",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "caseback profile"
+        },
+        {
+          "@language": "fr",
+          "@value": "profil du fond"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wav:caseback",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1579",
+        "Berner, éd. FH, entrée 397"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1579&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "back"
+        },
+        {
+          "@language": "en",
+          "@value": "case back"
+        },
+        {
+          "@language": "fr",
+          "@value": "fond de boîte"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The part that closes the case at the back, behind the movement; it may be snapped onto the middle, screwed down, hinged, or made in one piece with the middle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce qui ferme la boîte au dos, derrière le mouvement ; elle peut être encliquetée sur la carrure, vissée, à charnière, ou ne faire qu'un avec la carrure."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback-medallion",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback medallion"
+        },
+        {
+          "@language": "fr",
+          "@value": "Médaillon de fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:caseback-fixings",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback fixings"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fixations du fond"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:caseback"
+      }
+    },
+    {
+      "@id": "wav:caseback-crystal",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Caseback crystal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Glace de fond"
+        }
+      ]
+    },
+    {
+      "@id": "wav:compressor-caseback",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:caseback"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Super Compressor caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond Super Compressor"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

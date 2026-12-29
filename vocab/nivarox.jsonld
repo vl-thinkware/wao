@@ -1,0 +1,137 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:nivarox",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2347",
+        "Berner, éd. FH, entrée 3140"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2347&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"
+        },
+        {
+          "@id": "https://www.swatchgroup.com/en/companies-brands/production/nivarox-far"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:hairspring-alloys"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A named kind of self-compensating balance-spring alloy: a nickel steel hardened with beryllium, derived from Elinvar, rust-resistant and little affected by magnetism."
+        },
+        {
+          "@language": "fr",
+          "@value": "Sorte nommée d'alliage autocompensateur pour spiral : un acier au nickel durci au béryllium, dérivé de l'élinvar, inoxydable et peu sensible au magnétisme."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "Due to the engineer Reinhard Straumann: the Berner dictionary dates the invention to 1931, SJX the patent filing to 1932. The Berner dictionary has Nivarox SA born in 1937, when Spiraux Réunies bought the Saint-Imier factory where production had been set up since 1933; the Swatch Group gives the same year, whereas SJX dates the founding of Nivarox in Saint-Imier to 1934. According to the Swatch Group, Nivarox SA has been joined since 1984 with the Fabriques d'Assortiments Réunies in Nivarox-FAR. The name means 'neither variable nor oxidisable' (Berner)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dû à l'ingénieur Reinhard Straumann : le Berner date l'invention de 1931, SJX le dépôt du brevet de 1932. Le Berner fait naître Nivarox SA en 1937, quand les Spiraux Réunies rachètent la fabrique de Saint-Imier où la production était installée depuis 1933 ; le Swatch Group donne la même année, alors que SJX date de 1934 la fondation de Nivarox à Saint-Imier. Selon le Swatch Group, Nivarox SA est réunie depuis 1984 aux Fabriques d'Assortiments Réunies dans Nivarox-FAR. Le nom signifie « ni variable ni oxydable » (Berner)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivarox"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivarox"
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Nivarox"
+    },
+    {
+      "@id": "wav:hairspring-alloys",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance-spring alloys"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages pour spiral"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    }
+  ]
+}

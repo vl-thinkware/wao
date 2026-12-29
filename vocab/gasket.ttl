@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:gasket a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1664",
+        "Berner, éd. FH, entrée 1921" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1664&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1921&lang=fr> ;
+    iso-thes:broaderPartitive wav:case ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "seal"@en,
+        "joint d'étanchéité"@fr ;
+    skos:definition "Flexible part, of elastomer, plastic or sometimes metal, that makes the case water-resistant where its parts meet: it is compressed between the middle and the back or the bezel, or at the crystal, the crown or the pushers. Most often it is an O-ring."@en,
+        "Pièce souple, en élastomère, en plastique ou parfois en métal, qui rend la boîte étanche là où ses éléments se rejoignent : elle est serrée entre la carrure et le fond ou la lunette, ou bien à la glace, à la couronne ou aux poussoirs. Le plus souvent, c'est un joint torique."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Gasket"@en,
+        "Joint"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:case skos:prefLabel "Case"@en,
+        "Boîte"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

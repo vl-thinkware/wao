@@ -1,0 +1,121 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:escape-wheel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 124",
+        "Berner, éd. FH, entrée 1248",
+        "Berner, éd. FH, entrée 2453"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=124&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1248&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2453&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:escapement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Last wheel of the going train, which the escapement locks at each vibration and which gives an impulse when it is released; depending on the escapement, its teeth act on the pallet stones of the lever, on the cylinder, on the detent and the balance, or on the pallets of the verge (crown wheel)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dernière roue du rouage, que l'échappement arrête à chaque alternance et qui donne une impulsion lorsqu'elle est libérée ; selon l'échappement, ses dents agissent sur les palettes de l'ancre, sur le cylindre, sur la détente et le balancier, ou sur les palettes de la verge (roue de rencontre)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escape wheel"
+        },
+        {
+          "@language": "fr",
+          "@value": "Roue d'échappement"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "In the lever escapement it is also called, in French, the 'roue d'ancre'. In the verge escapement it is the wheel that English calls the 'crown wheel' (Berner dictionary, entry 1248): it is not the crown wheel of the winding mechanism, which carries the label 'Crown wheel' here."
+        },
+        {
+          "@language": "fr",
+          "@value": "Dans l'échappement à ancre, on l'appelle aussi « roue d'ancre ». Dans l'échappement à verge, c'est la roue de rencontre, que l'anglais appelle « crown wheel » (Berner, entrée 1248) : ce n'est pas la roue de couronne du mécanisme de remontage, qui porte ici le libellé « Crown wheel »."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:escapement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échappement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

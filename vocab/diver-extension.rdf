@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/diver-extension">
+    <dcterms:bibliographicCitation>Omega SA, brevet EP 2601855 A1, « Fermoir pour bracelet de montre », déposé le 9 décembre 2011</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/EP2601855A1/fr"/>
+    <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2017/02/bracelet-acier/"/>
+    <dcterms:source rdf:resource="https://www.seikowatches.com/instructions/html/SEIKO_6L37_D_FR/WMVESYyqazusng"/>
+    <dcterms:source rdf:resource="https://www.seikowatches.com/instructions/html/SEIKO_8L45DA_EN/WMVESYyqazusng"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/clasp"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">diver extender</skos:altLabel>
+    <skos:altLabel xml:lang="fr">extension plongée</skos:altLabel>
+    <skos:altLabel xml:lang="fr">rallonge</skos:altLabel>
+    <skos:altLabel xml:lang="fr">rallonge de plongée</skos:altLabel>
+    <skos:definition xml:lang="en">A section housed in or added to the clasp of a bracelet or strap, folding out or ratcheting, that lengthens it so the watch can be worn over a diving suit or thick clothing.</skos:definition>
+    <skos:definition xml:lang="fr">Section logée dans le fermoir d'un bracelet ou ajoutée à lui, dépliable ou à crémaillère, qui l'allonge pour porter la montre par-dessus une combinaison de plongée ou un vêtement épais.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Diver's extension</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rallonge plongeur</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A part of the clasp. It differs from micro-adjustment by its purpose, getting the bracelet or strap over a diving suit, not by its mechanism: some fold out and others are ratcheted, lengthening it in steps. The micro-adjustment device is stated by the 'Clasps and buckles' scheme.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Pièce du fermoir. Elle se distingue du réglage fin par sa destination, passer le bracelet sur une combinaison, non par son mécanisme : il en existe de dépliables et d'autres à crémaillère, qui allongent le bracelet par pas. Le dispositif de réglage fin se dit par le schéma « Fermoirs et boucles ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/clasp">
+    <skos:prefLabel xml:lang="en">Clasp</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fermoir</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:fixed-bars a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 314" ;
+    dcterms:source <https://businessmontres.com/article/septmontres-racines-traditions-revolutionshorlogeres-eyquempons-excelsiorpark-junghans-magon-reservoir-seiko-tudor-versace>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=314&lang=fr>,
+        <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/>,
+        <https://monochrome-watches.com/rolex-submariner-history-part-2-the-55xx-1680references/>,
+        <https://www.cwcwatch.com/pages/fixed-bars>,
+        <https://www.fratellowatches.com/watch-strap-review-70-straps-for-fixed-lugs-by-glc/> ;
+    iso-thes:broaderGeneric wav:strap-bars ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "barrettes soudées"@fr ;
+    skos:broader wav:strap-bars ;
+    skos:definition "Bars fixed for good between the lugs, soldered or welded to them or made in one piece with the case, which cannot be removed; they are meant for a one-piece strap threaded under them."@en,
+        "Barrettes fixées à demeure entre les cornes, soudées ou faites d'une seule pièce avec la boîte, qu'on ne peut pas retirer ; elles sont faites pour un bracelet d'une pièce, glissé dessous."@fr ;
+    skos:example "British military Rolex Submariners (5513 and 5517)."@en,
+        "Rolex Submariner militaires britanniques (5513 et 5517)."@fr ;
+    skos:inScheme wav:strap-attachments,
+        wav:watch-parts ;
+    skos:prefLabel "Fixed bars"@en,
+        "Barrettes fixes"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:strap-attachments skos:prefLabel "Strap attachments"@en,
+        "Attaches du bracelet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:strap-bars skos:prefLabel "Strap bars"@en,
+        "Barrettes"@fr .
+

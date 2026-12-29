@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/free-sprung"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/index-regulation"/>
+    <skos:prefLabel xml:lang="en">Regulating systems</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Systèmes de réglage</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the devices used to regulate the rate of a calibre: index regulation (including the swan-neck regulator, the cam regulator and the Etachron regulator system) or free-sprung, without an index, regulated by the inertia of the balance. The 'regulating system' property takes its values from this scheme. Alternative value: only one per calibre, the most specific.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les dispositifs qui servent à régler la marche d'un calibre : réglage par raquette (dont la raquette à col de cygne, la raquette à came et la raquetterie Etachron) ou réglage sans raquette, par l'inertie du balancier. La propriété « système de réglage » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/regulator-index"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/index-regulation">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+    <skos:prefLabel xml:lang="en">Index regulation</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réglage par raquette</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/etachron">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+    <skos:prefLabel xml:lang="en">Etachron regulator system</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquetterie Etachron</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/regulator-index">
+    <skos:prefLabel xml:lang="en">Regulator index</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/free-sprung">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+    <skos:prefLabel xml:lang="en">Free-sprung</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réglage sans raquette</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cam-regulator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+    <skos:prefLabel xml:lang="en">Cam regulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquette à came</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/swan-neck-regulator">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+    <skos:prefLabel xml:lang="en">Swan-neck regulator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Raquette à col de cygne</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#regulatorType">
+    <rdfs:label xml:lang="en">regulating system</rdfs:label>
+    <rdfs:label xml:lang="fr">système de réglage</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/regulator-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

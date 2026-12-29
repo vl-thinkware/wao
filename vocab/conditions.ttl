@@ -1,0 +1,61 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:condition rdfs:label "condition"@en,
+        "état"@fr ;
+    wao:valueScheme wav:conditions .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:faded skos:inScheme wav:conditions ;
+    skos:prefLabel "Faded"@en,
+        "Délavé"@fr .
+
+wav:tropical skos:inScheme wav:conditions ;
+    skos:prefLabel "Tropical"@en,
+        "Tropical"@fr .
+
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/individual> ;
+    owl:versionInfo "0.1.0" .
+
+wav:oxidised skos:inScheme wav:conditions ;
+    skos:prefLabel "Oxidised"@en,
+        "Oxydé"@fr ;
+    skos:topConceptOf wav:conditions .
+
+wav:patinated skos:inScheme wav:conditions ;
+    skos:prefLabel "Patinated"@en,
+        "Patiné"@fr ;
+    skos:topConceptOf wav:conditions .
+
+wav:spider-cracked skos:inScheme wav:conditions ;
+    skos:prefLabel "Spider"@en,
+        "Craquelé"@fr ;
+    skos:topConceptOf wav:conditions .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:conditions a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    skos:hasTopConcept wav:oxidised,
+        wav:patinated,
+        wav:spider-cracked ;
+    skos:prefLabel "Conditions"@en,
+        "États"@fr ;
+    skos:scopeNote "Physical condition of a part fitted to an individual watch, due to age or use. It is observed on an individual, never on a type (configuration, component). A human intervention (repainted dial, renewed luminous compound) is a matter of intervention status, not of condition. The 'condition' property takes its values from this scheme. Cumulative values: one part may be both patinated and crazed."@en,
+        "État physique d'une pièce montée sur un exemplaire, dû au temps ou à l'usage. Il se constate sur un individu, jamais sur un type (configuration, composant). Une intervention humaine (cadran repeint, matière luminescente refaite) relève de l'intervention subie, pas de l'état. La propriété « état » y prend ses valeurs. Valeurs cumulatives : une même pièce peut être patinée et craquelée."@fr ;
+    wao:aboutPart wav:watch .
+

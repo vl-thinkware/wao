@@ -1,0 +1,71 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wav:easter-date skos:prefLabel "Date of Easter"@en,
+        "Date de Pâques"@fr ;
+    wao:aboutPart wav:cam .
+
+wav:equation-cam iso-thes:broaderGeneric wav:cam ;
+    skos:prefLabel "Equation cam"@en,
+        "Came d'équation"@fr .
+
+wav:heart-cam iso-thes:broaderGeneric wav:cam ;
+    skos:prefLabel "Heart cam"@en,
+        "Cœur"@fr .
+
+wav:perpetual-calendar-cam iso-thes:broaderGeneric wav:cam ;
+    skos:prefLabel "Perpetual calendar cam"@en,
+        "Came de quantième perpétuel"@fr .
+
+wav:striking-snail iso-thes:broaderGeneric wav:cam ;
+    skos:prefLabel "Striking snail"@en,
+        "Limaçon de sonnerie"@fr .
+
+wav:sunrise-sunset skos:prefLabel "Sunrise and sunset"@en,
+        "Lever et coucher du soleil"@fr ;
+    wao:aboutPart wav:cam .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:cam a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 535" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr>,
+        <https://revolutionwatch.com/a-closer-look-patek-philippe-celestial-sunrise-and-sunset-ref-6105g/>,
+        <https://watchesbysjx.com/2019/01/krayon-everywhere-explained.html>,
+        <https://watchesbysjx.com/2026/06/in-depth-patek-philippe-calibre-89.html>,
+        <https://www.hautehorlogerie.org/en/watches-and-culture/watchmaking-knowledge/encyclopedia/cam>,
+        <https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/came>,
+        <https://www.patek.com/en/glossary>,
+        <https://www.patek.com/fr/glossaire> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Rotating part, most often flat, with a calculated profile, cut on its rim or as a groove in its face, on which a lever or feeler rests: as it turns, the cam gives the lever a motion whose law the profile sets; conversely, a lever pressing on it can bring the cam back to a position fixed by the profile."@en,
+        "Pièce tournante, le plus souvent plate, qui porte un profil calculé, taillé sur son pourtour ou creusé en rainure dans sa face, sur lequel s'appuie un levier ou un palpeur : en tournant, la came lui imprime un mouvement dont le profil fixe la loi ; à l'inverse, un levier qui la presse peut la ramener à une position que le profil détermine."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Cam"@en,
+        "Came"@fr ;
+    skos:scopeNote "Generic term for the cams named after their function: heart cams of the chronograph, striking snail and perpetual calendar cam, which the Berner dictionary lists among the cams commonly found in complicated watches, and equation cam. The term also covers a cam with no name of its own: annual cams of the sunrise and sunset indication, most often cut for one latitude, stepped cam of the date of Easter. The term also holds outside complications: the Berner dictionary describes under the same headword the cam that shifts the tail of the regulator index, that of the 'Cam regulator'."@en,
+        "Générique des cames nommées par leur fonction : cœurs du chronographe, limaçon de sonnerie et came de quantième perpétuel, que le Berner compte parmi les cames courantes des montres à complication, et came d'équation. Le terme couvre aussi une came qui n'a pas de nom propre : cames annuelles du lever et du coucher du soleil, le plus souvent taillées pour une latitude, came à crans de la date de Pâques. Le terme vaut aussi hors des complications : le Berner décrit sous la même vedette la came qui déplace la queue de la raquette, celle de la « Raquette à came »."@fr .
+

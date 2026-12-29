@@ -1,0 +1,37 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:cathedral-hands a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 3148" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=3148&lang=fr>,
+        <https://monochrome-watches.com/hands-time-guide-names-used-watch-hands>,
+        <https://passion-horlogere.com/montblanc-presente-deux-nouveaux-modeles-de-la-collection-montblanc-1858/>,
+        <https://timeandtidewatches.com/watch-hand-style-guide-watch-education/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:skeleton-hands ;
+    skos:definition "Broad openworked hands whose struts, holding the luminous compound, draw a stained-glass window; classic on military watches."@en,
+        "Aiguilles larges et ajourées dont les montants, qui retiennent la matière luminescente, dessinent un vitrail ; classiques des montres militaires."@fr ;
+    skos:inScheme wav:hand-styles ;
+    skos:prefLabel "Cathedral hands"@en,
+        "Aiguilles cathédrale"@fr ;
+    skos:scopeNote "The name comes chiefly from the hour hand; the minute hand is slimmer. A kind of skeleton hands: the Berner dictionary, which does not give the name 'cathedral', defines the skeleton hand by an opening that a luminous material fills, and the figure of that entry (3148) shows hands of this shape."@en,
+        "Le nom tient surtout à l'aiguille des heures ; celle des minutes est plus mince. Sorte d'aiguilles squelette : le Berner, qui ne donne pas le nom « cathédrale », définit l'aiguille squelette par un ajour que garnit une matière luminescente, et la figure de cette entrée (3148) montre des aiguilles de cette forme."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:hand-styles skos:prefLabel "Hand styles"@en,
+        "Styles d'aiguilles"@fr .
+
+wav:skeleton-hands skos:prefLabel "Skeleton hands"@en,
+        "Aiguilles squelette"@fr .
+

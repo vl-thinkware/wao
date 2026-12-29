@@ -1,0 +1,116 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:cow-horn-lugs"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cow-horn-lugs",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/vacheron-constantin-historiques-cornes-de-vache-1955/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "cornes de vache lugs"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Lugs broad at the base that curve and taper towards their tips like the horns of cattle; a shape close to teardrop lugs."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes larges à la base, qui s'incurvent et s'effilent vers leur extrémité comme des cornes de bovin ; forme voisine des cornes en goutte."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Vacheron Constantin Historiques Cornes de Vache 1955; Furlan Marri 2116-A."
+        },
+        {
+          "@language": "fr",
+          "@value": "Vacheron Constantin Historiques Cornes de vache 1955 ; Furlan Marri 2116-A."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The name is that of a Vacheron Constantin chronograph, the Historiques Cornes de Vache 1955; the press also gives it to similar lugs from other makers."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le nom est celui que porte un chronographe de Vacheron Constantin, l'Historiques Cornes de vache 1955 ; la presse le donne aussi à des cornes semblables d'autres maisons."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:lug-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cow-horn lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes de vache"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:lug-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

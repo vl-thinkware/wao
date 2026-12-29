@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapements">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/verge-escapement"/>
+    <skos:prefLabel xml:lang="en">Escapements</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappements</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/verge">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/verge-escapement"/>
+    <skos:prefLabel xml:lang="en">Verge</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Verge</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/verge-escapement">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1248</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3427</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Britten, Old Clocks and Watches and their Makers, 1899, p. 344</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Encyclopédie, t. V, 1755, art. ÉCHAPPEMENT, p. 232 à 239</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Glasgow, Watch and Clock Making, 1885, § 84, p. 124</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Reid, Treatise on Clock and Watch Making, Philadelphie, 1832, p. 172 et 173</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Saunier, A Treatise on Modern Horology, trad. Tripplin et Rigg, 1887, § 141, p. 54</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Saunier, Traité d'horlogerie moderne, 3e éd., 1887, § 141, p. 54</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://archive.org/details/frick-31072003413285"/>
+    <dcterms:source rdf:resource="https://archive.org/details/in.ernet.dli.2015.220719"/>
+    <dcterms:source rdf:resource="https://archive.org/details/traitdhorlogeri00saungoog"/>
+    <dcterms:source rdf:resource="https://archive.org/details/treatiseonclock02reidgoog"/>
+    <dcterms:source rdf:resource="https://archive.org/details/watchandclockma00glasgoog"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1248&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3427&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://fr.wikisource.org/wiki/L%E2%80%99Encyclop%C3%A9die/1re_%C3%A9dition/ECHAPPEMENT"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/sonnerie-detente/"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/escapement"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">crown-wheel escapement</skos:altLabel>
+    <skos:altLabel xml:lang="fr">échappement à roue de rencontre</skos:altLabel>
+    <skos:definition xml:lang="en">The oldest mechanical escapement: a crown-shaped escape wheel pushes in turn on two pallets carried by an arbor, the verge, which makes the balance or foliot oscillate.</skos:definition>
+    <skos:definition xml:lang="fr">Le plus ancien échappement mécanique : une roue de rencontre, dentée comme une couronne, pousse tour à tour deux palettes portées par un axe, la verge, qui fait osciller le balancier ou le foliot.</skos:definition>
+    <skos:historyNote xml:lang="en">Its inventor is not known (Glasgow, 1885). It was the only escapement of clocks until the time of Huygens, in the seventeenth century (Saunier), and in 1755 it was still the most common one in watches (Encyclopédie). The Berner dictionary, which notes its limited accuracy, has it used in watches until about 1830. Other authors have it made for longer: in the canton of Berne, according to the English translation of Saunier, and in London, in Clerkenwell, until 1882, according to Britten (1899).</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Son inventeur n'est pas connu (Glasgow, 1885). Il fut le seul échappement des horloges jusqu'au temps de Huygens, au XVIIe siècle (Saunier), et il était encore en 1755 le plus commun dans les montres (Encyclopédie). Le Berner, qui le dit peu précis, le fait employer dans les montres jusque vers 1830. D'autres auteurs le font fabriquer plus longtemps : dans le canton de Berne, selon la traduction anglaise de Saunier, et à Londres, à Clerkenwell, jusqu'en 1882, selon Britten (1899).</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Verge escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement à verge</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/escapements"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement">
+    <skos:prefLabel xml:lang="en">Escapement</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Échappement</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

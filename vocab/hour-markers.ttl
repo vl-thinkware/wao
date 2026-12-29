@@ -1,0 +1,64 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:markerType rdfs:label "hour-marker type"@en,
+        "type d'index"@fr ;
+    wao:aboutPart wav:hour-markers .
+
+wao:numeralStyle rdfs:label "numeral style"@en,
+        "style de chiffres"@fr ;
+    wao:aboutPart wav:hour-markers .
+
+wav:marker-types skos:prefLabel "Hour-marker types"@en,
+        "Types d'index"@fr ;
+    wao:aboutPart wav:hour-markers .
+
+wav:numeral-styles skos:prefLabel "Numeral styles"@en,
+        "Styles de chiffres"@fr ;
+    wao:aboutPart wav:hour-markers .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:applique skos:prefLabel "Applique"@en,
+        "Applique"@fr .
+
+wav:dial skos:prefLabel "Dial"@en,
+        "Cadran"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:hour-markers a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1799",
+        "Berner, éd. FH, entrée 657" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=657&lang=fr> ;
+    iso-thes:broaderPartitive wav:dial ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "hour symbols"@en,
+        "indices"@en,
+        "heures index"@fr ;
+    skos:definition "The signs marking the hours on the dial: numerals (Arabic, Roman, etc.) or markers of various shapes (batons, triangles, dots, arrows), printed, painted or applied."@en,
+        "Signes qui marquent les heures sur le cadran : chiffres (arabes, romains…) ou index de formes diverses (bâtons, triangles, points, flèches), imprimés, peints ou appliqués."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Hour markers and numerals"@en,
+        "Index et chiffres"@fr ;
+    skos:related wav:applique ;
+    skos:scopeNote "The shape of the markers, the style of the numerals and the way they are put on (applied, printed) are stated separately. An applied marker or numeral is also an applique: the two concepts overlap, and neither is a kind of the other. The part type of such a component, whether it is one marker or the whole set, is 'Hour markers and numerals', which says what the thing is; the application mode says that it is applied."@en,
+        "La forme des index, le style des chiffres et le mode de pose (appliqué, imprimé) se disent à part. Un index ou un chiffre appliqué est aussi une applique : les deux concepts se recoupent, sans que l'un soit une sorte de l'autre. Le type d'un tel composant, qu'il s'agisse d'un seul index ou du jeu entier, est « Index et chiffres », qui dit ce qu'est la chose ; le mode d'application dit qu'elle est appliquée."@fr .
+

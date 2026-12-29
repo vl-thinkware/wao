@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:anglage a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 128",
+        "Berner, éd. FH, entrée 365",
+        "Berner, éd. FH, entrée 367" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=128&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=365&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=367&lang=fr>,
+        <https://horopedia.org/fr/anglage/>,
+        <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
+        <https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "bevelling"@en,
+        "chamfering"@en ;
+    skos:definition "Ornament made of a bevel, flat or rounded, that replaces the sharp edge between two surfaces of a part, usually at 45°; when polished, it outlines the part with a line of light."@en,
+        "Ornement fait d'un biseau, plat ou arrondi, qui remplace l'arête vive entre deux surfaces d'une pièce, le plus souvent à 45° ; poli, il borde la pièce d'un filet de lumière."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Anglage"@en,
+        "Anglage"@fr ;
+    skos:scopeNote "Placed among the decorations and not among the finishes: it is an ornament of the outline, not the state of a whole surface; the state of the bevel itself (polished, satin) is given by a finish. Common on the bridges, plates, springs and levers of the movement; of a case or a bezel, the Berner dictionary says that they are bevelled. Inward angles, which only the hand makes sharp, indicate hand-made anglage."@en,
+        "Rangé parmi les décors et non parmi les finitions : c'est un ornement du contour, non l'état de toute une surface ; l'état du biseau lui-même (poli, satiné) se dit par une finition. Fréquent sur les ponts, les platines, les ressorts et les bascules du mouvement ; d'une boîte ou d'une lunette, le Berner dit qu'elles sont biseautées. Les angles rentrants, que seule la main obtient vifs, signalent un anglage fait à la main."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:surface-decorations skos:hasTopConcept wav:anglage ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+

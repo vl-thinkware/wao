@@ -1,0 +1,165 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calibre-layouts",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:lepine-calibre"
+        },
+        {
+          "@id": "wav:savonnette-calibre"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calibre layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions de calibre"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies calibres by the position of the seconds hand in relation to the winding stem: Lépine calibre, where it lies in line with the stem, or savonnette calibre, where it lies on an axis at right angles to it. The distinction comes from the pocket watch; it is not the same as the opening of the case, which belongs to the 'Case openings' scheme. The 'calibre layout' property takes its values from this scheme. Alternative value: only one per calibre."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les calibres selon la place de l'aiguille des secondes par rapport à la tige de remontoir : calibre lépine, où elle est dans l'axe de la tige, ou calibre savonnette, où elle est sur un axe perpendiculaire. La distinction vient de la montre de poche ; elle ne se confond pas avec l'ouverture de la boîte, qui relève du schéma « Ouvertures de boîte ». La propriété « disposition du calibre » y prend ses valeurs. Valeur alternative : une seule par calibre."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:calibreLayout",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "calibre layout"
+        },
+        {
+          "@language": "fr",
+          "@value": "disposition du calibre"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:calibre-layouts"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:lepine-calibre",
+      "skos:inScheme": {
+        "@id": "wav:calibre-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lépine calibre"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre lépine"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:calibre-layouts"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:savonnette-calibre",
+      "skos:inScheme": {
+        "@id": "wav:calibre-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Savonnette calibre"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre savonnette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:calibre-layouts"
+      }
+    }
+  ]
+}

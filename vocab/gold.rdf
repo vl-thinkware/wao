@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gold">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2405</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3296</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 550</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2405&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3296&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=550&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://fratellowatches.com/back-to-basics-watch-case-materials-explained-from-aluminum-to-zirconium-dioxide"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/precious-metals"/>
+    <skos:definition xml:lang="en">A yellow precious metal, untarnishable and very ductile; too soft when pure, it is alloyed with other metals for cases, bracelets and some parts, at a fineness given in thousandths or in carats (24 carats for fine gold).</skos:definition>
+    <skos:definition xml:lang="fr">Métal précieux jaune, inaltérable et très ductile ; trop tendre à l'état pur, il s'emploie allié à d'autres métaux pour les boîtes, les bracelets et certaines pièces, à un titre exprimé en millièmes ou en carats (24 carats pour l'or fin).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Fineness and colour are two independent characters of a gold alloy: fineness states the proportion of fine gold, while the colour (yellow, pink, white) comes from the alloying metals. According to the Berner dictionary, ISO 8654 designates the colours of gold alloys from 0N to 6N, from yellow-green to red, at 14 and 18 carats. '18-carat yellow gold', which gives both, is a kind of '18-carat gold' and a kind of 'Yellow gold'.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Titre et couleur sont deux caractères indépendants d'un alliage d'or : le titre dit la proportion d'or fin, la couleur (jaune, rose, gris) vient des métaux d'alliage. Selon le Berner, la norme ISO 8654 désigne les couleurs des alliages d'or de 0N à 6N, du jaune-vert au rouge, aux titres de 14 et de 18 carats. « Or jaune 18 carats », qui donne les deux, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pink-gold">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gold"/>
+    <skos:prefLabel xml:lang="en">Pink gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or rose</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/yellow-gold">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gold"/>
+    <skos:prefLabel xml:lang="en">Yellow gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or jaune</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/9k-gold">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gold"/>
+    <skos:prefLabel xml:lang="en">9-carat gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or 9 carats</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/14k-gold">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gold"/>
+    <skos:prefLabel xml:lang="en">14-carat gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or 14 carats</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/18k-gold">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gold"/>
+    <skos:prefLabel xml:lang="en">18-carat gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or 18 carats</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/white-gold">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gold"/>
+    <skos:prefLabel xml:lang="en">White gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or gris</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/precious-metals">
+    <skos:prefLabel xml:lang="en">Precious metals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Métaux précieux</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

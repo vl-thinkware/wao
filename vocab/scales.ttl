@@ -1,0 +1,157 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:scale rdfs:label "scale"@en,
+        "échelle"@fr ;
+    wao:valueScheme wav:scales .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wav:12-hour-scale skos:inScheme wav:scales ;
+    skos:prefLabel "12-hour scale"@en,
+        "Échelle de 12 heures"@fr .
+
+wav:24-hour-scale skos:inScheme wav:scales ;
+    skos:prefLabel "24-hour scale"@en,
+        "Échelle de 24 heures"@fr .
+
+wav:base-1000-tachymeter-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Tachymeter scale marked 'Base 1000'"@en,
+        "Échelle tachymétrique « Base 1000 »"@fr .
+
+wav:dive-60-minute-scale skos:inScheme wav:scales ;
+    skos:prefLabel "60-minute dive scale"@en,
+        "Échelle de plongée 60 minutes"@fr .
+
+wav:first-15-minutes-dive-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Dive scale graduated minute by minute over the first 15 minutes"@en,
+        "Échelle de plongée graduée minute par minute sur les 15 premières minutes"@fr .
+
+wav:fully-graduated-dive-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Dive scale graduated minute by minute over 60 minutes"@en,
+        "Échelle de plongée graduée minute par minute sur 60 minutes"@fr .
+
+wav:regatta-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Regatta scale"@en,
+        "Échelle de régate"@fr .
+
+wav:spiral-tachymeter-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Spiral tachymeter scale"@en,
+        "Échelle tachymétrique en colimaçon"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:asthmometer-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Asthmometer scale"@en,
+        "Échelle asthmométrique"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:compass-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Compass scale"@en,
+        "Échelle de boussole"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:countdown-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Countdown scale"@en,
+        "Échelle de compte à rebours"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:decimal-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Decimal scale"@en,
+        "Échelle décimale"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:decompression-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Decompression scale"@en,
+        "Échelle de décompression"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:hour-angle-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Hour-angle scale"@en,
+        "Échelle d'angle horaire"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:hour-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Hour scale"@en,
+        "Échelle des heures"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:logarithmic-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Logarithmic scale"@en,
+        "Échelle logarithmique"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:minute-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Minute scale"@en,
+        "Échelle des minutes"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:productometer-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Productometer"@en,
+        "Productomètre"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:pulsometer-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Pulsometer scale"@en,
+        "Échelle pulsométrique"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:scales-and-graduations skos:prefLabel "Scales and graduations"@en,
+        "Graduations et échelles"@fr .
+
+wav:seconds-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Seconds scale"@en,
+        "Échelle des secondes"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:tachymeter-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Tachymeter scale"@en,
+        "Échelle tachymétrique"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:telemeter-scale skos:inScheme wav:scales ;
+    skos:prefLabel "Telemeter scale"@en,
+        "Échelle télémétrique"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:world-time-city-ring skos:inScheme wav:scales ;
+    skos:prefLabel "City ring"@en,
+        "Anneau des villes"@fr ;
+    skos:topConceptOf wav:scales .
+
+wav:scales a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:asthmometer-scale,
+        wav:compass-scale,
+        wav:countdown-scale,
+        wav:decimal-scale,
+        wav:decompression-scale,
+        wav:hour-angle-scale,
+        wav:hour-scale,
+        wav:logarithmic-scale,
+        wav:minute-scale,
+        wav:productometer-scale,
+        wav:pulsometer-scale,
+        wav:seconds-scale,
+        wav:tachymeter-scale,
+        wav:telemeter-scale,
+        wav:world-time-city-ring ;
+    skos:prefLabel "Scales"@en,
+        "Échelles"@fr ;
+    skos:scopeNote "Classifies the scales carried by a dial, a flange, a bezel, an insert, a disc or a cover, by what they allow to be read or calculated: the hours, the minutes and the seconds (hour scale, of 12 or 24 hours, minute scale, dive scale, seconds scale), a speed (tachymeter scale), a distance (telemeter scale), the pulse (pulsometer scale), a time remaining (countdown scale), the time in the time zones (city ring), a calculation (logarithmic scale)… The criterion is what the scale allows to be read, whatever its support: the part that carries it is described separately, and the way it is put on that part belongs to the 'Graduation modes' scheme. The minute track, which the 'Watch parts' thesaurus describes as a part with its forms (dots, strokes, railway track), carries a minute scale: the part is stated by the thesaurus, what it gives to read by this scheme. The two kinds of tachymeter scale depend one on the inscription, the other on the layout: these criteria are not exclusive. Three properties complete the concept: 'scale base', the quantity for which the scale is calculated, 'highest value of the scale', and 'scale unit', the unit in which it is read. The 'scale' property takes its values from this scheme. Cumulative values: one support, and all the more one watch, may carry several scales."@en,
+        "Classe les échelles que portent un cadran, un réhaut, une lunette, un insert, un disque ou un couvercle, selon ce qu'elles donnent à lire ou à calculer : les heures, les minutes et les secondes (échelle des heures, de 12 ou de 24 heures, échelle des minutes, échelle de plongée, échelle des secondes), une vitesse (échelle tachymétrique), une distance (échelle télémétrique), le pouls (échelle pulsométrique), un temps restant (échelle de compte à rebours), l'heure des fuseaux horaires (anneau des villes), un calcul (échelle logarithmique)… Le critère est ce que l'échelle donne à lire, quel que soit son support : la pièce qui la porte se décrit à part, et la manière dont elle y est portée relève du schéma « Modes de graduation ». La minuterie, que le thésaurus « Composants de la montre » décrit comme une pièce avec ses formes (points, traits, chemin de fer), porte une échelle des minutes : la pièce se dit par le thésaurus, ce qu'elle donne à lire par ce schéma. Les deux sortes d'échelle tachymétrique tiennent l'une à l'inscription, l'autre au tracé : ces critères ne s'excluent pas. Trois propriétés complètent le concept : « base de l'échelle », la grandeur pour laquelle l'échelle est calculée, « valeur la plus haute de l'échelle », et « unité de l'échelle », l'unité dans laquelle elle se lit. La propriété « échelle » prend ses valeurs dans ce schéma. Valeurs cumulatives : un même support, et plus encore une même montre, peut porter plusieurs échelles."@fr ;
+    wao:aboutPart wav:scales-and-graduations .
+

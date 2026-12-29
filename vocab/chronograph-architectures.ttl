@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:chronographArchitecture rdfs:label "chronograph architecture"@en,
+        "architecture du chronographe"@fr ;
+    wao:valueScheme wav:chronograph-architectures .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-mechanism skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:chronograph-module skos:inScheme wav:chronograph-architectures ;
+    skos:prefLabel "Chronograph module"@en,
+        "Module chronographe"@fr ;
+    skos:topConceptOf wav:chronograph-architectures .
+
+wav:integrated-chronograph skos:inScheme wav:chronograph-architectures ;
+    skos:prefLabel "Integrated chronograph"@en,
+        "Chronographe intégré"@fr ;
+    skos:topConceptOf wav:chronograph-architectures .
+
+wav:chronograph-architectures a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:chronograph-module,
+        wav:integrated-chronograph ;
+    skos:prefLabel "Chronograph architectures"@en,
+        "Architectures de chronographe"@fr ;
+    skos:scopeNote "Classifies chronograph calibres by the place of the chronograph mechanism: integrated into the movement from its design, or added as a module on a base calibre. The chronograph module is also a member of the 'Watch parts' thesaurus, where it names the part. The 'chronograph architecture' property takes its values from this scheme. Alternative value: only one per calibre."@en,
+        "Classe les calibres de chronographe selon la place du mécanisme de chronographe : intégré au mouvement dès sa conception, ou rapporté sous la forme d'un module sur un calibre de base. Le module chronographe est aussi un membre du thésaurus « Composants de la montre », où il désigne la pièce. La propriété « architecture du chronographe » y prend ses valeurs. Valeur alternative : une seule par calibre."@fr ;
+    wao:aboutPart wav:chronograph-mechanism .
+

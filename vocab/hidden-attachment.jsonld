@@ -1,0 +1,99 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:strap-attachments",
+      "skos:hasTopConcept": {
+        "@id": "wav:hidden-attachment"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Strap attachments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attaches du bracelet"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hidden-attachment",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/eska-signature-le-retour-des-cadrans-en-pierre-dans-une-montre-habillee-de-36-mm/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/famous-lug-styles-that-have-defined-modern-day-watch-design/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "hidden attachment"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Attachment whose bars are housed under the case: the strap seems to emerge from it, with no visible lugs."
+        },
+        {
+          "@language": "fr",
+          "@value": "Attache dont les barrettes sont logées sous la boîte : le bracelet semble en sortir, sans cornes visibles."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:strap-attachments"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hidden lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Attache dissimulée sous la boîte"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:strap-attachments"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

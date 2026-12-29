@@ -1,0 +1,33 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:colour-salmon a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/complete-history-of-the-audemars-piguet-royal-oak-jumbo-series-5402-14802-15002-15202-16202-review>,
+        <https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/>,
+        <https://www.yahoo.com/lifestyle/brief-history-salmon-dial-why-160000540.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Pale orange-pink with a golden cast."@en,
+        "Rose orangé pâle à reflet doré."@fr ;
+    skos:historyNote "The name is recent; the traditional term is 'gilded dial', the tint originally coming from gold electroplated onto a metal dial, usually brass."@en,
+        "Le nom est récent ; la tradition parle de « cadran doré », la teinte venant à l'origine d'un dépôt électrolytique d'or sur un cadran de métal, le plus souvent en laiton."@fr ;
+    skos:inScheme wav:colours ;
+    skos:prefLabel "Salmon"@en,
+        "Saumon"@fr ;
+    skos:topConceptOf wav:colours .
+
+wav:colours skos:hasTopConcept wav:colour-salmon ;
+    skos:prefLabel "Colours"@en,
+        "Couleurs"@fr .
+

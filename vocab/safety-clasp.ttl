@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:safety-clasp a skos:Concept ;
+    dcterms:source <https://businessmontres.com/article/archives-23-le-petit-dictionnaire-illustre-de-lhorlogerie-lettres-f-g>,
+        <https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/>,
+        <https://monochrome-watches.com/rolex-daytona-rolesium-126502-white-enamel-ultimate-cosmograph-steel-platinum-review-price/>,
+        <https://passion-horlogere.com/tudor-heritage-black-bay-steel/>,
+        <https://passion-horlogere.com/yacht-master-40/>,
+        <https://teddybaldassarre.com/en-int/blogs/watches/watch-clasps> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Clasp fitted with a safety flap: a metal flap folds over the closed clasp and snaps into place, forming a second lock against accidental opening."@en,
+        "Fermoir muni d'un rabat de sécurité : une lame de métal se rabat sur le fermoir fermé et s'y clipse, formant un second verrou contre toute ouverture accidentelle."@fr ;
+    skos:example "Rolex's Oysterlock clasp (according to Monochrome)."@en,
+        "Fermoir Oysterlock de Rolex (selon Monochrome)."@fr ;
+    skos:inScheme wav:clasp-types ;
+    skos:prefLabel "Safety clasp"@en,
+        "Fermoir de sécurité"@fr ;
+    skos:scopeNote "The safety flap comes on top of the kind of clasp: it is found on deployant clasps, often those of dive watches, and on some sliding or hook clasps."@en,
+        "La sécurité s'ajoute au genre de fermoir : on la rencontre sur des boucles déployantes, souvent celles de montres de plongée, et sur certains fermoirs coulissants ou à crochet."@fr ;
+    skos:topConceptOf wav:clasp-types .
+
+wav:clasp-types skos:hasTopConcept wav:safety-clasp ;
+    skos:prefLabel "Clasps and buckles"@en,
+        "Fermoirs et boucles"@fr .
+

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hardened-glass">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/abcs-of-time-guide-to-all-caseback-styles-in-watchmaking-history-evolution/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"/>
+    <dcterms:source rdf:resource="https://www.welovewatches.fr/seiko-5-sports-srpd61k1-test-avis.html"/>
+    <dcterms:source rdf:resource="https://www.welovewatches.fr/seiko-prospex-sne535p1-test-avis.html"/>
+    <dcterms:source rdf:resource="https://www.welovewatches.fr/urban-tropical-undone.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">tempered glass</skos:altLabel>
+    <skos:altLabel xml:lang="fr">verre trempé</skos:altLabel>
+    <skos:definition xml:lang="en">Mineral glass hardened by heat tempering or chemical treatment, which resists knocks and scratches better: from about 5 on the Mohs scale for ordinary glass, it reaches 6 or 7.</skos:definition>
+    <skos:definition xml:lang="fr">Verre minéral durci par trempe thermique ou par traitement chimique, qui résiste mieux aux chocs et aux rayures : de 5 environ sur l'échelle de Mohs pour le verre ordinaire, il passe à 6 ou 7.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crystal-treatments"/>
+    <skos:prefLabel xml:lang="en">Hardened glass</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Verre durci</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/mineral-glass"/>
+    <skos:scopeNote xml:lang="en">The material remains mineral glass; this concept only states the treatment.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La matière reste le verre minéral ; ce concept dit seulement le traitement.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mineral-glass">
+    <skos:prefLabel xml:lang="en">Mineral glass</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Verre minéral</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-treatments">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hardened-glass"/>
+    <skos:prefLabel xml:lang="en">Crystal treatments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Traitements de glace</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

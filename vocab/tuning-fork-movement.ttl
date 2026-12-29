@@ -1,0 +1,56 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:definingValue rdfs:label "defining value"@en,
+        "valeur qui définit"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:battery skos:prefLabel "Battery or accumulator"@en,
+        "Pile ou accumulateur"@fr .
+
+wav:tuning-fork skos:prefLabel "Tuning fork"@en,
+        "Diapason"@fr .
+
+wav:tuning-fork-movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 15",
+        "Berner, éd. FH, entrée 1872",
+        "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://collection.mih.ch/fr/collection/item/36511/>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=15&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=15&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1872&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/what-is-the-difference-between-mechanical-and-quartz-watches-horology-101-the-abcs-of-time/>,
+        <https://timeandtidewatches.com/electric-watches-in-depth/>,
+        <https://www.hautehorlogerie.org/fr/watches-and-culture/connaissances-horlogeres/encyclopedie/accutron>,
+        <https://www.watchonista.com/articles/depth/bulova-accutron-tuning-fork-revolution> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "An electronic movement whose time base is a metal tuning fork, sustained electrically by the current of a battery or an accumulator."@en,
+        "Mouvement électronique dont la base de temps est un diapason métallique, entretenu électriquement par le courant d'une pile ou d'un accumulateur."@fr ;
+    skos:example "Bulova Accutron (1960), with a 360 Hz tuning fork."@en,
+        "Bulova Accutron (1960), à diapason de 360 Hz."@fr ;
+    skos:inScheme wav:movement-types ;
+    skos:prefLabel "Tuning fork movement"@en,
+        "Mouvement à diapason"@fr ;
+    skos:scopeNote "Not to be confused with the quartz movement, whose resonator is often cut as a tuning fork."@en,
+        "À ne pas confondre avec le mouvement à quartz, dont le résonateur est souvent taillé en diapason."@fr ;
+    skos:topConceptOf wav:movement-types ;
+    wao:definingValue wav:battery,
+        wav:tuning-fork .
+
+wav:movement-types skos:hasTopConcept wav:tuning-fork-movement ;
+    skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr .
+

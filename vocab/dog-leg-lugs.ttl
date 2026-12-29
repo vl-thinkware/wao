@@ -1,0 +1,43 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:claw-lugs skos:prefLabel "Claw lugs"@en,
+        "Cornes en griffe"@fr ;
+    skos:related wav:dog-leg-lugs .
+
+wav:dog-leg-lugs a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/everything-about-watch-lugs-from-wristlets-to-the-most-expressive-designs-abcs-of-time/>,
+        <https://monochrome-watches.com/first-look-omega-seamaster-37mm-milano-cortina-2026-winter-olympics-special-edition-18k-moonshine-gold-calibre-8807-metas-master-chronometer-specs-price-live-pics/>,
+        <https://revolutionwatch.com/omega-seamaster-37mm-milano-cortina-2026/>,
+        <https://revolutionwatch.com/the-omega-constellation-observatory-makes-watchmaking-history/>,
+        <https://www.fratellowatches.com/hands-on-with-the-omega-seamaster-37mm-milano-cortina-2026/>,
+        <https://www.lesrhabilleurs.com/2021/01/selection-de-montres-vintage-omega-joseph-bonnie/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Angular lugs with a sharp bend where they leave the middle, whose broken line recalls a dog's hind leg."@en,
+        "Cornes anguleuses, coudées net à leur départ de la carrure, dont la ligne brisée rappelle la patte arrière d'un chien."@fr ;
+    skos:example "Omega Seamaster XVI (1956) and Omega Constellation; Patek Philippe ref. 2523."@en,
+        "Omega Seamaster XVI (1956) et Omega Constellation ; Patek Philippe réf. 2523."@fr ;
+    skos:historyNote "A collectors' nickname. Revolution has these lugs appear on the Seamaster XVI of the Melbourne Games (1956) and says they are most closely associated with the Constellation from the late 1950s onwards; Fratello dates their passing to that model to 1960."@en,
+        "Surnom de collectionneurs. Revolution fait apparaître ces cornes sur la Seamaster XVI des Jeux de Melbourne (1956) et les dit surtout associées à la Constellation à partir de la fin des années 1950 ; Fratello date de 1960 leur passage sur ce modèle."@fr ;
+    skos:inScheme wav:lug-shapes ;
+    skos:prefLabel "Dog-leg lugs"@en,
+        "Cornes « dog-leg »"@fr ;
+    skos:related wav:claw-lugs ;
+    skos:topConceptOf wav:lug-shapes .
+
+wav:lug-shapes skos:hasTopConcept wav:dog-leg-lugs ;
+    skos:prefLabel "Lug shapes"@en,
+        "Formes des cornes"@fr .
+

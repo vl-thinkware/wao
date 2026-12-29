@@ -1,0 +1,423 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:grain-d-orge",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barleycorn"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grain d'orge"
+        }
+      ]
+    },
+    {
+      "@id": "wav:anglage",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Anglage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anglage"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:azurage",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Azurage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Azuré"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:external-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "External parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Habillage"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:engraving",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Engraving"
+        },
+        {
+          "@language": "fr",
+          "@value": "Gravure"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:snailing",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Snailing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Colimaçonnage"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:clous-de-paris",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clous de Paris"
+        },
+        {
+          "@language": "fr",
+          "@value": "Clous de Paris"
+        }
+      ]
+    },
+    {
+      "@id": "wav:linen-pattern",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Linen pattern"
+        },
+        {
+          "@language": "fr",
+          "@value": "Toilé"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:cotes-de-geneve",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Côtes de Genève"
+        },
+        {
+          "@language": "fr",
+          "@value": "Côtes de Genève"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:horizontal-grooves",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Horizontal grooves"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rainures horizontales"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:movement",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ]
+    },
+    {
+      "@id": "wao:surfaceDecoration",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "surface decoration"
+        },
+        {
+          "@language": "fr",
+          "@value": "décor de surface"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:surface-decorations",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:anglage"
+        },
+        {
+          "@id": "wav:azurage"
+        },
+        {
+          "@id": "wav:cotes-de-geneve"
+        },
+        {
+          "@id": "wav:engraving"
+        },
+        {
+          "@id": "wav:guilloche"
+        },
+        {
+          "@id": "wav:horizontal-grooves"
+        },
+        {
+          "@id": "wav:linen-pattern"
+        },
+        {
+          "@id": "wav:perlage"
+        },
+        {
+          "@id": "wav:snailing"
+        },
+        {
+          "@id": "wav:wave-pattern"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies decorations, that is, the patterns and ornaments carried by a surface, whatever the part: Côtes de Genève, perlage, snailing, azurage, guilloché and its patterns (flinqué, Clous de Paris, barleycorn), waves, linen, horizontal grooves, engraving, anglage. The criterion is what is seen: a design whose elements can be told apart (bands, repeated circles, curved rays, cut grooves, relief), whatever the process that produced it. One pattern may be engine-turned by hand, machined or stamped; the process is given separately, by a concept of the 'Decoration processes' scheme. Anglage, the ornament of an edge and not of a surface, is placed here by usage. The state given to a whole surface (polished, satin, grained, matt), including the straight, circular or radiating lines of a satin finish, belongs to the 'Surface finishes' scheme; a deposited layer (gilding, lacquer, PVD) to the 'Surface treatments' scheme. Enamel, which often covers a decoration, is a material. The 'surface decoration' and 'dial decoration' properties take their values from this scheme. Cumulative values: several decorations may appear side by side on one part."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les décors, c'est-à-dire les motifs et les ornements que porte une surface, quelle que soit la pièce : Côtes de Genève, perlage, colimaçonnage, azuré, guilloché et ses motifs (flinqué, clous de Paris, grain d'orge), vagues, toilé, rainures horizontales, gravure, anglage. Le critère est ce que l'on voit : un dessin dont on distingue les éléments (bandes, cercles répétés, rayons arqués, sillons taillés, relief), sans préjuger du procédé qui l'a produit. Un même motif peut être guilloché à la main, usiné ou frappé ; le procédé se dit à part, par un concept du schéma « Procédés de décoration ». L'anglage, ornement d'une arête et non d'une surface, y est rangé par usage. L'état donné à toute une surface (poli, satiné, grené, mat), y compris les traits droits, circulaires ou rayonnants d'un satiné, relève du schéma « Finitions de surface » ; une couche déposée (dorure, laque, PVD) du schéma « Traitements de surface ». L'émail, qui recouvre souvent un décor, est une matière. Les propriétés « décor de surface » et « décor du cadran » y prennent leurs valeurs. Valeurs cumulatives : plusieurs décors peuvent se côtoyer sur une même pièce."
+        }
+      ],
+      "wao:aboutPart": [
+        {
+          "@id": "wav:external-parts"
+        },
+        {
+          "@id": "wav:movement"
+        }
+      ]
+    },
+    {
+      "@id": "wao:dialDecoration",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial decoration"
+        },
+        {
+          "@language": "fr",
+          "@value": "décor du cadran"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:wave-pattern",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wave pattern"
+        },
+        {
+          "@language": "fr",
+          "@value": "Motif de vagues"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:flinque",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Flinqué"
+        },
+        {
+          "@language": "fr",
+          "@value": "Flinqué"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:guilloche",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guilloché"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    },
+    {
+      "@id": "wav:perlage",
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perlage"
+        },
+        {
+          "@language": "fr",
+          "@value": "Perlage"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:surface-decorations"
+      }
+    }
+  ]
+}

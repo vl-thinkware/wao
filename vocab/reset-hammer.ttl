@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:reset-hammer a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2104",
+        "Berner, éd. FH, entrée 2885" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2104&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2885&lang=fr>,
+        <https://patents.google.com/patent/CH720479A1/fr>,
+        <https://revolutionwatch.com/complete-guide-patek-philippes-modern-chronographs/>,
+        <https://watchesbysjx.com/2025/02/chronograph-reset-mechanism-explained.html>,
+        <https://www.czapek.com/sxh3> ;
+    iso-thes:broaderPartitive wav:chronograph-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "return-to-zero hammer"@en,
+        "marteau pour remise à zéro"@fr ;
+    skos:definition "A lever that, on reset, presses on a heart cam and turns it to the zero position, taking the chronograph hand with it; it has one, two or three arms, one for each heart cam."@en,
+        "Levier qui, à la remise à zéro, vient appuyer sur un cœur et le fait tourner jusqu'à la position zéro, entraînant l'aiguille du chronographe ; il a un, deux ou trois bras, un par cœur."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Reset hammer"@en,
+        "Marteau de remise à zéro"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-mechanism skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

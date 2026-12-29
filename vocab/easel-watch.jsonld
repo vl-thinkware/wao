@@ -1,0 +1,128 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-formats",
+      "skos:hasTopConcept": {
+        "@id": "wav:easel-watch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch formats"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formats de montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:easel-watch",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 650"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=650&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=650&lang=fr"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/myrolexpage.php"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/rolex-brand-history-part-one-1905-1945/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "easel watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "montre-portefeuille"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Watch with a stand, or with a case that serves as one, so that it can stand upright like a small clock."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre dotée d'un support, ou d'un étui qui en fait office, pour tenir debout comme une petite pendulette."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The English label is that of the Berner dictionary (entries 650 and 2256), whose English text is a translation. Elsewhere 'portfolio watch' was read only of a leather-cased travelling watch sold by Wilsdorf & Davis, in London (Vintage Watch Straps, Fratello); these pages do not say that it stands upright, and it may be another thing."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé anglais est celui du Berner (entrées 650 et 2256), dont le texte anglais est une traduction. Ailleurs, « portfolio watch » n'a été lu que d'une montre de voyage gainée de cuir vendue par Wilsdorf & Davis, à Londres (Vintage Watch Straps, Fratello) ; ces pages ne disent pas qu'elle tient debout, et il peut s'agir d'autre chose."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-formats"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Portfolio watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre-chevalet"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-formats"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

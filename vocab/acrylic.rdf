@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/acrylic">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1679</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2627</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2676</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3436</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1679&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2627&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2676&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3436&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/glaces/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-comprehensive-guide-to-watch-crystals-plexiglass-mineral-hesalite-sapphire-crystal-history-pros-and-cons"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">PMMA</skos:altLabel>
+    <skos:altLabel xml:lang="en">Plexiglas</skos:altLabel>
+    <skos:altLabel xml:lang="en">plexiglass</skos:altLabel>
+    <skos:altLabel xml:lang="en">polymethyl methacrylate</skos:altLabel>
+    <skos:altLabel xml:lang="fr">PMMA</skos:altLabel>
+    <skos:altLabel xml:lang="fr">plexiglas</skos:altLabel>
+    <skos:altLabel xml:lang="fr">polyméthacrylate de méthyle</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/crystal-materials"/>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/plastics"/>
+    <skos:definition xml:lang="en">Polymethyl methacrylate (PMMA), a transparent plastic moulded into light, flexible crystals that do not shatter; it scratches easily but can be polished again.</skos:definition>
+    <skos:definition xml:lang="fr">Polyméthacrylate de méthyle (PMMA), matière plastique transparente dont on moule des glaces légères et souples, qui ne volent pas en éclats ; elle se raie facilement mais se repolit.</skos:definition>
+    <skos:historyNote xml:lang="en">According to the Berner dictionary, Plexiglas (1933) followed celluloid and Rhodoid as a synthetic glass; according to Monochrome, the acrylic crystal became the norm after the Second World War.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon le Berner, le plexiglas (1933) succède au celluloïd et au rhodoïd comme verre synthétique ; selon Monochrome, la glace acrylique devient la norme après la Seconde Guerre mondiale.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Acrylic</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Acrylique</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">'Plexiglas' is a trade name of this material that has passed into common use, and a headword of the Berner dictionary; 'Hesalite' is another name for it, which the Berner dictionary lists among crystal materials.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">« Plexiglas » est un nom commercial de cette matière passé dans l'usage, que le Berner donne en vedette ; « hésalite » en est un autre nom, que le Berner cite parmi les matières de glace.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-materials">
+    <skos:prefLabel xml:lang="en">Crystal materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux de glace</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/plastics">
+    <skos:prefLabel xml:lang="en">Plastics</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matières plastiques</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

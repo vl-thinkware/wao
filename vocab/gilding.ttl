@@ -1,0 +1,54 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:fire-gilding skos:broader wav:gilding ;
+    skos:prefLabel "Fire gilding"@en,
+        "Dorure au mercure"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:gold-plated skos:prefLabel "Gold-plated"@en,
+        "Plaqué or galvanique"@fr ;
+    skos:related wav:gilding .
+
+wav:surface-treatments skos:hasTopConcept wav:gilding ;
+    skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr .
+
+wav:gilding a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1024",
+        "Berner, éd. FH, entrée 1191",
+        "Berner, éd. FH, entrée 1192",
+        "Berner, éd. FH, entrée 1195",
+        "Berner, éd. FH, entrée 98" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1024&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1191&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1192&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1195&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=98&lang=fr>,
+        <https://monochrome-watches.com/chopard-luc-qualite-fleurier-20th-anniversary-edition-yellow-gold-review-price/>,
+        <https://www.vintagewatchstraps.com/movements.php> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "gilding"@en,
+        "gilt"@en,
+        "dorage"@fr ;
+    skos:definition "Covered with a thin layer of gold, deposited by electrolysis, chemically, as leaf, in a vacuum or, formerly, by an amalgam whose mercury was driven off by heat; a common treatment of the plates and bridges of old movements."@en,
+        "Recouvert d'une fine couche d'or, déposée par électrolyse, par voie chimique, à la feuille, sous vide ou, autrefois, par un amalgame dont le mercure était chassé par la chaleur ; traitement courant des platines et des ponts de mouvements anciens."@fr ;
+    skos:inScheme wav:surface-treatments ;
+    skos:prefLabel "Gilded"@en,
+        "Doré"@fr ;
+    skos:related wav:gold-plated ;
+    skos:scopeNote "A treatment of a movement or exterior part. The process of so-called 'gilt' dials, in which the metal is left in reserve under a dark galvanic deposit, is not gilding: it is described separately."@en,
+        "Traitement d'une pièce du mouvement ou de l'habillage. Le procédé des cadrans dits « gilt », où le métal est réservé sous un dépôt galvanique sombre, n'est pas une dorure : il se décrit à part."@fr ;
+    skos:topConceptOf wav:surface-treatments .
+

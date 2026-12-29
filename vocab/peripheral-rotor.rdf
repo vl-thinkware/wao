@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/peripheral-rotor">
+    <dcterms:source rdf:resource="https://fr.worldtempus.com/article/carl-f-bucherer-un-rotor-peripherique-5459.html"/>
+    <dcterms:source rdf:resource="https://lenouveaureveil.com/rotor-central-micro-rotor-peripherique/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-peripheral-rotor-automatic-winding/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/jaeger-lecoultre-hybris-mechanica-11/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/perrelet-enrichit-sa-collection-lab-peripheral/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">masse oscillante périphérique</skos:altLabel>
+    <skos:altLabel xml:lang="fr">rotor périphérique</skos:altLabel>
+    <skos:definition xml:lang="en">A ring-shaped or ring-segment weight that swings around the movement instead of over it: the movement stays visible and can be thinner.</skos:definition>
+    <skos:definition xml:lang="fr">Masse en forme d'anneau ou de segment d'anneau qui oscille autour du mouvement au lieu de passer au-dessus : le mouvement reste visible et peut être plus mince.</skos:definition>
+    <skos:historyNote xml:lang="en">According to Monochrome, Paul Gosteli filed the patent for it in 1955; Patek Philippe filed its own in 1965 and used it in its calibre 350; Carl F. Bucherer made it in series from the A1000 calibre, introduced in 2009.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon Monochrome, Paul Gosteli en a déposé le brevet en 1955 ; Patek Philippe a déposé le sien en 1965 et l'a employé dans son calibre 350 ; Carl F. Bucherer l'a produit en série à partir du calibre A1000, présenté en 2009.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/rotor-types"/>
+    <skos:prefLabel xml:lang="en">Peripheral rotor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Masse périphérique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/rotor-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/rotor-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/peripheral-rotor"/>
+    <skos:prefLabel xml:lang="en">Rotor types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types de masse oscillante</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

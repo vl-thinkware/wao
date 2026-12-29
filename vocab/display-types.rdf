@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/display-types">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/analogue-display"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/digital-display"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hybrid-display"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tactile-display"/>
+    <skos:prefLabel xml:lang="en">Display types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'affichage</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies watches by the way the time is read: analogue display, by a pointer moving over a scale, usually hands; digital, by figures, mechanical or electronic (liquid crystal, LED, OLED); hybrid, which combines the two; tactile. A watch made to be read by touch, even with hands like the watch for the blind, is classed under 'Tactile display', not under 'Analogue display': the value states the reading device, and the use 'Use by blind people' states for whom the watch is intended. Of the displays that the Berner dictionary lists with the complications, two have a value here: the roller display, a kind of mechanical digital display, and the linear display, a kind of analogue display; the tape and fluid displays have none. A particular way of advancing the indication (jumping hour, retrograde display) is a complication, not a display type. The 'display type' property takes its values from this scheme. Alternative value: only one per type of watch or per calibre, the most specific; a display that combines hands and figures has its own value.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les montres selon la manière dont l'heure se lit : affichage analogique, par un repère mobile sur une échelle, en général des aiguilles ; numérique, par des chiffres, mécanique ou électronique (cristaux liquides, LED, OLED) ; hybride, qui réunit les deux ; à lecture tactile. Une montre faite pour être lue au toucher, eût-elle des aiguilles comme la montre pour aveugle, se range sous « Affichage à lecture tactile », non sous « Affichage analogique » : la valeur dit le dispositif de lecture, et l'usage « Usage par les personnes aveugles » dit à qui la montre est destinée. Parmi les affichages que le Berner cite avec les complications, deux ont une valeur ici : l'affichage à rouleau, sorte d'affichage numérique mécanique, et l'affichage linéaire, sorte d'affichage analogique ; l'affichage à ruban et l'affichage fluidique n'en ont pas. Une manière particulière de faire avancer l'indication (heure sautante, affichage rétrograde) est une complication, non un type d'affichage. La propriété « type d'affichage » y prend ses valeurs. Valeur alternative : une seule par type de montre ou par calibre, la plus précise ; l'affichage qui réunit aiguilles et chiffres a sa propre valeur.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/led-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">LED display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage à LED</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/linear-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Linear display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage linéaire</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tactile-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Tactile display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage à lecture tactile</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hybrid-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Hybrid analogue-digital display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage hybride</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#displayType">
+    <rdfs:label xml:lang="en">display type</rdfs:label>
+    <rdfs:label xml:lang="fr">type d'affichage</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/lcd-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Liquid-crystal display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage à cristaux liquides</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/roller-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Roller display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage à rouleau</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/analogue-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Analogue display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage analogique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/oled-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">OLED display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage OLED</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/digital-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Digital display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage numérique</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-digital-display">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
+    <skos:prefLabel xml:lang="en">Mechanical digital display</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Affichage numérique mécanique</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

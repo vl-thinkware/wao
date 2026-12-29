@@ -1,0 +1,139 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:shock-absorber",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pare-chute",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2256",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "parachute"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An early shock absorber: the conical balance pivots run in bearings carried by small leaf springs."
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur ancien : les pivots du balancier, de forme conique, reposent dans des paliers portés par de petits ressorts à lame."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "The Berner dictionary makes it the first of the axial shock absorbers and dates its construction by Abraham-Louis Breguet to 1790. According to Monochrome, Breguet at first reserved it for his perpétuelle watches (1792) and gave it its final form in 1806."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le Berner en fait le premier des amortisseurs axiaux et date de 1790 sa construction par Abraham-Louis Breguet. Selon Monochrome, Breguet l'a d'abord réservé à ses montres perpétuelles (1792) et lui a donné sa forme définitive en 1806."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:shock-protection-systems"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pare-chute"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pare-chute"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-protection-systems",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes d'amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

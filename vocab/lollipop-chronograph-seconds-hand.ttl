@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:lollipop-chronograph-seconds-hand a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://www.welovewatches.fr/moonswatch-une-trotteuse-lollipop-en-hommage-a-la-speedmaster-de-1961.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Chronograph seconds hand that carries a round luminous disc near its tip."@en,
+        "Aiguille de seconde de chronographe qui porte un disque luminescent rond près de sa pointe."@fr ;
+    skos:editorialNote "The source read attests the name and its use; it does not describe the shape, and the description given here does not come from a source read."@en,
+        "La source lue atteste le nom et son emploi ; elle ne décrit pas la forme, et la description donnée ici ne vient pas d'une source lue."@fr ;
+    skos:example "Optional chronograph seconds hand of the Omega Speedmaster CK 2998."@en,
+        "Aiguille de seconde de chronographe proposée en option sur l'Omega Speedmaster CK 2998."@fr ;
+    skos:inScheme wav:hand-styles ;
+    skos:prefLabel "'Lollipop' chronograph seconds hand"@en,
+        "Trotteuse de chronographe « lollipop »"@fr ;
+    skos:scopeNote "A shape of the chronograph seconds hand only: it says nothing of the hour and minute hands."@en,
+        "Forme de la seule aiguille de seconde de chronographe : elle ne dit rien des aiguilles des heures et des minutes."@fr ;
+    skos:topConceptOf wav:hand-styles .
+
+wav:hand-styles skos:hasTopConcept wav:lollipop-chronograph-seconds-hand ;
+    skos:prefLabel "Hand styles"@en,
+        "Styles d'aiguilles"@fr .
+

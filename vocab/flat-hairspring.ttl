@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:breguet-overcoil skos:prefLabel "Breguet overcoil"@en,
+        "Spiral Breguet"@fr ;
+    skos:related wav:flat-hairspring .
+
+wav:flat-hairspring a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2621",
+        "Berner, éd. FH, entrée 3140" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2621&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=3140&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "flat hairspring"@en ;
+    skos:definition "A balance spring wound flat, as a spiral, fixed at the centre to the collet and at the outer end to the stud, all of whose coils lie in one plane; it is the usual form in watches. Having no terminal curve, it develops slightly off-centre."@en,
+        "Spiral enroulé à plat, en spirale, fixé au centre à la virole et à l'extérieur au piton, dont toutes les spires restent dans un même plan ; c'est la forme courante des montres. Sans courbe terminale, il se développe un peu excentriquement."@fr ;
+    skos:historyNote "According to the Berner dictionary, the first flat balance spring, of only a few coils, was invented by Christiaan Huygens in 1675."@en,
+        "Selon le Berner, le premier spiral plat, de quelques spires seulement, a été inventé par Christiaan Huygens en 1675."@fr ;
+    skos:inScheme wav:hairspring-types ;
+    skos:prefLabel "Flat balance spring"@en,
+        "Spiral plat"@fr ;
+    skos:related wav:breguet-overcoil ;
+    skos:scopeNote "Meant in the sense of the trade, which sets it against the Breguet overcoil: a flat balance spring with no raised terminal curve. The Berner dictionary (entry 3140) sets them apart in the same way: on one side the flat balance spring, held by the collet and the stud, whose development is off-centre; on the other the Breguet balance spring, with its raised outer coil. Elsewhere it says of the Breguet balance spring that it is a flat balance spring with terminal curves: 'flat' there refers only to the spiral winding. The value states that the balance spring has no raised terminal curve, which the spiral winding, common to both balance springs, does not state."@en,
+        "S'entend au sens du métier, qui l'oppose au spiral Breguet : un spiral plat sans courbe terminale relevée. Le Berner (entrée 3140) les oppose de même : d'un côté le spiral plat, tenu par la virole et le piton, dont le développement est excentrique ; de l'autre le spiral Breguet, à spire extérieure relevée. Il dit ailleurs du spiral Breguet qu'il est un spiral plat muni de courbes terminales : « plat » y désigne le seul enroulement en spirale. La valeur dit que le spiral n'a pas de courbe terminale relevée, ce que l'enroulement en spirale, commun aux deux spiraux, ne dit pas."@fr ;
+    skos:topConceptOf wav:hairspring-types .
+
+wav:hairspring-types skos:hasTopConcept wav:flat-hairspring ;
+    skos:prefLabel "Balance spring types"@en,
+        "Types de spiral"@fr .
+

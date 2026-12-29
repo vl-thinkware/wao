@@ -1,0 +1,65 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:casebackFixing rdfs:label "caseback fixing"@en,
+        "fixation du fond"@fr ;
+    wao:valueScheme wav:caseback-fixings .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:bayonet-caseback skos:inScheme wav:caseback-fixings ;
+    skos:prefLabel "Bayonet caseback"@en,
+        "Fond à baïonnette"@fr ;
+    skos:topConceptOf wav:caseback-fixings .
+
+wav:caseback skos:prefLabel "Caseback"@en,
+        "Fond"@fr .
+
+wav:hinged-caseback skos:inScheme wav:caseback-fixings ;
+    skos:prefLabel "Hinged caseback"@en,
+        "Fond à charnière"@fr ;
+    skos:topConceptOf wav:caseback-fixings .
+
+wav:screw-down-caseback skos:inScheme wav:caseback-fixings ;
+    skos:prefLabel "Screw-down caseback"@en,
+        "Fond vissé"@fr ;
+    skos:topConceptOf wav:caseback-fixings .
+
+wav:screw-fixed-caseback skos:inScheme wav:caseback-fixings ;
+    skos:prefLabel "Caseback secured by screws"@en,
+        "Fond tenu par des vis"@fr ;
+    skos:topConceptOf wav:caseback-fixings .
+
+wav:snap-on-caseback skos:inScheme wav:caseback-fixings ;
+    skos:prefLabel "Snap-on caseback"@en,
+        "Fond à pression"@fr ;
+    skos:topConceptOf wav:caseback-fixings .
+
+wav:caseback-fixings a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bayonet-caseback,
+        wav:hinged-caseback,
+        wav:screw-down-caseback,
+        wav:screw-fixed-caseback,
+        wav:snap-on-caseback ;
+    skos:prefLabel "Caseback fixings"@en,
+        "Fixations du fond"@fr ;
+    skos:scopeNote "Classifies casebacks by the way they are held on the middle: screw-down, secured by screws, snap-on, bayonet, hinged. A back made in one piece with the middle has no fixing: it is stated by the construction of the case (monocoque case, 'Case constructions' scheme). The Super Compressor caseback, which states how the back seals the case and not how it is fixed, is not a value of this scheme: it is a kind of caseback in the 'Watch parts' thesaurus. The 'caseback fixing' property takes its values from this scheme. Alternative value: only one per caseback."@en,
+        "Classe les fonds selon la manière dont ils tiennent sur la carrure : vissé, tenu par des vis, à pression, à baïonnette, à charnière. Un fond venu d'une pièce avec la carrure n'a pas de fixation : il se dit par la construction de la boîte (boîte monocoque, schéma « Constructions de boîte »). Le fond Super Compressor, qui dit comment le fond assure l'étanchéité et non comment il est fixé, n'est pas une valeur de ce schéma : c'est une sorte de fond du thésaurus « Composants de la montre ». La propriété « fixation du fond » y prend ses valeurs. Valeur alternative : une seule par fond."@fr ;
+    wao:aboutPart wav:caseback .
+

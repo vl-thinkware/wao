@@ -1,0 +1,189 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:pocket-watch-case",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 397",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr"
+      },
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "pocket watch case"
+        },
+        {
+          "@language": "fr",
+          "@value": "boîte de poche"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The case of a watch carried in a pocket or hung from a chain, to which it is attached by the pendant and the bow; it is either open-face (Lépine, twelve o'clock in line with the stem) or hunter (with a cover)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte d'une montre portée dans une poche ou suspendue à une chaîne, à laquelle elle est reliée par le pendant et la bélière ; elle est lépine (ouverte, midi dans l'axe de la tige) ou savonnette (à couvercle)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pocket-watch case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte de montre de poche"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pendant",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:pocket-watch-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pendant"
+        },
+        {
+          "@language": "fr",
+          "@value": "Pendant"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hunter-case",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:pocket-watch-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hunter case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte savonnette"
+        }
+      ]
+    },
+    {
+      "@id": "wav:open-face-case",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:pocket-watch-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Open-face case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte lépine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pocket-watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pocket watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre de poche"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:pocket-watch-case"
+      }
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:bow",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:pocket-watch-case"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bow"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bélière"
+        }
+      ]
+    }
+  ]
+}

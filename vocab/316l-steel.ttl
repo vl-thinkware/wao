@@ -1,0 +1,36 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:316l-steel a skos:Concept ;
+    dcterms:source <https://horopedia.org/fr/bracelets-metalliques/>,
+        <https://passion-horlogere.com/richard-mille-rm-07-01/>,
+        <https://timeandtidewatches.com/watch-stainless-steel-grades-explained/>,
+        <https://www.fratellowatches.com/how-watches-work-its-alloys-galore-ranging-from-the-obvious-to-the-obscure/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "316L steel"@en,
+        "acier inoxydable 316L"@fr ;
+    skos:broader wav:stainless-steel ;
+    skos:definition "The stainless-steel grade of the vast majority of watch cases and bracelets; after iron, its main elements are chromium, nickel and molybdenum."@en,
+        "Nuance d'acier inoxydable dont sont faits la très grande majorité des boîtes et des bracelets ; après le fer, ses principaux éléments sont le chrome, le nickel et le molybdène."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "316L stainless steel"@en,
+        "Acier 316L"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:stainless-steel skos:prefLabel "Stainless steel"@en,
+        "Acier inoxydable"@fr .
+

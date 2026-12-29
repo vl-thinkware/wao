@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-treatments">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pvd-coating"/>
+    <skos:prefLabel xml:lang="en">Surface treatments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Traitements de surface</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pvd-coating">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2780</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2941</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2780&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2941&amp;lang=fr"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">PVD</skos:altLabel>
+    <skos:altLabel xml:lang="en">physical vapour deposition</skos:altLabel>
+    <skos:altLabel xml:lang="fr">dépôt physique en phase vapeur</skos:altLabel>
+    <skos:definition xml:lang="en">Thin film applied to a part to colour it or to alter its surface, for example to make it harder or more resistant to corrosion; it is formed under vacuum by a physical process, such as sputtering or evaporation.</skos:definition>
+    <skos:definition xml:lang="fr">Film mince dont on revêt une pièce pour la colorer ou pour modifier sa surface, par exemple la rendre plus dure ou plus résistante à la corrosion ; il se forme sous vide par un procédé physique, comme la pulvérisation cathodique ou l'évaporation.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+    <skos:prefLabel xml:lang="en">PVD coating</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Revêtement PVD</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/dlc-coating"/>
+    <skos:scopeNote xml:lang="en">The resulting colour is described separately, as the colour of the part.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">La couleur obtenue se décrit à part, comme couleur de la pièce.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dlc-coating">
+    <skos:prefLabel xml:lang="en">DLC coating</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Revêtement DLC</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pvd-coating"/>
+  </rdf:Description>
+</rdf:RDF>

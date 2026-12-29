@@ -1,0 +1,129 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:calibre-layouts",
+      "skos:hasTopConcept": {
+        "@id": "wav:savonnette-calibre"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calibre layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions de calibre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:savonnette-calibre",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 3043",
+        "Berner, éd. FH, entrée 524"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3043&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/blogsavlep.php"
+        },
+        {
+          "@id": "https://watch-movements.eu/blog/en/2016/05/01/calibers-and-lines-whats-that/"
+        },
+        {
+          "@id": "https://www.vintagewatchstraps.com/movements.php"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "hunter calibre"
+        },
+        {
+          "@language": "en",
+          "@value": "hunter movement"
+        },
+        {
+          "@language": "en",
+          "@value": "savonnette movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "mouvement savonnette"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A layout intended for hunter cases: the winding stem, the centre of the movement and the seconds hand form a right angle (in a pocket watch: crown at three, small seconds at six)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Disposition prévue pour une boîte à couvercle : la tige de remontoir, le centre du mouvement et l'aiguille des secondes forment un angle droit (en montre de poche : couronne à 3 h, petite seconde à 6 h)."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:calibre-layouts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Savonnette calibre"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre savonnette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:calibre-layouts"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

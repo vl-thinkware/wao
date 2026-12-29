@@ -1,0 +1,49 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:circular-satin-finish skos:prefLabel "Circular satin finish"@en,
+        "Satiné circulaire"@fr .
+
+wav:perlage a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2530",
+        "Berner, éd. FH, entrée 2533" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2530&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2530&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2533&lang=fr>,
+        <https://horopedia.org/fr/perlage/>,
+        <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
+        <https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving>,
+        <https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "circular graining"@en,
+        "spotting"@en,
+        "stippling"@en,
+        "bouchonnage"@fr,
+        "pointillage"@fr,
+        "œil de perdrix"@fr ;
+    skos:definition "Decoration made of the marks of a rotating abrasive tool, set in regular rows: each mark is a small circle of very close concentric lines that overlaps its neighbours."@en,
+        "Décor fait des empreintes d'un outil abrasif tournant, posées en rangs réguliers : chacune est un petit cercle de traits concentriques très serrés, qui mord sur les cercles voisins."@fr ;
+    skos:inScheme wav:surface-decorations ;
+    skos:prefLabel "Perlage"@en,
+        "Perlage"@fr ;
+    skos:related wav:circular-satin-finish ;
+    skos:scopeNote "Carried mostly by the main plates, the bottoms of recesses and the bridges of a movement, sometimes by the inside of a caseback or by a seconds dial. The English 'circular graining' names it in the Berner dictionary; some makers give this same name to the circular satin finish of wheels."@en,
+        "Porté surtout par les platines, les fonds de creusure et les ponts d'un mouvement, parfois par l'intérieur d'un fond de boîte ou par un cadran des secondes. L'anglais « circular graining » le désigne dans le Berner ; des fabricants donnent ce même nom au satiné circulaire des roues."@fr ;
+    skos:topConceptOf wav:surface-decorations .
+
+wav:surface-decorations skos:hasTopConcept wav:perlage ;
+    skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr .
+

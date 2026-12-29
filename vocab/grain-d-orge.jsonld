@@ -1,0 +1,133 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:grain-d-orge",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1716",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1716&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/guillochage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2021/08/parmigiani-tonda-pf-collection.html"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "grain d'orge"
+      },
+      "skos:broader": {
+        "@id": "wav:guilloche"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Pattern of small elongated, pointed grains repeated in close rows."
+        },
+        {
+          "@language": "fr",
+          "@value": "Motif de petits grains allongés, en ogive, répétés en rangs serrés."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Dial of the Parmigiani Fleurier Tonda PF; dial of the Breguet Classique 7337."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran des Parmigiani Fleurier Tonda PF ; cadran de la Breguet Classique 7337."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-decorations"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barleycorn"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grain d'orge"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A pattern, not a process: according to the Berner dictionary, engine turning is not the only way of making it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un motif, non un procédé : selon le Berner, le guillochage n'est pas le seul moyen de l'obtenir."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:guilloche",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guilloché"
+        }
+      ]
+    },
+    {
+      "@id": "wav:surface-decorations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

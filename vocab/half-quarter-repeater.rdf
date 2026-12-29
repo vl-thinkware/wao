@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/repeater">
+    <skos:prefLabel xml:lang="en">Repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-snail">
+    <skos:prefLabel xml:lang="en">Hour snail</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Limaçon des heures</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/half-quarter-repeater">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2003</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2902</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3122</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2003&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2902&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3122&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Repeater_(horology)"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">Sonnerie à demi-quarts</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/repeater"/>
+    <skos:definition xml:lang="en">Repeater precise to the half-quarter: to the hours and the quarters it adds one more blow if at least seven and a half minutes have gone by since the last quarter.</skos:definition>
+    <skos:definition xml:lang="fr">Répétition précise au demi-quart : aux heures et aux quarts, elle ajoute un coup si sept minutes et demie au moins se sont écoulées depuis le dernier quart.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Half-quarter repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition à demi-quarts</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hour-snail"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/quarter-snail"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/surprise-piece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/surprise-piece">
+    <skos:prefLabel xml:lang="en">Surprise piece</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Surprise</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/quarter-snail">
+    <skos:prefLabel xml:lang="en">Quarter snail</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Limaçon des quarts</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-mechanism">
+    <skos:prefLabel xml:lang="en">Striking mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de sonnerie</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

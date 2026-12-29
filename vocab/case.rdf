@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/control-device">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Control device</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Organe de commande</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseMaterial">
+    <rdfs:label xml:lang="en">case material</rdfs:label>
+    <rdfs:label xml:lang="fr">matériau de boîte</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Crystal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Glace</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gasket">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Gasket</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Joint</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
+    <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseDiameterMm">
+    <rdfs:label xml:lang="en">case diameter (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">diamètre de boîte (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">watchcase</skos:altLabel>
+    <skos:altLabel xml:lang="fr">boîte de montre</skos:altLabel>
+    <skos:altLabel xml:lang="fr">boîtier</skos:altLabel>
+    <skos:definition xml:lang="en">The outer shell of the watch, which houses the movement and guards it against shocks, moisture and dust. A middle, a bezel and a back make it up, sometimes combined into one or two pieces, and its shape and material largely determine the look of the watch.</skos:definition>
+    <skos:definition xml:lang="fr">Enveloppe de la montre, qui loge le mouvement et le met à l'abri des chocs, de l'humidité et de la poussière. Une carrure, une lunette et un fond la composent, parfois réunis en une ou deux pièces, et sa forme comme sa matière font une grande part de l'aspect de la montre.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Fond</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseOpening">
+    <rdfs:label xml:lang="en">case opening</rdfs:label>
+    <rdfs:label xml:lang="fr">ouverture de la boîte</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cuvette">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Cuvette</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cuvette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pocket-watch-case">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Pocket-watch case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte de montre de poche</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#waterResistanceM">
+    <rdfs:label xml:lang="en">water resistance (m)</rdfs:label>
+    <rdfs:label xml:lang="fr">étanchéité (m)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bezel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#lugToLugLengthMm">
+    <rdfs:label xml:lang="en">lug-to-lug length (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">longueur de corne à corne (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-markings">
+    <skos:prefLabel xml:lang="en">Case markings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Marquages de la boîte</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hinge">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Hinge</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Charnière</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseConstruction">
+    <rdfs:label xml:lang="en">case construction</rdfs:label>
+    <rdfs:label xml:lang="fr">construction de la boîte</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseLengthMm">
+    <rdfs:label xml:lang="en">case length (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">longueur de boîte (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/soft-iron-cage">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Soft-iron inner case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Calotte antimagnétique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseShape">
+    <rdfs:label xml:lang="en">case shape</rdfs:label>
+    <rdfs:label xml:lang="fr">forme de la boîte</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/helium-escape-valve">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Helium escape valve</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Valve à hélium</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseFinish">
+    <rdfs:label xml:lang="en">case finish</rdfs:label>
+    <rdfs:label xml:lang="fr">finition de la boîte</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-constructions">
+    <skos:prefLabel xml:lang="en">Case constructions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Constructions de boîte</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseMarking">
+    <rdfs:label xml:lang="en">case marking</rdfs:label>
+    <rdfs:label xml:lang="fr">marquage de la boîte</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseThicknessMm">
+    <rdfs:label xml:lang="en">case thickness (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">épaisseur de boîte (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseTreatment">
+    <rdfs:label xml:lang="en">case treatment</rdfs:label>
+    <rdfs:label xml:lang="fr">traitement de la boîte</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/middle-case">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Middle case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Carrure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachment">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Strap attachment</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attache du bracelet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-openings">
+    <skos:prefLabel xml:lang="en">Case openings</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ouvertures de boîte</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flange">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Flange</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Réhaut</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/internal-rotating-bezel">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Internal rotating bezel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Lunette tournante intérieure</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/casing-ring">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <skos:prefLabel xml:lang="en">Casing ring</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cercle d'emboîtage</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#caseWidthMm">
+    <rdfs:label xml:lang="en">case width (mm)</rdfs:label>
+    <rdfs:label xml:lang="fr">largeur de boîte (mm)</rdfs:label>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/case"/>
+  </rdf:Description>
+</rdf:RDF>

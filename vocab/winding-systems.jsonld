@@ -1,0 +1,202 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:manual-winding",
+      "skos:inScheme": {
+        "@id": "wav:winding-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Manual winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage manuel"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:winding-systems"
+      }
+    },
+    {
+      "@id": "wao:windingSystem",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "winding system"
+        },
+        {
+          "@language": "fr",
+          "@value": "remontage"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:winding-systems"
+      }
+    },
+    {
+      "@id": "wav:key-winding",
+      "skos:inScheme": {
+        "@id": "wav:winding-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Key winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage à clé"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winding-systems",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:automatic-winding"
+        },
+        {
+          "@id": "wav:manual-winding"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winding systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontages"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the ways of winding the mainspring of a movement: manual winding (by key, or by the crown, known as pendant winding) and automatic winding. Automatic winding is also a member of the 'Watch parts' thesaurus, where it names the mechanism. The 'winding system' property takes its values from this scheme. Alternative value: only one per calibre. A kind of manual winding states manual winding too; an automatic calibre that can also be wound by hand is classed under 'Automatic winding' alone. This second rule separates, in the 'Movement types' scheme, the automatic movement from the hand-wound movement."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les manières d'armer le ressort de barillet d'un mouvement : remontage manuel (à clé, ou par la couronne, dit remontoir au pendant) et remontage automatique. Le remontage automatique est aussi un membre du thésaurus « Composants de la montre », où il désigne le mécanisme. La propriété « remontage » y prend ses valeurs. Valeur alternative : une seule par calibre. Une sorte du remontage manuel dit aussi le remontage manuel ; un calibre automatique que l'on peut aussi remonter à la main se range sous « Remontage automatique » seul. Cette seconde règle sépare, dans le schéma « Types de mouvement », le mouvement automatique du mouvement à remontage manuel."
+        }
+      ],
+      "wao:aboutPart": [
+        {
+          "@id": "wav:automatic-winding"
+        },
+        {
+          "@id": "wav:keyless-works"
+        }
+      ]
+    },
+    {
+      "@id": "wav:pendant-winding",
+      "skos:inScheme": {
+        "@id": "wav:winding-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Pendant winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontoir au pendant"
+        }
+      ]
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "wav:keyless-works",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keyless works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontoir et de mise à l'heure"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:automatic-winding",
+      "skos:inScheme": {
+        "@id": "wav:winding-systems"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage automatique"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:winding-systems"
+      }
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:leather",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:alligator-leather",
+      "@type": "skos:Concept",
+      "dcterms:source": [
+        {
+          "@id": "https://en.wikipedia.org/wiki/Alligator"
+        },
+        {
+          "@id": "https://passion-horlogere.com/montblanc-exo-tourbillon/"
+        },
+        {
+          "@id": "https://revolutionwatch.com/jean-rousseau-and-the-art-of-strap-making/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/watch-strap-review-52-revisiting-finwatchstraps/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "alligator"
+        },
+        {
+          "@language": "fr",
+          "@value": "alligator"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:leather"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Leather made from the skin of the alligator, a crocodilian farmed among other things for its skin; very common on the straps brands deliver with their watches."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir tiré de la peau de l'alligator, crocodilien élevé notamment pour sa peau ; très répandu sur les bracelets que les marques livrent avec leurs montres."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Alligator leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir d'alligator"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:crocodile-leather"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:crocodile-leather",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crocodile leather"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cuir de crocodile"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:alligator-leather"
+      }
+    }
+  ]
+}

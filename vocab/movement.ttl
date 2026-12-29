@@ -1,0 +1,189 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:Calibre rdfs:label "Calibre"@en,
+        "Calibre"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:ComponentDesign rdfs:label "Component design"@en,
+        "Composant (type)"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:calibreLayout rdfs:label "calibre layout"@en,
+        "disposition du calibre"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:decorationProcess rdfs:label "decoration process"@en,
+        "procédé de décoration"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:material rdfs:label "material"@en,
+        "matériau"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:movementCasingDiameterMm rdfs:label "movement casing diameter (mm)"@en,
+        "diamètre d'encageage du mouvement (mm)"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:movementFittingLengthMm rdfs:label "movement fitting length (mm)"@en,
+        "longueur d'encageage du mouvement (mm)"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:movementFittingWidthMm rdfs:label "movement fitting width (mm)"@en,
+        "largeur d'encageage du mouvement (mm)"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:movementHeightMm rdfs:label "movement height (mm)"@en,
+        "hauteur du mouvement (mm)"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:movementOverallDiameterMm rdfs:label "overall movement diameter (mm)"@en,
+        "diamètre total du mouvement (mm)"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:movementShape rdfs:label "movement shape"@en,
+        "forme du mouvement"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:movementType rdfs:label "movement type"@en,
+        "type de mouvement"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:poweredBy rdfs:label "powered by"@en,
+        "animé par"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:surfaceDecoration rdfs:label "surface decoration"@en,
+        "décor de surface"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:surfaceFinish rdfs:label "surface finish"@en,
+        "finition de surface"@fr ;
+    wao:aboutPart wav:movement .
+
+wao:surfaceTreatment rdfs:label "surface treatment"@en,
+        "traitement de surface"@fr ;
+    wao:aboutPart wav:movement .
+
+wav:automatic-winding iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr .
+
+wav:bearing iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Bearing"@en,
+        "Palier"@fr .
+
+wav:calibre-layouts skos:prefLabel "Calibre layouts"@en,
+        "Dispositions de calibre"@fr ;
+    wao:aboutPart wav:movement .
+
+wav:cam iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Cam"@en,
+        "Came"@fr .
+
+wav:coil iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Coil"@en,
+        "Bobine"@fr .
+
+wav:complication-mechanisms iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Complication mechanisms"@en,
+        "Mécanismes de complication"@fr .
+
+wav:decoration-processes skos:prefLabel "Decoration processes"@en,
+        "Procédés de décoration"@fr ;
+    wao:aboutPart wav:movement .
+
+wav:disc iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Disc"@en,
+        "Disque"@fr .
+
+wav:electromechanical-transducer iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Electromechanical transducer"@en,
+        "Transducteur électromécanique"@fr .
+
+wav:electronic-display iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Electronic display"@en,
+        "Affichage électronique"@fr .
+
+wav:escapement-oscillator iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Escapement and oscillator assembly"@en,
+        "Ensemble échappement-oscillateur"@fr .
+
+wav:frame iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Frame"@en,
+        "Bâti"@fr .
+
+wav:going-train iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Going train"@en,
+        "Rouage de finissage"@fr .
+
+wav:keyless-works iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Keyless works"@en,
+        "Mécanisme de remontoir et de mise à l'heure"@fr .
+
+wav:motion-works iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Motion works"@en,
+        "Minuterie (rouage)"@fr .
+
+wav:motor-organ iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Motor organ"@en,
+        "Organe moteur"@fr .
+
+wav:movement-module iso-thes:broaderPartitive wav:movement ;
+    skos:prefLabel "Module"@en,
+        "Module"@fr .
+
+wav:movement-types skos:prefLabel "Movement types"@en,
+        "Types de mouvement"@fr ;
+    wao:aboutPart wav:movement .
+
+wav:shapes skos:prefLabel "Shapes"@en,
+        "Formes"@fr ;
+    wao:aboutPart wav:movement .
+
+wav:surface-decorations skos:prefLabel "Surface decorations"@en,
+        "Décors de surface"@fr ;
+    wao:aboutPart wav:movement .
+
+wav:surface-finishes skos:prefLabel "Surface finishes"@en,
+        "Finitions de surface"@fr ;
+    wao:aboutPart wav:movement .
+
+wav:surface-treatments skos:prefLabel "Surface treatments"@en,
+        "Traitements de surface"@fr ;
+    wao:aboutPart wav:movement .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:watch skos:prefLabel "Watch"@en,
+        "Montre"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:movement a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2282" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=fr> ;
+    iso-thes:broaderPartitive wav:watch ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "The working part of the watch, as opposed to the external parts: the mechanism that measures time by counting the repetitions of a periodic phenomenon, which it sets going and keeps going. In a mechanical watch, the mainspring, the gear train, the escapement and the oscillator belong to it."@en,
+        "Partie technique de la montre, par opposition à l'habillage : le mécanisme qui mesure le temps en comptant les répétitions d'un phénomène périodique, qu'il fait naître et entretient. Dans une montre mécanique, le ressort moteur, le rouage, l'échappement et l'oscillateur en font partie."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-rack">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2828</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3122</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://data.epo.org/publication-server/rest/v1.2/patents/EP1852755NWA2/document.pdf"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2828&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2828&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3122&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US421844A/en"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/striking-mechanism"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">hour rack</skos:altLabel>
+    <skos:altLabel xml:lang="en">minute rack</skos:altLabel>
+    <skos:altLabel xml:lang="en">quarter rack</skos:altLabel>
+    <skos:altLabel xml:lang="en">rack</skos:altLabel>
+    <skos:altLabel xml:lang="fr">crémaillère</skos:altLabel>
+    <skos:altLabel xml:lang="fr">pièce des minutes</skos:altLabel>
+    <skos:altLabel xml:lang="fr">pièce des quarts</skos:altLabel>
+    <skos:altLabel xml:lang="fr">râteau</skos:altLabel>
+    <skos:altLabel xml:lang="fr">râteau des heures</skos:altLabel>
+    <skos:altLabel xml:lang="fr">râteau des minutes</skos:altLabel>
+    <skos:altLabel xml:lang="fr">râteau des quarts</skos:altLabel>
+    <skos:definition xml:lang="en">Lever shaped as a toothed sector that counts the blows of a striking mechanism: it falls against a snail, and the depth of its fall sets how many teeth will lift the hammer. A repeater watch has one for the hours, one for the quarters and, where applicable, one for the minutes.</skos:definition>
+    <skos:definition xml:lang="fr">Levier en secteur denté qui compte les coups d'une sonnerie : il retombe contre un limaçon, et la profondeur de sa chute fixe le nombre de dents qui lèveront le marteau. Une montre à répétition en a un pour les heures, un pour les quarts et, le cas échéant, un pour les minutes.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Striking rack</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Râteau de sonnerie</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/striking-snail"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/repeater">
+    <skos:prefLabel xml:lang="en">Repeater</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Répétition</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/striking-rack"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-snail">
+    <skos:prefLabel xml:lang="en">Striking snail</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Limaçon de sonnerie</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/striking-rack"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/striking-mechanism">
+    <skos:prefLabel xml:lang="en">Striking mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de sonnerie</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

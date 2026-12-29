@@ -1,0 +1,61 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:balance-cock skos:prefLabel "Balance cock"@en,
+        "Coq de balancier"@fr .
+
+wav:bridge skos:prefLabel "Bridge"@en,
+        "Pont"@fr .
+
+wav:full-balance-bridge a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2686",
+        "Berner, éd. FH, entrée 845" ;
+    dcterms:source <https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2686&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=845&lang=fr>,
+        <https://monochrome-watches.com/omega-co-axial-escapement-technical-perspective>,
+        <https://monochrome-watches.com/the-rolex-regulator-or-how-the-crown-makes-its-watches-superlative-chronometers/>,
+        <https://people.timezone.com/mdisher/andrewb/3135/3135_1.htm>,
+        <https://professionalwatches.com/?p=2499>,
+        <https://vauchermanufacture.ch/wp-content/uploads/2022/07/SEED_VMF_6710.pdf>,
+        <https://watchesbysjx.com/2021/12/tudor-black-bay-fifty-eight-925-review.html>,
+        <https://www.ablogtowatch.com/watchmaker-inside-popular-rolex-3135-watch-movement/2/>,
+        <https://www.watchonista.com/articles/depth/new-millennium-daytona-pure-watchmaking-product> ;
+    iso-thes:broaderGeneric wav:bridge ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "double balance bridge"@en,
+        "transversal balance bridge"@en,
+        "traversing balance bridge"@en ;
+    skos:definition "A bridge that carries the upper pivot of the balance by spanning it: it is fixed to the plate on both sides of the balance, whereas a cock is held on one side only, as a cantilever. Being stiffer, it keeps the oscillator better in place under shocks."@en,
+        "Pont qui porte le pivot supérieur du balancier en l'enjambant : il est fixé à la platine de part et d'autre du balancier, alors que le coq n'est tenu que d'un côté, en porte-à-faux. Plus rigide, il tient mieux l'oscillateur en place lors des chocs."@fr ;
+    skos:example "Rolex 3135, whose bridge rests on two supports and has two nuts to set the endshake of the balance staff (TimeZone, 2005); Rolex 4130 (Watchonista, 2013); Vaucher VMF 6710, with an adjustable « pont de balancier traversant » (maker's data sheet)."@en,
+        "Rolex 3135, dont le pont repose sur deux appuis et dont deux écrous règlent l'ébat de l'axe du balancier (TimeZone, 2005) ; Rolex 4130 (Watchonista, 2013) ; Vaucher VMF 6710, à « pont de balancier traversant réglable » (fiche du fabricant)."@fr ;
+    skos:inScheme wav:balance-supports,
+        wav:watch-parts ;
+    skos:prefLabel "Full balance bridge"@en,
+        "Pont de balancier traversant"@fr ;
+    skos:related wav:balance-cock ;
+    skos:scopeNote "The Berner dictionary does not draw the distinction: it gives « pont de balancier » as a synonym of « coq » (entries 845 and 2686). The specialised press and the makers draw it, by the way the part is fixed: Monochrome (2019) on Rolex's transversal bridge, screwed down at both ends, against the cock held at one end; TimeZone (2005) on the Rolex 3135, whose bridge rests on two supports; Watchonista (2013) on the Rolex 4130, whose bridge is fixed on either side; the Vaucher VMF 6710 data sheet uses the term « pont de balancier traversant ». Used alone, « pont de balancier » and « balance bridge » remain ambiguous (the Berner uses the former for the cock, and aBlogtoWatch calls the cock of ETA calibres a « balance bridge »): they label neither this concept nor the cock."@en,
+        "Le Berner ne fait pas la distinction : il donne « pont de balancier » pour synonyme de « coq » (entrées 845 et 2686). La presse spécialisée et les fabricants la font, par la fixation : Monochrome (2019) sur le pont traversant de Rolex, vissé aux deux bouts, face au coq tenu d'un côté ; TimeZone (2005) sur le Rolex 3135, dont le pont repose sur deux appuis ; Watchonista (2013) sur le Rolex 4130, dont le pont est fixé de chaque côté ; la fiche du Vaucher VMF 6710 emploie le terme « pont de balancier traversant ». Employés seuls, « pont de balancier » et « balance bridge » restent ambigus (le Berner nomme ainsi le coq, et aBlogtoWatch appelle « balance bridge » le coq des calibres ETA) : ils ne sont libellés ni de ce concept ni du coq."@fr ;
+    skos:topConceptOf wav:balance-supports .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:balance-supports skos:hasTopConcept wav:full-balance-bridge ;
+    skos:prefLabel "Balance supports"@en,
+        "Supports du balancier"@fr .
+

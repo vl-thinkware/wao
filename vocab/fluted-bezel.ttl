@@ -1,0 +1,48 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:exclusive-bezel-makes skos:member wav:fluted-bezel ;
+    skos:prefLabel "Make of the bezel: smooth or fluted"@en,
+        "Façon de la lunette : lisse ou cannelée"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:screw-down-bezel skos:prefLabel "Screw-down bezel"@en,
+        "Lunette vissée"@fr ;
+    skos:related wav:fluted-bezel .
+
+wav:bezel-types skos:hasTopConcept wav:fluted-bezel ;
+    skos:prefLabel "Bezel types"@en,
+        "Types de lunette"@fr .
+
+wav:fluted-bezel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 397",
+        "Berner, éd. FH, entrée 541",
+        "Berner, éd. FH, entrée 543" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=541&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=543&lang=fr>,
+        <https://monochrome-watches.com/history-rolex-day-date-1956-present-president-watch-in-depth-review/>,
+        <https://www.ablogtowatch.com/fluted-rolex-watch-bezels-seminal-bling/>,
+        <https://www.lesrhabilleurs.com/2018/11/lunettes-rolex-datejust/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Bezel whose rim is decorated with regular flutes."@en,
+        "Lunette dont le pourtour est orné de cannelures régulières."@fr ;
+    skos:example "Rolex Datejust and Day-Date."@en,
+        "Rolex Datejust et Day-Date."@fr ;
+    skos:inScheme wav:bezel-types ;
+    skos:prefLabel "Fluted bezel"@en,
+        "Lunette cannelée"@fr ;
+    skos:related wav:screw-down-bezel ;
+    skos:topConceptOf wav:bezel-types .
+

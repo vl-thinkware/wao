@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:lug-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:winged-lugs"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lug shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes des cornes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:winged-lugs",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 60",
+        "Berner, éd. FH, entrée 852"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=60&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=852&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "fr",
+        "@value": "ailettes"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Lugs that stand apart from the line of the middle, which they continue little or not at all; they are thin, and narrower than ordinary lugs."
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes qui se détachent de la ligne de la carrure, qu'elles ne prolongent guère ou pas du tout ; elles sont minces, et moins larges que les cornes ordinaires."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The English label is composed on the French one: no English term for this lug has been read other than those of the Berner dictionary, 'loop' and 'slender horns with loops'. The articles of Monochrome and Fratello on lug styles and the Horopedia page on lugs do not name it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé anglais est composé d'après le français : aucun terme anglais autre que ceux du Berner, « loop » et « slender horns with loops », n'a été lu pour cette corne. Les articles de Monochrome et de Fratello sur les formes de cornes et la page d'Horopedia sur les cornes ne la nomment pas."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:lug-shapes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Winged lugs"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cornes à ailettes"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The 'ailette' of the Berner dictionary is a narrow lug. It is not to be confused with the wire lug, formed of a bent wire, which belongs to the 'Strap attachments' scheme. The English of the Berner dictionary says 'loop' and 'slender horns with loops'."
+        },
+        {
+          "@language": "fr",
+          "@value": "L'ailette du Berner est une corne étroite. Elle ne se confond pas avec l'anse à fil, formée d'un fil cintré, qui relève du schéma « Attaches du bracelet ». L'anglais du Berner dit « loop » et « slender horns with loops »."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:lug-shapes"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

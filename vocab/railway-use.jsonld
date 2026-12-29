@@ -1,0 +1,98 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-uses",
+      "skos:hasTopConcept": {
+        "@id": "wav:railway-use"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch uses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Usages de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:railway-use",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2256",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "railroad watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "montre chemin de fer"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Railwayman's watch meeting standards set by the railway companies (in the United States from 1893): strict rate criteria, a very legible dial, crown at twelve."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre de cheminot répondant à des normes fixées par les compagnies ferroviaires (aux États-Unis à partir de 1893) : critères de marche stricts, cadran très lisible, couronne à midi."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Railway service"
+        },
+        {
+          "@language": "fr",
+          "@value": "Service ferroviaire"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

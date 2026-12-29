@@ -1,0 +1,41 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:chronograph-coupling skos:prefLabel "Chronograph coupling"@en,
+        "Embrayage du chronographe"@fr .
+
+wav:vertical-clutch a skos:Concept ;
+    dcterms:source <https://horopedia.org/fr/mesure-temps-courts/>,
+        <https://patents.google.com/patent/CH720479A1/fr>,
+        <https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/>,
+        <https://watchesbysjx.com/2024/09/chronograph-vertical-clutch-explained.html> ;
+    iso-thes:broaderGeneric wav:chronograph-coupling ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A friction chronograph clutch, coaxial with the chronograph seconds wheel: a spring presses a friction part against a flywheel driven by the going train, and pincers separate them on stopping; the drive involves no meshing of teeth and needs no separate brake lever."@en,
+        "Embrayage de chronographe à friction, coaxial au mobile de seconde du chronographe : un ressort presse une pièce de friction contre un volant entraîné par le rouage, et des pinces les séparent à l'arrêt ; l'entraînement se fait sans engrènement de dentures et aucun levier de frein séparé n'est nécessaire."@fr ;
+    skos:inScheme wav:chronograph-couplings,
+        wav:watch-parts ;
+    skos:prefLabel "Vertical clutch"@en,
+        "Embrayage vertical"@fr ;
+    skos:topConceptOf wav:chronograph-couplings .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:chronograph-couplings skos:hasTopConcept wav:vertical-clutch ;
+    skos:prefLabel "Chronograph couplings"@en,
+        "Embrayages de chronographe"@fr .
+

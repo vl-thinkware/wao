@@ -1,0 +1,131 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hinged-caseback",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hinged caseback"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fond à charnière"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hinge"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:case-cover",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cover"
+        },
+        {
+          "@language": "fr",
+          "@value": "Couvercle"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hinge",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 631",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=631&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:case"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The joint that connects a back, a bezel, a cuvette or a cover to the middle: knuckles, small tubes soldered to each of the two parts, threaded on a common pin."
+        },
+        {
+          "@language": "fr",
+          "@value": "Articulation qui relie à la carrure un fond, une lunette, une cuvette ou un couvercle : des charnerons, petits tubes soudés sur chacune des deux pièces, enfilés sur une même goupille."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hinge"
+        },
+        {
+          "@language": "fr",
+          "@value": "Charnière"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:case-cover"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:case",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Case"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boîte"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

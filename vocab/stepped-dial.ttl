@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:stepped-dial a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/2021-omega-speedmaster-moonwatch-professional-master-chronometer-3861-review-price/>,
+        <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://monochrome-watches.com/review-omega-speedmaster-moonwatch-professional-white-dial-lacquered-stainless-steel-sapphire-2024-albino-31030425004001-specs-price/>,
+        <https://revolutionwatch.com/introducing-the-speedmaster-321-canopus-gold/>,
+        <https://www.fratellowatches.com/hands-on-watch-review-omega-speedmaster-moonwatch-new-vs-old/>,
+        <https://www.fratellowatches.com/speedy-tuesday-omega-speedmaster-professional-145-022-buyers-guide-part-2/>,
+        <https://www.lesrhabilleurs.com/2018/11/omega-speedmaster-145022-vestiaire-collective/>,
+        <https://www.lesrhabilleurs.com/2021/01/omega-speedmaster-moonwatch-professional-2021/>,
+        <https://www.welovewatches.fr/omega-speedmaster-moonwatch-liconique-chronographe-passe-au-reverse-panda.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "step dial"@en,
+        "cadran à gradin"@fr,
+        "step dial"@fr ;
+    skos:definition "Dial on which a step separates the centre from the periphery that carries the minute track: the two zones lie at different levels, the periphery as a rule the lower."@en,
+        "Cadran dont une marche sépare le centre du pourtour qui porte la minuterie : les deux zones sont à des niveaux différents, le pourtour d'ordinaire plus bas."@fr ;
+    skos:editorialNote "The French label rests on a single page of Les Rhabilleurs, « Step Dial (cadran à trottoir) ». The French press more often keeps the English word; We Love Watches explains it by « à décrochement ». The alternative label « cadran à gradin » is composed."@en,
+        "Le libellé français repose sur une seule page des Rhabilleurs, « Step Dial (cadran à trottoir) ». La presse française garde plus souvent le mot anglais ; We Love Watches l'explique par « à décrochement ». Le libellé alternatif « cadran à gradin » est composé."@fr ;
+    skos:example "Omega Speedmaster up to reference 145.022-71, and the Speedmaster Moonwatch again since 2021 (calibre 3861) (Monochrome)."@en,
+        "Omega Speedmaster jusqu'à la référence 145.022-71, puis de nouveau la Speedmaster Moonwatch depuis 2021 (calibre 3861) (Monochrome)."@fr ;
+    skos:inScheme wav:dial-profiles ;
+    skos:prefLabel "Stepped dial"@en,
+        "Cadran à trottoir"@fr ;
+    skos:topConceptOf wav:dial-profiles .
+
+wav:dial-profiles skos:hasTopConcept wav:stepped-dial ;
+    skos:prefLabel "Dial profiles"@en,
+        "Profils de cadran"@fr .
+

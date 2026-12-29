@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/bow">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/pocket-watch-case"/>
+    <skos:prefLabel xml:lang="en">Bow</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bélière</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pocket-watch-case">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/case"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">pocket watch case</skos:altLabel>
+    <skos:altLabel xml:lang="fr">boîte de poche</skos:altLabel>
+    <skos:definition xml:lang="en">The case of a watch carried in a pocket or hung from a chain, to which it is attached by the pendant and the bow; it is either open-face (Lépine, twelve o'clock in line with the stem) or hunter (with a cover).</skos:definition>
+    <skos:definition xml:lang="fr">Boîte d'une montre portée dans une poche ou suspendue à une chaîne, à laquelle elle est reliée par le pendant et la bélière ; elle est lépine (ouverte, midi dans l'axe de la tige) ou savonnette (à couvercle).</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Pocket-watch case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte de montre de poche</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/open-face-case">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/pocket-watch-case"/>
+    <skos:prefLabel xml:lang="en">Open-face case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte lépine</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pocket-watch">
+    <skos:prefLabel xml:lang="en">Pocket watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre de poche</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pocket-watch-case"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pendant">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/pocket-watch-case"/>
+    <skos:prefLabel xml:lang="en">Pendant</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Pendant</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/case">
+    <skos:prefLabel xml:lang="en">Case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hunter-case">
+    <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/pocket-watch-case"/>
+    <skos:prefLabel xml:lang="en">Hunter case</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Boîte savonnette</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

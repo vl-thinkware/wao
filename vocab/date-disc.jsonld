@@ -1,0 +1,190 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:big-date",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Big date"
+        },
+        {
+          "@language": "fr",
+          "@value": "Grande date"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:date-disc"
+      }
+    },
+    {
+      "@id": "wav:disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque"
+        }
+      ]
+    },
+    {
+      "@id": "wav:date",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:date-disc"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:aperture",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aperture"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guichet"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:date-disc"
+      }
+    },
+    {
+      "@id": "wav:date-disc",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1172",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1172&lang=fr"
+      },
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:disc"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:calendar-mechanism"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "fr",
+          "@value": "disque de quantième"
+        },
+        {
+          "@language": "fr",
+          "@value": "disque des dates"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A thin ring or disc printed with the numbers 1 to 31, placed under the dial; it moves on one step a day and the current date is read through an aperture."
+        },
+        {
+          "@language": "fr",
+          "@value": "Anneau ou disque mince imprimé des nombres 1 à 31, placé sous le cadran ; il avance d'un cran par jour et la date courante se lit par un guichet."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des quantièmes"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:aperture"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:calendar-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de quantième"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-mechanism">
+    <skos:prefLabel xml:lang="en">Calendar mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date-disc">
+    <skos:prefLabel xml:lang="en">Date disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des quantièmes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-complications">
+    <skos:prefLabel xml:lang="en">Calendar complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications calendaires</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1764</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2789</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1764&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2789&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Complication_(horology)"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-complications-watch-education/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Simple calendar</skos:altLabel>
+    <skos:altLabel xml:lang="en">Simple date</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Calendrier simple</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Date</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Quantième simple</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:definition xml:lang="en">Indication of the date, that is the number of the day in the month, usually through an aperture in the dial, sometimes by a hand.</skos:definition>
+    <skos:definition xml:lang="fr">Indication du quantième, c'est-à-dire du numéro du jour dans le mois, le plus souvent dans un guichet du cadran, parfois par une aiguille.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Date</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/date-disc"/>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/date-hand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date-hand">
+    <skos:prefLabel xml:lang="en">Date hand</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Aiguille de quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/big-date">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/date"/>
+    <skos:prefLabel xml:lang="en">Big date</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Grande date</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

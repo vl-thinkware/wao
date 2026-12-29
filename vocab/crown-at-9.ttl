@@ -1,0 +1,38 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:crown-at-8 skos:prefLabel "Crown at 8 o'clock"@en,
+        "Couronne à 8 h"@fr ;
+    skos:related wav:crown-at-9 .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:crown-at-9 a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/abcs-of-time-guide-to-all-types-of-watch-crowns/>,
+        <https://monochrome-watches.com/tudor-pelagos-lhd-left-handed-review-price/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:crown-on-the-left ;
+    skos:definition "Crown at nine o'clock, in the middle of the left-hand side of the case: a watch made to be worn on the right wrist, notably by a left-hander, or a design choice."@en,
+        "Couronne placée à 9 h, au milieu du flanc gauche de la boîte : montre faite pour être portée au poignet droit, par un gaucher notamment, ou choix de construction."@fr ;
+    skos:example "Tudor Pelagos LHD, whose crown moves from 3 to 9 o'clock; U-Boat Capsule, whose protective lever would press on the wrist at three (Monochrome)."@en,
+        "Tudor Pelagos LHD, dont la couronne passe de 3 h à 9 h ; U-Boat Capsule, dont le levier de protection gênerait le poignet à 3 h (Monochrome)."@fr ;
+    skos:inScheme wav:crown-positions ;
+    skos:prefLabel "Crown at 9 o'clock"@en,
+        "Couronne à 9 h"@fr .
+
+wav:crown-on-the-left skos:prefLabel "Crown on the left"@en,
+        "Couronne à gauche"@fr .
+
+wav:crown-positions skos:prefLabel "Crown positions"@en,
+        "Positions de la couronne"@fr .
+

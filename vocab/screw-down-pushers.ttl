@@ -1,0 +1,35 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:screw-down-pushers a skos:Concept ;
+    dcterms:source <https://horopedia.org/fr/poussoirs-et-correcteurs/>,
+        <https://italianwatchspotter.com/chronograph-pushers/?lang=en>,
+        <https://monochrome-watches.com/history-rolex-daytona-chronograph-1963-in-depth-review/>,
+        <https://oracleoftime.com/a-beginners-guide-to-chronograph-pusher-design/>,
+        <https://www.lesrhabilleurs.com/2020/02/rolex-daytona-cosmograph-6263-big-red/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Chronograph pushers locked by a screwed collar, which must be unscrewed before use; the lock prevents them from being operated by accident, notably under water."@en,
+        "Poussoirs de chronographe verrouillés par une bague vissée, qu'il faut dévisser avant de s'en servir ; le verrouillage empêche de les actionner par mégarde, notamment sous l'eau."@fr ;
+    skos:example "Rolex Cosmograph Daytona 6263."@en,
+        "Rolex Cosmograph Daytona 6263."@fr ;
+    skos:inScheme wav:pusher-types ;
+    skos:prefLabel "Screw-down pushers"@en,
+        "Poussoirs vissés"@fr ;
+    skos:topConceptOf wav:pusher-types .
+
+wav:pusher-types skos:hasTopConcept wav:screw-down-pushers ;
+    skos:prefLabel "Pusher types"@en,
+        "Types de poussoirs"@fr .
+

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hand-engine-turning">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1767</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1768</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1770</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1767&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1767&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1768&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1770&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.worldtempus.com/article/patek-philippe-reference-5230-world-time-24988.html"/>
+    <dcterms:source rdf:resource="https://horopedia.org/fr/guillochage/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">engine turning</skos:altLabel>
+    <skos:altLabel xml:lang="en">hand guilloché</skos:altLabel>
+    <skos:altLabel xml:lang="fr">guillochage à la main</skos:altLabel>
+    <skos:altLabel xml:lang="fr">guilloché main</skos:altLabel>
+    <skos:definition xml:lang="en">Process in which the decoration is cut groove by groove by a fixed graver, on a rose engine or a straight-line machine that the operator works by hand.</skos:definition>
+    <skos:definition xml:lang="fr">Procédé où le décor est taillé sillon par sillon par un burin fixe, sur un tour à guillocher ou une ligne droite que l'opérateur actionne lui-même à la main.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+    <skos:prefLabel xml:lang="en">Hand engine turning</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guillochage main</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/mechanical-engine-turning"/>
+    <skos:scopeNote xml:lang="en">Tells a guilloché cut in this way from a decoration of the same design machined on a numerically controlled machine or stamped. The rose engine traces circular decorations, the straight-line machine linear ones.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Distingue un guilloché taillé de la sorte d'un décor de même dessin usiné sur une machine à commande numérique ou frappé. Le tour à guillocher trace des décors circulaires, la ligne droite des décors linéaires.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mechanical-engine-turning">
+    <skos:prefLabel xml:lang="en">Mechanical engine turning</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guillochage mécanique</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/hand-engine-turning"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/decoration-processes">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hand-engine-turning"/>
+    <skos:prefLabel xml:lang="en">Decoration processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés de décoration</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/guilloche">
+    <skos:prefLabel xml:lang="en">Guilloché</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Guilloché</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/hand-engine-turning"/>
+  </rdf:Description>
+</rdf:RDF>

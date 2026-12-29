@@ -1,0 +1,40 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:zirconia-ceramic a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 588" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=588&lang=fr>,
+        <https://monochrome-watches.com/unusual-materials-used-for-watch-cases-beyond-steel-gold-titanium-the-abcs-of-time>,
+        <https://www.seikowatches.com/uk-en/special/heritage/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Zirconium oxide"@en,
+        "zirconia"@en,
+        "oxyde de zirconium"@fr,
+        "zircone"@fr ;
+    skos:broader wav:ceramic ;
+    skos:definition "A technical ceramic of zirconium oxide (zirconia), the commonest in external parts; naturally white, it is coloured by adding pigments."@en,
+        "Céramique technique d'oxyde de zirconium (zircone), la plus courante dans l'habillage ; naturellement blanche, elle se colore par l'ajout de pigments."@fr ;
+    skos:historyNote "According to Monochrome, IWC launched the first watch with a zirconium-oxide ceramic case in 1986; the Berner dictionary names an Omega Seamaster of 1982 as the first watch clad in ceramic."@en,
+        "Selon Monochrome, IWC lance en 1986 la première montre à boîte de céramique d'oxyde de zirconium ; le Berner cite comme première montre revêtue de céramique une Omega Seamaster de 1982."@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Zirconia ceramic"@en,
+        "Céramique de zircone"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:ceramic skos:prefLabel "Ceramic"@en,
+        "Céramique"@fr .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+

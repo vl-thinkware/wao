@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:barrel-arbor a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 190",
+        "Berner, éd. FH, entrée 2972",
+        "Berner, éd. FH, entrée 310" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=190&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=190&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2972&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2972&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=310&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=310&lang=fr>,
+        <https://horopedia.org/the-barrel/>,
+        <https://wornandwound.com/watchmakers-bench-what-makes-it-tick-part-1-the-wheel-train/> ;
+    iso-thes:broaderPartitive wav:barrel ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "The axle on which the barrel is free to turn: the ratchet wheel sits on a square cut at one of its ends, and the mainspring is hooked by its inner end to the arbor itself."@en,
+        "Axe sur lequel le barillet est libre de tourner : le rochet est monté sur un carré taillé à l'un de ses bouts, et le ressort-moteur est accroché à l'arbre lui-même par son extrémité intérieure."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Barrel arbor"@en,
+        "Arbre de barillet"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:barrel skos:prefLabel "Barrel"@en,
+        "Barillet"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

@@ -1,0 +1,253 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:sector-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sector dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran secteur"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      }
+    },
+    {
+      "@id": "wav:b-uhr-type-a-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "B-Uhr Type A dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran B-Uhr type A"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:openworked-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Skeleton dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran squelette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      }
+    },
+    {
+      "@id": "wav:zoned-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial with zones"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran à zones"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      }
+    },
+    {
+      "@id": "wav:dial-styles",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:b-uhr-type-a-dial"
+        },
+        {
+          "@id": "wav:b-uhr-type-b-dial"
+        },
+        {
+          "@id": "wav:crosshair-dial"
+        },
+        {
+          "@id": "wav:openworked-dial"
+        },
+        {
+          "@id": "wav:sector-dial"
+        },
+        {
+          "@id": "wav:zoned-dial"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles de cadran"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies dials by the overall design of their layout: sector, crosshair, zoned, skeleton, B-Uhr Type A and Type B dials. The skeleton dial, a matter of construction as much as of layout, is placed here because it combines with a design. The relief (stepped, sandwich) belongs to the 'Dial profiles' scheme, the style of the numerals to the 'Numeral styles' scheme, the colour combination to the 'Colour schemes' scheme. The 'dial style' property takes its values from this scheme. Cumulative values: two designs may be superimposed (a sector dial with a crosshair)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les cadrans selon le dessin d'ensemble de leur tracé : cadran secteur, à réticule, à zones, squelette, cadrans B-Uhr de type A et de type B. Le cadran squelette, qui tient à la construction autant qu'au tracé, y est rangé parce qu'il se cumule avec un dessin. Le relief (à trottoir, sandwich) relève du schéma « Profils de cadran », le style des chiffres du schéma « Styles de chiffres », la combinaison de couleurs du schéma « Combinaisons de couleurs ». La propriété « style de cadran » y prend ses valeurs. Valeurs cumulatives : deux dessins peuvent se superposer (un cadran secteur à réticule)."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:dial"
+      }
+    },
+    {
+      "@id": "wao:dialStyle",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "dial style"
+        },
+        {
+          "@language": "fr",
+          "@value": "style de cadran"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:dial-styles"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:crosshair-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crosshair dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran à réticule"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      }
+    },
+    {
+      "@id": "wav:dial",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran"
+        }
+      ]
+    },
+    {
+      "@id": "wav:b-uhr-type-b-dial",
+      "skos:inScheme": {
+        "@id": "wav:dial-styles"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "B-Uhr Type B dial"
+        },
+        {
+          "@language": "fr",
+          "@value": "Cadran B-Uhr type B"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:dial-styles"
+      }
+    }
+  ]
+}

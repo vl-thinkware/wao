@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-mechanism">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2130</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2789</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2130&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2789&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://museum.seiko.co.jp/en/seiko_history/milestone/milestone_05/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/complication-mechanisms"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">date mechanism</skos:altLabel>
+    <skos:definition xml:lang="en">The mechanism that advances the calendar indications: the date and, depending on the watch, the day, month, year, moon phase. They are read from hands or from discs placed under apertures.</skos:definition>
+    <skos:definition xml:lang="fr">Mécanisme qui fait avancer les indications du calendrier : la date et, selon les montres, le jour, le mois, l'année, les phases de la lune. Elles se lisent à l'aide d'aiguilles ou sur des disques placés sous des guichets.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Calendar mechanism</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanisme de quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-module">
+    <skos:prefLabel xml:lang="en">Calendar module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module de calendrier</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/annual-calendar">
+    <skos:prefLabel xml:lang="en">Annual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième annuel</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-of-week">
+    <skos:prefLabel xml:lang="en">Day of the week</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Jour de la semaine</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-disc">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+    <skos:prefLabel xml:lang="en">Day disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des jours</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/week-number">
+    <skos:prefLabel xml:lang="en">Week number</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Numéro de la semaine</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-indication">
+    <skos:prefLabel xml:lang="en">Month indication</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication du mois</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/full-calendar">
+    <skos:prefLabel xml:lang="en">Triple calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Triple quantième</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complication-mechanisms">
+    <skos:prefLabel xml:lang="en">Complication mechanisms</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Mécanismes de complication</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date">
+    <skos:prefLabel xml:lang="en">Date</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/year-indication">
+    <skos:prefLabel xml:lang="en">Year indication</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de l'année</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date-disc">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+    <skos:prefLabel xml:lang="en">Date disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des quantièmes</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/leap-year-indicator">
+    <skos:prefLabel xml:lang="en">Leap-year indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de l'année bissextile</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/perpetual-calendar-cam">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+    <skos:prefLabel xml:lang="en">Perpetual calendar cam</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Came de quantième perpétuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/secular-perpetual-calendar">
+    <skos:prefLabel xml:lang="en">Secular perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième séculaire</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-disc">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+    <skos:prefLabel xml:lang="en">Month disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des mois</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/moon-phase-disc">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+    <skos:prefLabel xml:lang="en">Moon-phase disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque de phase de lune</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/semi-perpetual-calendar">
+    <skos:prefLabel xml:lang="en">Semi-perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième semi-perpétuel</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/perpetual-calendar">
+    <skos:prefLabel xml:lang="en">Perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième perpétuel</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/calendar-mechanism"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

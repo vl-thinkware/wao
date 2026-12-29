@@ -1,0 +1,250 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:hour-snail",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:striking-snail"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon des heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:minute-snail",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:striking-snail"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Minute snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon des minutes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-rack",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking rack"
+        },
+        {
+          "@language": "fr",
+          "@value": "Râteau de sonnerie"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:striking-snail"
+      }
+    },
+    {
+      "@id": "wav:cam",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came"
+        }
+      ]
+    },
+    {
+      "@id": "wav:quarter-snail",
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:striking-snail"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Quarter snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon des quarts"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:repeater",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Repeater"
+        },
+        {
+          "@language": "fr",
+          "@value": "Répétition"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:striking-snail"
+      }
+    },
+    {
+      "@id": "wav:striking-mechanism",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de sonnerie"
+        }
+      ]
+    },
+    {
+      "@id": "wav:striking-snail",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2003",
+        "Berner, éd. FH, entrée 2828",
+        "Berner, éd. FH, entrée 535"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://data.epo.org/publication-server/rest/v1.2/patents/EP1852755NWA2/document.pdf"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2003&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2003&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2828&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US1837462A/en"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US1883387A/en"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:cam"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:striking-mechanism"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "colimaçon (sonnerie)"
+        },
+        {
+          "@language": "fr",
+          "@value": "limaçon"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Stepped cam: the rack falls against it, and the height of the step, or notch, that it meets sets the number of blows to be struck for the hours, the quarters or the minutes."
+        },
+        {
+          "@language": "fr",
+          "@value": "Came taillée en degrés, ou entailles : le râteau retombe contre elle, et la hauteur du degré qu'il rencontre fixe le nombre de coups à sonner pour les heures, les quarts ou les minutes."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Striking snail"
+        },
+        {
+          "@language": "fr",
+          "@value": "Limaçon de sonnerie"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:striking-rack"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

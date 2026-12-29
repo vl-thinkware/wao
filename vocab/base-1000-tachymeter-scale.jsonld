@@ -1,0 +1,155 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:scales",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:base-1000-tachymeter-scale",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 768",
+      "dcterms:source": [
+        {
+          "@id": "https://angelus-watches.com/collections/la-fabrique/chronographe-tachymetre-steel-grey-0chcs-u01a-v1155s/"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr"
+        },
+        {
+          "@id": "https://excelsiorparkwatches.com/pages/the-tachymeter"
+        },
+        {
+          "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/first-series-omega-speedmaster-ck2998-1-absolute-grail-watch/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "base 1000 tachymeter scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "échelle tachymétrique base 1000"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:tachymeter-scale"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Tachymeter scale that bears the inscription 'Base 1000', which states the distance for which it is calculated: 1,000 metres."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle tachymétrique qui porte l'inscription « Base 1000 », laquelle dit la distance pour laquelle elle est calculée : 1 000 mètres."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "No source read gives the highest value of the graduation of the Omega bezels cited as examples."
+        },
+        {
+          "@language": "fr",
+          "@value": "Aucune source lue ne donne la valeur la plus haute de la graduation des lunettes Omega citées en exemple."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Engraved steel bezel of the Omega Speedmaster CK 2915 (1957) and black bezel of the CK 2998-1 and CK 2998-2, before the scale graduated to 500 of the CK 2998-3. Flange of the Angelus Chronographe Tachymètre, marked base 1000, whose scale starts at 500."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lunette d'acier gravé de l'Omega Speedmaster CK 2915 (1957) et lunette noire des CK 2998-1 et CK 2998-2, avant l'échelle graduée jusqu'à 500 de la CK 2998-3. Réhaut de l'Angelus Chronographe Tachymètre, marqué base 1000, dont l'échelle commence à 500."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tachymeter scale marked 'Base 1000'"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle tachymétrique « Base 1000 »"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The value is defined by the inscription. 'Base' has here the sense of the Berner dictionary, the distance on which the division is calculated, and makers use it in that sense: a scale 'calibrated to a base of 1,000' is read after one kilometre or one mile. The inscription corresponds to the value 1,000 of 'scale base'. It is not the highest value of the graduation, which is given separately by a number: a scale that bears this inscription may start at 300, at 500 or at another value."
+        },
+        {
+          "@language": "fr",
+          "@value": "La valeur se définit par l'inscription. « Base » y a le sens du Berner, la distance sur laquelle la division est calculée, et les fabricants l'emploient en ce sens : une échelle « calibrée sur une base de 1 000 » se lit après un kilomètre ou un mille. L'inscription correspond à la valeur 1 000 de « base de l'échelle ». Ce n'est pas la valeur la plus haute de la graduation, qui se dit à part par un nombre : une échelle qui porte cette inscription peut commencer à 300, à 500 ou à une autre valeur."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:tachymeter-scale",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Tachymeter scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle tachymétrique"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:mechanical-engine-turning",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mechanical engine turning"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guillochage mécanique"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hand-engine-turning"
+      }
+    },
+    {
+      "@id": "wav:decoration-processes",
+      "skos:hasTopConcept": {
+        "@id": "wav:hand-engine-turning"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decoration processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés de décoration"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:guilloche",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guilloché"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:hand-engine-turning"
+      }
+    },
+    {
+      "@id": "wav:hand-engine-turning",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1767",
+        "Berner, éd. FH, entrée 1768",
+        "Berner, éd. FH, entrée 1770"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1767&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1768&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1770&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/patek-philippe-reference-5230-world-time-24988.html"
+        },
+        {
+          "@id": "https://horopedia.org/fr/guillochage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-the-art-of-guilloche-dials-examples-of-guilloche-patterns-comparison-stamped-cnc-dials"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "engine turning"
+        },
+        {
+          "@language": "en",
+          "@value": "hand guilloché"
+        },
+        {
+          "@language": "fr",
+          "@value": "guillochage à la main"
+        },
+        {
+          "@language": "fr",
+          "@value": "guilloché main"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Process in which the decoration is cut groove by groove by a fixed graver, on a rose engine or a straight-line machine that the operator works by hand."
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédé où le décor est taillé sillon par sillon par un burin fixe, sur un tour à guillocher ou une ligne droite que l'opérateur actionne lui-même à la main."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:decoration-processes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand engine turning"
+        },
+        {
+          "@language": "fr",
+          "@value": "Guillochage main"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:mechanical-engine-turning"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Tells a guilloché cut in this way from a decoration of the same design machined on a numerically controlled machine or stamped. The rose engine traces circular decorations, the straight-line machine linear ones."
+        },
+        {
+          "@language": "fr",
+          "@value": "Distingue un guilloché taillé de la sorte d'un décor de même dessin usiné sur une machine à commande numérique ou frappé. Le tour à guillocher trace des décors circulaires, la ligne droite des décors linéaires."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:decoration-processes"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

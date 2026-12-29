@@ -1,0 +1,400 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:week-number",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Week number"
+        },
+        {
+          "@language": "fr",
+          "@value": "Numéro de la semaine"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:semi-perpetual-calendar",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Semi-perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième semi-perpétuel"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:annual-calendar",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Annual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième annuel"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:date",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:secular-perpetual-calendar",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Secular perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième séculaire"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:calendar-mechanism",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2130",
+        "Berner, éd. FH, entrée 2789"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2130&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2789&lang=fr"
+        },
+        {
+          "@id": "https://museum.seiko.co.jp/en/seiko_history/milestone/milestone_05/"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:complication-mechanisms"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "date mechanism"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The mechanism that advances the calendar indications: the date and, depending on the watch, the day, month, year, moon phase. They are read from hands or from discs placed under apertures."
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme qui fait avancer les indications du calendrier : la date et, selon les montres, le jour, le mois, l'année, les phases de la lune. Elles se lisent à l'aide d'aiguilles ou sur des disques placés sous des guichets."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar mechanism"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de quantième"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complication-mechanisms",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complication mechanisms"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanismes de complication"
+        }
+      ]
+    },
+    {
+      "@id": "wav:full-calendar",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Triple calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Triple quantième"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:date-disc",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:calendar-mechanism"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Date disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des quantièmes"
+        }
+      ]
+    },
+    {
+      "@id": "wav:month-disc",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:calendar-mechanism"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des mois"
+        }
+      ]
+    },
+    {
+      "@id": "wav:day-of-week",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day of the week"
+        },
+        {
+          "@language": "fr",
+          "@value": "Jour de la semaine"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:perpetual-calendar",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perpetual calendar"
+        },
+        {
+          "@language": "fr",
+          "@value": "Quantième perpétuel"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:month-indication",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Month indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication du mois"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:leap-year-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Leap-year indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de l'année bissextile"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:year-indication",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Year indication"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indication de l'année"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "wav:day-disc",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:calendar-mechanism"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Day disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des jours"
+        }
+      ]
+    },
+    {
+      "@id": "wav:perpetual-calendar-cam",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:calendar-mechanism"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Perpetual calendar cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came de quantième perpétuel"
+        }
+      ]
+    },
+    {
+      "@id": "wav:calendar-module",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calendar module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module de calendrier"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:calendar-mechanism"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:moon-phase-disc",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:calendar-mechanism"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Moon-phase disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque de phase de lune"
+        }
+      ]
+    }
+  ]
+}

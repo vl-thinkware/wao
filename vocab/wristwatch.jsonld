@@ -1,0 +1,112 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-formats",
+      "skos:hasTopConcept": {
+        "@id": "wav:wristwatch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch formats"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formats de montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:smartwatch",
+      "skos:broader": {
+        "@id": "wav:wristwatch"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Smartwatch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre connectée"
+        }
+      ]
+    },
+    {
+      "@id": "wav:wristwatch",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 434"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Watch held on the wrist by a strap or bracelet; it displaced the pocket watch in the first half of the twentieth century."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre fixée au poignet par un bracelet ; elle supplante la montre de poche dans la première moitié du XXe siècle."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-formats"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Wristwatch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre-bracelet"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-formats"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

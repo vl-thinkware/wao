@@ -1,0 +1,63 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:24-hour-indicator skos:broader wav:time-measurement-and-display-complications ;
+    skos:prefLabel "24-hour indicator"@en,
+        "Indicateur 24 heures"@fr .
+
+wav:chronograph skos:broader wav:time-measurement-and-display-complications ;
+    skos:prefLabel "Chronograph"@en,
+        "Chronographe"@fr .
+
+wav:countdown-timer skos:broader wav:time-measurement-and-display-complications ;
+    skos:prefLabel "Countdown"@en,
+        "Compte à rebours"@fr .
+
+wav:dead-beat-seconds skos:broader wav:time-measurement-and-display-complications ;
+    skos:prefLabel "Dead-beat seconds"@en,
+        "Seconde morte"@fr .
+
+wav:foudroyante skos:broader wav:time-measurement-and-display-complications ;
+    skos:prefLabel "Foudroyante"@en,
+        "Seconde foudroyante"@fr .
+
+wav:jumping-hour skos:broader wav:time-measurement-and-display-complications ;
+    skos:prefLabel "Jumping hour"@en,
+        "Heure sautante"@fr .
+
+wav:retrograde-display skos:broader wav:time-measurement-and-display-complications ;
+    skos:prefLabel "Retrograde display"@en,
+        "Affichage rétrograde"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:hasTopConcept wav:time-measurement-and-display-complications ;
+    skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:time-measurement-and-display-complications a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Complication_(horology)> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Time measurement and display complications"@en ;
+    skos:definition "Complications that measure a duration or that lie in the way time is displayed: the chronograph and its variants (split-seconds, flyback), countdown, foudroyante, dead-beat seconds, jumping hour, retrograde display."@en,
+        "Complications qui mesurent une durée ou qui tiennent à la manière d'afficher le temps : chronographe et ses variantes (rattrapante, retour en vol), compte à rebours, seconde foudroyante, seconde morte, heure sautante, affichage rétrograde."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Complications measuring and displaying time"@en,
+        "Complications de mesure et d'affichage du temps"@fr ;
+    skos:scopeNote "The Berner dictionary also places here the hour, minute and seconds counters, which are parts of the chronograph, and display modes (digital, disc, roller, tape, linear, fluid), which are described by the display type and not by a complication. The 24-hour indicator, which the Berner dictionary does not list, is placed here."@en,
+        "Le Berner y range aussi les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe, et des modes d'affichage (numérique, à disque, à rouleau, à ruban, linéaire, fluidique), qui se décrivent par le type d'affichage et non par une complication. L'indicateur 24 heures, que le Berner ne cite pas, est rangé ici."@fr ;
+    skos:topConceptOf wav:complications .
+

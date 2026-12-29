@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+wao:windingDirection rdfs:label "winding direction"@en,
+        "sens du remontage"@fr ;
+    wao:valueScheme wav:winding-directions .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:automatic-winding skos:prefLabel "Automatic winding"@en,
+        "Remontage automatique"@fr .
+
+wav:bidirectional-winding skos:inScheme wav:winding-directions ;
+    skos:prefLabel "Bidirectional winding"@en,
+        "Remontage bidirectionnel"@fr ;
+    skos:topConceptOf wav:winding-directions .
+
+wav:unidirectional-winding skos:inScheme wav:winding-directions ;
+    skos:prefLabel "Unidirectional winding"@en,
+        "Remontage unidirectionnel"@fr ;
+    skos:topConceptOf wav:winding-directions .
+
+wav:winding-directions a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:bidirectional-winding,
+        wav:unidirectional-winding ;
+    skos:prefLabel "Winding directions"@en,
+        "Sens du remontage"@fr ;
+    skos:scopeNote "Classifies automatic winding by the direction in which the oscillating weight winds the mainspring: in both directions of rotation (bidirectional winding) or in one only (unidirectional winding). The device that brings the rotation to a single direction belongs to the 'Reverser types' scheme. The 'winding direction' property takes its values from this scheme. Alternative value: only one per calibre."@en,
+        "Classe les remontages automatiques selon le sens dans lequel la masse oscillante arme le ressort : dans les deux sens de rotation (remontage bidirectionnel) ou dans un seul (remontage unidirectionnel). Le dispositif qui ramène la rotation à un seul sens relève du schéma « Types d'inverseur ». La propriété « sens du remontage » y prend ses valeurs. Valeur alternative : une seule par calibre."@fr ;
+    wao:aboutPart wav:automatic-winding .
+

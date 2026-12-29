@@ -1,0 +1,161 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:swan-neck-regulator",
+      "skos:broader": {
+        "@id": "wav:index-regulation"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Swan-neck regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette à col de cygne"
+        }
+      ]
+    },
+    {
+      "@id": "wav:regulator-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:index-regulation"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes de réglage"
+        }
+      ]
+    },
+    {
+      "@id": "wav:etachron",
+      "skos:broader": {
+        "@id": "wav:index-regulation"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Etachron regulator system"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquetterie Etachron"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cam-regulator",
+      "skos:broader": {
+        "@id": "wav:index-regulation"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette à came"
+        }
+      ]
+    },
+    {
+      "@id": "wav:index-regulation",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2826",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2826&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/raquetterie/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Rate adjustment by an index: its two pins, or a pin and a wider piece, the regulator key, stand on either side of the outer coil of the balance spring; depending on which way the index is turned, the active length of the spring increases or decreases."
+        },
+        {
+          "@language": "fr",
+          "@value": "Réglage de la marche par une raquette : ses deux goupilles, ou une goupille et une pièce plus large, la clé de raquette, encadrent la dernière spire du spiral ; selon le sens où on la tourne, la longueur active du spiral augmente ou diminue."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The French label is composed: the French sources read name the part, « raquette » (Berner dictionary, entry 2826), and the assembly it belongs to, « raquetterie » (Horopedia), not this way of regulating."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé français est composé : les sources françaises lues nomment la pièce, « raquette » (Berner, entrée 2826), et l'ensemble dont elle fait partie, « raquetterie » (Horopedia), non cette manière de régler."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:regulator-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Index regulation"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réglage par raquette"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The label avoids 'index' alone, which names the part."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé évite « raquette » seul, qui désigne la pièce."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:regulator-types"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

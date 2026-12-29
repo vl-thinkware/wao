@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dress-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+    <skos:prefLabel xml:lang="en">Dress watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre habillée</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/jewellery-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+    <skos:prefLabel xml:lang="en">Jewellery watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre-bijou</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/sports-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+    <skos:prefLabel xml:lang="en">Sports watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre sport</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tool-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+    <skos:prefLabel xml:lang="en">Tool watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre outil</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch">
+    <skos:prefLabel xml:lang="en">Watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-styles">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dress-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/jewellery-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sports-watch"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tool-watch"/>
+    <skos:prefLabel xml:lang="en">Watch styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles de montre</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Style of the watch (dress, sports, tool, jewellery), independent of its use. The 'watch style' property takes its values from this scheme. Cumulative values: styles do not all exclude one another (a dress watch may also be a jewellery watch).</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Style de la montre (habillée, sport, outil, bijou), indépendant de son usage. La propriété « style de montre » y prend ses valeurs. Valeurs cumulatives : les styles ne s'excluent pas tous (une montre habillée peut être aussi une montre-bijou).</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/luxury-sports-watch">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+    <skos:prefLabel xml:lang="en">Luxury sports watch</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Montre sportive de luxe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#watchStyle">
+    <rdfs:label xml:lang="en">watch style</rdfs:label>
+    <rdfs:label xml:lang="fr">style de montre</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,44 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:diver-extension a skos:Concept ;
+    dcterms:bibliographicCitation "Omega SA, brevet EP 2601855 A1, « Fermoir pour bracelet de montre », déposé le 9 décembre 2011" ;
+    dcterms:source <https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/>,
+        <https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/>,
+        <https://patents.google.com/patent/EP2601855A1/fr>,
+        <https://www.lesrhabilleurs.com/2017/02/bracelet-acier/>,
+        <https://www.seikowatches.com/instructions/html/SEIKO_6L37_D_FR/WMVESYyqazusng>,
+        <https://www.seikowatches.com/instructions/html/SEIKO_8L45DA_EN/WMVESYyqazusng> ;
+    iso-thes:broaderPartitive wav:clasp ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "diver extender"@en,
+        "extension plongée"@fr,
+        "rallonge"@fr,
+        "rallonge de plongée"@fr ;
+    skos:definition "A section housed in or added to the clasp of a bracelet or strap, folding out or ratcheting, that lengthens it so the watch can be worn over a diving suit or thick clothing."@en,
+        "Section logée dans le fermoir d'un bracelet ou ajoutée à lui, dépliable ou à crémaillère, qui l'allonge pour porter la montre par-dessus une combinaison de plongée ou un vêtement épais."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Diver's extension"@en,
+        "Rallonge plongeur"@fr ;
+    skos:scopeNote "A part of the clasp. It differs from micro-adjustment by its purpose, getting the bracelet or strap over a diving suit, not by its mechanism: some fold out and others are ratcheted, lengthening it in steps. The micro-adjustment device is stated by the 'Clasps and buckles' scheme."@en,
+        "Pièce du fermoir. Elle se distingue du réglage fin par sa destination, passer le bracelet sur une combinaison, non par son mécanisme : il en existe de dépliables et d'autres à crémaillère, qui allongent le bracelet par pas. Le dispositif de réglage fin se dit par le schéma « Fermoirs et boucles »."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:clasp skos:prefLabel "Clasp"@en,
+        "Fermoir"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

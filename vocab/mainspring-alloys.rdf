@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mainspring-alloys">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2346</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2921</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>International Molybdenum Association, « What makes a watch tick? Moly! », MolyReview 2/2021</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2346&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2921&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2921&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://www.imoa.info/download_files/molyreview/excerpts/21-2/Watches.pdf"/>
+    <dcterms:source rdf:resource="https://www.sii.co.jp/en/me/spron"/>
+    <dcterms:source rdf:resource="https://www.watchtime.net/brands/wissen/was-ist-nivaflex"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="fr">alliages pour ressort de barillet</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>
+    <skos:definition xml:lang="en">Alloys from which the blade of the mainspring is made: at first hardened carbon steel, then special alloys, most often based on cobalt, nickel and chromium, rust-resistant, which take less permanent set and break less often than steel.</skos:definition>
+    <skos:definition xml:lang="fr">Alliages dont on fait la lame du ressort de barillet : l'acier au carbone trempé d'abord, puis des alliages spéciaux, le plus souvent à base de cobalt, de nickel et de chrome, inoxydables, qui se déforment moins à la longue et cassent moins que l'acier.</skos:definition>
+    <skos:example xml:lang="en">Nivaflex; Seiko Instruments' SPRON 510; Bioflex.</skos:example>
+    <skos:example xml:lang="fr">Nivaflex ; SPRON 510 de Seiko Instruments ; Bioflex.</skos:example>
+    <skos:historyNote xml:lang="en">The Berner dictionary gives carbon steel as the material of mainsprings from before 1945.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Le Berner donne l'acier au carbone pour matière des ressorts-moteurs antérieurs à 1945.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Mainspring alloys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages pour ressort-moteur</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
+    <skos:scopeNote xml:lang="en">The generic term for alloys known under a trade name, such as Nivaflex. One alloy may also serve for other springs: the Berner dictionary gives Nivaflex as used for balance springs.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Générique des alliages connus sous un nom commercial, comme le Nivaflex. Un même alliage peut servir aussi à d'autres ressorts : le Berner dit le Nivaflex employé pour des spiraux.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-materials">
+    <skos:prefLabel xml:lang="en">Movement alloys and materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages et matériaux du mouvement</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivaflex">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/mainspring-alloys"/>
+    <skos:prefLabel xml:lang="en">Nivaflex</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Nivaflex</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-alloys">
+    <skos:prefLabel xml:lang="en">Balance-spring alloys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages pour spiral</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/mainspring-alloys"/>
+  </rdf:Description>
+</rdf:RDF>

@@ -1,0 +1,123 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:clasp-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clasps and buckles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fermoirs et boucles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:deployant-clasp",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Deployant clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle déployante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:push-button-clasp",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 419",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=419&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-history-and-evolution-of-watch-clasps/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-rze-utd-8000-bk/"
+        },
+        {
+          "@id": "https://www.lesrhabilleurs.com/2025/10/lorier-olympia-series-ii/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "push-button folding clasp"
+      },
+      "skos:broader": {
+        "@id": "wav:deployant-clasp"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Deployant clasp kept shut by pushers on its sides: pressing them, often together, releases it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle déployante que des poussoirs placés sur ses côtés retiennent fermée : elle s'ouvre quand on les enfonce, souvent ensemble."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:clasp-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Push-button deployant clasp"
+        },
+        {
+          "@language": "fr",
+          "@value": "Boucle déployante à poussoirs"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The pushers come on top of the kind of deployant clasp: they are found on butterfly clasps as well as on fold-over clasps."
+        },
+        {
+          "@language": "fr",
+          "@value": "Les poussoirs s'ajoutent à la sorte de boucle déployante : on les rencontre sur des fermoirs papillon comme sur des fermoirs portefeuille."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

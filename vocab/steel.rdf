@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/steel">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 20</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=20&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-stainless-steel-grades-explained/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/metals"/>
+    <skos:definition xml:lang="en">An alloy of iron with a little carbon, whose grades differ in what is added to them and in how they are treated. Those of cases and bracelets are essentially stainless; in the movement, steel is used for screws, pinions and springs.</skos:definition>
+    <skos:definition xml:lang="fr">Alliage de fer et d'un peu de carbone, dont les nuances diffèrent par ce qu'on y ajoute et par la façon de les traiter. Celles des boîtes et des bracelets sont pour l'essentiel inoxydables ; dans le mouvement, on fait en acier des vis, des pignons et des ressorts.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Steel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Acier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/metals">
+    <skos:prefLabel xml:lang="en">Metals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Métaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stainless-steel">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/steel"/>
+    <skos:prefLabel xml:lang="en">Stainless steel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Acier inoxydable</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

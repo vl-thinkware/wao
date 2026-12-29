@@ -1,0 +1,213 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:swan-neck-regulator",
+      "skos:inScheme": {
+        "@id": "wav:regulator-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Swan-neck regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette à col de cygne"
+        }
+      ]
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wao:regulatorType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "regulating system"
+        },
+        {
+          "@language": "fr",
+          "@value": "système de réglage"
+        }
+      ],
+      "wao:valueScheme": {
+        "@id": "wav:regulator-types"
+      }
+    },
+    {
+      "@id": "wav:regulator-types",
+      "@type": "skos:ConceptScheme",
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "wav:free-sprung"
+        },
+        {
+          "@id": "wav:index-regulation"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulating systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes de réglage"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Classifies the devices used to regulate the rate of a calibre: index regulation (including the swan-neck regulator, the cam regulator and the Etachron regulator system) or free-sprung, without an index, regulated by the inertia of the balance. The 'regulating system' property takes its values from this scheme. Alternative value: only one per calibre, the most specific."
+        },
+        {
+          "@language": "fr",
+          "@value": "Classe les dispositifs qui servent à régler la marche d'un calibre : réglage par raquette (dont la raquette à col de cygne, la raquette à came et la raquetterie Etachron) ou réglage sans raquette, par l'inertie du balancier. La propriété « système de réglage » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise."
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:regulator-index"
+      }
+    },
+    {
+      "@id": "wav:etachron",
+      "skos:inScheme": {
+        "@id": "wav:regulator-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Etachron regulator system"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquetterie Etachron"
+        }
+      ]
+    },
+    {
+      "@id": "wav:free-sprung",
+      "skos:inScheme": {
+        "@id": "wav:regulator-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Free-sprung"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réglage sans raquette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:regulator-types"
+      }
+    },
+    {
+      "@id": "wav:cam-regulator",
+      "skos:inScheme": {
+        "@id": "wav:regulator-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam regulator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette à came"
+        }
+      ]
+    },
+    {
+      "@id": "wav:index-regulation",
+      "skos:inScheme": {
+        "@id": "wav:regulator-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Index regulation"
+        },
+        {
+          "@language": "fr",
+          "@value": "Réglage par raquette"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:regulator-types"
+      }
+    },
+    {
+      "@id": "wao:valueScheme",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "value scheme"
+        },
+        {
+          "@language": "fr",
+          "@value": "schéma des valeurs"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:regulator-index",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Regulator index"
+        },
+        {
+          "@language": "fr",
+          "@value": "Raquette"
+        }
+      ]
+    }
+  ]
+}

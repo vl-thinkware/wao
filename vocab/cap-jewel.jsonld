@@ -1,0 +1,120 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:bearing",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cap-jewel",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 823",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=823&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=823&lang=fr"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/watch-movement-parts-watch-education/"
+        },
+        {
+          "@id": "https://vintagewatchstraps.com/watchjewels.php"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:bearing"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "cap jewel"
+        },
+        {
+          "@language": "fr",
+          "@value": "pierre contre-pivot"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "An undrilled jewel that covers a jewel hole, so that the end of the pivot bears on it; found mainly at the balance staff, sometimes also at the escape wheel and the pallet fork."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pierre pleine qui couvre une pierre percée, de sorte que le pivot bute sur elle par son extrémité ; on la trouve surtout à l'axe du balancier, parfois aussi à la roue d'échappement et à l'ancre."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Endstone"
+        },
+        {
+          "@language": "fr",
+          "@value": "Contre-pivot"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

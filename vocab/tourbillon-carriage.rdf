@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tourbillon-carriage">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3317</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 517</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3317&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=517&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/the-complete-story-of-the-multi-axis-tourbillon/"/>
+    <dcterms:source rdf:resource="https://swisswatches-magazine.com/blancpain-villeret-carrousel-incline/"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/escapement-oscillator"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">tourbillon cage</skos:altLabel>
+    <skos:definition xml:lang="en">The turning frame of a tourbillon, in which the escapement and the balance with its spring are mounted: it goes round on itself, usually in one minute, to cancel the errors of rate that the vertical positions cause. As a rule it is fixed on the arbor of the fourth pinion, while the fourth wheel is fixed to the plate: as the carriage turns, the escape pinion rolls around that wheel.</skos:definition>
+    <skos:definition xml:lang="fr">Bâti tournant du tourbillon, où sont montés l'échappement et le balancier-spiral : il fait un tour sur lui-même, le plus souvent en une minute, pour effacer les écarts de marche dus aux positions verticales. En général, il est fixé sur l'arbre du pignon de seconde, tandis que la roue de seconde l'est à la platine : quand il tourne, le pignon d'échappement roule autour de cette roue.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Tourbillon carriage</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cage de tourbillon</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/fourth-wheel"/>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/tourbillon"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/tourbillon">
+    <skos:prefLabel xml:lang="en">Tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/tourbillon-carriage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/double-axis-tourbillon">
+    <skos:prefLabel xml:lang="en">Double-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon à deux axes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/tourbillon-carriage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/fourth-wheel">
+    <skos:prefLabel xml:lang="en">Fourth wheel</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Roue de seconde</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/triple-axis-tourbillon">
+    <skos:prefLabel xml:lang="en">Triple-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon à trois axes</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/tourbillon-carriage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/flying-tourbillon">
+    <skos:prefLabel xml:lang="en">Flying tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon volant</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/tourbillon-carriage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/multi-axis-tourbillon">
+    <skos:prefLabel xml:lang="en">Multi-axis tourbillon</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tourbillon multiaxial</skos:prefLabel>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/tourbillon-carriage"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement-oscillator">
+    <skos:prefLabel xml:lang="en">Escapement and oscillator assembly</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Ensemble échappement-oscillateur</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

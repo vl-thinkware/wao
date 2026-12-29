@@ -1,0 +1,46 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:constant-force-escapement skos:prefLabel "Constant-force escapement"@en,
+        "Échappement à force constante"@fr ;
+    skos:related wav:remontoire .
+
+wav:remontoire a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2889",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2889&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.wikipedia.org/wiki/Remontoire>,
+        <https://revolutionwatch.com/the-complete-story-of-the-multi-axis-tourbillon/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "Constant-force device"@en,
+        "Remontoir d'égalité"@en,
+        "Dispositif à force constante"@fr ;
+    skos:broader wav:technical-complications ;
+    skos:definition "Mechanism that delivers a constant driving force to the escape wheel, usually through a small intermediate source of energy that the train rewinds at regular intervals."@en,
+        "Mécanisme qui assure à la roue d'échappement une force motrice constante, d'ordinaire par une petite source d'énergie intermédiaire que le rouage réarme à intervalles réguliers."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Remontoire"@en,
+        "Remontoir d'égalité"@fr ;
+    skos:related wav:constant-force-escapement ;
+    skos:scopeNote "An old term according to the Berner dictionary, whose French text gives « dispositif à force constante » (constant-force device) as the modern one."@en,
+        "Terme ancien selon le Berner, qui donne pour terme moderne « dispositif à force constante »."@fr .
+
+wav:technical-complications skos:prefLabel "Technical complications"@en,
+        "Complications techniques"@fr .
+

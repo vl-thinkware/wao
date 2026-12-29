@@ -1,0 +1,45 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:automatic-module iso-thes:broaderGeneric wav:movement-module ;
+    skos:prefLabel "Automatic winding module"@en,
+        "Module automatique"@fr .
+
+wav:calendar-module iso-thes:broaderGeneric wav:movement-module ;
+    skos:prefLabel "Calendar module"@en,
+        "Module de calendrier"@fr .
+
+wav:chronograph-module iso-thes:broaderGeneric wav:movement-module ;
+    skos:prefLabel "Chronograph module"@en,
+        "Module chronographe"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:movement-module a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2232" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "A group of parts assembled as a unit and fixed to a base calibre, to which it brings one or more functions that the calibre lacked: automatic winding, calendar, chronograph."@en,
+        "Groupe de pièces assemblées en une unité et fixé à un calibre de base, auquel il apporte une ou plusieurs fonctions dont celui-ci était dépourvu : remontage automatique, calendrier, chronographe."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Module"@en,
+        "Module"@fr .
+

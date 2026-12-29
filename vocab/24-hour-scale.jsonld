@@ -1,0 +1,214 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:hour-scale",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-scale",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 1689",
+        "Berner, éd. FH, entrée 1799",
+        "Berner, éd. FH, entrée 3316"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1689&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1689&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3316&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        },
+        {
+          "@id": "https://monochrome-watches.com/understanding-bezels-and-all-the-different-scales"
+        },
+        {
+          "@id": "https://wornandwound.com/complications-gmt-world-time/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour track"
+        },
+        {
+          "@language": "fr",
+          "@value": "échelle 24 heures"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:hour-scale"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Scale of the twenty-four hours of the day, numbered up to 24 or from 0 to 23: a hand travels round it once a day, or the disc that carries it makes that turn."
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle des vingt-quatre heures du jour, chiffrée jusqu'à 24 ou de 0 à 23 : une aiguille la parcourt en un tour par jour, ou le disque qui la porte fait ce tour."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:scales"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour scale"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelle de 24 heures"
+        }
+      ],
+      "skos:related": [
+        {
+          "@id": "wav:24-hour-disc"
+        },
+        {
+          "@id": "wav:24-hour-indicator"
+        },
+        {
+          "@id": "wav:gmt"
+        },
+        {
+          "@id": "wav:world-time-city-ring"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Its uses come from what reads it, not from the scale: the hour of the day when the hour hand itself turns once in twenty-four hours; the time in a second zone with an additional hand, on the dial or on a bezel; the time in all zones against a city ring. The double hour circle of early dials, from I to XII then from 13 to 24, is not one: the hour hand goes round it twice a day, and it belongs to the 12-hour scale."
+        },
+        {
+          "@language": "fr",
+          "@value": "Ses emplois tiennent à ce qui la lit, non à l'échelle : l'heure du jour quand l'aiguille des heures fait elle-même un tour en vingt-quatre heures ; l'heure d'un second fuseau avec une aiguille supplémentaire, sur le cadran ou sur une lunette ; l'heure de tous les fuseaux en regard d'un anneau des villes. Le double tour d'heures de cadrans anciens, de I à XII puis de 13 à 24, n'en est pas une : l'aiguille des heures en fait deux fois le tour par jour, et il relève de l'échelle de 12 heures."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:24-hour-indicator",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour indicator"
+        },
+        {
+          "@language": "fr",
+          "@value": "Indicateur 24 heures"
+        }
+      ]
+    },
+    {
+      "@id": "wav:24-hour-disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "24-hour disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque des 24 heures"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:24-hour-scale"
+      }
+    },
+    {
+      "@id": "wav:scales",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Scales"
+        },
+        {
+          "@language": "fr",
+          "@value": "Échelles"
+        }
+      ]
+    },
+    {
+      "@id": "wav:gmt",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "GMT function"
+        },
+        {
+          "@language": "fr",
+          "@value": "Fonction GMT"
+        }
+      ]
+    },
+    {
+      "@id": "wav:world-time-city-ring",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "City ring"
+        },
+        {
+          "@language": "fr",
+          "@value": "Anneau des villes"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:24-hour-scale"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

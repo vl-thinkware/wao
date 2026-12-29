@@ -1,0 +1,124 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:monometallic-balance",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Monometallic balance"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier monométallique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:balance-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Balance types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de balancier"
+        }
+      ]
+    },
+    {
+      "@id": "wav:monometallic-balance-with-screws",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 298",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/balance/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/technical-perspective-guide-regulating-organ/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "plain balance with screws"
+      },
+      "skos:broader": {
+        "@id": "wav:monometallic-balance"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A monometallic balance with screws in its rim, which serve to poise it and give an easy means of altering its moment of inertia."
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier monométallique à vis portées par la serge : elles servent à l'équilibrer et offrent un moyen facile d'en modifier le moment d'inertie."
+        }
+      ],
+      "skos:hiddenLabel": {
+        "@language": "en",
+        "@value": "screwed balance"
+      },
+      "skos:inScheme": {
+        "@id": "wav:balance-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Monometallic balance with screws"
+        },
+        {
+          "@language": "fr",
+          "@value": "Balancier monométallique à vis"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The cut compensation balance ordinarily carries screws too: it is not a balance of this kind. A monometallic balance whose screws are turned in place to regulate the rate instead of an index is also a balance with adjustable masses."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le balancier compensateur coupé porte d'ordinaire des vis, lui aussi : il n'est pas de cette sorte. Un balancier monométallique dont on tourne les vis sur place pour régler la marche, au lieu d'une raquette, est aussi un balancier à masselottes."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

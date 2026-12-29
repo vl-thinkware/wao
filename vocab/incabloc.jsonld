@@ -1,0 +1,202 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:shock-absorber",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber"
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:novodiac",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Novodiac"
+        },
+        {
+          "@language": "fr",
+          "@value": "Novodiac"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:incabloc"
+      }
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shock-protection-systems",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shock absorber systems"
+        },
+        {
+          "@language": "fr",
+          "@value": "Systèmes d'amortisseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:incabloc",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1839",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1839&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-history-and-evolution-of-shock-resistance-in-watches/"
+        },
+        {
+          "@id": "https://www.fratellowatches.com/hands-on-with-the-yema-skin-diver-slim-cmm-20-limited-edition/"
+        },
+        {
+          "@id": "https://www.incabloc.ch/amortisseurs-de-choc/"
+        },
+        {
+          "@id": "https://www.incabloc.ch/historique/"
+        },
+        {
+          "@id": "https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf"
+        }
+      ],
+      "iso-thes:broaderGeneric": {
+        "@id": "wav:shock-absorber"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:shock-absorber"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A shock absorber in which the jewel setting and the endstone of the balance, guided by a double cone, are held by a lyre-shaped spring: under a shock they move, and the spring then re-centres them."
+        },
+        {
+          "@language": "fr",
+          "@value": "Amortisseur dont le chaton et le contre-pivot du balancier, guidés par un double cône, sont tenus par un ressort en forme de lyre : sous un choc ils se déplacent, puis le ressort les recentre."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Sellita SW200-1 calibre in its Elaborated, Top and Chronometer executions, according to its maker's technical documentation; calibre CMM.20 of the Yema Skin Diver Slim, according to Fratello."
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre Sellita SW200-1 dans ses exécutions Élaborée, Top et Chronomètre, selon la documentation technique de son fabricant ; calibre CMM.20 de la Yema Skin Diver Slim, selon Fratello."
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "According to the Berner dictionary, Fritz Marti invented it in 1928 and Le Porte-Échappement Universel, which took the name Portescap in 1963, brought it out in 1933; the share of Swiss lever watches fitted with it is said to have reached 70%. The maker dates the first patent to 1929, the start of production and the registration of the name to 1933, the double-cone and lyre-spring form to 1938, and the creation of Incabloc SA, which took over this department of Portescap, to 1988. Monochrome places its debut in 1934."
+        },
+        {
+          "@language": "fr",
+          "@value": "Selon le Berner, Fritz Marti l'a inventé en 1928 et Le Porte-Échappement Universel, qui a pris en 1963 le nom de Portescap, l'a lancé en 1933 ; la part des montres à ancre suisses qui en étaient munies aurait atteint 70 %. Le fabricant date de 1929 le premier brevet, de 1933 le début de la production et le dépôt du nom, de 1938 la forme à double cône et ressort-lyre, et de 1988 la création d'Incabloc SA, qui a repris ce département de Portescap. Monochrome place les débuts en 1934."
+        }
+      ],
+      "skos:inScheme": [
+        {
+          "@id": "wav:shock-protection-systems"
+        },
+        {
+          "@id": "wav:watch-parts"
+        }
+      ],
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Incabloc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Incabloc"
+        }
+      ],
+      "vs:term_status": "testing",
+      "wao:tradeName": "Incabloc",
+      "wao:tradeNameHolder": "Incabloc SA"
+    },
+    {
+      "@id": "wao:tradeNameHolder",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name holder"
+        },
+        {
+          "@language": "fr",
+          "@value": "titulaire du nom commercial"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wao:tradeName",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "trade name"
+        },
+        {
+          "@language": "fr",
+          "@value": "nom commercial"
+        }
+      ]
+    }
+  ]
+}

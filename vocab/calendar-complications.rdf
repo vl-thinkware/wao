@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-complications">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2789</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2789&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=762&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.wikipedia.org/wiki/Complication_(horology)"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/watch-complications-watch-education/"/>
+    <dcterms:source rdf:resource="https://www.patek.com/fr/glossaire"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">Calendar indications</skos:altLabel>
+    <skos:altLabel xml:lang="fr">Indications calendaires</skos:altLabel>
+    <skos:definition xml:lang="en">Complications that give a calendar indication: date, day of the week, week number, month, year, up to the annual, perpetual and secular calendars, which allow by themselves for the unequal lengths of the months.</skos:definition>
+    <skos:definition xml:lang="fr">Complications qui donnent une indication du calendrier : quantième, jour de la semaine, numéro de la semaine, mois, année, jusqu'aux quantièmes annuel, perpétuel et séculaire, qui tiennent compte d'eux-mêmes de la longueur inégale des mois.</skos:definition>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
+    <skos:prefLabel xml:lang="en">Calendar complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications calendaires</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The moon phases, often combined with the calendar, are placed among the astronomical complications, as in the Berner dictionary.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Les phases de lune, souvent jointes au quantième, sont rangées parmi les complications astronomiques, comme dans le Berner.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/annual-calendar">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Annual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième annuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/semi-perpetual-calendar">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Semi-perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième semi-perpétuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/date">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Date</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/week-number">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Week number</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Numéro de la semaine</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-indication">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Month indication</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication du mois</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/full-calendar">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Triple calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Triple quantième</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/leap-year-indicator">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Leap-year indicator</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de l'année bissextile</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/day-of-week">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Day of the week</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Jour de la semaine</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/year-indication">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Year indication</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Indication de l'année</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/perpetual-calendar">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Perpetual calendar</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Quantième perpétuel</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/calendar-complications"/>
+    <skos:prefLabel xml:lang="en">Complications</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

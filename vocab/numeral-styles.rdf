@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/california-dial">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+    <skos:prefLabel xml:lang="en">California dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran California</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#numeralStyle">
+    <rdfs:label xml:lang="en">numeral style</rdfs:label>
+    <rdfs:label xml:lang="fr">style de chiffres</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/turkish-numerals">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+    <skos:prefLabel xml:lang="en">Turkish numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chiffres turcs</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/roman-numerals">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+    <skos:prefLabel xml:lang="en">Roman numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chiffres romains</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/numeral-styles">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/arabic-numerals"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/california-dial"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/roman-numerals"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/turkish-numerals"/>
+    <skos:prefLabel xml:lang="en">Numeral styles</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Styles de chiffres</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the hour numerals of a dial by their system, design and arrangement: Arabic numerals, with two kinds, Breguet numerals (a design) and Arabic numerals at 3, 6 and 9 (an arrangement); Roman numerals; Turkish numerals; and the California dial, an arrangement that mixes Roman and Arabic numerals. The shape of the markers belongs to the 'Hour-marker types' scheme. The 'numeral style' property takes its values from this scheme. Alternative value: only one per dial, the most specific ('Breguet numerals' states 'Arabic numerals' too); a mixed arrangement has its own value.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les chiffres des heures d'un cadran selon leur système, leur dessin et leur disposition : chiffres arabes, avec deux sortes, les chiffres Breguet (un dessin) et les chiffres arabes à 3, 6 et 9 h (une disposition) ; chiffres romains ; chiffres turcs ; et le cadran California, disposition qui mêle chiffres romains et arabes. La forme des index relève du schéma « Types d'index ». La propriété « style de chiffres » y prend ses valeurs. Valeur alternative : une seule par cadran, la plus précise (« Chiffres Breguet » dit aussi « Chiffres arabes ») ; une disposition mixte a sa propre valeur.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/hour-markers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/breguet-numerals">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+    <skos:prefLabel xml:lang="en">Breguet numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chiffres Breguet</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hour-markers">
+    <skos:prefLabel xml:lang="en">Hour markers and numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Index et chiffres</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/arabic-3-6-9-numerals">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+    <skos:prefLabel xml:lang="en">Arabic numerals at 3, 6 and 9</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chiffres arabes à 3, 6 et 9 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/arabic-numerals">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+    <skos:prefLabel xml:lang="en">Arabic numerals</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chiffres arabes</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/numeral-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

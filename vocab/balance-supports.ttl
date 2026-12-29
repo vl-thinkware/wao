@@ -1,0 +1,47 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+wao:balanceSupport rdfs:label "balance support"@en,
+        "support du balancier"@fr ;
+    wao:valueScheme wav:balance-supports .
+
+wao:valueScheme rdfs:label "value scheme"@en,
+        "schéma des valeurs"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:balance-cock skos:inScheme wav:balance-supports ;
+    skos:prefLabel "Balance cock"@en,
+        "Coq de balancier"@fr ;
+    skos:topConceptOf wav:balance-supports .
+
+wav:balance-spring-oscillator skos:prefLabel "Balance and balance spring"@en,
+        "Balancier-spiral"@fr .
+
+wav:full-balance-bridge skos:inScheme wav:balance-supports ;
+    skos:prefLabel "Full balance bridge"@en,
+        "Pont de balancier traversant"@fr ;
+    skos:topConceptOf wav:balance-supports .
+
+wav:balance-supports a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    skos:hasTopConcept wav:balance-cock,
+        wav:full-balance-bridge ;
+    skos:prefLabel "Balance supports"@en,
+        "Supports du balancier"@fr ;
+    skos:scopeNote "Classifies the parts that carry the upper pivot of the balance, by the way they are fixed: the cock, held on one side only, or the full bridge, fixed on both sides of the balance. Both concepts are also members of the 'Watch parts' thesaurus, where they name the part. The 'balance support' property takes its values from this scheme. Alternative value: only one per calibre."@en,
+        "Classe les pièces qui portent le pivot supérieur du balancier, selon leur fixation : le coq, tenu d'un seul côté, ou le pont traversant, fixé de part et d'autre du balancier. Les deux concepts sont aussi des membres du thésaurus « Composants de la montre », où ils désignent la pièce. La propriété « support du balancier » y prend ses valeurs. Valeur alternative : une seule par calibre."@fr ;
+    wao:aboutPart wav:balance-spring-oscillator .
+

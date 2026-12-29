@@ -1,0 +1,110 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch-uses",
+      "skos:hasTopConcept": {
+        "@id": "wav:aviation-use"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch uses"
+        },
+        {
+          "@language": "fr",
+          "@value": "Usages de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:aviation-use",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2256",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/taxonomy"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "pilot's watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "montre d'aviateur"
+        },
+        {
+          "@language": "fr",
+          "@value": "montre de pilote"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Watch made for flying and air navigation: highly legible, with a crown that can be worked with gloves, sometimes with hacking seconds or calculating scales; the German observation watches (B-Uhren) are one type."
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre faite pour le pilotage et la navigation aérienne : très lisible, à couronne maniable avec des gants, parfois à stop-seconde ou à échelles de calcul ; les montres d'observation allemandes (B-Uhren) en sont un type."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Aviation"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aviation"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      },
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/taxonomy"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

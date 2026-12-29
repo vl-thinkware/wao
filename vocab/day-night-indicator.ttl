@@ -1,0 +1,53 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wao:aboutPart rdfs:label "about part"@en,
+        "porte sur la pièce"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:24-hour-indicator skos:prefLabel "24-hour indicator"@en,
+        "Indicateur 24 heures"@fr ;
+    skos:related wav:day-night-indicator .
+
+wav:astronomical-complications skos:prefLabel "Astronomical complications"@en,
+        "Complications astronomiques"@fr .
+
+wav:complications skos:prefLabel "Complications"@en,
+        "Complications"@fr .
+
+wav:day-night-indicator a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2362",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2362&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://monochrome-watches.com/glossary/day-night-indicator/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "AM/PM indicator"@en,
+        "Day/night indication"@en,
+        "Indicateur jour-nuit"@fr ;
+    skos:broader wav:astronomical-complications ;
+    skos:definition "Indication, through an aperture or by a disc or a hand, of whether the time read on the twelve-hour dial falls in the day or the night, without giving the hour itself; chiefly useful with a second time zone."@en,
+        "Indication, dans un guichet ou par un disque ou une aiguille, qui dit si l'heure lue sur douze heures tombe de jour ou de nuit, sans donner l'heure elle-même ; utile surtout avec un second fuseau horaire."@fr ;
+    skos:inScheme wav:complications ;
+    skos:prefLabel "Day-night indicator"@en,
+        "Indication jour/nuit"@fr ;
+    skos:related wav:24-hour-indicator ;
+    skos:scopeNote "Distinct from the 24-hour indicator, whose hand gives the hour on twenty-four divisions: such a hand also tells day from night, but is described by the 24-hour indicator alone. The Berner dictionary places the day-night indication among the astronomical complications."@en,
+        "À distinguer de l'indicateur 24 heures, dont l'aiguille donne l'heure sur vingt-quatre divisions : une telle aiguille montre aussi le jour et la nuit, mais se décrit par l'indicateur 24 heures seul. Le Berner range l'indication jour/nuit parmi les complications astronomiques."@fr ;
+    wao:aboutPart wav:disc .
+
+wav:disc skos:prefLabel "Disc"@en,
+        "Disque"@fr .
+

@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:setting-wheel a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 1350",
+        "Berner, éd. FH, entrée 1821",
+        "Berner, éd. FH, entrée 2223",
+        "Berner, éd. FH, entrée 2896" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1350&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1350&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1821&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2223&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2223&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2896&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2896&lang=fr>,
+        <https://timeandtidewatches.com/watch-movement-parts-watch-education/>,
+        <https://vintagewatchstraps.com/keylesswork.php> ;
+    iso-thes:broaderPartitive wav:setting-mechanism ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "intermediate setting wheel"@en ;
+    skos:definition "A small toothed wheel by which the sliding pinion drives the minute wheel, and so the hands: the pinion meshes with it once the stem has been pulled out for setting. Some calibres have one, others several."@en,
+        "Petite roue dentée par laquelle le pignon coulant entraîne la roue de minuterie, donc les aiguilles : il engrène avec elle une fois la tige tirée pour la mise à l'heure. Certains calibres n'en ont qu'une, d'autres plusieurs."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Setting wheel"@en,
+        "Renvoi"@fr ;
+    skos:related wav:minute-wheel,
+        wav:sliding-pinion ;
+    skos:scopeNote "The Berner dictionary gives 'intermediate wheel' as the English equivalent, and 'setting wheel' as American usage; since 'intermediate wheel' also names there a wheel of the striking train, 'setting wheel' is preferred."@en,
+        "Le Berner donne pour équivalent anglais « intermediate wheel », et « setting wheel » pour l'usage américain ; « intermediate wheel » y nomme aussi une roue du rouage de sonnerie, ce qui a fait préférer « setting wheel »."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:minute-wheel skos:prefLabel "Minute wheel"@en,
+        "Roue de minuterie"@fr .
+
+wav:setting-mechanism skos:prefLabel "Hand-setting mechanism"@en,
+        "Mécanisme de mise à l'heure"@fr .
+
+wav:sliding-pinion skos:prefLabel "Sliding pinion"@en,
+        "Pignon coulant"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

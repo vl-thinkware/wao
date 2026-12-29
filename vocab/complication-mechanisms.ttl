@@ -1,0 +1,69 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:24-hour-disc iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "24-hour disc"@en,
+        "Disque des 24 heures"@fr .
+
+wav:alarm-mechanism iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "Alarm mechanism"@en,
+        "Mécanisme de réveil"@fr .
+
+wav:calendar-mechanism iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "Calendar mechanism"@en,
+        "Mécanisme de quantième"@fr .
+
+wav:chronograph-mechanism iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "Chronograph mechanism"@en,
+        "Mécanisme de chronographe"@fr .
+
+wav:city-disc iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "City disc"@en,
+        "Disque des villes"@fr .
+
+wav:equation-cam iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "Equation cam"@en,
+        "Came d'équation"@fr .
+
+wav:jaquemart iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "Jaquemart"@en,
+        "Jaquemart"@fr .
+
+wav:star-wheel iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "Star wheel"@en,
+        "Étoile"@fr .
+
+wav:striking-mechanism iso-thes:broaderPartitive wav:complication-mechanisms ;
+    skos:prefLabel "Striking mechanism"@en,
+        "Mécanisme de sonnerie"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:movement skos:prefLabel "Movement"@en,
+        "Mouvement"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+
+wav:complication-mechanisms a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr> ;
+    iso-thes:broaderPartitive wav:movement ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:definition "Grouping of the mechanisms and parts that give the watch a function or display going beyond the plain showing of hours, minutes and seconds: the chronograph, calendar, striking and alarm mechanisms, and complication parts that are not placed under any of these four mechanisms, such as the star wheel, the equation cam, the 24-hour disc, the city disc and the jaquemart."@en,
+        "Regroupement des mécanismes et des pièces qui donnent à la montre une fonction ou un affichage dépassant la simple indication des heures, minutes et secondes : les mécanismes de chronographe, de quantième, de sonnerie et de réveil, et des pièces de complication qui ne sont rangées sous aucun de ces quatre mécanismes, telles l'étoile, la came d'équation, le disque des 24 heures, le disque des villes et le jaquemart."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Complication mechanisms"@en,
+        "Mécanismes de complication"@fr .
+

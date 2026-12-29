@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:wao="https://w3id.org/wao/ont#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
+    <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/printing-processes">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gilt-dial-process"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pad-printing"/>
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/screen-printing"/>
+    <skos:prefLabel xml:lang="en">Printing processes</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Procédés d'impression</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Classifies the processes by which the inscriptions, numerals and tracks of a dial are produced: pad printing, screen printing, and the galvanic reserve of so-called 'gilt' dials, in which the inscriptions are not printed but left in reserve in a galvanic deposit. They specify the 'Printed' mode of the 'Application modes' scheme, which covers markings laid flat on the dial, without relief. The 'printing process' property takes its values from this scheme. Cumulative values: two processes may be found on the same dial.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les procédés par lesquels les inscriptions, les chiffres et les minuteries d'un cadran sont obtenus : tampographie, sérigraphie, et la réserve galvanique des cadrans dits « gilt », où les inscriptions ne sont pas imprimées mais réservées dans un dépôt galvanique. Ils précisent le mode « Imprimé » du schéma « Modes d'application », qui réunit les marquages portés à plat sur le cadran, sans relief. La propriété « procédé d'impression » y prend ses valeurs. Valeurs cumulatives : deux procédés peuvent se rencontrer sur un même cadran.</skos:scopeNote>
+    <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/dial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#printingProcess">
+    <rdfs:label xml:lang="en">printing process</rdfs:label>
+    <rdfs:label xml:lang="fr">procédé d'impression</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/screen-printing">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+    <skos:prefLabel xml:lang="en">Screen printing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Sérigraphie</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/pad-printing">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+    <skos:prefLabel xml:lang="en">Pad printing</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Tampographie</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gilt-dial-process">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+    <skos:prefLabel xml:lang="en">Gilt (dial process)</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Gilt (procédé de cadran)</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/printing-processes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
+  </rdf:Description>
+</rdf:RDF>

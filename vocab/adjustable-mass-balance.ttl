@@ -1,0 +1,52 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
+    owl:versionInfo "0.1.0" .
+
+wav:free-sprung skos:prefLabel "Free-sprung"@en,
+        "Réglage sans raquette"@fr ;
+    skos:related wav:adjustable-mass-balance .
+
+wav:adjustable-mass-balance a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2114",
+        "Berner, éd. FH, entrée 298",
+        "Britten, The Watch & Clock Makers' Handbook, 1896, p. 92 et 143" ;
+    dcterms:source <https://archive.org/details/watchclockmaker01britgoog>,
+        <https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2114&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=298&lang=fr>,
+        <https://en.wikipedia.org/wiki/Gyromax>,
+        <https://horopedia.org/fr/balancier/>,
+        <https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/>,
+        <https://monochrome-watches.com/rolex-datejust-complete-history/>,
+        <https://static.patek.com/pdf/pressreleases/en/2011_PatekPhilippe_Ref_Oscillomax.pdf>,
+        <https://watchesbysjx.com/2025/03/rate-regulators-mechanical-movement.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "variable-inertia balance"@en,
+        "balancier à inertie réglable"@fr ;
+    skos:definition "A balance on whose rim masses are turned in place to regulate the rate, so that no index is needed (free-sprung): as they turn, they change the moment of inertia, on which the rate depends."@en,
+        "Balancier sur la serge duquel des masselottes se tournent sur place pour régler la marche, ce qui dispense de raquette (réglage sans raquette) : en tournant, elles changent le moment d'inertie, dont la marche dépend."@fr ;
+    skos:example "Patek Philippe's Gyromax balance, with C-shaped masses; Rolex's Microstella balance, with timing nuts set inside the rim (Watches by SJX)."@en,
+        "Balancier Gyromax de Patek Philippe, à masselottes en C ; balancier Microstella de Rolex, à écrous de réglage logés à l'intérieur de la serge (Watches by SJX)."@fr ;
+    skos:inScheme wav:balance-types ;
+    skos:prefLabel "Adjustable-mass balance"@en,
+        "Balancier à masselottes"@fr ;
+    skos:related wav:free-sprung ;
+    skos:scopeNote "It says nothing of the metal of the balance or of its compensation: such masses are found on balances of a single alloy, such as that of Rolex's calibre 3135, in Glucydur, and on the cut compensation balance of marine chronometers, whose rate is regulated by nuts, without an index (Britten, 1896). A nut or a screw is such a mass when it is turned in place to regulate the rate instead of an index. The mean-time screws of a balance whose watch has an index are not, nor are the weights shifted along a cut rim to adjust the temperature compensation. The Berner dictionary gives 'balancier à inertie variable' to a compensation balance whose rim opens and closes with temperature (entry 298): that French label is therefore not used here."@en,
+        "Ne dit rien du métal du balancier ni de sa compensation : de telles masselottes se trouvent sur des balanciers d'un seul alliage, comme celui du calibre 3135 de Rolex, en Glucydur, et sur le balancier compensateur coupé des chronomètres de marine, dont la marche se règle par des écrous, sans raquette (Britten, 1896). Un écrou ou une vis est une telle masselotte quand on le tourne sur place pour régler la marche, au lieu d'une raquette. Les vis de réglage d'un balancier dont la montre a une raquette n'en sont pas, non plus que les masses déplacées le long d'une serge coupée pour régler la compensation thermique. Le Berner appelle « balancier à inertie variable » un balancier compensateur dont la serge s'ouvre et se ferme avec la température (entrée 298) : ce libellé n'est donc pas repris ici en français."@fr ;
+    skos:topConceptOf wav:balance-types .
+
+wav:balance-types skos:hasTopConcept wav:adjustable-mass-balance ;
+    skos:prefLabel "Balance types"@en,
+        "Types de balancier"@fr .
+

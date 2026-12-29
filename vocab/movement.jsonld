@@ -1,0 +1,721 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "iso-thes": "http://purl.org/iso25964/skos-thes#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wao": "https://w3id.org/wao/ont#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:watch",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch"
+        },
+        {
+          "@language": "fr",
+          "@value": "Montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:going-train",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Going train"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rouage de finissage"
+        }
+      ]
+    },
+    {
+      "@id": "wao:decorationProcess",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "decoration process"
+        },
+        {
+          "@language": "fr",
+          "@value": "procédé de décoration"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:escapement-oscillator",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Escapement and oscillator assembly"
+        },
+        {
+          "@language": "fr",
+          "@value": "Ensemble échappement-oscillateur"
+        }
+      ]
+    },
+    {
+      "@id": "wao:movementType",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement type"
+        },
+        {
+          "@language": "fr",
+          "@value": "type de mouvement"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:aboutPart",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "about part"
+        },
+        {
+          "@language": "fr",
+          "@value": "porte sur la pièce"
+        }
+      ]
+    },
+    {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
+      "@id": "wav:complication-mechanisms",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Complication mechanisms"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanismes de complication"
+        }
+      ]
+    },
+    {
+      "@id": "wao:calibreLayout",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "calibre layout"
+        },
+        {
+          "@language": "fr",
+          "@value": "disposition du calibre"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:movementFittingLengthMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement fitting length (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "longueur d'encageage du mouvement (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:keyless-works",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Keyless works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mécanisme de remontoir et de mise à l'heure"
+        }
+      ]
+    },
+    {
+      "@id": "wav:motor-organ",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motor organ"
+        },
+        {
+          "@language": "fr",
+          "@value": "Organe moteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:electromechanical-transducer",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electromechanical transducer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Transducteur électromécanique"
+        }
+      ]
+    },
+    {
+      "@id": "wav:shapes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:coil",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Coil"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bobine"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2282",
+      "dcterms:source": {
+        "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2282&lang=fr"
+      },
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:watch"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The working part of the watch, as opposed to the external parts: the mechanism that measures time by counting the repetitions of a periodic phenomenon, which it sets going and keeps going. In a mechanical watch, the mainspring, the gear train, the escapement and the oscillator belong to it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Partie technique de la montre, par opposition à l'habillage : le mécanisme qui mesure le temps en comptant les répétitions d'un phénomène périodique, qu'il fait naître et entretient. Dans une montre mécanique, le ressort moteur, le rouage, l'échappement et l'oscillateur en font partie."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement"
+        },
+        {
+          "@language": "fr",
+          "@value": "Mouvement"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:calibre-layouts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Calibre layouts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Dispositions de calibre"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:surfaceDecoration",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "surface decoration"
+        },
+        {
+          "@language": "fr",
+          "@value": "décor de surface"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:bearing",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier"
+        }
+      ]
+    },
+    {
+      "@id": "wao:movementShape",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement shape"
+        },
+        {
+          "@language": "fr",
+          "@value": "forme du mouvement"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:surfaceFinish",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "surface finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "finition de surface"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:movementFittingWidthMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement fitting width (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "largeur d'encageage du mouvement (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:automatic-winding",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Automatic winding"
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage automatique"
+        }
+      ]
+    },
+    {
+      "@id": "wao:surfaceTreatment",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "surface treatment"
+        },
+        {
+          "@language": "fr",
+          "@value": "traitement de surface"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:electronic-display",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Electronic display"
+        },
+        {
+          "@language": "fr",
+          "@value": "Affichage électronique"
+        }
+      ]
+    },
+    {
+      "@id": "wao:Calibre",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Calibre"
+        },
+        {
+          "@language": "fr",
+          "@value": "Calibre"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:motion-works",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Motion works"
+        },
+        {
+          "@language": "fr",
+          "@value": "Minuterie (rouage)"
+        }
+      ]
+    },
+    {
+      "@id": "wav:decoration-processes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Decoration processes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Procédés de décoration"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:movement-module",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Module"
+        },
+        {
+          "@language": "fr",
+          "@value": "Module"
+        }
+      ]
+    },
+    {
+      "@id": "wav:surface-treatments",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface treatments"
+        },
+        {
+          "@language": "fr",
+          "@value": "Traitements de surface"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:movementHeightMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement height (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "hauteur du mouvement (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:surface-decorations",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface decorations"
+        },
+        {
+          "@language": "fr",
+          "@value": "Décors de surface"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:movementOverallDiameterMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "overall movement diameter (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "diamètre total du mouvement (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:disc",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque"
+        }
+      ]
+    },
+    {
+      "@id": "wav:movement-types",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types de mouvement"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:movementCasingDiameterMm",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "movement casing diameter (mm)"
+        },
+        {
+          "@language": "fr",
+          "@value": "diamètre d'encageage du mouvement (mm)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:cam",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cam"
+        },
+        {
+          "@language": "fr",
+          "@value": "Came"
+        }
+      ]
+    },
+    {
+      "@id": "wao:ComponentDesign",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "Component design"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composant (type)"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:frame",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Frame"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bâti"
+        }
+      ]
+    },
+    {
+      "@id": "wao:poweredBy",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "powered by"
+        },
+        {
+          "@language": "fr",
+          "@value": "animé par"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wao:material",
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "material"
+        },
+        {
+          "@language": "fr",
+          "@value": "matériau"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:movement"
+      }
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    }
+  ]
+}

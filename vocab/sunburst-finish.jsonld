@@ -1,0 +1,185 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:snailing",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Snailing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Colimaçonnage"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:sunburst-finish"
+      }
+    },
+    {
+      "@id": "wav:sunburst-finish",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 3031",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=3031&lang=fr"
+        },
+        {
+          "@id": "https://horopedia.org/fr/abecedaire-horloger/"
+        },
+        {
+          "@id": "https://horopedia.org/fr/soleillage/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/introducing-iwc-pilots-watch-chronograph-edition-racing-green-iw377726-price/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/klo-co-alpesailer-hands-on/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/baume-mercier-clifton-club/"
+        },
+        {
+          "@id": "https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"
+        },
+        {
+          "@id": "https://www.patek.com/en/manufacture/artisans-of-time/hand-finishing"
+        },
+        {
+          "@id": "https://www.patek.com/fr/manufacture/artisans-du-temps/finitions-manuelles"
+        },
+        {
+          "@id": "https://www.universalgeneve.com/fr-fr/watches/polerouter/the-polerouter-date/UGPO002/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "sunburst"
+        },
+        {
+          "@language": "en",
+          "@value": "sunray brushed"
+        },
+        {
+          "@language": "en",
+          "@value": "sunray finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "satinage soleil"
+        },
+        {
+          "@language": "fr",
+          "@value": "soleillage"
+        },
+        {
+          "@language": "fr",
+          "@value": "soleillé"
+        }
+      ],
+      "skos:broader": {
+        "@id": "wav:satin-finish"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "Satin finish whose fine straight lines radiate from the centre of the surface: light draws on it bright beams that turn with the viewing angle."
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné dont les traits fins et droits rayonnent depuis le centre de la surface : la lumière y forme des faisceaux clairs qui tournent avec l'angle de vue."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:surface-finishes"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Sunburst finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné soleil"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:snailing"
+      },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Common on dials, where it usually goes with a galvanic deposit or a coloured coating; it is also found on oscillating weights and bridges. Distinct from snailing, whose rays are curved, and from a guilloché of radiating grooves, which is a cut decoration."
+        },
+        {
+          "@language": "fr",
+          "@value": "Fréquent sur les cadrans, où il s'associe d'ordinaire à un dépôt galvanique ou à un revêtement coloré ; il se rencontre aussi sur des masses oscillantes et des ponts. À distinguer du colimaçonnage, dont les rayons sont arqués, et d'un guilloché à sillons rayonnants, qui est un décor taillé."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:satin-finish",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Satin finish"
+        },
+        {
+          "@language": "fr",
+          "@value": "Satiné"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.1.0/core"
+      },
+      "owl:versionInfo": "0.1.0"
+    },
+    {
+      "@id": "wav:surface-finishes",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Surface finishes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Finitions de surface"
+        }
+      ]
+    }
+  ]
+}

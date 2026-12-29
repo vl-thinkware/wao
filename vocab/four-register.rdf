@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
+    <owl:versionInfo>0.1.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/four-register">
+    <dcterms:source rdf:resource="https://reference.grail-watch.com/movement/universal-281-tri-compax"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/best-bicompax-chronographs/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/chronography-3-counting-registers/"/>
+    <dcterms:source rdf:resource="https://www.eberhard-co-watches.ch/fr/product/chrono-4-130-31129-03/"/>
+    <dcterms:source rdf:resource="https://www.eberhard-co-watches.ch/wp-content/uploads/2024/10/Chrono4-Geant.pdf"/>
+    <dcterms:source rdf:resource="https://www.europastar.com/swisstime/1004097086-eberhard-co-chrono-4-130.html"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Chronograph with four sub-dials: often a minute counter, an hour counter, the small seconds and a fourth sub-dial for another indication, such as the date, with or without the moon phases, or the time on a 24-hour basis.</skos:definition>
+    <skos:definition xml:lang="fr">Chronographe à quatre cadrans auxiliaires : souvent un compteur des minutes, un compteur des heures, la petite seconde et un quatrième cadran pour une autre indication, comme la date, avec ou sans les phases de Lune, ou l'heure sur 24 heures.</skos:definition>
+    <skos:editorialNote xml:lang="en">The labels follow those of the two-register and three-register chronographs. The sources read say 'chronographs with four registers' (Worn &amp; Wound), 'four counters' (Europa Star) and, in French, « quatre compteurs alignés » of a chronograph (Eberhard &amp; Co.).</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Les libellés suivent ceux des chronographes à deux et à trois compteurs. Les sources lues disent « chronographs with four registers » (Worn &amp; Wound), « four counters » (Europa Star) et, en français, « quatre compteurs alignés » d'un chronographe (Eberhard &amp; Co.).</skos:editorialNote>
+    <skos:example xml:lang="en">Universal Genève Tri-Compax, calibre 281 (Grail Watch Reference); Eberhard &amp; Co. Chrono 4, whose four counters, minutes, hours, 24 hours and small seconds, are aligned across the dial (Europa Star).</skos:example>
+    <skos:example xml:lang="fr">Universal Genève Tri-Compax, calibre 281 (Grail Watch Reference) ; Eberhard &amp; Co. Chrono 4, dont les quatre compteurs, minutes, heures, 24 heures et petite seconde, sont alignés en travers du cadran (Europa Star).</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+    <skos:prefLabel xml:lang="en">Four-register chronograph</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Chronographe à quatre compteurs</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The name counts the sub-dials, whatever each of them shows, as in 'Two-register chronograph' and 'Three-register chronograph'. A text of the press that counts only the registers of the chronograph says that there are not really any with four, and calls the fourth sub-dial an added complication.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le nom compte les cadrans auxiliaires, quoi que montre chacun d'eux, comme dans « Chronographe à deux compteurs » et « Chronographe à trois compteurs ». Un texte de la presse, qui ne compte que les compteurs du chronographe, dit qu'il n'en existe pas vraiment à quatre et voit dans le quatrième cadran une complication ajoutée.</skos:scopeNote>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-3-6-9-12">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/four-register"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 3, 6, 9 and 12 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 3, 6, 9 et 12 h</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial-layouts">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/four-register"/>
+    <skos:prefLabel xml:lang="en">Sub-dial layouts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Dispositions des compteurs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-register-layouts">
+    <skos:member rdf:resource="https://w3id.org/wao/vocab/four-register"/>
+    <skos:prefLabel xml:lang="en">Layout of the registers: their number and their positions</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disposition des compteurs : leur nombre et leurs places</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

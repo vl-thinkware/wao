@@ -7162,12 +7162,14 @@
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
     <vs:term_status>testing</vs:term_status>
-    <skos:definition xml:lang="en">A toothed cylindrical box, usually closed by a cover, that houses the mainspring and pivots around its arbor; as it turns, its teeth drive the going train.</skos:definition>
-    <skos:definition xml:lang="fr">Boîte cylindrique à denture, d'ordinaire close par un couvercle, qui loge le ressort-moteur et pivote autour de son arbre ; en tournant, elle entraîne le rouage par sa denture.</skos:definition>
+    <skos:definition xml:lang="en">A cylindrical box, usually closed by a cover, that houses the mainspring and pivots around its arbor; it is most often toothed and, as it turns, drives the going train.</skos:definition>
+    <skos:definition xml:lang="fr">Boîte cylindrique, d'ordinaire close par un couvercle, qui loge le ressort-moteur et pivote autour de son arbre ; elle est le plus souvent dentée et, en tournant, entraîne le rouage.</skos:definition>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Barrel</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Barillet</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The barrel of a watch with a fusee, called plain because it has no teeth, is one too: it drives the fusee through a chain or a gut line.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le barillet d'une montre à fusée, dit lisse parce qu'il n'a pas de denture, en est un aussi : il entraîne la fusée par une chaîne ou une corde de boyau.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/three-register">
@@ -11216,9 +11218,9 @@
     <rdfs:comment xml:lang="en">The 'Watch parts' thesaurus, the value schemes of its facets, the materials and the complications. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker.</rdfs:comment>
     <rdfs:comment xml:lang="fr">Le thésaurus « Composants de la montre », les schémas de valeurs de ses facettes, les matières et les complications. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
-    <owl:imports rdf:resource="https://w3id.org/wao/0.1.0/ont"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
+    <owl:imports rdf:resource="https://w3id.org/wao/0.2.0/ont"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/core"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/motion-works">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2218</dcterms:bibliographicCitation>

@@ -21,13 +21,6 @@
     <skos:scopeNote xml:lang="fr">Classe les montres selon la manière dont l'heure se lit : affichage analogique, par un repère mobile sur une échelle, en général des aiguilles ; numérique, par des chiffres, mécanique ou électronique (cristaux liquides, LED, OLED) ; hybride, qui réunit les deux ; à lecture tactile. Une montre faite pour être lue au toucher, eût-elle des aiguilles comme la montre pour aveugle, se range sous « Affichage à lecture tactile », non sous « Affichage analogique » : la valeur dit le dispositif de lecture, et l'usage « Usage par les personnes aveugles » dit à qui la montre est destinée. Parmi les affichages que le Berner cite avec les complications, deux ont une valeur ici : l'affichage à rouleau, sorte d'affichage numérique mécanique, et l'affichage linéaire, sorte d'affichage analogique ; l'affichage à ruban et l'affichage fluidique n'en ont pas. Une manière particulière de faire avancer l'indication (heure sautante, affichage rétrograde) est une complication, non un type d'affichage. La propriété « type d'affichage » y prend ses valeurs. Valeur alternative : une seule par type de montre ou par calibre, la plus précise ; l'affichage qui réunit aiguilles et chiffres a sa propre valeur.</skos:scopeNote>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/led-display">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
     <skos:prefLabel xml:lang="en">LED display</skos:prefLabel>
@@ -67,6 +60,13 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
     <skos:prefLabel xml:lang="en">Liquid-crystal display</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Affichage à cristaux liquides</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/taxonomy"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/roller-display">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>

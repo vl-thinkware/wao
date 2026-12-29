@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/individual">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/untouched">
     <dcterms:source rdf:resource="https://quillandpad.com/2018/09/22/why-i-pimped-my-rolex-archive/"/>
     <dcterms:source rdf:resource="https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/"/>
@@ -33,6 +26,13 @@
     <skos:scopeNote xml:lang="en">It says nothing of wear: an untouched part may be worn, patinated or damaged. Nor does it say where the part comes from: a service dial may be untouched. 'Unpolished', said of a case, says less: it rules out the polishing only. The specialist press reports a dealer's objection to the word: whoever has not owned the watch since new cannot be certain of it.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Ce statut ne dit rien de l'usure : une pièce non retravaillée peut être usée, patinée ou abîmée. Il ne dit pas non plus d'où elle vient : un cadran de service peut être non retravaillé. « Unpolished » (non poli), dit d'une boîte, dit moins : il n'exclut que le polissage. La presse spécialisée rapporte l'objection d'un marchand à ce mot : qui n'a pas possédé la montre depuis qu'elle est neuve ne peut en être certain.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/individual"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-interventions">
     <skos:member rdf:resource="https://w3id.org/wao/vocab/untouched"/>

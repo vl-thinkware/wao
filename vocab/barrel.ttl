@@ -46,8 +46,8 @@ wav:ratchet-wheel skos:prefLabel "Ratchet wheel"@en,
 <https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
         "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.1.0/core> ;
-    owl:versionInfo "0.1.0" .
+    owl:versionIRI <https://w3id.org/wao/0.2.0/core> ;
+    owl:versionInfo "0.2.0" .
 
 wav:motor-organ skos:prefLabel "Motor organ"@en,
         "Organe moteur"@fr .
@@ -66,11 +66,13 @@ wav:barrel a skos:Concept ;
     iso-thes:broaderPartitive wav:motor-organ ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
-    skos:definition "A toothed cylindrical box, usually closed by a cover, that houses the mainspring and pivots around its arbor; as it turns, its teeth drive the going train."@en,
-        "Boîte cylindrique à denture, d'ordinaire close par un couvercle, qui loge le ressort-moteur et pivote autour de son arbre ; en tournant, elle entraîne le rouage par sa denture."@fr ;
+    skos:definition "A cylindrical box, usually closed by a cover, that houses the mainspring and pivots around its arbor; it is most often toothed and, as it turns, drives the going train."@en,
+        "Boîte cylindrique, d'ordinaire close par un couvercle, qui loge le ressort-moteur et pivote autour de son arbre ; elle est le plus souvent dentée et, en tournant, entraîne le rouage."@fr ;
     skos:inScheme wav:energy-sources,
         wav:watch-parts ;
     skos:prefLabel "Barrel"@en,
         "Barillet"@fr ;
+    skos:scopeNote "The barrel of a watch with a fusee, called plain because it has no teeth, is one too: it drives the fusee through a chain or a gut line."@en,
+        "Le barillet d'une montre à fusée, dit lisse parce qu'il n'a pas de denture, en est un aussi : il entraîne la fusée par une chaîne ou une corde de boyau."@fr ;
     skos:topConceptOf wav:energy-sources .
 

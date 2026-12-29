@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/linear-display">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 32</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
@@ -43,6 +36,13 @@
     <skos:prefLabel xml:lang="fr">Affichage linéaire</skos:prefLabel>
     <skos:scopeNote xml:lang="en">It concerns the hours and the minutes, both read in this way, however the seconds are shown. Not covered: a display in which only one of the two is read in this way, the other being read in numerals or on a disc; a straight scale that serves another indication (seconds, date, power reserve). The value does not say whether the indication jumps back at the end of its scale.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Il s'agit des heures et des minutes, lues toutes deux de cette façon, quelle que soit la manière dont les secondes s'affichent. Ne sont pas visés : l'affichage où une seule des deux se lit ainsi, l'autre se lisant en chiffres ou sur un disque ; l'échelle droite qui sert à une autre indication (secondes, date, réserve de marche). La valeur ne dit pas si l'indication revient d'un saut au bout de son échelle.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/taxonomy"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/analogue-display">
     <skos:prefLabel xml:lang="en">Analogue display</skos:prefLabel>

@@ -1,0 +1,57 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#"
+  },
+  "@id": "https://w3id.org/wao/",
+  "@type": "owl:Ontology",
+  "dc:rights": [
+    {
+      "@language": "en",
+      "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+    },
+    {
+      "@language": "fr",
+      "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+    }
+  ],
+  "dcterms:issued": {
+    "@type": "http://www.w3.org/2001/XMLSchema#date",
+    "@value": "2026-12-29"
+  },
+  "dcterms:license": {
+    "@id": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dcterms:title": {
+    "@language": "en",
+    "@value": "Watch Anatomy Ontology"
+  },
+  "owl:imports": [
+    {
+      "@id": "https://w3id.org/wao/0.2.0/individual"
+    },
+    {
+      "@id": "https://w3id.org/wao/0.2.0/taxonomy"
+    }
+  ],
+  "owl:versionIRI": {
+    "@id": "https://w3id.org/wao/0.2.0/"
+  },
+  "owl:versionInfo": "0.2.0",
+  "rdfs:comment": [
+    {
+      "@language": "en",
+      "@value": "The whole of the Watch Anatomy Ontology: this file only imports the others. The SHACL shapes are apart."
+    },
+    {
+      "@language": "fr",
+      "@value": "L'ensemble de la Watch Anatomy Ontology : ce fichier ne fait qu'importer les autres. Les formes SHACL sont à part."
+    }
+  ],
+  "rdfs:seeAlso": {
+    "@id": "https://watchanatomyontology.org/"
+  }
+}

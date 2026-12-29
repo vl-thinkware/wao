@@ -13,8 +13,8 @@
     <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
     <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/core"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/core"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/aperture">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1764</dcterms:bibliographicCitation>
@@ -52,6 +52,11 @@
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-disc">
+    <skos:prefLabel xml:lang="en">Month disc</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Disque des mois</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-cover">
     <skos:prefLabel xml:lang="en">Cover</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Couvercle</skos:prefLabel>
@@ -64,11 +69,6 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/external-parts">
     <skos:prefLabel xml:lang="en">External parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Habillage</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/month-disc">
-    <skos:prefLabel xml:lang="en">Month disc</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Disque des mois</skos:prefLabel>
-    <skos:related rdf:resource="https://w3id.org/wao/vocab/aperture"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/caseback">
     <skos:prefLabel xml:lang="en">Caseback</skos:prefLabel>

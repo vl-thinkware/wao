@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/individual">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/patinated">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2488</dcterms:bibliographicCitation>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2488&amp;lang=fr"/>
@@ -33,6 +26,13 @@
     <skos:scopeNote xml:lang="en">General term: faded and tropical name particular forms of it. A patina produced on purpose is not a condition: given to the part when it was made, it is a surface treatment; given to it afterwards, it is an intervention.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Terme général : délavé et tropical en nomment des formes particulières. Une patine obtenue à dessein n'est pas un état : donnée à la pièce lors de sa fabrication, c'est un traitement de surface ; donnée après coup, c'est une intervention.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/conditions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/individual"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/conditions">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/patinated"/>

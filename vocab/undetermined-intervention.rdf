@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/individual">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/individual"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/undetermined-intervention">
     <dcterms:source rdf:resource="https://speedmaster101.com/blog/aq-auction-november-2021/"/>
     <dcterms:source rdf:resource="https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/"/>
@@ -32,6 +25,13 @@
     <skos:scopeNote xml:lang="en">A state-of-knowledge value, like 'Undetermined' among the originality statuses: it says that the question has been asked and remains open, which the absence of a status does not say. An established status replaces it. The specialist press notes that some restorations have become hard, sometimes impossible, to detect.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Valeur d'état des connaissances, comme « Non déterminé » parmi les statuts d'originalité : elle dit que la question a été posée et reste ouverte, ce que l'absence de statut ne dit pas. Un statut établi la remplace. La presse spécialisée relève que certaines restaurations sont devenues difficiles, parfois impossibles, à déceler.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/intervention-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/individual">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/individual"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/intervention-statuses">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/undetermined-intervention"/>

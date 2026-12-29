@@ -1090,20 +1090,24 @@
       ]
     },
     {
-      "@id": "wav:nivaflex",
-      "skos:inScheme": {
-        "@id": "wav:materials"
-      },
-      "skos:prefLabel": [
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
         {
           "@language": "en",
-          "@value": "Nivaflex"
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "Nivaflex"
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
         }
-      ]
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.2.0/core"
+      },
+      "owl:versionInfo": "0.2.0"
     },
     {
       "@id": "wav:movement-materials",
@@ -1125,24 +1129,20 @@
       }
     },
     {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
+      "@id": "wav:nivaflex",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "Nivaflex"
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "Nivaflex"
         }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.1.0/core"
-      },
-      "owl:versionInfo": "0.1.0"
+      ]
     },
     {
       "@id": "wav:diamond",

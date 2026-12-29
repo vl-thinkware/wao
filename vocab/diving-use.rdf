@@ -35,13 +35,6 @@
     <skos:scopeNote xml:lang="fr">L'usage ne dépend pas de la conformité à une norme : il vaut pour les montres de plongée antérieures à la norme ISO 6425 (première édition en 1982) et pour celles qui n'y sont pas, ou plus, certifiées. La conformité à la norme est un fait distinct. Une montre seulement étanche, au sens de la norme ISO 22810, n'a pas cet usage.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.1.0/taxonomy"/>
-    <owl:versionInfo>0.1.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/helium-escape-valve">
     <skos:prefLabel xml:lang="en">Helium escape valve</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Valve à hélium</skos:prefLabel>
@@ -50,6 +43,13 @@
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/diving-use"/>
     <skos:prefLabel xml:lang="en">Watch uses</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Usages de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/taxonomy"/>
+    <owl:versionInfo>0.2.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/dive-60-minute-scale">
     <skos:prefLabel xml:lang="en">60-minute dive scale</skos:prefLabel>

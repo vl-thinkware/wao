@@ -54,9 +54,9 @@
     vann:preferredNamespaceUri "https://w3id.org/wao/shapes#" ;
     rdfs:comment "SHACL shapes that check data against the reading rules of the Watch Anatomy Ontology."@en ;
     rdfs:seeAlso <https://watchanatomyontology.org/> ;
-    owl:versionInfo "0.2.0" ;
-    owl:versionIRI <https://w3id.org/wao/0.2.0/shapes> ;
-    dcterms:issued "2026-12-29"^^xsd:date ;
+    owl:versionInfo "0.3.0" ;
+    owl:versionIRI <https://w3id.org/wao/0.3.0/shapes> ;
+    dcterms:issued "2026-12-31"^^xsd:date ;
     sh:declare [ sh:prefix "rdf" ; sh:namespace "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ] ,
         [ sh:prefix "rdfs" ; sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ] ,
         [ sh:prefix "xsd" ; sh:namespace "http://www.w3.org/2001/XMLSchema#"^^xsd:anyURI ] ,
@@ -820,7 +820,7 @@ wsh:DerivationLoop a sh:NodeShape ;
 
 wsh:PeriodDate a sh:NodeShape ;
     rdfs:label "Period of a dated fitment: a year, a month or a day"@en ;
-    rdfs:comment "The start and the end of a dated fitment have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year."@en ;
+    rdfs:comment "The start and the end of a dated fitment, and the dates that limit them, have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year."@en ;
     sh:targetClass wao:DatedFitment ;
     sh:targetObjectsOf wao:hasDatedFitment ;
     sh:sparql [
@@ -830,7 +830,7 @@ wsh:PeriodDate a sh:NodeShape ;
     SELECT DISTINCT $this ?path ?value
     WHERE {
       $this ?path ?value .
-      FILTER (?path IN (schema:startDate, schema:endDate))
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
       FILTER (!isLiteral(?value) || STRLEN(STR(?value)) NOT IN (4, 7, 10) || !REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
     }""" ] .
 
@@ -847,7 +847,7 @@ wsh:PeriodDatatype a sh:NodeShape ;
     SELECT DISTINCT $this ?path ?value ?datatype
     WHERE {
       $this ?path ?value .
-      FILTER (?path IN (schema:startDate, schema:endDate))
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
       FILTER (isLiteral(?value) && STRLEN(STR(?value)) IN (4, 7, 10) && REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
       BIND (DATATYPE(?value) AS ?datatype)
       FILTER (?datatype != xsd:string)
@@ -855,7 +855,7 @@ wsh:PeriodDatatype a sh:NodeShape ;
 
 wsh:Period a sh:NodeShape ;
     rdfs:label "Period of a dated fitment: one start, one end, in order"@en ;
-    rdfs:comment "A dated fitment has a single start and a single end, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound."@en ;
+    rdfs:comment "A dated fitment has a single start and a single end, a single value of each date that limits them, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound."@en ;
     sh:targetClass wao:DatedFitment ;
     sh:targetObjectsOf wao:hasDatedFitment ;
     sh:sparql [
@@ -865,7 +865,7 @@ wsh:Period a sh:NodeShape ;
     SELECT DISTINCT $this ?path ?value ?other
     WHERE {
       $this ?path ?value ; ?path ?other .
-      FILTER (?path IN (schema:startDate, schema:endDate))
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
       FILTER (STR(?value) < STR(?other))
     }""" ] ;
     sh:sparql [
@@ -878,6 +878,27 @@ wsh:Period a sh:NodeShape ;
       FILTER (REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$") && REGEX(STR(?end), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
       BIND (IF (STRLEN(STR(?value)) < STRLEN(STR(?end)), STRLEN(STR(?value)), STRLEN(STR(?end))) AS ?length)
       FILTER (SUBSTR(STR(?value), 1, ?length) > SUBSTR(STR(?end), 1, ?length))
+    }""" ] .
+
+wsh:PeriodLimits a sh:NodeShape ;
+    rdfs:label "Period of a dated fitment: the limits of its bounds agree"@en ;
+    rdfs:comment "No date that the start or the end cannot precede is after a date that it cannot follow: a start not before 1967 contradicts a start not after 1965, a start in 1965, an end in 1965 and an end not after 1965. Two dates are compared as in wsh:Period, which compares the start with the end. A start or an end stated beside a limit that it respects is not reported."@en ;
+    sh:targetClass wao:DatedFitment ;
+    sh:targetObjectsOf wao:hasDatedFitment ;
+    sh:sparql [
+        sh:message "{?path} '{?value}' and {?otherPath} '{?other}' contradict each other: the first date is after the second."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?otherPath ?other
+    WHERE {
+      $this ?path ?value ; ?otherPath ?other .
+      FILTER ((?path = wao:startNotBefore && ?otherPath IN (schema:startDate, wao:startNotAfter, schema:endDate, wao:endNotAfter))
+           || (?path = schema:startDate && ?otherPath IN (wao:startNotAfter, wao:endNotAfter))
+           || (?path = wao:endNotBefore && ?otherPath IN (schema:endDate, wao:endNotAfter))
+           || (?path = schema:endDate && ?otherPath = wao:endNotAfter))
+      FILTER (REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$") && REGEX(STR(?other), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (IF (STRLEN(STR(?value)) < STRLEN(STR(?other)), STRLEN(STR(?value)), STRLEN(STR(?other))) AS ?length)
+      FILTER (SUBSTR(STR(?value), 1, ?length) > SUBSTR(STR(?other), 1, ?length))
     }""" ] .
 
 wsh:PeriodNamespace a sh:NodeShape ;

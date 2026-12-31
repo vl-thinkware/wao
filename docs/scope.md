@@ -402,7 +402,8 @@ physical part of an individual watch, the ébauche.
 
 ### The reading of a period
 
-Only the dated fitment has a period. Its start is given by `schema:startDate`, its end by `schema:endDate`.
+Only the dated fitment has a period. Its start is given by `schema:startDate`, its end by `schema:endDate`. A bound that falls between two dates,
+or on one side of a date, is not given: it is limited, by `wao:startNotBefore`, `wao:startNotAfter`, `wao:endNotBefore` and `wao:endNotAfter`.
 
 1. **Form.** A year, a month or a day, as a text (`xsd:string`) in the form of ISO 8601: `"1990"`, `"1990-06"`, `"1990-06-15"`. Not `xsd:gYear`,
    `xsd:gYearMonth` nor `xsd:date`: standard SPARQL orders none of the three, even two values of one type, and for most engines none of them is
@@ -413,17 +414,40 @@ Only the dated fitment has a period. Its start is given by `schema:startDate`, i
 3. **Comparison.** Two dates are compared at the precision of the less precise one: both are cut to the length of the shorter, then compared as
    texts. June 1990 is thus neither before nor after 1990. That does not make them equal: January and June 1990 are each neither before nor after
    1990, and one is before the other. The rule compares two dates; it neither sorts nor groups a list.
-4. **A date in a period.** The period contains a date for certain when both bounds are stated, the start is before the date or falls within it, and
-   the end is after the date or falls within it. A period from 1989 to 1995 contains June 1990. A period from 1990 to 1995 does not say so: its
-   start may be later in 1990. The answer is then 'not stated', never 'no'.
+4. **A date in a period.** A period contains a date when they have at least one day in common: a period from June to August 1970 contains 1970. It
+   does so for certain when the start is before the date or falls within it, and the end is after the date or falls within it. The start is read
+   from `schema:startDate` or `wao:startNotAfter`, the end from `schema:endDate` or `wao:endNotBefore`; when both are stated, either is enough. A
+   period from 1989 to 1995 contains June 1990. A period from 1990 to 1995 does not say so: its start may be later in 1990. The answer is then 'not
+   stated', never 'no'; it is also 'not stated' when the start or the end has neither date. On data that the shapes accept, this test gives no
+   wrong 'yes', but it misses some certain cases: a period that starts not before 1970 and ends not after 1970 is wholly in 1970.
 5. **One start and one end** at most, the start not after the end. An absent bound says nothing: a start alone does not say that the watches are
    still so equipped. Equipment dropped, then taken up again, has two dated fitments.
+6. **Limits.** A limit has the form of a bound, and one value at most. `"1965"` means 'not before the beginning of 1965', or 'not after the end of
+   1965'. Limits may stand beside the bound that they limit, but do not contradict it, nor each other. They say nothing of the time outside the
+   period.
 
-The shapes check the form, the single value and the order; as warnings, the datatype to be normalised and
+| The source says | Stated |
+|---|---|
+| 'introduced in 1965 or 1966', 'introduced in 1965/66' | `wao:startNotBefore "1965"`, `wao:startNotAfter "1966"` |
+| 'introduced in the 1960s', 'from the late 1960s' | `wao:startNotBefore "1960"`, `wao:startNotAfter "1969"`: the wording gives the decade, not the years within it |
+| 'until the early 1970s' | `wao:endNotBefore "1970"`, `wao:endNotAfter "1979"` |
+| 'fitted in the 1960s', with nothing on the start or the end | `wao:startNotBefore "1960"`, `wao:endNotAfter "1969"`: not a start in 1960 and an end in 1969 |
+| 'fitted from 1965 to 1966' | the bounds: `schema:startDate "1965"`, `schema:endDate "1966"` |
+| 'by 1968', 'from at least 1968', 'earliest known example 1968' | `wao:startNotAfter "1968"`: the start is **not after** 1968 |
+| 'until at least 1977', 'latest known example 1977' | `wao:endNotBefore "1977"`: the end is **not before** 1977 |
+| 'introduced after 1975' | `wao:startNotBefore "1975"`: the year itself, which the source may include |
+| 'pre-1964', of a part no longer fitted afterwards | `wao:endNotAfter "1964"`, for the same reason |
+| 'introduced in mid-1961' | the year, as a bound: `schema:startDate "1961"` |
+| 'introduced in the second quarter of 1960' | `wao:startNotBefore "1960-04"`, `wao:startNotAfter "1960-06"` |
+| 'about 1965', 'c. 1965', 'circa 1960s' | nothing: the word gives no margin. Do not write 1964 and 1966, nor 1960 and 1969 |
+| 'transitional' | nothing: the word names a kind of dial or of case, not a date |
+| 'in the 1968 catalogue', 'shown in 1969' | nothing by itself: the date is that of the offer, not of the making |
+
+The shapes check the form, the single value, the order and the agreement of the limits; as warnings, the datatype to be normalised and
 the address `http://schema.org/` in place of `https://schema.org/`.
 
-Stated gaps: an approximate date ('about 1965'), a decade, a bound placed between two dates. Such a bound remains unstated: unlike an approximate
-measurement, `"1965"` would say that the bound falls in that year. Also without a property in this version: the period of production of a
+Stated gap: an approximate date ('about 1965', 'circa 1960s'). Such a bound remains unstated: unlike an approximate measurement, `"1965"` would say that the
+bound falls in that year. Also without a property in this version: the period of production of a
 configuration, of a set or of a calibre; the year in which an individual watch was made; the date of an intervention; the date of a derivation.
 
 ## 6. What enters, module by module

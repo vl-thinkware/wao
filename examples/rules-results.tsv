@@ -21,6 +21,7 @@ violation	r:wrong-7-zero	wao:caseDiameterMm '0.0' (xsd:decimal): a positive numb
 violation	r:wrong-8-frequency	wao:frequencyVph 28800 does not agree with wao:frequencyHz 5.0: 7200 x 5.0 = 36000.0.
 violation	r:wrong-8-quartz	wao:frequencyVph 28800: vibrations per hour on a calibre whose time base, wav:quartz-resonator, is not a mechanical oscillator.
 violation	r:wrong-9-approximate	schema:startDate 'about 1965': a year, a month or a day is expected, in the form 1990, 1990-06 or 1990-06-15.
+violation	r:wrong-9-limits	wao:startNotBefore '1967' and wao:startNotAfter '1965' contradict each other: the first date is after the second.
 violation	r:wrong-9-order	The start of the period, 1968, is after its end, 1962.
 violation	r:wrong-9-two-starts	schema:startDate takes a single value, but '1962' and '1963' are both stated.
 violation	r:wrong-10-text	The value of wao:caseMaterial is a concept, not a text: 'titanium'.

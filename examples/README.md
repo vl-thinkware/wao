@@ -1,6 +1,6 @@
 # Examples: what WAO can answer
 
-Twenty-one questions about watches, each with its answer and the way to get it: a query for the first twenty, the shapes for the last. Most of them start from what
+Twenty-two questions about watches, each with its answer and the way to get it: a query, or the shapes for number 21. Most of them start from what
 collectors, dealers, watchmakers and cataloguers ask in public guides, forums and museum records, not from what WAO does; those it cannot answer are listed
 further down.
 
@@ -25,6 +25,7 @@ further down.
 | 6 | Which cases are of a precious metal, and which are only plated? | [query](questions/06-solid-or-plated.rq) | [table](questions/06-solid-or-plated.tsv) |
 | 7 | What is each part of the plated dress watch made of? | [query](questions/07-materials-by-part.rq) | [table](questions/07-materials-by-part.tsv) |
 | 8 | What does the dial of the gold dress watch look like? | [query](questions/08-describe-a-dial.rq) | [table](questions/08-describe-a-dial.tsv) |
+| 22 | Which parts are known to have been fitted to chronographs of this reference made in 1970? | [query](questions/22-parts-in-a-year.rq) | [table](questions/22-parts-in-a-year.tsv) |
 
 ### Understand a calibre
 
@@ -75,6 +76,7 @@ In this version, WAO has nothing to state the answer with:
 | Will this bracelet, this crystal or this spare part fit? | The width between the lugs and the kind of attachment are there. The curve of the case, the place of the holes and the dimensions of a part are not. |
 | How many of each part are there? | The links do not count: two parts of one design are a single value. |
 | In which year was this watch, or this part, made? | Only the equipment of a reference has a period. |
+| When was this part introduced, if the source says 'about 1965'? | The word gives no margin, so the start remains unstated; 'circa 1960s' is no better. A decade without 'about' or 'circa', or one of two years, can be stated. |
 | Which battery does this calibre take, and with which lift angle is it tested? | Neither has a property. |
 
 These are left to the graph that describes real watches, which imports WAO and adds its own terms:
@@ -92,7 +94,7 @@ Prices, owners, service records, boxes and papers are outside its scope.
 |---|---|
 | `watches.ttl` | the data: eleven calibres, nine models, one reference that groups two of them, six individual watches |
 | `inferred.ttl` | what the two reference queries add to them: the facts that a grade takes from its calibre, and the movement types |
-| `questions/` | the query of each of the first twenty questions (SPARQL 1.1), and its answer |
+| `questions/` | the query of each question but number 21 (SPARQL 1.1), and its answer |
 | `questions.json` | the list of the questions and of the limits, in English and French, for a program |
 | `rules.ttl` | the main reading rules, with cases that follow them and cases that do not |
 | `rules-results.tsv` | what the shapes report on `rules.ttl` |

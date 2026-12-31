@@ -374,6 +374,21 @@
       "subject": "r:wrong-record",
       "shapes": "../shapes/wao-shapes.ttl",
       "answer": "rules-results.tsv"
+    },
+    {
+      "number": 22,
+      "id": "parts-in-a-year",
+      "kind": "describe",
+      "who": [
+        "collector",
+        "dealer"
+      ],
+      "question": {
+        "en": "Which parts are known to have been fitted to chronographs of this reference made in 1970?",
+        "fr": "De quelles pièces sait-on qu’elles étaient montées sur des chronographes de cette référence faits en 1970 ?"
+      },
+      "query": "questions/22-parts-in-a-year.rq",
+      "answer": "questions/22-parts-in-a-year.tsv"
     }
   ],
   "limits": [
@@ -506,6 +521,17 @@
       "reason": {
         "en": "Only the equipment of a reference has a period.",
         "fr": "Seul l’équipement d’une référence a une période."
+      },
+      "where": "not-in-this-version"
+    },
+    {
+      "question": {
+        "en": "When was this part introduced, if the source says 'about 1965'?",
+        "fr": "Quand cette pièce est-elle apparue, si la source dit « vers 1965 » ?"
+      },
+      "reason": {
+        "en": "The word gives no margin, so the start remains unstated; 'circa 1960s' is no better. A decade without 'about' or 'circa', or one of two years, can be stated.",
+        "fr": "Le mot ne donne pas de marge : le début reste non dit, et « circa années 1960 » n’en donne pas davantage. Une décennie sans « vers » ni « circa », ou l’une ou l’autre de deux années, peut se dire."
       },
       "where": "not-in-this-version"
     },

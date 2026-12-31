@@ -26,9 +26,9 @@ The vocabulary is bilingual, French and English. The documentation is in English
 | `ontology/derived-classification.rq` | reference query: the movement type, computed from the facets and never entered |
 | `ontology/calibre-lineage.rq` | reference query: the root or roots of the lineage of each calibre |
 | `ontology/lineage-check-*.rq` | three checks beside it: calibres whose states have another origin, loops, links without a type |
-| `docs/scope.md` | scope, sorting key, granularity rule, and how facets and measurements are read |
+| `docs/scope.md` | scope, sorting key, granularity rule, and how facets, measurements and periods are read |
 | `shapes/wao-shapes.ttl` | SHACL shapes: check a dataset against the reading rules |
-| `examples/` | twenty-one questions with their answers, on invented watches; the main reading rules, right and wrong |
+| `examples/` | twenty-two questions with their answers, on invented watches; the main reading rules, right and wrong |
 | `CHANGELOG.md` | what each version brings, and its known limits |
 
 ## Namespaces

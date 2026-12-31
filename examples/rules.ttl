@@ -62,12 +62,17 @@ r:right-8-frequency a wao:Calibre ; wao:frequencyVph 28800 ; wao:frequencyHz 4.0
 r:wrong-8-frequency a wao:Calibre ; wao:frequencyVph 28800 ; wao:frequencyHz 5.0 .
 r:wrong-8-quartz a wao:Calibre ; wao:timeBase wav:quartz-resonator ; wao:frequencyVph 28800 .
 
-# 9. Period of a dated fitment: a year, a month or a day, one start and one end, in order.
+# 9. Period of a dated fitment: a year, a month or a day, one start and one end, in order. A bound that falls between two dates, or on
+# one side of a date, has limits.
 r:right-9-period a wao:DatedFitment ; schema:startDate "1962" ; schema:endDate "1968-06" .
 r:right-9-start-alone a wao:DatedFitment ; schema:startDate "1962" .
 r:wrong-9-order a wao:DatedFitment ; schema:startDate "1968" ; schema:endDate "1962" .
 r:wrong-9-approximate a wao:DatedFitment ; schema:startDate "about 1965" .
 r:wrong-9-two-starts a wao:DatedFitment ; schema:startDate "1962" , "1963" .
+r:right-9-two-years a wao:DatedFitment ; wao:startNotBefore "1965" ; wao:startNotAfter "1966" .
+r:right-9-until-at-least a wao:DatedFitment ; schema:startDate "1960" ; wao:endNotBefore "1977" .
+r:right-9-decade a wao:DatedFitment ; schema:startDate "1975" ; wao:endNotBefore "1980" ; wao:endNotAfter "1989" .
+r:wrong-9-limits a wao:DatedFitment ; wao:startNotBefore "1967" ; wao:startNotAfter "1965" .
 r:doubtful-9-http a wao:DatedFitment ; <http://schema.org/startDate> "1962" .
 r:doubtful-9-datatype a wao:DatedFitment ; schema:startDate "1962"^^xsd:gYear .
 

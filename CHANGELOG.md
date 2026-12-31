@@ -3,6 +3,15 @@
 What each part of a version number means is said in `docs/scope.md`, section 7. The files of a published version never change:
 `https://w3id.org/wao/0.1.0/core` always gives the core of version 0.1.0.
 
+## 0.3.0 (2026-12-31)
+
+- **Limits of a period**: four properties, `startNotBefore`, `startNotAfter`, `endNotBefore` and `endNotAfter`, for a dated fitment whose start or end falls
+  between two dates or on one side of a date: 'in 1965 or 1966', 'in the 1960s', 'until at least 1977'. 'About 1965' still has no property.
+- **Reading rules** (`docs/scope.md`, section 5, the reading of a period): rule 6, on the limits, is new; rule 4 reads the start from `startNotAfter` too, and the
+  end from `endNotBefore`. A decade, which the notes of 0.1.0 said to leave out, can now be stated.
+- **Shapes**: they read these four dates, and a new one, `wsh:PeriodLimits`, reports those that contradict each other, or the start or the end stated beside them. Data that do not use them get the same results.
+- **Examples**: a twenty-second question, which parts are known to have been fitted in a given year, and four cases of limits among the reading rules.
+
 ## 0.2.0 (2026-12-29)
 
 - **Examples** (`examples/`): twenty-one questions that people ask about watches, each with its answer, on a small dataset of invented watches; the questions that

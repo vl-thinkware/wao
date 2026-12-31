@@ -278,6 +278,12 @@ ex:chronograph-bracelet-2 a wao:ComponentDesign ;
     wao:material wav:stainless-steel ;
     wao:braceletType wav:solid-link-bracelet .
 
+ex:chronograph-strap a wao:ComponentDesign ;
+    schema:name "Perforated leather strap" ;
+    wao:partType wav:bracelet-or-strap ;
+    wao:material wav:calfskin ;
+    wao:braceletType wav:two-piece-strap .
+
 # ---------------------------------------------------------------- Models
 
 ex:diver a wao:WatchConfiguration ;
@@ -405,7 +411,10 @@ ex:chronograph a wao:WatchConfigurationSet ;
         [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-crown ; schema:startDate "1965" ; schema:endDate "1978" ] ,
         [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-insert ; schema:startDate "1965" ; schema:endDate "1978" ] ,
         [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-bracelet-1 ; schema:startDate "1965" ; schema:endDate "1973" ] ,
-        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-bracelet-2 ; schema:startDate "1973" ; schema:endDate "1978" ] .
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-bracelet-2 ; schema:startDate "1973" ; schema:endDate "1978" ] ,
+        # The source says 'from 1967 or 1968' and 'until at least 1974'.
+        [ a wao:DatedFitment ; wao:fittedComponent ex:chronograph-strap ; wao:startNotBefore "1967" ; wao:startNotAfter "1968" ;
+            wao:endNotBefore "1974" ] .
 
 ex:chronograph-1 a wao:WatchConfiguration ;
     schema:name "Chronograph, first configuration" ;
@@ -417,7 +426,7 @@ ex:chronograph-1 a wao:WatchConfiguration ;
     wao:lugWidthMm 20.0 ;
     wao:alwaysHasComponent ex:chronograph-case , ex:chronograph-caseback , ex:chronograph-dial-1 ,
         ex:chronograph-hands-1 , ex:chronograph-crown , ex:chronograph-insert ;
-    wao:hasComponent ex:chronograph-bracelet-1 .
+    wao:hasComponent ex:chronograph-bracelet-1 , ex:chronograph-strap .
 
 ex:chronograph-2 a wao:WatchConfiguration ;
     schema:name "Chronograph, second configuration" ;
@@ -429,7 +438,7 @@ ex:chronograph-2 a wao:WatchConfiguration ;
     wao:lugWidthMm 20.0 ;
     wao:alwaysHasComponent ex:chronograph-case , ex:chronograph-caseback , ex:chronograph-dial-2 ,
         ex:chronograph-hands-1 , ex:chronograph-crown , ex:chronograph-insert ;
-    wao:hasComponent ex:chronograph-bracelet-1 , ex:chronograph-bracelet-2 .
+    wao:hasComponent ex:chronograph-bracelet-1 , ex:chronograph-bracelet-2 , ex:chronograph-strap .
 
 # ---------------------------------------------------------------- Individual watches (experimental module)
 

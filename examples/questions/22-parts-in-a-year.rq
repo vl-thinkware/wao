@@ -1,0 +1,22 @@
+# 22. Which parts are known to have been fitted to chronographs of this reference made in 1970?
+# A period contains the year for certain when it starts no later than the end of that year and ends no earlier than its beginning: one day in common is
+# enough. The start is read from its date, or from the date that it does not follow; the end from its date, or from the date that it does not precede:
+# 'until at least 1974' is enough. The parts listed were not all on one watch: the bracelet and the strap are alternatives. A part that is not listed is
+# not denied. Write a month, "1970-06", to ask for it.
+# Check the data with the shapes first: a date in a wrong form can give a wrong line, and one that is not a plain text gives none.
+
+PREFIX schema: <https://schema.org/>
+PREFIX wao: <https://w3id.org/wao/ont#>
+PREFIX ex: <https://example.org/watches/>
+
+SELECT DISTINCT ?name WHERE {
+  VALUES ?date { "1970" }
+  ex:chronograph wao:hasDatedFitment ?fitment .
+  ?fitment wao:fittedComponent/schema:name ?name ;
+           schema:startDate|wao:startNotAfter ?s ;
+           schema:endDate|wao:endNotBefore ?e .
+  # Two dates are compared at the precision of the less precise one.
+  FILTER (SUBSTR(?s, 1, STRLEN(?date)) = ?date || SUBSTR(?s, 1, STRLEN(?date)) < SUBSTR(?date, 1, STRLEN(?s)))
+  FILTER (SUBSTR(?e, 1, STRLEN(?date)) = ?date || SUBSTR(?e, 1, STRLEN(?date)) > SUBSTR(?date, 1, STRLEN(?e)))
+}
+ORDER BY ?name

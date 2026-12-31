@@ -73,6 +73,25 @@
       }
     },
     {
+      "@id": "wav:exploration-use",
+      "skos:inScheme": {
+        "@id": "wav:watch-uses"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Exploration"
+        },
+        {
+          "@language": "fr",
+          "@value": "Exploration"
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:watch-uses"
+      }
+    },
+    {
       "@id": "wao:watchUse",
       "rdfs:label": [
         {
@@ -119,26 +138,6 @@
           "@value": "porte sur la pièce"
         }
       ]
-    },
-    {
-      "@id": "https://w3id.org/wao/taxonomy",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.2.0/taxonomy"
-      },
-      "owl:versionInfo": "0.2.0"
     },
     {
       "@id": "wav:motor-racing-use",
@@ -243,23 +242,24 @@
       }
     },
     {
-      "@id": "wav:exploration-use",
-      "skos:inScheme": {
-        "@id": "wav:watch-uses"
-      },
-      "skos:prefLabel": [
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
         {
           "@language": "en",
-          "@value": "Exploration"
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "Exploration"
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
         }
       ],
-      "skos:topConceptOf": {
-        "@id": "wav:watch-uses"
-      }
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.3.0/taxonomy"
+      },
+      "owl:versionInfo": "0.3.0"
     },
     {
       "@id": "wav:diving-use",

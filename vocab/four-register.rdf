@@ -12,8 +12,8 @@
     <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
     <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/core"/>
-    <owl:versionInfo>0.2.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
+    <owl:versionInfo>0.3.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/four-register">
     <dcterms:source rdf:resource="https://reference.grail-watch.com/movement/universal-281-tri-compax"/>
@@ -38,15 +38,15 @@
     <skos:scopeNote xml:lang="fr">Le nom compte les cadrans auxiliaires, quoi que montre chacun d'eux, comme dans « Chronographe à deux compteurs » et « Chronographe à trois compteurs ». Un texte de la presse, qui ne compte que les compteurs du chronographe, dit qu'il n'en existe pas vraiment à quatre et voit dans le quatrième cadran une complication ajoutée.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/subdial-layouts"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-3-6-9-12">
-    <skos:broader rdf:resource="https://w3id.org/wao/vocab/four-register"/>
-    <skos:prefLabel xml:lang="en">Sub-dials at 3, 6, 9 and 12 o'clock</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Compteurs à 3, 6, 9 et 12 h</skos:prefLabel>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdial-layouts">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/four-register"/>
     <skos:prefLabel xml:lang="en">Sub-dial layouts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Dispositions des compteurs</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/subdials-3-6-9-12">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/four-register"/>
+    <skos:prefLabel xml:lang="en">Sub-dials at 3, 6, 9 and 12 o'clock</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Compteurs à 3, 6, 9 et 12 h</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-register-layouts">
     <skos:member rdf:resource="https://w3id.org/wao/vocab/four-register"/>

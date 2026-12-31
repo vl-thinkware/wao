@@ -1837,6 +1837,50 @@
       }
     },
     {
+      "@id": "wao:startNotAfter",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:comment": [
+        {
+          "@language": "en",
+          "@value": "The period of a dated fitment starts on this date or before it: with '1965', not after the end of 1965. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the start without giving it, which schema:startDate does; it may stand beside that date, which it must not contradict. With 'start not before', it places the start between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated."
+        },
+        {
+          "@language": "fr",
+          "@value": "La période d'un montage daté commence à cette date ou avant elle : avec « 1965 », pas après la fin de 1965. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite le début sans le donner, ce que fait schema:startDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « début non antérieur à », elle place le début entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite."
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/ont"
+      },
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "start not after"
+        },
+        {
+          "@language": "fr",
+          "@value": "début non postérieur à"
+        }
+      ],
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "schema:domainIncludes": {
+        "@id": "wao:DatedFitment"
+      },
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "A crown already fitted in 1968, without its introduction being known: start not after 1968."
+        },
+        {
+          "@language": "fr",
+          "@value": "Une couronne déjà montée en 1968, sans que son apparition soit connue : début non postérieur à 1968."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
       "@id": "wao:condition",
       "@type": "owl:ObjectProperty",
       "rdfs:comment": [
@@ -3206,11 +3250,11 @@
       "rdfs:comment": [
         {
           "@language": "en",
-          "@value": "The component or calibre is given by 'fitted component'; the start and end of the period by schema:startDate and schema:endDate, one value at most for each: a text (xsd:string) that gives a year, a month or a day in the form of ISO 8601, '1990', '1990-06' or '1990-06-15'. The period is that in which the watches so equipped were made. Both bounds belong to it, and it says nothing of the time outside it. A year alone says that the bound falls in that year, without saying when; two dates are compared at the precision of the less precise one. An absent bound says nothing: a start alone does not say that these watches are still so equipped. A dated fitment states the period, which the direct link ('has component', 'powered by') does not: that of equipment that changed during production, or one narrower than that of the type. The period may remain unstated: the fitment then says only that watches of this type were so equipped. It carries neither originality, nor interventions, nor condition: those facts belong to the part fitted to an individual watch."
+          "@value": "The component or calibre is given by 'fitted component'; the start and end of the period by schema:startDate and schema:endDate, one value at most for each: a text (xsd:string) that gives a year, a month or a day in the form of ISO 8601, '1990', '1990-06' or '1990-06-15'. The period is that in which the watches so equipped were made. Both bounds belong to it, and it says nothing of the time outside it. A year alone says that the bound falls in that year, without saying when; two dates are compared at the precision of the less precise one. A bound that the source places between two dates, or only before or after a date, is not given but limited, by 'start not before', 'start not after', 'end not before' and 'end not after'. An absent bound says nothing: a start alone does not say that these watches are still so equipped. A dated fitment states the period, which the direct link ('has component', 'powered by') does not: that of equipment that changed during production, or one narrower than that of the type. The period may remain unstated: the fitment then says only that watches of this type were so equipped. It carries neither originality, nor interventions, nor condition: those facts belong to the part fitted to an individual watch."
         },
         {
           "@language": "fr",
-          "@value": "Le composant ou le calibre se donne par « composant monté » ; le début et la fin de la période par schema:startDate et schema:endDate, une valeur au plus pour chacun : un texte (xsd:string) qui donne une année, un mois ou un jour sous la forme de l'ISO 8601, « 1990 », « 1990-06 » ou « 1990-06-15 ». La période est celle où les montres ainsi équipées ont été faites. Les deux bornes en font partie, et elle ne dit rien du temps qui est hors d'elle. Une année seule dit que la borne tombe dans cette année, sans dire quand ; deux dates se comparent à la précision de la moins précise. Une borne absente ne dit rien : un début seul ne dit pas que ces montres sont encore ainsi équipées. Un montage daté dit la période, que le lien direct (« a pour composant », « animé par ») ne dit pas : celle d'un équipement qui a changé en cours de production, ou une période plus étroite que celle du type. La période peut rester non dite : le montage dit alors seulement que des montres de ce type ont été ainsi équipées. Il ne porte ni originalité, ni interventions, ni état : ces faits appartiennent à la pièce montée sur un exemplaire."
+          "@value": "Le composant ou le calibre se donne par « composant monté » ; le début et la fin de la période par schema:startDate et schema:endDate, une valeur au plus pour chacun : un texte (xsd:string) qui donne une année, un mois ou un jour sous la forme de l'ISO 8601, « 1990 », « 1990-06 » ou « 1990-06-15 ». La période est celle où les montres ainsi équipées ont été faites. Les deux bornes en font partie, et elle ne dit rien du temps qui est hors d'elle. Une année seule dit que la borne tombe dans cette année, sans dire quand ; deux dates se comparent à la précision de la moins précise. Une borne que la source place entre deux dates, ou seulement avant ou après une date, n'est pas donnée mais limitée, par « début non antérieur à », « début non postérieur à », « fin non antérieure à » et « fin non postérieure à ». Une borne absente ne dit rien : un début seul ne dit pas que ces montres sont encore ainsi équipées. Un montage daté dit la période, que le lien direct (« a pour composant », « animé par ») ne dit pas : celle d'un équipement qui a changé en cours de production, ou une période plus étroite que celle du type. La période peut rester non dite : le montage dit alors seulement que des montres de ce type ont été ainsi équipées. Il ne porte ni originalité, ni interventions, ni état : ces faits appartiennent à la pièce montée sur un exemplaire."
         }
       ],
       "rdfs:isDefinedBy": {
@@ -3441,6 +3485,50 @@
       "wao:aboutPart": {
         "@id": "wav:scales-and-graduations"
       }
+    },
+    {
+      "@id": "wao:endNotAfter",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:comment": [
+        {
+          "@language": "en",
+          "@value": "The period of a dated fitment ends on this date or before it: with '1989', not after the end of 1989. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the end without giving it, which schema:endDate does; it may stand beside that date, which it must not contradict. With 'end not before', it places the end between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. The date of the latest known example is not such a limit: it is given by 'end not before'. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated."
+        },
+        {
+          "@language": "fr",
+          "@value": "La période d'un montage daté finit à cette date ou avant elle : avec « 1989 », pas après la fin de 1989. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite la fin sans la donner, ce que fait schema:endDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « fin non antérieure à », elle place la fin entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. La date du plus récent exemplaire connu n'est pas une telle limite : elle se donne par « fin non antérieure à ». Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite."
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/ont"
+      },
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "end not after"
+        },
+        {
+          "@language": "fr",
+          "@value": "fin non postérieure à"
+        }
+      ],
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "schema:domainIncludes": {
+        "@id": "wao:DatedFitment"
+      },
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "A bracelet fitted until some time in the 1980s: end not before 1980, end not after 1989."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un bracelet monté jusque dans les années 1980 : fin non antérieure à 1980, fin non postérieure à 1989."
+        }
+      ],
+      "vs:term_status": "testing"
     },
     {
       "@id": "wao:caseLengthMm",
@@ -3806,6 +3894,50 @@
       "wao:aboutPart": {
         "@id": "wav:scales-and-graduations"
       }
+    },
+    {
+      "@id": "wao:startNotBefore",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:comment": [
+        {
+          "@language": "en",
+          "@value": "The period of a dated fitment does not start before this date: with '1965', not before the beginning of 1965. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the start without giving it, which schema:startDate does; it may stand beside that date, which it must not contradict. With 'start not after', it places the start between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. The date of the earliest known example is not such a limit: it is given by 'start not after'. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated."
+        },
+        {
+          "@language": "fr",
+          "@value": "La période d'un montage daté ne commence pas avant cette date : avec « 1965 », pas avant le début de 1965. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite le début sans le donner, ce que fait schema:startDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « début non postérieur à », elle place le début entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. La date du plus ancien exemplaire connu n'est pas une telle limite : elle se donne par « début non postérieur à ». Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite."
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/ont"
+      },
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "start not before"
+        },
+        {
+          "@language": "fr",
+          "@value": "début non antérieur à"
+        }
+      ],
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "schema:domainIncludes": {
+        "@id": "wao:DatedFitment"
+      },
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "A bezel introduced in 1965 or 1966: start not before 1965, start not after 1966. A dial introduced in the late 1960s: start not before 1960, start not after 1969, since the wording gives the decade and not the years within it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Une lunette apparue en 1965 ou 1966 : début non antérieur à 1965, début non postérieur à 1966. Un cadran apparu à la fin des années 1960 : début non antérieur à 1960, début non postérieur à 1969, car la formule donne la décennie et non les années dans celle-ci."
+        }
+      ],
+      "vs:term_status": "testing"
     },
     {
       "@id": "wao:hasFittedPart",
@@ -5444,7 +5576,7 @@
       ],
       "dcterms:issued": {
         "@type": "xsd:date",
-        "@value": "2026-12-29"
+        "@value": "2026-12-31"
       },
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
@@ -5460,9 +5592,9 @@
         }
       ],
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.2.0/ont"
+        "@id": "https://w3id.org/wao/0.3.0/ont"
       },
-      "owl:versionInfo": "0.2.0",
+      "owl:versionInfo": "0.3.0",
       "rdfs:comment": [
         {
           "@language": "en",
@@ -5667,6 +5799,50 @@
       "wao:valueScheme": {
         "@id": "wav:regulator-types"
       }
+    },
+    {
+      "@id": "wao:endNotBefore",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:comment": [
+        {
+          "@language": "en",
+          "@value": "The period of a dated fitment does not end before this date: with '1977', not before the beginning of 1977. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the end without giving it, which schema:endDate does; it may stand beside that date, which it must not contradict. With 'end not after', it places the end between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated."
+        },
+        {
+          "@language": "fr",
+          "@value": "La période d'un montage daté ne finit pas avant cette date : avec « 1977 », pas avant le début de 1977. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite la fin sans la donner, ce que fait schema:endDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « fin non postérieure à », elle place la fin entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite."
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/ont"
+      },
+      "rdfs:label": [
+        {
+          "@language": "en",
+          "@value": "end not before"
+        },
+        {
+          "@language": "fr",
+          "@value": "fin non antérieure à"
+        }
+      ],
+      "rdfs:range": {
+        "@id": "xsd:string"
+      },
+      "schema:domainIncludes": {
+        "@id": "wao:DatedFitment"
+      },
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "A bracelet fitted until at least 1977: end not before 1977."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un bracelet monté jusqu'en 1977 au moins : fin non antérieure à 1977."
+        }
+      ],
+      "vs:term_status": "testing"
     },
     {
       "@id": "wao:strapAttachment",

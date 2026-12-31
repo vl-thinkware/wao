@@ -1,0 +1,659 @@
+# Watch Anatomy Ontology, 'taxonomy' module.
+
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+wav:lcd-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "LCD"@en,
+        "LCD"@fr,
+        "affichage optoélectronique passif"@fr ;
+    skos:broader wav:digital-display ;
+    skos:definition "Electronic display using liquid crystals. The crystals emit no light: they modulate ambient light, reflected by a backing, or the light of a backlight; a reflective screen uses little power and stays legible in sunlight."@en,
+        "Affichage électronique à cristaux liquides. Les cristaux n'émettent pas de lumière : ils modulent la lumière ambiante, qu'un fond réfléchit, ou celle d'un rétroéclairage ; l'écran réflectif consomme peu et reste lisible en plein soleil."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Liquid-crystal display"@en,
+        "Affichage à cristaux liquides"@fr ;
+    skos:related wav:electronic-display ;
+    skos:scopeNote "Placed under digital display because that is almost its only use in watches; a liquid-crystal screen can nevertheless depict hands."@en,
+        "Rangé sous l'affichage numérique, parce que c'est son emploi presque exclusif dans les montres ; un écran à cristaux liquides peut pourtant figurer des aiguilles."@fr .
+
+wav:led-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://ece.illinois.edu/about/history/hall-of-fame/leds> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "light-emitting diode display"@en,
+        "affichage optoélectronique actif"@fr ;
+    skos:broader wav:digital-display ;
+    skos:definition "Electronic display whose digits are formed by light-emitting diodes, which emit their own light (an active display)."@en,
+        "Affichage électronique dont les chiffres sont formés de diodes électroluminescentes, qui émettent leur propre lumière (affichage actif)."@fr ;
+    skos:historyNote "The Berner dictionary dates the invention of the active optoelectronic display, at General Electric, to 1963; the first visible-spectrum light-emitting diode had been developed there by Nick Holonyak in 1962."@en,
+        "Le Berner date de 1963 l'invention de l'affichage optoélectronique actif, chez General Electric ; la première diode électroluminescente à lumière visible y avait été mise au point par Nick Holonyak en 1962."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "LED display"@en,
+        "Affichage à LED"@fr ;
+    skos:related wav:electronic-display .
+
+wav:linear-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.worldtempus.com/article/harry-winston-opus-9-5405.html>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/harry-winston-the-road-to-opus-14--part-3-20301.html>,
+        <https://lacotedesmontres.com/La-montre-Harry-Winston-Opus-9-un-projet-developpe-avec-Jean-Marc-Wiederrecht-Eric-Giroud-No_6995.htm>,
+        <https://monochrome-watches.com/urwerk-ur-cc1-and-a-vintage-patek-philippe-prototype/>,
+        <https://urwerk.com/sites/default/files/press/docs/ur-cc1.pdf>,
+        <https://urwerk.com/sites/default/files/press/docs/ur-cc1_fr_1.pdf> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:broader wav:analogue-display ;
+    skos:definition "Analogue display in which the hours and the minutes are each read on a straight scale, at the point that a mark or a line has reached along it, and not by hands turning over a dial."@en,
+        "Affichage analogique où les heures et les minutes se lisent chacune sur une échelle droite, au point qu'y a atteint un repère ou un trait, et non par des aiguilles tournant sur un cadran."@fr ;
+    skos:example "Harry Winston Opus 9: two parallel chains of diamonds, one for the hours and one for the minutes, on which a garnet serves as pointer (WorldTempus)."@en,
+        "Urwerk UR-CC1: hours and minutes read linearly on two horizontal cylinders; the seconds are shown both in figures and linearly (maker's press document)."@en,
+        "Harry Winston Opus 9 : deux chaînes parallèles de diamants, l'une pour les heures, l'autre pour les minutes, où un grenat sert de repère (WorldTempus)."@fr,
+        "Urwerk UR-CC1 : heures et minutes à lecture linéaire sur deux cylindres horizontaux ; les secondes s'affichent à la fois en chiffres et linéairement (dossier de presse de la maison)."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Linear display"@en,
+        "Affichage linéaire"@fr ;
+    skos:scopeNote "It concerns the hours and the minutes, both read in this way, however the seconds are shown. Not covered: a display in which only one of the two is read in this way, the other being read in numerals or on a disc; a straight scale that serves another indication (seconds, date, power reserve). The value does not say whether the indication jumps back at the end of its scale."@en,
+        "Il s'agit des heures et des minutes, lues toutes deux de cette façon, quelle que soit la manière dont les secondes s'affichent. Ne sont pas visés : l'affichage où une seule des deux se lit ainsi, l'autre se lisant en chiffres ou sur un disque ; l'échelle droite qui sert à une autre indication (secondes, date, réserve de marche). La valeur ne dit pas si l'indication revient d'un saut au bout de son échelle."@fr .
+
+wav:luxury-sports-watch a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-of-metal-bracelets-for-wristwatches-oyster-bonklip-milanese-jubilee-gay-freres-beads-of-rice-abcs-of-time/>,
+        <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/>,
+        <https://revolutionwatch.com/were-all-one-the-integrated-bracelet-sports-watch-story/>,
+        <https://thewatchobserver.ouest-france.fr/actualites-montres/iwc-ingenieur-50th-anniversary-lingenieur-sl-de-gerald-genta-celebree-avec-deux-magnifiques-series-limitees/>,
+        <https://www.lesrhabilleurs.com/2026/10/montres-dessinees-par-gerald-genta/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre sport de luxe"@fr ;
+    skos:broader wav:sports-watch ;
+    skos:definition "Highly finished sports watch in steel or precious metal, often with a bracelet integrated into the case, sold at the price of a luxury watch: luxury counts for more than use."@en,
+        "Montre de sport de finition soignée, en acier ou en métal précieux, souvent à bracelet intégré à la boîte, vendue au prix d'une montre de luxe : le luxe y compte plus que l'usage."@fr ;
+    skos:example "Audemars Piguet Royal Oak (1972), designed by Gérald Genta, which set the genre; Patek Philippe Nautilus (1976)."@en,
+        "Audemars Piguet Royal Oak (1972), dessinée par Gérald Genta, qui a fixé le genre ; Patek Philippe Nautilus (1976)."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Luxury sports watch"@en,
+        "Montre sportive de luxe"@fr .
+
+wav:oled-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:broader wav:digital-display ;
+    skos:definition "Electronic display using organic light-emitting diodes, which emit their own light; it is fitted to digital or analogue-digital watches."@en,
+        "Affichage électronique à diodes électroluminescentes organiques, qui émettent leur propre lumière ; il équipe des montres numériques ou analogiques-numériques."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "OLED display"@en,
+        "Affichage OLED"@fr ;
+    skos:related wav:electronic-display .
+
+wav:roller-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:broader wav:mechanical-digital-display ;
+    skos:definition "A mechanical digital display whose numerals are carried on the circumference of rollers, cylinders that turn on their axis and are read on their side."@en,
+        "Affichage numérique mécanique dont les chiffres sont portés par le pourtour de rouleaux, des cylindres qui tournent sur leur axe et dont on lit le flanc."@fr ;
+    skos:example "Cabestan Winch Tourbillon, whose hours, minutes and seconds are read on rollers; Rebellion Weap-One; Hysek Colossal (WorldTempus)."@en,
+        "Cabestan Winch Tourbillon, dont les heures, les minutes et les secondes se lisent sur des rouleaux ; Rebellion Weap-One ; Hysek Colossal (WorldTempus)."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Roller display"@en,
+        "Affichage à rouleau"@fr .
+
+wav:smartwatch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre intelligente"@fr ;
+    skos:broader wav:wristwatch ;
+    skos:definition "Electronic wristwatch that has a wireless link to a phone and that, besides the time, offers functions for communication, measuring and health tracking. Its screen is usually a touch screen."@en,
+        "Montre-bracelet électronique qu'une liaison sans fil rattache à un téléphone et qui, outre l'heure, offre des fonctions de communication, de mesure et de suivi de santé. Son écran est en général tactile."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Smartwatch"@en,
+        "Montre connectée"@fr ;
+    skos:scopeNote "Its connected functions are not complications in the horological sense."@en,
+        "Ses fonctions connectées ne sont pas des complications au sens horloger."@fr .
+
+wav:aviation-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule>,
+        <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "pilot's watch"@en,
+        "montre d'aviateur"@fr,
+        "montre de pilote"@fr ;
+    skos:definition "Watch made for flying and air navigation: highly legible, with a crown that can be worked with gloves, sometimes with hacking seconds or calculating scales; the German observation watches (B-Uhren) are one type."@en,
+        "Montre faite pour le pilotage et la navigation aérienne : très lisible, à couronne maniable avec des gants, parfois à stop-seconde ou à échelles de calcul ; les montres d'observation allemandes (B-Uhren) en sont un type."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Aviation"@en,
+        "Aviation"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:brooch-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "lapel watch"@en,
+        "montre-agrafe"@fr ;
+    skos:definition "Watch pinned to the clothing by a brooch or a clip."@en,
+        "Montre accrochée au vêtement par une broche ou une agrafe."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Brooch watch"@en,
+        "Montre-broche"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:chatelaine-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 397" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=en> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre-breloque"@fr ;
+    skos:definition "Watch worn at the belt, hanging from a chain or a ribbon."@en,
+        "Montre qui se porte à la ceinture, au bout d'une chaîne ou d'un ruban."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Chatelaine watch"@en,
+        "Montre châtelaine"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:dashboard-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://www.h-spot.net/watches/mod/general_service_electronic_wristwatches_1980.pdf> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "dashboard clock"@en,
+        "montre auto-avion"@fr ;
+    skos:definition "Watch of a car or an aircraft, fixed to the dashboard; a mechanical one is usually wound and set with its bezel."@en,
+        "Montre de voiture ou d'avion, fixée au tableau de bord ; si elle est mécanique, c'est en général avec la lunette qu'on la remonte et qu'on la met à l'heure."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Dashboard watch"@en,
+        "Montre de tableau de bord"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:diving-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://cdn.standards.iteh.ai/samples/12772/6347d5e3b2234df7b44d4f03cd5581b8/ISO-6425-1982.pdf>,
+        <https://committee.iso.org/standard/12774.html>,
+        <https://committee.iso.org/standard/66517.html>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/rolex-submariner-date-126610lv-in-depth-review-specs-price/>,
+        <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "dive watch"@en,
+        "montre de plongée"@fr ;
+    skos:definition "Watch designed and presented for underwater diving: water-resistant for that use, with a means of measuring or presetting a dive time, and legible in the dark."@en,
+        "Montre conçue et présentée pour la plongée sous-marine : étanche pour cet usage, munie d'un moyen de mesurer ou de présélectionner un temps de plongée, et lisible dans l'obscurité."@fr ;
+    skos:example "Rolex Submariner Date: according to the specialist press, it has no longer been certified to ISO 6425 since the 2018 revision, for lack of a luminous element next to the date window; it remains a divers' watch all the same."@en,
+        "Rolex Submariner Date : selon la presse spécialisée, elle n'est plus certifiée ISO 6425 depuis la révision de 2018, faute d'élément luminescent près du guichet de date ; elle n'en reste pas moins une montre de plongée."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Diving"@en,
+        "Plongée"@fr ;
+    skos:related wav:depth-gauge,
+        wav:dive-60-minute-scale,
+        wav:helium-escape-valve ;
+    skos:scopeNote "The use does not depend on conformity to a standard: it applies to divers' watches older than ISO 6425 (first edition in 1982) and to those that are not, or no longer, certified to it. Conformity to the standard is a separate fact. A watch that is merely water-resistant, in the sense of ISO 22810, does not have this use."@en,
+        "L'usage ne dépend pas de la conformité à une norme : il vaut pour les montres de plongée antérieures à la norme ISO 6425 (première édition en 1982) et pour celles qui n'y sont pas, ou plus, certifiées. La conformité à la norme est un fait distinct. Une montre seulement étanche, au sens de la norme ISO 22810, n'a pas cet usage."@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:dress-watch a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/>,
+        <https://www.welovewatches.fr/seiko-presage-cocktail-time-la-glace-pilee-sinvite-sur-les-cadrans-de-tokyo.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Slim, plain watch of modest size, made to slip under a shirt cuff with formal clothes; it shows little more than the time."@en,
+        "Montre fine, sobre et de taille mesurée, faite pour se glisser sous une manchette avec une tenue habillée ; elle n'affiche guère plus que l'heure."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Dress watch"@en,
+        "Montre habillée"@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:easel-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 650" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=650&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=650&lang=fr>,
+        <https://vintagewatchstraps.com/myrolexpage.php>,
+        <https://www.fratellowatches.com/rolex-brand-history-part-one-1905-1945/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "easel watch"@en,
+        "montre-portefeuille"@fr ;
+    skos:definition "Watch with a stand, or with a case that serves as one, so that it can stand upright like a small clock."@en,
+        "Montre dotée d'un support, ou d'un étui qui en fait office, pour tenir debout comme une petite pendulette."@fr ;
+    skos:editorialNote "The English label is that of the Berner dictionary (entries 650 and 2256), whose English text is a translation. Elsewhere 'portfolio watch' was read only of a leather-cased travelling watch sold by Wilsdorf & Davis, in London (Vintage Watch Straps, Fratello); these pages do not say that it stands upright, and it may be another thing."@en,
+        "Le libellé anglais est celui du Berner (entrées 650 et 2256), dont le texte anglais est une traduction. Ailleurs, « portfolio watch » n'a été lu que d'une montre de voyage gainée de cuir vendue par Wilsdorf & Davis, à Londres (Vintage Watch Straps, Fratello) ; ces pages ne disent pas qu'elle tient debout, et il peut s'agir d'autre chose."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Portfolio watch"@en,
+        "Montre-chevalet"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:exploration-use a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/>,
+        <https://timeandtidewatches.com/best-mountaineering-watches/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch designed for expeditions in the mountains, the polar regions or remote country: robust, water-resistant and legible in all conditions."@en,
+        "Montre conçue pour les expéditions en montagne, aux pôles ou en terrain isolé : robuste, étanche et lisible en toutes conditions."@fr ;
+    skos:example "Rolex Explorer (name registered in 1953), whose ruggedness was first intended for mountaineering in the Himalayas; Tudor Ranger, inspired by the watches worn on the British North Greenland Expedition in the 1950s."@en,
+        "Rolex Explorer (nom déposé en 1953), dont la robustesse a d'abord été pensée pour l'alpinisme en Himalaya ; Tudor Ranger, inspirée des montres portées par l'expédition britannique au nord du Groenland dans les années 1950."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Exploration"@en,
+        "Exploration"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:hybrid-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "ana-digi display"@en,
+        "hybrid display"@en,
+        "affichage digi-ana"@fr ;
+    skos:definition "Mixed display: the hours and minutes are told by hands, the rest (seconds, date, chronograph, alarm) by a digital screen, most often a liquid-crystal one."@en,
+        "Affichage mixte : les heures et les minutes sont données par des aiguilles, le reste (secondes, date, chronographe, réveil) par un écran numérique, le plus souvent à cristaux liquides."@fr ;
+    skos:example "Omega Chrono-Quartz (1976), which the Berner dictionary gives as the first watch of this kind."@en,
+        "Omega Chrono-Quartz (1976), que le Berner donne pour la première montre de ce genre."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Hybrid analogue-digital display"@en,
+        "Affichage hybride"@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:jewellery-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://en.worldtempus.com/article/watches/trends-and-style/de-grisogono-allegra-25-from-jewellery-watch-to-watch-jewellery-26398.html>,
+        <https://revolutionwatch.com/joia-de-baume-mercier-at-watches-and-wonders-2026/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "jewel watch"@en ;
+    skos:definition "Watch made to adorn more than to tell the time: enamel, stones, pearls or chasing decorate its case and, if it has one, its bracelet."@en,
+        "Montre faite pour parer plus que pour donner l'heure : l'émail, les pierres, les perles ou la ciselure ornent sa boîte et, si elle en a un, son bracelet."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Jewellery watch"@en,
+        "Montre-bijou"@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:marine-navigation-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2097",
+        "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 666" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2097&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=666&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "deck watch"@en,
+        "montre de bord"@fr ;
+    skos:definition "Precision watch, worn or carried aboard, used to fix a ship's position: longitude follows from the difference between local time and the time of a reference meridian (deck watch, observation watch)."@en,
+        "Montre de précision, portée ou embarquée, qui sert à faire le point en mer : la longitude se déduit de l'écart entre l'heure du lieu et l'heure d'un méridien de référence (montre de bord, montre d'observation)."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Marine navigation"@en,
+        "Navigation maritime"@fr ;
+    skos:scopeNote "Marine chronometers in gimballed boxes are out of scope: they are not watches."@en,
+        "Les chronomètres de marine en boîte à cardan sont hors du périmètre : ce ne sont pas des montres."@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:mechanical-digital-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre sans aiguilles"@fr ;
+    skos:broader wav:digital-display ;
+    skos:definition "Digital display obtained mechanically: the numerals, carried by discs, flaps or rollers, are most often read through apertures in the dial."@en,
+        "Affichage numérique obtenu mécaniquement : les chiffres, portés par des disques, des palettes ou des rouleaux, se lisent le plus souvent dans des guichets du cadran."@fr ;
+    skos:historyNote "According to the Berner dictionary, the 'handless' watch, whose hours and minutes appear in apertures, was already being made in the seventeenth century."@en,
+        "Selon le Berner, la montre « sans aiguilles », où heures et minutes paraissent dans des guichets, se fabriquait déjà au XVIIe siècle."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Mechanical digital display"@en,
+        "Affichage numérique mécanique"@fr ;
+    skos:related wav:aperture,
+        wav:jumping-hour .
+
+wav:medical-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://watchesbysjx.com/2020/08/history-pulsations-pulsometer-chronograph-watch.html> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "doctor's watch"@en,
+        "montre de médecin"@fr ;
+    skos:definition "Watch for doctors and nurses, used to take a pulse and to time care: a chronograph or timer with a pulsometer scale, or a watch with a large, easily read seconds display."@en,
+        "Montre destinée aux médecins et aux soignants pour prendre le pouls et minuter des soins : chronographe ou compteur à échelle pulsométrique, ou montre à grande seconde bien lisible."@fr ;
+    skos:example "Rolex Prince and Gruen Techni-Quadron, with an enlarged seconds dial, which SJX counts among doctors' watches without a chronograph."@en,
+        "Rolex Prince et Gruen Techni-Quadron, à grand cadran des secondes, que SJX range parmi les montres de médecin sans chronographe."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Medical care"@en,
+        "Soins médicaux"@fr ;
+    skos:related wav:pulsometer-scale ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:motor-racing-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 768" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
+        <https://monochrome-watches.com/history-heuer-and-tag-heuer-carrera-chronograph-evergreen-in-depth/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch, usually a chronograph with a tachymeter scale, made to time laps or races and to read an average speed; its design aims at legibility at the wheel."@en,
+        "Montre, en général un chronographe à échelle tachymétrique, faite pour chronométrer des tours ou des épreuves et lire une vitesse moyenne ; son dessin vise la lisibilité au volant."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Motor racing"@en,
+        "Course automobile"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:pendant-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch worn round the neck, hanging from a chain or a ribbon."@en,
+        "Montre qui se porte au cou, au bout d'une chaîne ou d'un ruban."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Pendant watch"@en,
+        "Montre-pendentif"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:pocket-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 397" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "montre de gousset"@fr ;
+    skos:definition "Watch carried in a pocket, usually a waistcoat (fob) pocket, and often secured by a chain attached to its bow."@en,
+        "Montre portée dans une poche, en général le gousset du gilet, et souvent retenue par une chaîne attachée à sa bélière."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Pocket watch"@en,
+        "Montre de poche"@fr ;
+    skos:related wav:pocket-watch-case ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:railway-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "railroad watch"@en,
+        "montre chemin de fer"@fr ;
+    skos:definition "Railwayman's watch meeting standards set by the railway companies (in the United States from 1893): strict rate criteria, a very legible dial, crown at twelve."@en,
+        "Montre de cheminot répondant à des normes fixées par les compagnies ferroviaires (aux États-Unis à partir de 1893) : critères de marche stricts, cadran très lisible, couronne à midi."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Railway service"@en,
+        "Service ferroviaire"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:ring-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch worn on the finger, its tiny size allowing it to be mounted on a ring; it had its vogue around 1620."@en,
+        "Montre que l'on porte au doigt, sa taille minuscule permettant de la monter sur une bague ; elle a connu sa vogue vers 1620."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Ring watch"@en,
+        "Montre-bague"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:sailing-use a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/abcs-of-time-guide-to-all-watch-bezel-functionalities-dive-tachymeter-pulsometer-gmt-24-hour-compass-worldtime-slide-rule> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "regatta timer"@en,
+        "regatta watch"@en,
+        "montre-régate"@fr ;
+    skos:definition "Watch for sailing races: a countdown of the last minutes (up to ten) lets the crew cross the line at the starting signal."@en,
+        "Montre destinée aux courses de voiliers : un compte à rebours des dernières minutes (jusqu'à dix) permet de couper la ligne au signal du départ."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Sailing"@en,
+        "Voile"@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:space-use a skos:Concept ;
+    dcterms:source <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
+        <https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch qualified for crewed spaceflight: a space agency has put it through qualification tests (extreme swings of temperature, a pure-oxygen atmosphere, shocks) and approved it for its missions."@en,
+        "Montre qualifiée pour le vol spatial habité : une agence spatiale l'a soumise à des essais de qualification (variations extrêmes de température, atmosphère d'oxygène pur, chocs) et l'a admise pour ses missions."@fr ;
+    skos:example "Omega Speedmaster, qualified by NASA in 1965 for all crewed missions and extravehicular activity; a privately owned one had flown as early as 1962, before any qualification."@en,
+        "Omega Speedmaster, qualifiée par la NASA en 1965 pour tous les vols habités et les sorties extravéhiculaires ; un exemplaire personnel avait volé dès 1962, avant toute qualification."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Spaceflight"@en,
+        "Vol spatial"@fr ;
+    skos:scopeNote "The use rests on qualification, not on having been worn in space: a watch taken along privately by an astronaut does not have this use on that ground alone, and the flight of a watch remains a fact about an individual watch. A qualification holds for the configurations it covers, not for those that came before them under the same name."@en,
+        "L'usage tient à la qualification, non au fait d'avoir été portée dans l'espace : une montre emportée à titre personnel par un astronaute n'a pas cet usage de ce seul fait, et le vol d'une montre reste un fait sur un exemplaire. Une qualification vaut pour les configurations qu'elle vise, non pour celles qui les ont précédées sous le même nom."@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:tool-watch a skos:Concept ;
+    dcterms:source <https://passion-horlogere.com/doxa-et-gioielleria-grande-presentent-la-doxa-sub-200-grande-roma/>,
+        <https://www.fratellowatches.com/the-tool-watch-to-the-rescue/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch designed to help with a specific task (diving, flying, timing, exploring): function, robustness and legibility come before ornament."@en,
+        "Montre conçue pour aider à une tâche précise (plonger, piloter, chronométrer, explorer) : fonction, robustesse et lisibilité y priment sur l'ornement."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Tool watch"@en,
+        "Montre outil"@fr ;
+    skos:scopeNote "The task itself is a matter of the watch's use (diving, aviation, exploration…), not of its style."@en,
+        "La tâche elle-même relève de l'usage de la montre (plongée, aviation, exploration…), non de son style."@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:analogue-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Display in which hands, or more rarely another moving pointer, give the time by the place they have reached on a dial or, less often, on some other graduated scale."@en,
+        "Affichage où des aiguilles, ou plus rarement un autre repère mobile, donnent l'heure par l'endroit qu'elles ont atteint sur un cadran ou, moins souvent, sur une autre échelle graduée."@fr ;
+    skos:hiddenLabel "affichage à aiguilles"@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Analogue display"@en,
+        "Affichage analogique"@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:sports-watch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/>,
+        <https://www.chronotempus.com/gphg-2026-palmares/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Robust, water-resistant watch meant for an active life and the outdoors rather than for one specific task."@en,
+        "Montre robuste et étanche, pensée pour une vie active et le plein air plutôt que pour une tâche précise."@fr ;
+    skos:inScheme wav:watch-styles ;
+    skos:prefLabel "Sports watch"@en,
+        "Montre sport"@fr ;
+    skos:scopeNote "The Berner dictionary refers « montre de sport » (sports watch) to the sports timer, an instrument that measures intervals without showing the time of day: that is not the sense meant here."@en,
+        "Le Berner renvoie « montre de sport » au compteur de sport, instrument qui mesure des durées sans donner l'heure : ce n'est pas le sens retenu ici."@fr ;
+    skos:topConceptOf wav:watch-styles .
+
+wav:tactile-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Display in which the time is read by touch, from raised marks on the dial or from an arrow outside the case."@en,
+        "Affichage où l'heure se lit au toucher, par des repères en relief sur le cadran ou par une flèche extérieure à la boîte."@fr ;
+    skos:example "Breguet's tact watch (montre à tact), invented in 1798 according to the Berner dictionary; watch for the blind."@en,
+        "Montre à tact de Breguet, inventée en 1798 selon le Berner ; montre pour aveugle."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Tactile display"@en,
+        "Affichage à lecture tactile"@fr ;
+    skos:related wav:use-by-blind-people ;
+    skos:scopeNote "The touch-controlled watch (French 'montre tactile') is another thing: there, a finger on a key or on the screen operates the functions, whereas this value concerns the reading of the time, not the operation of the watch. A watch with hands made to be read by touch is classed here, not under 'Analogue display': the Berner dictionary places watches for the blind among the displays read by touch. For whom the watch is intended is stated by the use."@en,
+        "La montre dite tactile est autre chose : le doigt, sur une touche ou sur l'écran, y commande les fonctions, alors qu'il s'agit ici de la lecture de l'heure, non de la commande de la montre. Une montre à aiguilles faite pour être lue au toucher se range ici, non sous « Affichage analogique » : le Berner range les montres pour aveugles parmi les affichages à lecture tactile. À qui la montre est destinée se dit par l'usage."@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:use-by-blind-people a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 32" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://fr.worldtempus.com/article/encyclopedie-montres-pour-aveugles-13266.html>,
+        <https://patents.google.com/patent/US360641A/en> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "blind man's watch"@en,
+        "watch for the blind"@en,
+        "montre pour aveugle"@fr ;
+    skos:definition "Watch made for blind people, who read the time on it by touch."@en,
+        "Montre faite pour les personnes aveugles, qui y lisent l'heure au toucher."@fr ;
+    skos:inScheme wav:watch-uses ;
+    skos:prefLabel "Use by blind people"@en,
+        "Usage par les personnes aveugles"@fr ;
+    skos:related wav:tactile-display ;
+    skos:scopeNote "The use states for whom the watch is intended; the device (a dial marked in relief, with no crystal over it, and hands that withstand the finger) is stated by the display type 'Tactile display'."@en,
+        "L'usage dit à qui la montre est destinée ; le dispositif (cadran marqué en relief, qu'aucune glace ne couvre, et aiguilles qui supportent le doigt) se dit par le type d'affichage « Affichage à lecture tactile »."@fr ;
+    skos:topConceptOf wav:watch-uses .
+
+wav:wristwatch a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2256",
+        "Berner, éd. FH, entrée 434" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=434&lang=fr> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:definition "Watch held on the wrist by a strap or bracelet; it displaced the pocket watch in the first half of the twentieth century."@en,
+        "Montre fixée au poignet par un bracelet ; elle supplante la montre de poche dans la première moitié du XXe siècle."@fr ;
+    skos:inScheme wav:watch-formats ;
+    skos:prefLabel "Wristwatch"@en,
+        "Montre-bracelet"@fr ;
+    skos:topConceptOf wav:watch-formats .
+
+wav:digital-display a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 32",
+        "Berner, éd. FH, entrée 762" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=32&lang=fr>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=762&lang=fr>,
+        <https://en.worldtempus.com/article/watches/innovation-and-technology/watches-with-roller-displays-these-watches-know-how-to-roll-23769.html>,
+        <https://monochrome-watches.com/glossary/digital/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
+    skos:altLabel "affichage digital"@fr ;
+    skos:definition "Display that gives the time in numerals, without hands. In a mechanical one they are carried by discs, flaps or rollers and most often appear in apertures; in an electronic one they are formed on a liquid-crystal or light-emitting-diode screen."@en,
+        "Affichage qui donne l'heure en chiffres, sans aiguilles. Mécanique, il les porte sur des disques, des palettes ou des rouleaux et les montre le plus souvent dans des guichets ; électronique, il les forme sur un écran à cristaux liquides ou à diodes électroluminescentes."@fr ;
+    skos:inScheme wav:display-types ;
+    skos:prefLabel "Digital display"@en,
+        "Affichage numérique"@fr ;
+    skos:scopeNote "A particular way of advancing the indication (jumping hour, retrograde hand) is a complication, not a display type."@en,
+        "Une manière particulière de faire avancer l'indication (heure sautante, aiguille rétrograde) est une complication, pas un type d'affichage."@fr ;
+    skos:topConceptOf wav:display-types .
+
+wav:watch-styles a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    skos:hasTopConcept wav:dress-watch,
+        wav:jewellery-watch,
+        wav:sports-watch,
+        wav:tool-watch ;
+    skos:prefLabel "Watch styles"@en,
+        "Styles de montre"@fr ;
+    skos:scopeNote "Style of the watch (dress, sports, tool, jewellery), independent of its use. The 'watch style' property takes its values from this scheme. Cumulative values: styles do not all exclude one another (a dress watch may also be a jewellery watch)."@en,
+        "Style de la montre (habillée, sport, outil, bijou), indépendant de son usage. La propriété « style de montre » y prend ses valeurs. Valeurs cumulatives : les styles ne s'excluent pas tous (une montre habillée peut être aussi une montre-bijou)."@fr ;
+    wao:aboutPart wav:watch .
+
+wav:display-types a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    skos:hasTopConcept wav:analogue-display,
+        wav:digital-display,
+        wav:hybrid-display,
+        wav:tactile-display ;
+    skos:prefLabel "Display types"@en,
+        "Types d'affichage"@fr ;
+    skos:scopeNote "Classifies watches by the way the time is read: analogue display, by a pointer moving over a scale, usually hands; digital, by figures, mechanical or electronic (liquid crystal, LED, OLED); hybrid, which combines the two; tactile. A watch made to be read by touch, even with hands like the watch for the blind, is classed under 'Tactile display', not under 'Analogue display': the value states the reading device, and the use 'Use by blind people' states for whom the watch is intended. Of the displays that the Berner dictionary lists with the complications, two have a value here: the roller display, a kind of mechanical digital display, and the linear display, a kind of analogue display; the tape and fluid displays have none. A particular way of advancing the indication (jumping hour, retrograde display) is a complication, not a display type. The 'display type' property takes its values from this scheme. Alternative value: only one per type of watch or per calibre, the most specific; a display that combines hands and figures has its own value."@en,
+        "Classe les montres selon la manière dont l'heure se lit : affichage analogique, par un repère mobile sur une échelle, en général des aiguilles ; numérique, par des chiffres, mécanique ou électronique (cristaux liquides, LED, OLED) ; hybride, qui réunit les deux ; à lecture tactile. Une montre faite pour être lue au toucher, eût-elle des aiguilles comme la montre pour aveugle, se range sous « Affichage à lecture tactile », non sous « Affichage analogique » : la valeur dit le dispositif de lecture, et l'usage « Usage par les personnes aveugles » dit à qui la montre est destinée. Parmi les affichages que le Berner cite avec les complications, deux ont une valeur ici : l'affichage à rouleau, sorte d'affichage numérique mécanique, et l'affichage linéaire, sorte d'affichage analogique ; l'affichage à ruban et l'affichage fluidique n'en ont pas. Une manière particulière de faire avancer l'indication (heure sautante, affichage rétrograde) est une complication, non un type d'affichage. La propriété « type d'affichage » y prend ses valeurs. Valeur alternative : une seule par type de montre ou par calibre, la plus précise ; l'affichage qui réunit aiguilles et chiffres a sa propre valeur."@fr ;
+    wao:aboutPart wav:watch .
+
+wav:watch-formats a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    skos:hasTopConcept wav:brooch-watch,
+        wav:chatelaine-watch,
+        wav:dashboard-watch,
+        wav:easel-watch,
+        wav:pendant-watch,
+        wav:pocket-watch,
+        wav:ring-watch,
+        wav:wristwatch ;
+    skos:prefLabel "Watch formats"@en,
+        "Formats de montre"@fr ;
+    skos:scopeNote "Classifies watches by the way they are worn, fixed or set down: wristwatch, pocket watch, pendant watch, chatelaine watch, brooch watch, ring watch, dashboard watch, portfolio watch. The smartwatch is included as a kind of wristwatch, although it differs from it by its technology and not by the way it is worn. Clocks and boxed marine chronometers are not watches and are not included. The 'watch format' property takes its values from this scheme. Alternative value: only one per type of watch, the most specific."@en,
+        "Classe les montres selon la manière dont elles se portent, se fixent ou se posent : montre-bracelet, montre de poche, montre-pendentif, montre châtelaine, montre-broche, montre-bague, montre de tableau de bord, montre-chevalet. La montre connectée y figure comme une sorte de montre-bracelet, bien qu'elle s'en distingue par sa technique et non par la manière de la porter. Les pendules, les horloges et les chronomètres de marine en boîte ne sont pas des montres et n'y figurent pas. La propriété « format de montre » y prend ses valeurs. Valeur alternative : une seule par type de montre, la plus précise."@fr ;
+    wao:aboutPart wav:watch .
+
+wav:watch-uses a skos:ConceptScheme ;
+    rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    skos:hasTopConcept wav:aviation-use,
+        wav:diving-use,
+        wav:exploration-use,
+        wav:marine-navigation-use,
+        wav:medical-use,
+        wav:motor-racing-use,
+        wav:railway-use,
+        wav:sailing-use,
+        wav:space-use,
+        wav:use-by-blind-people ;
+    skos:prefLabel "Watch uses"@en,
+        "Usages de la montre"@fr ;
+    skos:scopeNote "Use the watch is designed for, distinct from its style. The value names the use (diving, aviation, sailing); its definition describes the watch made for it, and its alternative labels, where it has any, name that watch. The use states what or whom the watch is intended for, not the device that answers it: that is stated by another facet (a scale, a complication, a display type). 'Military' is not a use: it is a matter of who commissioned the watch. 'Racing chronograph' is expressed by the complication (chronograph) and by the use (motor racing). The 'watch use' property takes its values from this scheme. Cumulative values: a watch may be designed for several uses."@en,
+        "Usage pour lequel la montre est conçue, distinct de son style. La valeur nomme l'usage (plongée, aviation, voile) ; sa définition décrit la montre faite pour lui, et ses libellés alternatifs, quand elle en a, nomment cette montre. L'usage dit à quoi ou à qui la montre est destinée, non le dispositif qui y répond : celui-ci se dit par une autre facette (une échelle, une complication, un type d'affichage). « Militaire » n'est pas un usage : c'est le fait d'un commanditaire. « Chronographe de course » se dit par la complication (chronographe) et par l'usage (course automobile). La propriété « usage de la montre » y prend ses valeurs. Valeurs cumulatives : une montre peut être conçue pour plusieurs usages."@fr ;
+    wao:aboutPart wav:watch .
+
+<https://w3id.org/wao/taxonomy> a owl:Ontology ;
+    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+    dcterms:issued "2026-12-31"^^xsd:date ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:title "Watch Anatomy Ontology: taxonomy vocabulary"@en,
+        "Watch Anatomy Ontology : vocabulaire de la taxonomie"@fr ;
+    vann:preferredNamespacePrefix "wav" ;
+    vann:preferredNamespaceUri "https://w3id.org/wao/vocab/" ;
+    rdfs:comment "The formats, the displays, the uses and the styles of watches. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker."@en,
+        "Les formats, les affichages, les usages et les styles de montres. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger."@fr ;
+    rdfs:seeAlso <https://watchanatomyontology.org/> ;
+    owl:imports <https://w3id.org/wao/0.3.0/core> ;
+    owl:versionIRI <https://w3id.org/wao/0.3.0/taxonomy> ;
+    owl:versionInfo "0.3.0" .
+

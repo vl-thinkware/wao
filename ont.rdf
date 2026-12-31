@@ -298,6 +298,19 @@
     <wao:facetReading>cumulative</wao:facetReading>
     <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/decoration-processes"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#endNotBefore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">The period of a dated fitment does not end before this date: with '1977', not before the beginning of 1977. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the end without giving it, which schema:endDate does; it may stand beside that date, which it must not contradict. With 'end not after', it places the end between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">La période d'un montage daté ne finit pas avant cette date : avec « 1977 », pas avant le début de 1977. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite la fin sans la donner, ce que fait schema:endDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « fin non postérieure à », elle place la fin entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/ont"/>
+    <rdfs:label xml:lang="en">end not before</rdfs:label>
+    <rdfs:label xml:lang="fr">fin non antérieure à</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:example xml:lang="en">A bracelet fitted until at least 1977: end not before 1977.</skos:example>
+    <skos:example xml:lang="fr">Un bracelet monté jusqu'en 1977 au moins : fin non antérieure à 1977.</skos:example>
+    <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#braceletType">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:comment xml:lang="en">Links a bracelet or strap to its construction: links, mesh, two-piece, one-piece, bangle (concepts of the 'Bracelet and strap constructions' scheme). Mixed facet: the values of the scheme combine when they state different features, such as the number of rows and the make of the links (a three-link bracelet with solid links); two constructions that exclude each other (links, mesh and bangle; three and five links per row; two pieces and one piece; a number of pieces, which is said of a supple band alone, and links or a bangle) do not add up; a watch delivered with two of them, a bracelet and a strap for instance, describes each as a component. Expected on the component concerned (the bracelet or strap), or directly on a watch configuration, a configuration set or an individual watch when that part is not described separately. The clasp is given by 'clasp type'.</rdfs:comment>
@@ -663,6 +676,19 @@
     <wao:exclusiveValues rdf:resource="https://w3id.org/wao/vocab/exclusive-frame-constructions"/>
     <wao:facetReading>mixed</wao:facetReading>
     <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/movement-architectures"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#startNotBefore">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">The period of a dated fitment does not start before this date: with '1965', not before the beginning of 1965. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the start without giving it, which schema:startDate does; it may stand beside that date, which it must not contradict. With 'start not after', it places the start between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. The date of the earliest known example is not such a limit: it is given by 'start not after'. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">La période d'un montage daté ne commence pas avant cette date : avec « 1965 », pas avant le début de 1965. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite le début sans le donner, ce que fait schema:startDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « début non postérieur à », elle place le début entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. La date du plus ancien exemplaire connu n'est pas une telle limite : elle se donne par « début non postérieur à ». Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/ont"/>
+    <rdfs:label xml:lang="en">start not before</rdfs:label>
+    <rdfs:label xml:lang="fr">début non antérieur à</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:example xml:lang="en">A bezel introduced in 1965 or 1966: start not before 1965, start not after 1966. A dial introduced in the late 1960s: start not before 1960, start not after 1969, since the wording gives the decade and not the years within it.</skos:example>
+    <skos:example xml:lang="fr">Une lunette apparue en 1965 ou 1966 : début non antérieur à 1965, début non postérieur à 1966. Un cadran apparu à la fin des années 1960 : début non antérieur à 1960, début non postérieur à 1969, car la formule donne la décennie et non les années dans celle-ci.</skos:example>
+    <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#calibreLayout">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 524</dcterms:bibliographicCitation>
@@ -1248,6 +1274,17 @@
     <wao:facetReading>cumulative</wao:facetReading>
     <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-treatments"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#DatedFitment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:comment xml:lang="en">The component or calibre is given by 'fitted component'; the start and end of the period by schema:startDate and schema:endDate, one value at most for each: a text (xsd:string) that gives a year, a month or a day in the form of ISO 8601, '1990', '1990-06' or '1990-06-15'. The period is that in which the watches so equipped were made. Both bounds belong to it, and it says nothing of the time outside it. A year alone says that the bound falls in that year, without saying when; two dates are compared at the precision of the less precise one. A bound that the source places between two dates, or only before or after a date, is not given but limited, by 'start not before', 'start not after', 'end not before' and 'end not after'. An absent bound says nothing: a start alone does not say that these watches are still so equipped. A dated fitment states the period, which the direct link ('has component', 'powered by') does not: that of equipment that changed during production, or one narrower than that of the type. The period may remain unstated: the fitment then says only that watches of this type were so equipped. It carries neither originality, nor interventions, nor condition: those facts belong to the part fitted to an individual watch.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">Le composant ou le calibre se donne par « composant monté » ; le début et la fin de la période par schema:startDate et schema:endDate, une valeur au plus pour chacun : un texte (xsd:string) qui donne une année, un mois ou un jour sous la forme de l'ISO 8601, « 1990 », « 1990-06 » ou « 1990-06-15 ». La période est celle où les montres ainsi équipées ont été faites. Les deux bornes en font partie, et elle ne dit rien du temps qui est hors d'elle. Une année seule dit que la borne tombe dans cette année, sans dire quand ; deux dates se comparent à la précision de la moins précise. Une borne que la source place entre deux dates, ou seulement avant ou après une date, n'est pas donnée mais limitée, par « début non antérieur à », « début non postérieur à », « fin non antérieure à » et « fin non postérieure à ». Une borne absente ne dit rien : un début seul ne dit pas que ces montres sont encore ainsi équipées. Un montage daté dit la période, que le lien direct (« a pour composant », « animé par ») ne dit pas : celle d'un équipement qui a changé en cours de production, ou une période plus étroite que celle du type. La période peut rester non dite : le montage dit alors seulement que des montres de ce type ont été ainsi équipées. Il ne porte ni originalité, ni interventions, ni état : ces faits appartiennent à la pièce montée sur un exemplaire.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/ont"/>
+    <rdfs:label xml:lang="en">Dated fitment</rdfs:label>
+    <rdfs:label xml:lang="fr">Montage daté</rdfs:label>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">A qualified, type-level link between a configuration set (or a watch configuration) and a calibre or a component: it states which calibre or component equipped these watches and, when it is stated, over which period. It is read existentially: watches of this type were so equipped, over that period when it is stated.</skos:definition>
+    <skos:definition xml:lang="fr">Lien qualifié, de niveau type, entre un ensemble de configurations (ou une configuration de montre) et un calibre ou un composant : il dit quel calibre ou quel composant a équipé ces montres et, quand elle est dite, sur quelle période. Il se lit de façon existentielle : des montres de ce type ont été ainsi équipées, sur cette période quand elle est dite.</skos:definition>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#dialFinish">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:comment xml:lang="en">Links a watch to the surface state of the ground of its dial: matt, gloss, grained, satin, sunburst, polished… (concepts of the 'Surface finishes' scheme). A shortcut of 'surface finish' for the dial, which avoids creating the component. Cumulative facet: one dial may combine two finishes, for example a grained centre and a satin chapter ring. Expected on a watch configuration, a configuration set or an individual watch, when the dial is not described separately; on the component itself, 'surface finish' is used instead. The pattern of the dial is given by 'dial decoration'; lacquer, silvering or another deposit by 'dial treatment'; the colour by 'dial colour'.</rdfs:comment>
@@ -1291,17 +1328,6 @@
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
     <wao:facetReading>alternative</wao:facetReading>
     <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/display-types"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont#DatedFitment">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:comment xml:lang="en">The component or calibre is given by 'fitted component'; the start and end of the period by schema:startDate and schema:endDate, one value at most for each: a text (xsd:string) that gives a year, a month or a day in the form of ISO 8601, '1990', '1990-06' or '1990-06-15'. The period is that in which the watches so equipped were made. Both bounds belong to it, and it says nothing of the time outside it. A year alone says that the bound falls in that year, without saying when; two dates are compared at the precision of the less precise one. An absent bound says nothing: a start alone does not say that these watches are still so equipped. A dated fitment states the period, which the direct link ('has component', 'powered by') does not: that of equipment that changed during production, or one narrower than that of the type. The period may remain unstated: the fitment then says only that watches of this type were so equipped. It carries neither originality, nor interventions, nor condition: those facts belong to the part fitted to an individual watch.</rdfs:comment>
-    <rdfs:comment xml:lang="fr">Le composant ou le calibre se donne par « composant monté » ; le début et la fin de la période par schema:startDate et schema:endDate, une valeur au plus pour chacun : un texte (xsd:string) qui donne une année, un mois ou un jour sous la forme de l'ISO 8601, « 1990 », « 1990-06 » ou « 1990-06-15 ». La période est celle où les montres ainsi équipées ont été faites. Les deux bornes en font partie, et elle ne dit rien du temps qui est hors d'elle. Une année seule dit que la borne tombe dans cette année, sans dire quand ; deux dates se comparent à la précision de la moins précise. Une borne absente ne dit rien : un début seul ne dit pas que ces montres sont encore ainsi équipées. Un montage daté dit la période, que le lien direct (« a pour composant », « animé par ») ne dit pas : celle d'un équipement qui a changé en cours de production, ou une période plus étroite que celle du type. La période peut rester non dite : le montage dit alors seulement que des montres de ce type ont été ainsi équipées. Il ne porte ni originalité, ni interventions, ni état : ces faits appartiennent à la pièce montée sur un exemplaire.</rdfs:comment>
-    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/ont"/>
-    <rdfs:label xml:lang="en">Dated fitment</rdfs:label>
-    <rdfs:label xml:lang="fr">Montage daté</rdfs:label>
-    <vs:term_status>testing</vs:term_status>
-    <skos:definition xml:lang="en">A qualified, type-level link between a configuration set (or a watch configuration) and a calibre or a component: it states which calibre or component equipped these watches and, when it is stated, over which period. It is read existentially: watches of this type were so equipped, over that period when it is stated.</skos:definition>
-    <skos:definition xml:lang="fr">Lien qualifié, de niveau type, entre un ensemble de configurations (ou une configuration de montre) et un calibre ou un composant : il dit quel calibre ou quel composant a équipé ces montres et, quand elle est dite, sur quelle période. Il se lit de façon existentielle : des montres de ce type ont été ainsi équipées, sur cette période quand elle est dite.</skos:definition>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#balanceMaterial">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -1483,7 +1509,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/ont">
     <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
     <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</dcterms:issued>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</dcterms:issued>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dcterms:title xml:lang="en">Watch Anatomy Ontology: classes and properties</dcterms:title>
     <dcterms:title xml:lang="fr">Watch Anatomy Ontology : classes et propriétés</dcterms:title>
@@ -1493,8 +1519,8 @@
     <rdfs:comment xml:lang="en">The classes and the properties of every module, measurements included, with their reading rules. The values of the facets are concepts of the vocabulary, which is in three other files: core, taxonomy and individual watch. No term has been reviewed by a watchmaker.</rdfs:comment>
     <rdfs:comment xml:lang="fr">Les classes et les propriétés de tous les modules, mesures comprises, avec leurs règles de lecture. Les valeurs des facettes sont des concepts du vocabulaire, qui tient dans trois autres fichiers : noyau, taxonomie et exemplaire. Aucun terme n'a été relu par un horloger.</rdfs:comment>
     <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/ont"/>
-    <owl:versionInfo>0.2.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/ont"/>
+    <owl:versionInfo>0.3.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#windingDirection">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
@@ -1762,6 +1788,19 @@
     <wao:facetReading>cumulative</wao:facetReading>
     <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#startNotAfter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">The period of a dated fitment starts on this date or before it: with '1965', not after the end of 1965. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the start without giving it, which schema:startDate does; it may stand beside that date, which it must not contradict. With 'start not before', it places the start between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">La période d'un montage daté commence à cette date ou avant elle : avec « 1965 », pas après la fin de 1965. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite le début sans le donner, ce que fait schema:startDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « début non antérieur à », elle place le début entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/ont"/>
+    <rdfs:label xml:lang="en">start not after</rdfs:label>
+    <rdfs:label xml:lang="fr">début non postérieur à</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:example xml:lang="en">A crown already fitted in 1968, without its introduction being known: start not after 1968.</skos:example>
+    <skos:example xml:lang="fr">Une couronne déjà montée en 1968, sans que son apparition soit connue : début non postérieur à 1968.</skos:example>
+    <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#movementShape">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2282</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 397</dcterms:bibliographicCitation>
@@ -1875,6 +1914,19 @@
     <vs:term_status>testing</vs:term_status>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#FittedPart"/>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#IndividualWatch"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#endNotAfter">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:comment xml:lang="en">The period of a dated fitment ends on this date or before it: with '1989', not after the end of 1989. A text (xsd:string) that gives a year, a month or a day, in the form of schema:startDate and schema:endDate; a single value per fitment. It limits the end without giving it, which schema:endDate does; it may stand beside that date, which it must not contradict. With 'end not before', it places the end between two dates; alone, it leaves the other side open. It does not say that no watch was so equipped outside the period. The date of the latest known example is not such a limit: it is given by 'end not before'. An approximate date ('about 1965') gives no such limit: the word has no known margin, and the bound remains unstated.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">La période d'un montage daté finit à cette date ou avant elle : avec « 1989 », pas après la fin de 1989. Un texte (xsd:string) qui donne une année, un mois ou un jour, sous la forme de schema:startDate et de schema:endDate ; une seule valeur par montage. Elle limite la fin sans la donner, ce que fait schema:endDate ; elle peut accompagner cette date, qu'elle ne doit pas contredire. Avec « fin non antérieure à », elle place la fin entre deux dates ; seule, elle laisse l'autre côté ouvert. Elle ne dit pas qu'aucune montre n'a été ainsi équipée hors de la période. La date du plus récent exemplaire connu n'est pas une telle limite : elle se donne par « fin non antérieure à ». Une date approximative (« vers 1965 ») ne donne pas une telle limite : le mot n'a pas de marge connue, et la borne reste non dite.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/ont"/>
+    <rdfs:label xml:lang="en">end not after</rdfs:label>
+    <rdfs:label xml:lang="fr">fin non postérieure à</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:example xml:lang="en">A bracelet fitted until some time in the 1980s: end not before 1980, end not after 1989.</skos:example>
+    <skos:example xml:lang="fr">Un bracelet monté jusque dans les années 1980 : fin non antérieure à 1980, fin non postérieure à 1989.</skos:example>
+    <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>

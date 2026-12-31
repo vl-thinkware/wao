@@ -101,7 +101,7 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/shapes">
     <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-29</dcterms:issued>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</dcterms:issued>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dcterms:title xml:lang="en">Watch Anatomy Ontology: shapes</dcterms:title>
     <vann:preferredNamespacePrefix>wsh</vann:preferredNamespacePrefix>
@@ -110,8 +110,8 @@
     <rdfs:comment xml:lang="en">SHACL shapes that check data against the reading rules of the Watch Anatomy Ontology.</rdfs:comment>
     <rdfs:label xml:lang="en">Watch Anatomy Ontology: shapes</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.2.0/shapes"/>
-    <owl:versionInfo>0.2.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/shapes"/>
+    <owl:versionInfo>0.3.0</owl:versionInfo>
     <sh:declare rdf:nodeID="cb10cacc7b51c10f61bbb18da21c4b6f9fd2cfe45b90306b8a9704121eccef16af5"/>
     <sh:declare rdf:nodeID="cb129158f1cdb28dca6e939c060979c4ec7ef714e9a00fa1fb91822754ffc834232"/>
     <sh:declare rdf:nodeID="cb1499cf0ad5b0aba398b4d0327ab61b76099cab72b66fcc1bb5e4fd49a8d9233ca"/>
@@ -314,6 +314,27 @@
     <sh:targetClass rdf:resource="https://w3id.org/wao/ont#WatchConfiguration"/>
     <sh:targetClass rdf:resource="https://w3id.org/wao/ont#WatchConfigurationSet"/>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="cba6a6c41a8236f7c876c81ac57db7f28a21bde89b9ade1e64f298155535fefb08">
+    <sh:message xml:lang="en">{?path} '{?value}': the datatype expected is xsd:string, not {?datatype}.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?datatype
+    WHERE {
+      $this ?path ?value .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (isLiteral(?value) &amp;&amp; STRLEN(STR(?value)) IN (4, 7, 10) &amp;&amp; REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (DATATYPE(?value) AS ?datatype)
+      FILTER (?datatype != xsd:string)
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodLimits">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">No date that the start or the end cannot precede is after a date that it cannot follow: a start not before 1967 contradicts a start not after 1965, a start in 1965, an end in 1965 and an end not after 1965. Two dates are compared as in wsh:Period, which compares the start with the end. A start or an end stated beside a limit that it respects is not reported.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: the limits of its bounds agree</rdfs:label>
+    <sh:sparql rdf:nodeID="cb149466866b3d696bf827c9637b4ecbd394cca75a29c27f9e292714357a70943b1"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/shapes#DerivationLoop">
     <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
     <rdfs:comment xml:lang="en">Followed upwards, the derivations of a calibre, of whatever type, never lead back to it. In a loop of versions and executions a calibre would inherit from itself; in any loop its lineage has no root.</rdfs:comment>
@@ -468,14 +489,6 @@
     <sh:property rdf:nodeID="cbe71b397ba2804264e02b2f0b6721f06ffd35f221bc32be40d81b54c90ab4fc09"/>
     <sh:targetNode rdf:resource="https://w3id.org/wao/ont#timeBase"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodDate">
-    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
-    <rdfs:comment xml:lang="en">The start and the end of a dated fitment have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year.</rdfs:comment>
-    <rdfs:label xml:lang="en">Period of a dated fitment: a year, a month or a day</rdfs:label>
-    <sh:sparql rdf:nodeID="cbd636d132d53c8716cd64a5a095df01ab54a64d989c0c999e2d14278ec2020faf"/>
-    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
-    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/shapes#MixedFacetInherited">
     <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
     <rdfs:comment xml:lang="en">The rule of wsh:MixedFacet, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
@@ -499,12 +512,39 @@
       }
     }</sh:select>
   </rdf:Description>
+  <rdf:Description rdf:nodeID="cb149466866b3d696bf827c9637b4ecbd394cca75a29c27f9e292714357a70943b1">
+    <sh:message xml:lang="en">{?path} '{?value}' and {?otherPath} '{?other}' contradict each other: the first date is after the second.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?otherPath ?other
+    WHERE {
+      $this ?path ?value ; ?otherPath ?other .
+      FILTER ((?path = wao:startNotBefore &amp;&amp; ?otherPath IN (schema:startDate, wao:startNotAfter, schema:endDate, wao:endNotAfter))
+           || (?path = schema:startDate &amp;&amp; ?otherPath IN (wao:startNotAfter, wao:endNotAfter))
+           || (?path = wao:endNotBefore &amp;&amp; ?otherPath IN (schema:endDate, wao:endNotAfter))
+           || (?path = schema:endDate &amp;&amp; ?otherPath = wao:endNotAfter))
+      FILTER (REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$") &amp;&amp; REGEX(STR(?other), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (IF (STRLEN(STR(?value)) &lt; STRLEN(STR(?other)), STRLEN(STR(?value)), STRLEN(STR(?other))) AS ?length)
+      FILTER (SUBSTR(STR(?value), 1, ?length) &gt; SUBSTR(STR(?other), 1, ?length))
+    }</sh:select>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/shapes#SingleNumberInherited">
     <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
     <rdfs:comment xml:lang="en">The rule of wsh:SingleNumber, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
     <rdfs:label xml:lang="en">Measurement: a single value, inherited values included</rdfs:label>
     <sh:sparql rdf:nodeID="cbb2b25b3ee87057fc69f3d27ea87fc1dc8e64618853491645b6000174d0dd62a3"/>
     <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb105629d10ac7efe528a81dcb30c3b19286f0974d35df917516e9ec46132d5213e">
+    <sh:message xml:lang="en">The value of {?path} is a concept, not a text: '{?value}'.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      ?path wao:facetReading ?reading .
+      FILTER (isLiteral(?value))
+    }</sh:select>
   </rdf:Description>
   <rdf:Description rdf:nodeID="cb126dee0cd58e95ecf8219a83d6c25f0e0b5a18f23e7955c103bfca72d60d47d86">
     <sh:message xml:lang="en">wao:frequencyVph {?value}: vibrations per hour on a calibre whose time base, {?timeBase}, is not a mechanical oscillator.</sh:message>
@@ -521,20 +561,18 @@
       FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
     }</sh:select>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="cb105629d10ac7efe528a81dcb30c3b19286f0974d35df917516e9ec46132d5213e">
-    <sh:message xml:lang="en">The value of {?path} is a concept, not a text: '{?value}'.</sh:message>
-    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
-    <sh:select>
-    SELECT DISTINCT $this ?path ?value
-    WHERE {
-      $this ?path ?value .
-      ?path wao:facetReading ?reading .
-      FILTER (isLiteral(?value))
-    }</sh:select>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="cbbffb75fba31cafc674aba7e0fb78e043d4794cb73e3b1038843e9cd1abcdfb74">
     <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/wao/vocab/</sh:namespace>
     <sh:prefix>wav</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodDatatype">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The date has the right form, but it is not a plain text (xsd:string): it is a number, a text with a language, or has a datatype such as xsd:gYear or xsd:date. For most engines it is then not equal to the same date written as a text.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: the expected datatype</rdfs:label>
+    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
+    <sh:sparql rdf:nodeID="cba6a6c41a8236f7c876c81ac57db7f28a21bde89b9ade1e64f298155535fefb08"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="cbc7132787a8e439fe657eab0ffab01faa6f7d5a851bd671b726b32d32e8abcbc4">
     <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/2004/02/skos/core#</sh:namespace>
@@ -543,17 +581,6 @@
   <rdf:Description rdf:nodeID="cbb008eaf56a1b97935c32e329a55635016f64b75b11275aef454ec985b7a95861">
     <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/2001/XMLSchema#</sh:namespace>
     <sh:prefix>xsd</sh:prefix>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="cb645ea7b6d69f7ef0af557f104475c0ce6953102939b6552241adffd1c2132430">
-    <sh:message xml:lang="en">{?path} takes a single value, but '{?value}' and '{?other}' are both stated.</sh:message>
-    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
-    <sh:select>
-    SELECT DISTINCT $this ?path ?value ?other
-    WHERE {
-      $this ?path ?value ; ?path ?other .
-      FILTER (?path IN (schema:startDate, schema:endDate))
-      FILTER (STR(?value) &lt; STR(?other))
-    }</sh:select>
   </rdf:Description>
   <rdf:Description rdf:nodeID="cb12bc861f75bc2010a7cabb282f9477b257f3911af4348597cf17e60ea4c62b350">
     <sh:message xml:lang="en">The start of the period, {?value}, is after its end, {?end}.</sh:message>
@@ -608,6 +635,14 @@
     <rdfs:label xml:lang="en">Alternative facet: a single value, inherited values included</rdfs:label>
     <sh:sparql rdf:nodeID="cbc10ebace36e48b86fe2747736580d41e08ff4dd830a05d0b198c991dd64d754c"/>
     <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodDate">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The start and the end of a dated fitment, and the dates that limit them, have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: a year, a month or a day</rdfs:label>
+    <sh:sparql rdf:nodeID="cbf6ae4002054d64fe7f3ce2364c1d1f5a57e912c3e0e9cb12df53687caafb73d9"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="cb1a45ed6c10779531baaec1b43824cc9ea39aa919f1b32f2aff66a0667fd739bf5">
     <sh:message xml:lang="en">wao:frequencyVph {?value}: vibrations per hour on a calibre whose time base, {?timeBase}, is not a mechanical oscillator; one or the other may be stated on the original calibre.</sh:message>
@@ -694,23 +729,12 @@
     <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
     <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
   </rdf:Description>
-  <rdf:Description rdf:nodeID="cbd636d132d53c8716cd64a5a095df01ab54a64d989c0c999e2d14278ec2020faf">
-    <sh:message xml:lang="en">{?path} '{?value}': a year, a month or a day is expected, in the form 1990, 1990-06 or 1990-06-15.</sh:message>
-    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
-    <sh:select>
-    SELECT DISTINCT $this ?path ?value
-    WHERE {
-      $this ?path ?value .
-      FILTER (?path IN (schema:startDate, schema:endDate))
-      FILTER (!isLiteral(?value) || STRLEN(STR(?value)) NOT IN (4, 7, 10) || !REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
-    }</sh:select>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodDatatype">
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#Period">
     <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
-    <rdfs:comment xml:lang="en">The date has the right form, but it is not a plain text (xsd:string): it is a number, a text with a language, or has a datatype such as xsd:gYear or xsd:date. For most engines it is then not equal to the same date written as a text.</rdfs:comment>
-    <rdfs:label xml:lang="en">Period of a dated fitment: the expected datatype</rdfs:label>
-    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
-    <sh:sparql rdf:nodeID="cb10e5f90663f6f3a906e4ccd15e47e33509baae87fa0995b078944f08ea6912583"/>
+    <rdfs:comment xml:lang="en">A dated fitment has a single start and a single end, a single value of each date that limits them, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: one start, one end, in order</rdfs:label>
+    <sh:sparql rdf:nodeID="cb12bc861f75bc2010a7cabb282f9477b257f3911af4348597cf17e60ea4c62b350"/>
+    <sh:sparql rdf:nodeID="cbcf06e11752abcbb549536665dc12b4bf68260a09f14c0c6eff6755ce6072ab66"/>
     <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
     <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
   </rdf:Description>
@@ -811,6 +835,17 @@
       BIND (DATATYPE(?value) AS ?datatype)
       FILTER (?datatype NOT IN (xsd:integer, xsd:decimal, xsd:float, xsd:double)
               || (?datatype = xsd:decimal &amp;&amp; !REGEX(STR(?value), "[.][0-9]*[1-9]") &amp;&amp; EXISTS { ?path rdfs:range xsd:integer }))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbcf06e11752abcbb549536665dc12b4bf68260a09f14c0c6eff6755ce6072ab66">
+    <sh:message xml:lang="en">{?path} takes a single value, but '{?value}' and '{?other}' are both stated.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      $this ?path ?value ; ?path ?other .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (STR(?value) &lt; STR(?other))
     }</sh:select>
   </rdf:Description>
   <rdf:Description rdf:nodeID="cb1344192bad74e9133678ac15ac6ecdefd092c286c7f39883fa103dd32d507662b">
@@ -1022,26 +1057,15 @@
       ?value (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* $this .
     }</sh:select>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/shapes#Period">
-    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
-    <rdfs:comment xml:lang="en">A dated fitment has a single start and a single end, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound.</rdfs:comment>
-    <rdfs:label xml:lang="en">Period of a dated fitment: one start, one end, in order</rdfs:label>
-    <sh:sparql rdf:nodeID="cb12bc861f75bc2010a7cabb282f9477b257f3911af4348597cf17e60ea4c62b350"/>
-    <sh:sparql rdf:nodeID="cb645ea7b6d69f7ef0af557f104475c0ce6953102939b6552241adffd1c2132430"/>
-    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
-    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="cb10e5f90663f6f3a906e4ccd15e47e33509baae87fa0995b078944f08ea6912583">
-    <sh:message xml:lang="en">{?path} '{?value}': the datatype expected is xsd:string, not {?datatype}.</sh:message>
+  <rdf:Description rdf:nodeID="cbf6ae4002054d64fe7f3ce2364c1d1f5a57e912c3e0e9cb12df53687caafb73d9">
+    <sh:message xml:lang="en">{?path} '{?value}': a year, a month or a day is expected, in the form 1990, 1990-06 or 1990-06-15.</sh:message>
     <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
     <sh:select>
-    SELECT DISTINCT $this ?path ?value ?datatype
+    SELECT DISTINCT $this ?path ?value
     WHERE {
       $this ?path ?value .
-      FILTER (?path IN (schema:startDate, schema:endDate))
-      FILTER (isLiteral(?value) &amp;&amp; STRLEN(STR(?value)) IN (4, 7, 10) &amp;&amp; REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
-      BIND (DATATYPE(?value) AS ?datatype)
-      FILTER (?datatype != xsd:string)
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (!isLiteral(?value) || STRLEN(STR(?value)) NOT IN (4, 7, 10) || !REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
     }</sh:select>
   </rdf:Description>
   <rdf:Description rdf:nodeID="cb7712a046a2c9b99470f5660bfeb53b1313714ed2650e1e1ddee6a7a7684bcc0a">

@@ -551,7 +551,7 @@
       },
       "dcterms:issued": {
         "@type": "http://www.w3.org/2001/XMLSchema#date",
-        "@value": "2026-12-29"
+        "@value": "2026-12-31"
       },
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
@@ -561,9 +561,9 @@
         "@value": "Watch Anatomy Ontology: shapes"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.2.0/shapes"
+        "@id": "https://w3id.org/wao/0.3.0/shapes"
       },
-      "owl:versionInfo": "0.2.0",
+      "owl:versionInfo": "0.3.0",
       "rdfs:comment": {
         "@language": "en",
         "@value": "SHACL shapes that check data against the reading rules of the Watch Anatomy Ontology."
@@ -683,7 +683,7 @@
         "@id": "sh:Warning"
       },
       "sh:sparql": {
-        "@id": "_:cb10e5f90663f6f3a906e4ccd15e47e33509baae87fa0995b078944f08ea6912583"
+        "@id": "_:cba6a6c41a8236f7c876c81ac57db7f28a21bde89b9ade1e64f298155535fefb08"
       },
       "sh:targetClass": {
         "@id": "wao:DatedFitment"
@@ -693,7 +693,7 @@
       }
     },
     {
-      "@id": "_:cb10e5f90663f6f3a906e4ccd15e47e33509baae87fa0995b078944f08ea6912583",
+      "@id": "_:cba6a6c41a8236f7c876c81ac57db7f28a21bde89b9ade1e64f298155535fefb08",
       "sh:message": {
         "@language": "en",
         "@value": "{?path} '{?value}': the datatype expected is xsd:string, not {?datatype}."
@@ -701,7 +701,7 @@
       "sh:prefixes": {
         "@id": "https://w3id.org/wao/shapes"
       },
-      "sh:select": "\n    SELECT DISTINCT $this ?path ?value ?datatype\n    WHERE {\n      $this ?path ?value .\n      FILTER (?path IN (schema:startDate, schema:endDate))\n      FILTER (isLiteral(?value) && STRLEN(STR(?value)) IN (4, 7, 10) && REGEX(STR(?value), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\"))\n      BIND (DATATYPE(?value) AS ?datatype)\n      FILTER (?datatype != xsd:string)\n    }"
+      "sh:select": "\n    SELECT DISTINCT $this ?path ?value ?datatype\n    WHERE {\n      $this ?path ?value .\n      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))\n      FILTER (isLiteral(?value) && STRLEN(STR(?value)) IN (4, 7, 10) && REGEX(STR(?value), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\"))\n      BIND (DATATYPE(?value) AS ?datatype)\n      FILTER (?datatype != xsd:string)\n    }"
     },
     {
       "@id": "wsh:SingleNumberInherited",
@@ -918,14 +918,14 @@
       "@type": "sh:NodeShape",
       "rdfs:comment": {
         "@language": "en",
-        "@value": "The start and the end of a dated fitment have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year."
+        "@value": "The start and the end of a dated fitment, and the dates that limit them, have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year."
       },
       "rdfs:label": {
         "@language": "en",
         "@value": "Period of a dated fitment: a year, a month or a day"
       },
       "sh:sparql": {
-        "@id": "_:cbd636d132d53c8716cd64a5a095df01ab54a64d989c0c999e2d14278ec2020faf"
+        "@id": "_:cbf6ae4002054d64fe7f3ce2364c1d1f5a57e912c3e0e9cb12df53687caafb73d9"
       },
       "sh:targetClass": {
         "@id": "wao:DatedFitment"
@@ -935,7 +935,7 @@
       }
     },
     {
-      "@id": "_:cbd636d132d53c8716cd64a5a095df01ab54a64d989c0c999e2d14278ec2020faf",
+      "@id": "_:cbf6ae4002054d64fe7f3ce2364c1d1f5a57e912c3e0e9cb12df53687caafb73d9",
       "sh:message": {
         "@language": "en",
         "@value": "{?path} '{?value}': a year, a month or a day is expected, in the form 1990, 1990-06 or 1990-06-15."
@@ -943,7 +943,7 @@
       "sh:prefixes": {
         "@id": "https://w3id.org/wao/shapes"
       },
-      "sh:select": "\n    SELECT DISTINCT $this ?path ?value\n    WHERE {\n      $this ?path ?value .\n      FILTER (?path IN (schema:startDate, schema:endDate))\n      FILTER (!isLiteral(?value) || STRLEN(STR(?value)) NOT IN (4, 7, 10) || !REGEX(STR(?value), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\"))\n    }"
+      "sh:select": "\n    SELECT DISTINCT $this ?path ?value\n    WHERE {\n      $this ?path ?value .\n      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))\n      FILTER (!isLiteral(?value) || STRLEN(STR(?value)) NOT IN (4, 7, 10) || !REGEX(STR(?value), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\"))\n    }"
     },
     {
       "@id": "wsh:Number",
@@ -1138,7 +1138,7 @@
       "@type": "sh:NodeShape",
       "rdfs:comment": {
         "@language": "en",
-        "@value": "A dated fitment has a single start and a single end, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound."
+        "@value": "A dated fitment has a single start and a single end, a single value of each date that limits them, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound."
       },
       "rdfs:label": {
         "@language": "en",
@@ -1149,7 +1149,7 @@
           "@id": "_:cb12bc861f75bc2010a7cabb282f9477b257f3911af4348597cf17e60ea4c62b350"
         },
         {
-          "@id": "_:cb645ea7b6d69f7ef0af557f104475c0ce6953102939b6552241adffd1c2132430"
+          "@id": "_:cbcf06e11752abcbb549536665dc12b4bf68260a09f14c0c6eff6755ce6072ab66"
         }
       ],
       "sh:targetClass": {
@@ -1171,7 +1171,7 @@
       "sh:select": "\n    SELECT DISTINCT $this (schema:startDate AS ?path) ?value ?end\n    WHERE {\n      $this schema:startDate ?value ; schema:endDate ?end .\n      FILTER (REGEX(STR(?value), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\") && REGEX(STR(?end), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\"))\n      BIND (IF (STRLEN(STR(?value)) < STRLEN(STR(?end)), STRLEN(STR(?value)), STRLEN(STR(?end))) AS ?length)\n      FILTER (SUBSTR(STR(?value), 1, ?length) > SUBSTR(STR(?end), 1, ?length))\n    }"
     },
     {
-      "@id": "_:cb645ea7b6d69f7ef0af557f104475c0ce6953102939b6552241adffd1c2132430",
+      "@id": "_:cbcf06e11752abcbb549536665dc12b4bf68260a09f14c0c6eff6755ce6072ab66",
       "sh:message": {
         "@language": "en",
         "@value": "{?path} takes a single value, but '{?value}' and '{?other}' are both stated."
@@ -1179,7 +1179,7 @@
       "sh:prefixes": {
         "@id": "https://w3id.org/wao/shapes"
       },
-      "sh:select": "\n    SELECT DISTINCT $this ?path ?value ?other\n    WHERE {\n      $this ?path ?value ; ?path ?other .\n      FILTER (?path IN (schema:startDate, schema:endDate))\n      FILTER (STR(?value) < STR(?other))\n    }"
+      "sh:select": "\n    SELECT DISTINCT $this ?path ?value ?other\n    WHERE {\n      $this ?path ?value ; ?path ?other .\n      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))\n      FILTER (STR(?value) < STR(?other))\n    }"
     },
     {
       "@id": "wsh:ExpectedClass",
@@ -1639,6 +1639,38 @@
           }
         ]
       }
+    },
+    {
+      "@id": "wsh:PeriodLimits",
+      "@type": "sh:NodeShape",
+      "rdfs:comment": {
+        "@language": "en",
+        "@value": "No date that the start or the end cannot precede is after a date that it cannot follow: a start not before 1967 contradicts a start not after 1965, a start in 1965, an end in 1965 and an end not after 1965. Two dates are compared as in wsh:Period, which compares the start with the end. A start or an end stated beside a limit that it respects is not reported."
+      },
+      "rdfs:label": {
+        "@language": "en",
+        "@value": "Period of a dated fitment: the limits of its bounds agree"
+      },
+      "sh:sparql": {
+        "@id": "_:cb149466866b3d696bf827c9637b4ecbd394cca75a29c27f9e292714357a70943b1"
+      },
+      "sh:targetClass": {
+        "@id": "wao:DatedFitment"
+      },
+      "sh:targetObjectsOf": {
+        "@id": "wao:hasDatedFitment"
+      }
+    },
+    {
+      "@id": "_:cb149466866b3d696bf827c9637b4ecbd394cca75a29c27f9e292714357a70943b1",
+      "sh:message": {
+        "@language": "en",
+        "@value": "{?path} '{?value}' and {?otherPath} '{?other}' contradict each other: the first date is after the second."
+      },
+      "sh:prefixes": {
+        "@id": "https://w3id.org/wao/shapes"
+      },
+      "sh:select": "\n    SELECT DISTINCT $this ?path ?value ?otherPath ?other\n    WHERE {\n      $this ?path ?value ; ?otherPath ?other .\n      FILTER ((?path = wao:startNotBefore && ?otherPath IN (schema:startDate, wao:startNotAfter, schema:endDate, wao:endNotAfter))\n           || (?path = schema:startDate && ?otherPath IN (wao:startNotAfter, wao:endNotAfter))\n           || (?path = wao:endNotBefore && ?otherPath IN (schema:endDate, wao:endNotAfter))\n           || (?path = schema:endDate && ?otherPath = wao:endNotAfter))\n      FILTER (REGEX(STR(?value), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\") && REGEX(STR(?other), \"^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$\"))\n      BIND (IF (STRLEN(STR(?value)) < STRLEN(STR(?other)), STRLEN(STR(?value)), STRLEN(STR(?other))) AS ?length)\n      FILTER (SUBSTR(STR(?value), 1, ?length) > SUBSTR(STR(?other), 1, ?length))\n    }"
     }
   ]
 }

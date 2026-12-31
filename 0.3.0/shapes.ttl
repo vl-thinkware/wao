@@ -1,0 +1,918 @@
+# Watch Anatomy Ontology: shapes that check data against its reading rules (SHACL).
+#
+# The rules are those of docs/scope.md, section 5, and of the comments of wao:facetReading, wao:measurementUnit and
+# wao:Calibre. The shapes read what WAO declares of its properties (reading, value scheme, unit, expected classes)
+# and the hierarchies of values. They are therefore run on the UNION of the WAO vocabulary, the data and any
+# extension vocabulary, given together as data:
+#
+#   pyshacl -s shapes/wao-shapes.ttl -f table ontology/*.ttl your-extension.ttl your-data.ttl
+#
+# With pyshacl, do not give the vocabulary by the option -e: it adds only the definitions of RDFS and OWL, and the
+# hierarchies of values would be missing. No inference is needed (-i none, the default).
+# The command line of pyshacl rewrites literals on loading: "4.5E0"^^xsd:decimal becomes 4.5,
+# " 40 "^^xsd:decimal becomes 40, and neither is reported.
+#
+# Violation: the data contradict a rule. Warning: something to look at (a spelling, a value outside the scheme, a
+# property on an unexpected class). A missing statement is never an error: no property is compulsory.
+#
+# Inheritance. A version or an execution of a calibre takes from its original calibre the facets and the measurements
+# stated on it. The shapes follow the links themselves: nothing has to be written in the data first. Inheritance through
+# one or two links is always read (an execution of a version of a calibre has two). Through three links or more, it is
+# read when every chain of qualified derivations towards the calibre above is made of versions and executions only.
+# Otherwise what that calibre states is not counted: a contradiction may be missed. It may also be reported wrongly in
+# one case, when the value not counted is an extension value with two broader values, both stated lower down.
+# Data in which the inherited statements have been written are read without this limit. A value refused by itself (text,
+# number, datatype, value outside the scheme) is then reported on every calibre that carries it.
+#
+# Extension vocabularies. A property that an extension declares like those of WAO (wao:facetReading, wao:valueScheme,
+# wao:measurementUnit) is read by the same shapes on every subject they visit. For the subjects that carry it alone,
+# add it to the targets, by a triple in the shapes graph: wsh:AlternativeFacet sh:targetSubjectsOf x:yours .
+# The command line of pyshacl reads one shapes file: write the triple in a copy of this one. In the data it has no effect.
+#
+# The queries write some conditions in nested groups: it changes nothing to their meaning, and lets an engine that
+# reads in order (rdflib, under pyshacl) form and compare the pairs before the costly tests.
+#
+# SHACL Core and SPARQL-based constraints (sections 2 to 5 of the W3C recommendation) are used, nothing else.
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wao: <https://w3id.org/wao/ont#> .
+@prefix wsh: <https://w3id.org/wao/shapes#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/wao/shapes> a owl:Ontology ;
+    rdfs:label "Watch Anatomy Ontology: shapes"@en ;
+    dcterms:title "Watch Anatomy Ontology: shapes"@en ;
+    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    vann:preferredNamespacePrefix "wsh" ;
+    vann:preferredNamespaceUri "https://w3id.org/wao/shapes#" ;
+    rdfs:comment "SHACL shapes that check data against the reading rules of the Watch Anatomy Ontology."@en ;
+    rdfs:seeAlso <https://watchanatomyontology.org/> ;
+    owl:versionInfo "0.3.0" ;
+    owl:versionIRI <https://w3id.org/wao/0.3.0/shapes> ;
+    dcterms:issued "2026-12-31"^^xsd:date ;
+    sh:declare [ sh:prefix "rdf" ; sh:namespace "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ] ,
+        [ sh:prefix "rdfs" ; sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ] ,
+        [ sh:prefix "xsd" ; sh:namespace "http://www.w3.org/2001/XMLSchema#"^^xsd:anyURI ] ,
+        [ sh:prefix "schema" ; sh:namespace "https://schema.org/"^^xsd:anyURI ] ,
+        [ sh:prefix "skos" ; sh:namespace "http://www.w3.org/2004/02/skos/core#"^^xsd:anyURI ] ,
+        [ sh:prefix "isothes" ; sh:namespace "http://purl.org/iso25964/skos-thes#"^^xsd:anyURI ] ,
+        [ sh:prefix "wao" ; sh:namespace "https://w3id.org/wao/ont#"^^xsd:anyURI ] ,
+        [ sh:prefix "wav" ; sh:namespace "https://w3id.org/wao/vocab/"^^xsd:anyURI ] .
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# The vocabulary is there
+# ---------------------------------------------------------------------------------------------------------------------
+
+wsh:VocabularyLoaded a sh:NodeShape ;
+    rdfs:label "The vocabulary of WAO is read with the data"@en ;
+    rdfs:comment "The other shapes read the declarations and the hierarchies of WAO. Without them they would find nothing, and any data would conform. This one looks for a concept in the value scheme of 'time base'."@en ;
+    sh:targetNode wao:timeBase ;
+    sh:property [
+        sh:path ( wao:valueScheme [ sh:inversePath skos:inScheme ] ) ;
+        sh:minCount 1 ;
+        sh:message "The WAO vocabulary is not in the graph that is checked: give ontology/*.ttl as data, with your own files."@en ] .
+
+wsh:ExclusiveValuesLoaded a sh:NodeShape ;
+    rdfs:label "The collections of exclusive values are read with the data"@en ;
+    rdfs:comment "The shapes of the mixed facets read the collections given by 'mutually exclusive values'. With a vocabulary that does not have them they would find nothing. This one looks for a member in a collection of 'crown type'."@en ;
+    sh:targetNode wao:crownType ;
+    sh:property [
+        sh:path ( wao:exclusiveValues skos:member ) ;
+        sh:minCount 1 ;
+        sh:message "The graph that is checked has no collection of exclusive values (wao:exclusiveValues): the mixed facets are not checked. Give the version of ontology/*.ttl published with these shapes."@en ] .
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Facets
+# ---------------------------------------------------------------------------------------------------------------------
+
+wsh:AlternativeFacet a sh:NodeShape ;
+    rdfs:label "Alternative facet: a single value"@en ;
+    rdfs:comment "Under a facet whose reading is 'alternative', a subject has a single value once the values that are broader than another of its values are set aside, extension values included. Not on a configuration set, where several values stand for several configurations. A calibre with a qualified derivation is checked by wsh:AlternativeFacetInherited."@en ;
+    sh:targetSubjectsOf wao:balanceMaterial, wao:balanceSupport, wao:bezelShape, wao:calibreLayout,
+        wao:caseConstruction, wao:caseMaterial, wao:caseOpening, wao:caseShape, wao:casebackFixing,
+        wao:chronographArchitecture, wao:chronographControl, wao:chronographCoupling, wao:colour,
+        wao:crownPosition, wao:crystalMaterial, wao:derivationType, wao:dialColour, wao:displayType,
+        wao:escapementType, wao:hairspringMaterial, wao:hairspringType, wao:luminescentMaterial, wao:material,
+        wao:movementShape, wao:numeralStyle, wao:originality, wao:partType, wao:regulatorType, wao:reverserType, wao:rotorType,
+        wao:shockProtection, wao:crownGuardShape, wao:timeBase, wao:watchFormat, wao:windingDirection,
+        wao:windingSystem ;
+    sh:sparql [
+        sh:message "{?path} takes a single value, but {?value} and {?other} are both stated."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        { $this ?path ?value . FILTER EXISTS { ?path wao:facetReading "alternative" } }
+        $this ?path ?other .
+        # Each pair once; a blank node has no text to be ordered by.
+        FILTER (!sameTerm(?value, ?other) && (isBlank(?value) || isBlank(?other) || STR(?value) < STR(?other)))
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+      # Neither is a broader value of a value that the subject has: that one says it already.
+      FILTER NOT EXISTS {
+        $this ?path ?third .
+        FILTER EXISTS { ?third (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?broader . FILTER (?broader IN (?value, ?other)) }
+      }
+    }""" ] .
+
+wsh:AlternativeFacetInherited a sh:NodeShape ;
+    rdfs:label "Alternative facet: a single value, inherited values included"@en ;
+    rdfs:comment "The rule of wsh:AlternativeFacet, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own."@en ;
+    sh:targetSubjectsOf wao:qualifiedDerivation ;
+    sh:sparql [
+        sh:message "{?path} takes a single value, but {?value} and {?other} are both stated, here or on the original calibre."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        {
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier .
+          ?carrier ?path ?value .
+          FILTER EXISTS { ?path wao:facetReading "alternative" }
+        }
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+        ?otherCarrier ?path ?other .
+        # Each pair once; a blank node has no text to be ordered by.
+        FILTER (!sameTerm(?value, ?other) && (isBlank(?value) || isBlank(?other) || STR(?value) < STR(?other)))
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # What a calibre above states counts only under a facet that calibres inherit.
+      FILTER (?carrier = $this && ?otherCarrier = $this || EXISTS {
+        ?path schema:domainIncludes wao:Calibre ; rdfs:range skos:Concept .
+        FILTER NOT EXISTS { ?path wao:valueScheme/wao:definingFacet ?anyFacet }
+      })
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this && ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+      # Neither is a broader value of a value that the calibre has: that one says it already.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?thirdCarrier .
+        ?thirdCarrier ?path ?third .
+        FILTER EXISTS { ?third (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?broader . FILTER (?broader IN (?value, ?other)) }
+        # What a calibre above states counts only under a facet that calibres inherit.
+        FILTER (?thirdCarrier = $this || EXISTS {
+          ?path schema:domainIncludes wao:Calibre ; rdfs:range skos:Concept .
+          FILTER NOT EXISTS { ?path wao:valueScheme/wao:definingFacet ?anyFacet }
+        })
+        # Any calibre above that is counted here is one $this inherits from.
+        FILTER NOT EXISTS {
+          $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+          FILTER (?above != $this && ?above IN (?thirdCarrier))
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+          FILTER NOT EXISTS {
+            ?from wao:qualifiedDerivation ?link .
+            ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+            FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link1 .
+            ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+            FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link2 .
+            ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+            FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+            FILTER EXISTS {
+              ?middle wao:qualifiedDerivation ?link3 .
+              ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+              FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+            }
+          }
+        }
+      }
+    }""" ] .
+
+wsh:MixedFacet a sh:NodeShape ;
+    rdfs:label "Mixed facet: no two values that exclude each other"@en ;
+    rdfs:comment "Under a mixed facet some values combine and others exclude one another; the collections given by 'mutually exclusive values' hold the latter. Each value is brought to the member of the collection nearest to it: itself, or a broader value. Two values brought to two different members exclude each other, unless one is a broader value of the other. Two kinds of one member are not told apart, and a value under no member combines with everything. Not on a configuration set. A calibre with a qualified derivation is checked by wsh:MixedFacetInherited."@en ;
+    sh:targetSubjectsOf wao:balanceType, wao:bezelType, wao:braceletType, wao:casebackProfile, wao:colourScheme, wao:crownType,
+        wao:crystalShape, wao:graduationMode, wao:intervention, wao:movementArchitecture, wao:subdialLayout ;
+    sh:sparql [
+        sh:message "{?path}: {?value} (under {?member}) and {?other} (under {?otherMember}) exclude each other."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?member ?other ?otherMember
+    WHERE {
+      {
+        { $this ?path ?value, ?other . ?path wao:exclusiveValues ?group }
+        ?group skos:member ?member, ?otherMember .
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?member .
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherMember .
+        # Each pair once.
+        FILTER (STR(?member) < STR(?otherMember))
+      }
+      # Neither value is a broader value of the other.
+      FILTER NOT EXISTS { ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?other }
+      FILTER NOT EXISTS { ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?value }
+      # Each is the member nearest to its value: no other one lies between them.
+      FILTER NOT EXISTS {
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?nearer .
+        ?group skos:member ?nearer .
+        ?nearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?member .
+        FILTER (?nearer != ?member)
+      }
+      FILTER NOT EXISTS {
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherNearer .
+        ?group skos:member ?otherNearer .
+        ?otherNearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?otherMember .
+        FILTER (?otherNearer != ?otherMember)
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }""" ] .
+
+wsh:MixedFacetInherited a sh:NodeShape ;
+    rdfs:label "Mixed facet: no two values that exclude each other, inherited values included"@en ;
+    rdfs:comment "The rule of wsh:MixedFacet, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own."@en ;
+    sh:targetSubjectsOf wao:qualifiedDerivation ;
+    sh:sparql [
+        sh:message "{?path}: {?value} (under {?member}) and {?other} (under {?otherMember}), stated here or on the original calibre, exclude each other."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?member ?other ?otherMember
+    WHERE {
+      {
+        {
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier, ?otherCarrier .
+          ?carrier ?path ?value .
+          ?otherCarrier ?path ?other .
+          FILTER EXISTS { ?path wao:exclusiveValues ?anyGroup }
+        }
+        ?path wao:exclusiveValues ?group .
+        ?group skos:member ?member, ?otherMember .
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?member .
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherMember .
+        # Each pair once.
+        FILTER (STR(?member) < STR(?otherMember))
+      }
+      # Neither value is a broader value of the other.
+      FILTER NOT EXISTS { ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?other }
+      FILTER NOT EXISTS { ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?value }
+      # Each is the member nearest to its value: no other one lies between them.
+      FILTER NOT EXISTS {
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?nearer .
+        ?group skos:member ?nearer .
+        ?nearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?member .
+        FILTER (?nearer != ?member)
+      }
+      FILTER NOT EXISTS {
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherNearer .
+        ?group skos:member ?otherNearer .
+        ?otherNearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?otherMember .
+        FILTER (?otherNearer != ?otherMember)
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # What a calibre above states counts only under a facet that calibres inherit.
+      FILTER (?carrier = $this && ?otherCarrier = $this || EXISTS {
+        ?path schema:domainIncludes wao:Calibre ; rdfs:range skos:Concept .
+        FILTER NOT EXISTS { ?path wao:valueScheme/wao:definingFacet ?anyFacet }
+      })
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this && ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }""" ] .
+
+wsh:FacetValue a sh:NodeShape ;
+    rdfs:label "Facet: the value is a concept, not a text"@en ;
+    rdfs:comment "The value of a facet is a concept, given by its IRI or by a blank node. A literal is not one."@en ;
+    sh:targetSubjectsOf wao:applicationMode, wao:balanceMaterial, wao:balanceSupport, wao:balanceType, wao:bezelShape,
+        wao:bezelType, wao:braceletType, wao:calibreLayout, wao:caseConstruction, wao:caseFinish,
+        wao:caseMarking, wao:caseMaterial, wao:caseOpening, wao:caseShape, wao:caseTreatment, wao:casebackFixing,
+        wao:casebackProfile, wao:certification, wao:chronographArchitecture, wao:chronographControl,
+        wao:chronographCoupling, wao:claspType, wao:colour, wao:colourScheme, wao:condition, wao:crownPosition,
+        wao:crownType, wao:crystalMaterial, wao:crystalShape, wao:crystalTreatment, wao:decorationProcess,
+        wao:derivationType, wao:dialColour, wao:dialDecoration, wao:dialFinish, wao:dialMarking,
+        wao:dialProfile, wao:dialStyle, wao:dialTreatment, wao:displayType, wao:energySource,
+        wao:escapementType, wao:graduationMode, wao:hairspringMaterial, wao:hairspringType, wao:handStyle,
+        wao:hasComplication, wao:hasPartOfType, wao:intervention, wao:lugShape, wao:luminescentMaterial,
+        wao:markerType, wao:material, wao:movementArchitecture, wao:movementShape, wao:movementType, wao:numeralStyle,
+        wao:originality, wao:partType, wao:printColour, wao:printingProcess, wao:pusherType, wao:regulatorType,
+        wao:reverserType, wao:rotorType, wao:scale, wao:shockProtection, wao:crownGuardShape, wao:strapAttachment,
+        wao:subdialLayout, wao:surfaceDecoration, wao:surfaceFinish, wao:surfaceTreatment, wao:timeBase,
+        wao:watchFormat, wao:watchStyle, wao:watchUse, wao:windingDirection, wao:windingSystem ;
+    sh:sparql [
+        sh:message "The value of {?path} is a concept, not a text: '{?value}'."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      ?path wao:facetReading ?reading .
+      FILTER (isLiteral(?value))
+    }""" ] .
+
+wsh:FacetValueScheme a sh:NodeShape ;
+    rdfs:label "Facet: the value comes from the value scheme"@en ;
+    rdfs:comment "The value of a facet belongs to the value scheme of the facet, or is attached by generic links to a concept of that scheme. A facet that declares no value scheme ('certification') is not checked."@en ;
+    sh:severity sh:Warning ;
+    sh:targetSubjectsOf wao:applicationMode, wao:balanceMaterial, wao:balanceSupport, wao:balanceType, wao:bezelShape,
+        wao:bezelType, wao:braceletType, wao:calibreLayout, wao:caseConstruction, wao:caseFinish,
+        wao:caseMarking, wao:caseMaterial, wao:caseOpening, wao:caseShape, wao:caseTreatment, wao:casebackFixing,
+        wao:casebackProfile, wao:chronographArchitecture, wao:chronographControl, wao:chronographCoupling,
+        wao:claspType, wao:colour, wao:colourScheme, wao:condition, wao:crownPosition, wao:crownType,
+        wao:crystalMaterial, wao:crystalShape, wao:crystalTreatment, wao:decorationProcess, wao:derivationType,
+        wao:dialColour, wao:dialDecoration, wao:dialFinish, wao:dialMarking, wao:dialProfile, wao:dialStyle,
+        wao:dialTreatment, wao:displayType, wao:energySource, wao:escapementType, wao:graduationMode,
+        wao:hairspringMaterial, wao:hairspringType, wao:handStyle, wao:hasComplication, wao:hasPartOfType,
+        wao:intervention, wao:lugShape, wao:luminescentMaterial, wao:markerType, wao:material,
+        wao:movementArchitecture, wao:movementShape, wao:movementType, wao:numeralStyle, wao:originality, wao:partType,
+        wao:printColour, wao:printingProcess, wao:pusherType, wao:regulatorType, wao:reverserType,
+        wao:rotorType, wao:scale, wao:shockProtection, wao:crownGuardShape, wao:strapAttachment,
+        wao:subdialLayout, wao:surfaceDecoration, wao:surfaceFinish, wao:surfaceTreatment, wao:timeBase,
+        wao:watchFormat, wao:watchStyle, wao:watchUse, wao:windingDirection, wao:windingSystem ;
+    sh:sparql [
+        sh:message "{?value} is not a value of the scheme of {?path}, and no generic link attaches it to one. (A value of an extension is read with its vocabulary, given with the data.)"@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      ?path wao:valueScheme ?anyScheme .
+      FILTER (!isLiteral(?value))
+      FILTER NOT EXISTS {
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?concept .
+        ?concept skos:inScheme ?scheme .
+        ?path wao:valueScheme ?scheme .
+      }
+    }""" ] .
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Measurements, and the two numbers of a scale
+# ---------------------------------------------------------------------------------------------------------------------
+
+wsh:Number a sh:NodeShape ;
+    rdfs:label "Measurement: a positive decimal or integer number"@en ;
+    rdfs:comment "The value of a measurement, or of one of the two numbers of a scale, is an xsd:decimal or an xsd:integer literal, strictly positive; only a count (unit '1') may be zero. Under a property whose range is xsd:integer, the number is whole."@en ;
+    sh:targetSubjectsOf wao:caseDiameterMm, wao:caseLengthMm, wao:caseThicknessMm, wao:caseWidthMm, wao:frequencyHz, wao:frequencyVph, wao:jewelCount,
+        wao:lugToLugLengthMm, wao:lugWidthMm, wao:movementCasingDiameterMm, wao:movementFittingLengthMm,
+        wao:movementFittingWidthMm, wao:movementHeightMm, wao:movementOverallDiameterMm, wao:powerReserveHours,
+        wao:scaleBase, wao:scaleHighestValue, wao:waterResistanceM ;
+    sh:sparql [
+        sh:message "{?path} '{?value}' ({?datatype}): {?expected} is expected."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?datatype ?expected
+    WHERE {
+      $this ?path ?value .
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      # The form is tested as well as the type: for some engines, "4.5E0" and "4,5" pass as xsd:decimal numbers.
+      # A point has no place in an xsd:integer, nor in a type derived from it. The sign too is read in the text: an engine
+      # may give no value to "-3"^^xsd:nonNegativeInteger.
+      BIND (IF (!isNumeric(?value) || DATATYPE(?value) IN (xsd:float, xsd:double)
+                || !REGEX(STR(?value), IF (DATATYPE(?value) = xsd:decimal, "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$", "^[+-]?[0-9]+$")),
+              "a well-formed xsd:decimal or xsd:integer number",
+            IF (REGEX(STR(?value), "^-.*[1-9]") || (!REGEX(STR(?value), "[1-9]") && NOT EXISTS { ?path wao:measurementUnit "1" }),
+              "a positive number (only a count may be zero)",
+            IF (REGEX(STR(?value), "[.][0-9]*[1-9]") && EXISTS { ?path rdfs:range xsd:integer },
+              "a whole number", ""))) AS ?expected)
+      FILTER (?expected != "")
+      BIND (IF (isLiteral(?value), STR(DATATYPE(?value)), "not a literal") AS ?datatype)
+    }""" ] .
+
+wsh:NumberDatatype a sh:NodeShape ;
+    rdfs:label "Measurement: the expected datatype"@en ;
+    rdfs:comment "The number is right, its datatype is not the expected one: a type derived from the integer (xsd:int, xsd:nonNegativeInteger...), or a decimal of whole value under a property whose range is xsd:integer. xsd:integer is expected."@en ;
+    sh:severity sh:Warning ;
+    sh:targetSubjectsOf wao:caseDiameterMm, wao:caseLengthMm, wao:caseThicknessMm, wao:caseWidthMm, wao:frequencyHz, wao:frequencyVph, wao:jewelCount,
+        wao:lugToLugLengthMm, wao:lugWidthMm, wao:movementCasingDiameterMm, wao:movementFittingLengthMm,
+        wao:movementFittingWidthMm, wao:movementHeightMm, wao:movementOverallDiameterMm, wao:powerReserveHours,
+        wao:scaleBase, wao:scaleHighestValue, wao:waterResistanceM ;
+    sh:sparql [
+        sh:message "{?path} '{?value}': the datatype expected is xsd:integer, not {?datatype}."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?datatype
+    WHERE {
+      $this ?path ?value .
+      FILTER (isNumeric(?value))
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      BIND (DATATYPE(?value) AS ?datatype)
+      FILTER (?datatype NOT IN (xsd:integer, xsd:decimal, xsd:float, xsd:double)
+              || (?datatype = xsd:decimal && !REGEX(STR(?value), "[.][0-9]*[1-9]") && EXISTS { ?path rdfs:range xsd:integer }))
+    }""" ] .
+
+wsh:SingleNumber a sh:NodeShape ;
+    rdfs:label "Measurement: a single value"@en ;
+    rdfs:comment "A subject has a single value of a measurement, and of each of the two numbers of a scale. Values are compared as numbers: 42 and 42.0 are one value. Not on a configuration set, where several values stand for several configurations. A calibre with a qualified derivation is checked by wsh:SingleNumberInherited."@en ;
+    sh:targetSubjectsOf wao:caseDiameterMm, wao:caseLengthMm, wao:caseThicknessMm, wao:caseWidthMm, wao:frequencyHz, wao:frequencyVph, wao:jewelCount,
+        wao:lugToLugLengthMm, wao:lugWidthMm, wao:movementCasingDiameterMm, wao:movementFittingLengthMm,
+        wao:movementFittingWidthMm, wao:movementHeightMm, wao:movementOverallDiameterMm, wao:powerReserveHours,
+        wao:scaleBase, wao:scaleHighestValue, wao:waterResistanceM ;
+    sh:sparql [
+        sh:message "{?path} takes a single value, but {?value} and {?other} are both stated."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        { $this ?path ?value . FILTER (isNumeric(?value) && REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$")) }
+        $this ?path ?other .
+        FILTER (isNumeric(?other) && REGEX(STR(?other), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (?value < ?other)
+      }
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      # A floating-point number, or an ill-formed one, is refused by wsh:Number, and is not compared.
+      FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) && DATATYPE(?other) NOT IN (xsd:float, xsd:double))
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }""" ] .
+
+wsh:SingleNumberInherited a sh:NodeShape ;
+    rdfs:label "Measurement: a single value, inherited values included"@en ;
+    rdfs:comment "The rule of wsh:SingleNumber, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own."@en ;
+    sh:targetSubjectsOf wao:qualifiedDerivation ;
+    sh:sparql [
+        sh:message "{?path} takes a single value, but {?value} and {?other} are both stated, here or on the original calibre."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        {
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier .
+          ?carrier ?path ?value .
+          FILTER (isNumeric(?value) && REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        }
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+        ?otherCarrier ?path ?other .
+        FILTER (isNumeric(?other) && REGEX(STR(?other), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (?value < ?other)
+      }
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      # A floating-point number, or an ill-formed one, is refused by wsh:Number, and is not compared.
+      FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) && DATATYPE(?other) NOT IN (xsd:float, xsd:double))
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # What a calibre above states counts only under a measurement of the calibre.
+      FILTER (?carrier = $this && ?otherCarrier = $this
+              || EXISTS { ?path schema:domainIncludes wao:Calibre ; wao:measurementUnit ?anyUnit })
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this && ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }""" ] .
+
+wsh:Frequency a sh:NodeShape ;
+    rdfs:label "Frequency: the two expressions agree, and vibrations are those of a mechanical oscillator"@en ;
+    rdfs:comment "On one calibre, the vibrations per hour are 7,200 times the frequency in hertz. A calibre whose time base is a quartz resonator or a tuning fork has a frequency in hertz only. A calibre with a qualified derivation is checked by wsh:FrequencyInherited."@en ;
+    sh:targetSubjectsOf wao:frequencyVph ;
+    sh:sparql [
+        sh:message "wao:frequencyVph {?value} does not agree with wao:frequencyHz {?hertz}: 7200 x {?hertz} = {?expected}."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?hertz ?expected
+    WHERE {
+      # The product is calculated only on the numbers that wsh:Number accepts.
+      {
+        $this wao:frequencyVph ?value ; wao:frequencyHz ?hertz .
+        FILTER (isNumeric(?value) && REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (isNumeric(?hertz) && REGEX(STR(?hertz), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) && DATATYPE(?hertz) NOT IN (xsd:float, xsd:double))
+      }
+      BIND (7200 * ?hertz AS ?expected)
+      FILTER (?value != ?expected)
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }""" ] , [
+        sh:message "wao:frequencyVph {?value}: vibrations per hour on a calibre whose time base, {?timeBase}, is not a mechanical oscillator."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?timeBase
+    WHERE {
+      $this wao:frequencyVph ?value ; wao:timeBase ?timeBase .
+      FILTER (isNumeric(?value))
+      FILTER EXISTS { ?timeBase (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind . FILTER (?kind IN (wav:quartz-resonator, wav:tuning-fork)) }
+      FILTER NOT EXISTS { $this wao:timeBase/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:mechanical-oscillator }
+      # On a configuration set the two values may be those of two configurations.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }""" ] .
+
+wsh:FrequencyInherited a sh:NodeShape ;
+    rdfs:label "Frequency: the rules of wsh:Frequency, inherited values included"@en ;
+    rdfs:comment "The rules of wsh:Frequency, on a calibre with a qualified derivation: the frequencies and the time base that a version or an execution takes from its original calibre count with its own."@en ;
+    sh:targetSubjectsOf wao:qualifiedDerivation ;
+    sh:sparql [
+        sh:message "wao:frequencyVph {?value} does not agree with wao:frequencyHz {?hertz}, stated here or on the original calibre: 7200 x {?hertz} = {?expected}."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?hertz ?expected
+    WHERE {
+      # The product is calculated only on the numbers that wsh:Number accepts.
+      {
+        {
+          { $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier . ?carrier wao:frequencyVph ?value }
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+          ?otherCarrier wao:frequencyHz ?hertz .
+          FILTER (isNumeric(?value) && REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+          FILTER (isNumeric(?hertz) && REGEX(STR(?hertz), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+          FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) && DATATYPE(?hertz) NOT IN (xsd:float, xsd:double))
+        }
+        BIND (7200 * ?hertz AS ?expected)
+        FILTER (?value != ?expected)
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this && ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }""" ] , [
+        sh:message "wao:frequencyVph {?value}: vibrations per hour on a calibre whose time base, {?timeBase}, is not a mechanical oscillator; one or the other may be stated on the original calibre."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?timeBase
+    WHERE {
+      {
+        { $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier . ?carrier wao:frequencyVph ?value . FILTER (isNumeric(?value)) }
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+        ?otherCarrier wao:timeBase ?timeBase .
+        FILTER EXISTS { ?timeBase (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind . FILTER (?kind IN (wav:quartz-resonator, wav:tuning-fork)) }
+      }
+      # On a configuration set the two values may be those of two configurations.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this && ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?thirdCarrier .
+        FILTER EXISTS { ?thirdCarrier wao:timeBase/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:mechanical-oscillator }
+        # Any calibre above that is counted here is one $this inherits from.
+        FILTER NOT EXISTS {
+          $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+          FILTER (?above != $this && ?above IN (?thirdCarrier))
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+          FILTER NOT EXISTS {
+            ?from wao:qualifiedDerivation ?link .
+            ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+            FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link1 .
+            ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+            FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link2 .
+            ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+            FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+            FILTER EXISTS {
+              ?middle wao:qualifiedDerivation ?link3 .
+              ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+              FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+            }
+          }
+        }
+      }
+    }""" ] .
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# Classes and derivations
+# ---------------------------------------------------------------------------------------------------------------------
+
+wsh:ExpectedClass a sh:NodeShape ;
+    rdfs:label "A property on a subject of an expected class"@en ;
+    rdfs:comment "A subject typed by a class of WAO, or by a declared subclass of one, carries the properties of WAO that are expected on that class: schema:domainIncludes, or rdfs:domain, says on which. A property of an extension vocabulary is checked when it is declared expected on a class of WAO. A subject with no such type is not checked."@en ;
+    sh:severity sh:Warning ;
+    sh:targetClass wao:Calibre, wao:CalibreDerivation, wao:ComponentDesign, wao:DatedFitment, wao:FittedPart,
+        wao:IndividualWatch, wao:WatchConfiguration, wao:WatchConfigurationSet ;
+    sh:sparql [
+        sh:message "{?path} is not expected on a subject of this class: its schema:domainIncludes, or rdfs:domain, names others."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path
+    WHERE {
+      $this ?path ?anyValue .
+      ?path schema:domainIncludes|rdfs:domain ?expected .
+      FILTER (STRSTARTS(STR(?expected), STR(wao:)))
+      FILTER NOT EXISTS {
+        $this rdf:type/rdfs:subClassOf* ?class .
+        ?path schema:domainIncludes|rdfs:domain ?class .
+      }
+    }""" ] .
+
+wsh:SingleCalibre a sh:NodeShape ;
+    rdfs:label "One calibre on every watch"@en ;
+    rdfs:comment "On a watch configuration, 'powered by' holds for every watch, and on an individual watch it states the calibre of that watch: two calibres say that one watch carries both. That is possible for a watch with two different movements, and otherwise a sign that each calibre powers some of the watches only, which a dated fitment or a configuration set states. A calibre and one of its versions or executions are not two calibres, whatever the number of links between them, provided that each is that of a version or an execution. Nothing is then reported, although the version is said to be on every watch. Not on a configuration set; a subject whose class is not attached to a class of WAO is read as a configuration."@en ;
+    sh:severity sh:Warning ;
+    sh:targetSubjectsOf wao:poweredBy ;
+    sh:sparql [
+        sh:message "wao:poweredBy: {?value} and {?other} are both stated, which says, except on a configuration set, that one watch carries both."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this (wao:poweredBy AS ?path) ?value ?other
+    WHERE {
+      $this wao:poweredBy ?value, ?other .
+      # Each pair once; a blank node has no text to be ordered by.
+      FILTER (!sameTerm(?value, ?other) && (isBlank(?value) || isBlank(?other) || STR(?value) < STR(?other)))
+      # On a configuration set several calibres are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # Neither is a version or an execution of the other.
+      FILTER NOT EXISTS {
+        ?state wao:qualifiedDerivation ?link .
+        ?link wao:derivationSource ?source ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+        FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        FILTER (?state = ?value && ?source = ?other || ?state = ?other && ?source = ?value)
+      }
+      FILTER NOT EXISTS {
+        ?state wao:qualifiedDerivation ?link1 .
+        ?link1 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+        ?middle wao:qualifiedDerivation ?link2 .
+        ?link2 wao:derivationSource ?source ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+        FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution) && ?type2 IN (wav:calibre-version, wav:calibre-execution))
+        FILTER (?state = ?value && ?source = ?other || ?state = ?other && ?source = ?value)
+      }
+      # Through three links or more, when every link of every chain between the two is that of a version or an execution.
+      FILTER NOT EXISTS {
+        ?value (wao:qualifiedDerivation/wao:derivationSource)+ ?other .
+        FILTER NOT EXISTS {
+          ?value (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation ?step .
+          ?step wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?other .
+          FILTER NOT EXISTS {
+            ?step wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind .
+            FILTER (?kind IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+      FILTER NOT EXISTS {
+        ?other (wao:qualifiedDerivation/wao:derivationSource)+ ?value .
+        FILTER NOT EXISTS {
+          ?other (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation ?step .
+          ?step wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?value .
+          FILTER NOT EXISTS {
+            ?step wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind .
+            FILTER (?kind IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }""" ] .
+
+wsh:DerivationLoop a sh:NodeShape ;
+    rdfs:label "A calibre does not derive from itself"@en ;
+    rdfs:comment "Followed upwards, the derivations of a calibre, of whatever type, never lead back to it. In a loop of versions and executions a calibre would inherit from itself; in any loop its lineage has no root."@en ;
+    sh:targetSubjectsOf wao:derivedFrom, wao:qualifiedDerivation ;
+    sh:sparql [
+        sh:message "The calibre derives from itself: its derivation from {?value} leads back to it."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?value
+    WHERE {
+      $this (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?value .
+      ?value (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* $this .
+    }""" ] .
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# The period of a dated fitment
+# ---------------------------------------------------------------------------------------------------------------------
+
+wsh:PeriodDate a sh:NodeShape ;
+    rdfs:label "Period of a dated fitment: a year, a month or a day"@en ;
+    rdfs:comment "The start and the end of a dated fitment, and the dates that limit them, have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year."@en ;
+    sh:targetClass wao:DatedFitment ;
+    sh:targetObjectsOf wao:hasDatedFitment ;
+    sh:sparql [
+        sh:message "{?path} '{?value}': a year, a month or a day is expected, in the form 1990, 1990-06 or 1990-06-15."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (!isLiteral(?value) || STRLEN(STR(?value)) NOT IN (4, 7, 10) || !REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+    }""" ] .
+
+wsh:PeriodDatatype a sh:NodeShape ;
+    rdfs:label "Period of a dated fitment: the expected datatype"@en ;
+    rdfs:comment "The date has the right form, but it is not a plain text (xsd:string): it is a number, a text with a language, or has a datatype such as xsd:gYear or xsd:date. For most engines it is then not equal to the same date written as a text."@en ;
+    sh:severity sh:Warning ;
+    sh:targetClass wao:DatedFitment ;
+    sh:targetObjectsOf wao:hasDatedFitment ;
+    sh:sparql [
+        sh:message "{?path} '{?value}': the datatype expected is xsd:string, not {?datatype}."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?datatype
+    WHERE {
+      $this ?path ?value .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (isLiteral(?value) && STRLEN(STR(?value)) IN (4, 7, 10) && REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (DATATYPE(?value) AS ?datatype)
+      FILTER (?datatype != xsd:string)
+    }""" ] .
+
+wsh:Period a sh:NodeShape ;
+    rdfs:label "Period of a dated fitment: one start, one end, in order"@en ;
+    rdfs:comment "A dated fitment has a single start and a single end, a single value of each date that limits them, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound."@en ;
+    sh:targetClass wao:DatedFitment ;
+    sh:targetObjectsOf wao:hasDatedFitment ;
+    sh:sparql [
+        sh:message "{?path} takes a single value, but '{?value}' and '{?other}' are both stated."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      $this ?path ?value ; ?path ?other .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (STR(?value) < STR(?other))
+    }""" ] ;
+    sh:sparql [
+        sh:message "The start of the period, {?value}, is after its end, {?end}."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this (schema:startDate AS ?path) ?value ?end
+    WHERE {
+      $this schema:startDate ?value ; schema:endDate ?end .
+      FILTER (REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$") && REGEX(STR(?end), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (IF (STRLEN(STR(?value)) < STRLEN(STR(?end)), STRLEN(STR(?value)), STRLEN(STR(?end))) AS ?length)
+      FILTER (SUBSTR(STR(?value), 1, ?length) > SUBSTR(STR(?end), 1, ?length))
+    }""" ] .
+
+wsh:PeriodLimits a sh:NodeShape ;
+    rdfs:label "Period of a dated fitment: the limits of its bounds agree"@en ;
+    rdfs:comment "No date that the start or the end cannot precede is after a date that it cannot follow: a start not before 1967 contradicts a start not after 1965, a start in 1965, an end in 1965 and an end not after 1965. Two dates are compared as in wsh:Period, which compares the start with the end. A start or an end stated beside a limit that it respects is not reported."@en ;
+    sh:targetClass wao:DatedFitment ;
+    sh:targetObjectsOf wao:hasDatedFitment ;
+    sh:sparql [
+        sh:message "{?path} '{?value}' and {?otherPath} '{?other}' contradict each other: the first date is after the second."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value ?otherPath ?other
+    WHERE {
+      $this ?path ?value ; ?otherPath ?other .
+      FILTER ((?path = wao:startNotBefore && ?otherPath IN (schema:startDate, wao:startNotAfter, schema:endDate, wao:endNotAfter))
+           || (?path = schema:startDate && ?otherPath IN (wao:startNotAfter, wao:endNotAfter))
+           || (?path = wao:endNotBefore && ?otherPath IN (schema:endDate, wao:endNotAfter))
+           || (?path = schema:endDate && ?otherPath = wao:endNotAfter))
+      FILTER (REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$") && REGEX(STR(?other), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (IF (STRLEN(STR(?value)) < STRLEN(STR(?other)), STRLEN(STR(?value)), STRLEN(STR(?other))) AS ?length)
+      FILTER (SUBSTR(STR(?value), 1, ?length) > SUBSTR(STR(?other), 1, ?length))
+    }""" ] .
+
+wsh:PeriodNamespace a sh:NodeShape ;
+    rdfs:label "Period of a dated fitment: the address of schema.org"@en ;
+    rdfs:comment "The date is given under http://schema.org/, not https://schema.org/: it is another property, and no other shape reads it."@en ;
+    sh:severity sh:Warning ;
+    sh:targetClass wao:DatedFitment ;
+    sh:targetObjectsOf wao:hasDatedFitment ;
+    sh:sparql [
+        sh:message "{?path}: the property expected begins with https://schema.org/."@en ;
+        sh:prefixes <https://w3id.org/wao/shapes> ;
+        sh:select """
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      FILTER (?path IN (<http://schema.org/startDate>, <http://schema.org/endDate>))
+    }""" ] .

@@ -10,13 +10,6 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
@@ -50,6 +43,13 @@
     <skos:scopeNote xml:lang="fr">Le fabricant vend plusieurs types d'amortisseur sous des noms distincts (Elastor, Ultraflex et Trior figurent à son catalogue) : ce sont des produits différents, non des synonymes de KIF. Tous sont des amortisseurs KIF au sens de ce concept.</skos:scopeNote>
     <wao:tradeName>KIF</wao:tradeName>
     <wao:tradeNameHolder>KIF Parechoc SA</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
     <rdfs:label xml:lang="en">trade name holder</rdfs:label>

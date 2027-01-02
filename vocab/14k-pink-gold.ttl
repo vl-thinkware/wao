@@ -13,23 +13,23 @@ wav:14k-pink-gold a skos:Concept ;
         <https://www.europastar.com/the-watch-files/watch-collectors/1004093669-what-is-your-horological-golden-age.html>,
         <https://www.fratellowatches.com/public-service-announcement-save-the-vintage-gold-watches/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "14K rose gold"@en ;
     skos:broader wav:14k-gold,
         wav:pink-gold ;
     skos:definition "A 14-carat gold alloy (585 parts per thousand) of pink to red colour."@en,
         "Alliage d'or à 14 carats (585 millièmes), d'une couleur qui va du rose au rouge."@fr ;
-    skos:editorialNote "The English label is composed on those of '14-carat gold' and 'Pink gold': the sources read say '14k rose gold'."@en,
-        "Le libellé anglais est composé sur ceux de « 14-carat gold » et de « Pink gold » : les sources lues disent « 14k rose gold »."@fr ;
+    skos:editorialNote "The English label is composed on those of '14-carat gold' and 'Pink gold': the sources read say '14k rose gold'. Open question: is gold of 583 parts per thousand, which is 14 parts in 24, also a 14-carat gold, which would widen this value, given here at 585? Another: is gold from pink to red one colour for the trade, as here, or are pink gold and red gold two, which would narrow this value to the first?"@en,
+        "Le libellé anglais est composé sur ceux de « 14-carat gold » et de « Pink gold » : les sources lues disent « 14k rose gold ». Question ouverte : l'or à 583 millièmes, soit 14 parts sur 24, est-il aussi un or 14 carats, ce qui élargirait cette valeur, donnée ici à 585 ? Autre question : l'or qui va du rose au rouge est-il une seule couleur pour le métier, comme ici, ou l'or rose et l'or rouge en sont-ils deux, ce qui restreindrait cette valeur à la première ?"@fr ;
     skos:inScheme wav:materials ;
     skos:prefLabel "14-carat pink gold"@en,
         "Or rose 14 carats"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:14k-gold skos:prefLabel "14-carat gold"@en,
         "Or 14 carats"@fr .

@@ -11,20 +11,24 @@
   },
   "@graph": [
     {
-      "@id": "wav:dial-profiles",
-      "skos:hasTopConcept": {
-        "@id": "wav:flat-dial"
-      },
-      "skos:prefLabel": [
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
         {
           "@language": "en",
-          "@value": "Dial profiles"
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "Profils de cadran"
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
-      ]
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:flat-dial",
@@ -46,6 +50,16 @@
           "@value": "Cadran dont la face visible tient dans un seul plan, d'un bord à l'autre, sans gradin ni bombé."
         }
       ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Open question: does the name also cover a dial that is flat at the centre but slopes down at the edge, as the press uses it of the Omega Speedmaster dial before 2021, which would widen this value?"
+        },
+        {
+          "@language": "fr",
+          "@value": "Question ouverte : le nom couvre-t-il aussi un cadran plat au centre mais dont le bord s'abaisse, comme la presse l'emploie pour le cadran de l'Omega Speedmaster d'avant 2021, ce qui élargirait cette valeur ?"
+        }
+      ],
       "skos:inScheme": {
         "@id": "wav:dial-profiles"
       },
@@ -62,27 +76,23 @@
       "skos:topConceptOf": {
         "@id": "wav:dial-profiles"
       },
-      "vs:term_status": "testing"
+      "vs:term_status": "unstable"
     },
     {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
+      "@id": "wav:dial-profiles",
+      "skos:hasTopConcept": {
+        "@id": "wav:flat-dial"
+      },
+      "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "Dial profiles"
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "Profils de cadran"
         }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
+      ]
     }
   ]
 }

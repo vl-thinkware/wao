@@ -1,0 +1,142 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:plastics",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plastics"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières plastiques"
+        }
+      ]
+    },
+    {
+      "@id": "wav:polycarbonate",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 2668",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2668&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2668&lang=fr"
+        },
+        {
+          "@id": "https://quillandpad.com/2017/10/08/focus-technology-plastics-watches-likely-see/"
+        },
+        {
+          "@id": "https://wornandwound.com/introducing-the-praesidus-montar-ranger-ana-digi-and-gmt/"
+        },
+        {
+          "@id": "https://wornandwound.com/review/hands-on-the-d1-milano-polycarbon-sketch/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A thermoplastic made from bisphenol A, which withstands impacts well and is easily coloured, transparent when it is not; watch cases, bracelets, dials and buckles are made of it, and some transparent casebacks."
+        },
+        {
+          "@language": "fr",
+          "@value": "Matière thermoplastique obtenue à partir du bisphénol A, qui résiste bien aux chocs et se colore facilement, transparente quand elle n'est pas colorée ; on en fait des boîtes de montre, des bracelets, des cadrans et des boucles, et quelques fonds transparents."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "D1 Milano Polycarbon Sketch: case and bracelet of polycarbonate with a soft-touch coating (Worn & Wound)."
+        },
+        {
+          "@language": "fr",
+          "@value": "D1 Milano Polycarbon Sketch : boîte et bracelet en polycarbonate à revêtement doux au toucher (Worn & Wound)."
+        }
+      ],
+      "skos:hiddenLabel": [
+        {
+          "@language": "en",
+          "@value": "PC"
+        },
+        {
+          "@language": "fr",
+          "@value": "PC"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polycarbonate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polycarbonate"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Polycarbonate reinforced with fibres is not covered: with glass fibres it is 'Glass-fibre-reinforced plastic', with carbon fibres 'Carbon composite'. According to Quill & Pad, watch crystals have also been made of polycarbonate."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le polycarbonate renforcé de fibres n'est pas visé : avec des fibres de verre, c'est « Plastique renforcé de fibres de verre », avec des fibres de carbone, « Composite de carbone ». Selon Quill & Pad, on a fait aussi des glaces de montre en polycarbonate."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    }
+  ]
+}

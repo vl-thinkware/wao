@@ -16,6 +16,8 @@ wao:tradeNameHolder rdfs:label "trade name holder"@en,
 wav:magic-lever a skos:Concept ;
     dcterms:source <https://museum.seiko.co.jp/en/knowledge/trivia04/>,
         <https://museum.seiko.co.jp/en/seiko_history/milestone/milestone_05/>,
+        <https://revolutionwatch.com/a-guide-to-the-automatic-winding-system>,
+        <https://revolutionwatch.com/inside-the-h-moser-cie-manufacture-in-schaffhausen/>,
         <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html>,
         <https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9r20th/chapter7/index> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
@@ -34,11 +36,11 @@ wav:magic-lever a skos:Concept ;
     wao:tradeName "Magic Lever" ;
     wao:tradeNameHolder "Seiko" .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:pawl-winding skos:prefLabel "Pawl winding"@en,
         "Remontage à cliquets"@fr .

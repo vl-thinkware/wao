@@ -25,22 +25,6 @@
       ]
     },
     {
-      "@id": "wao:intervention",
-      "rdfs:label": [
-        {
-          "@language": "en",
-          "@value": "intervention status"
-        },
-        {
-          "@language": "fr",
-          "@value": "intervention subie"
-        }
-      ],
-      "wao:exclusiveValues": {
-        "@id": "wav:exclusive-interventions"
-      }
-    },
-    {
       "@id": "wav:exclusive-interventions",
       "@type": "skos:Collection",
       "rdfs:isDefinedBy": {
@@ -67,7 +51,27 @@
           "@value": "« Non retravaillé », « Intervention non déterminée » ou « Refait, restauré ou modifié » : chacun exclut les autres"
         }
       ],
-      "vs:term_status": "testing"
+      "vs:term_status": "unstable"
+    },
+    {
+      "@id": "https://w3id.org/wao/individual",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/individual"
+      },
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:reworked",
@@ -96,24 +100,20 @@
       ]
     },
     {
-      "@id": "https://w3id.org/wao/individual",
-      "dc:rights": [
+      "@id": "wao:intervention",
+      "rdfs:label": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "intervention status"
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "intervention subie"
         }
       ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/individual"
-      },
-      "owl:versionInfo": "0.3.0"
+      "wao:exclusiveValues": {
+        "@id": "wav:exclusive-interventions"
+      }
     },
     {
       "@id": "wav:untouched",

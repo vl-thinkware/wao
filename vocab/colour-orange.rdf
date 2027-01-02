@@ -8,32 +8,40 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-orange">
+    <dcterms:source rdf:resource="https://monochrome-watches.com/buying-guide-some-of-the-coolest-orange-dive-watches-in-2022/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/historical-perspective-the-doxa-sub-300-the-dive-watch-personified/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/history-heuer-and-tag-heuer-carrera-chronograph-evergreen-in-depth/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/2018-speedmaster-limited-edition-42mm-ultraman/"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/history-of-doxa-dive-watches/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/speedmaster-ultraman/"/>
+    <dcterms:source rdf:resource="https://www.omegawatches.com/en-us/speedmaster-iconic-since-1957/watch/1968-ultraman"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">Colour between red and yellow, common on chronograph hands and on dive watches.</skos:definition>
+    <skos:definition xml:lang="fr">Couleur entre le rouge et le jaune, fréquente sur les aiguilles de chronographe et sur les montres de plongée.</skos:definition>
+    <skos:example xml:lang="en">Orange chronograph hand of some Omega Speedmaster 145.012-67 of 1968, nicknamed 'Ultraman' (Fratello, Revolution).</skos:example>
+    <skos:example xml:lang="en">Orange dial of the Doxa Sub 300 (1967), which the maker chose as the most legible under water, after trying several colours in Lake Neuchâtel (Monochrome).</skos:example>
+    <skos:example xml:lang="fr">Aiguille de chronographe orange de certaines Omega Speedmaster 145.012-67 de 1968, surnommées « Ultraman » (Fratello, Revolution).</skos:example>
+    <skos:example xml:lang="fr">Cadran orange de la Doxa Sub 300 (1967), que le fabricant a choisi comme le plus lisible sous l'eau, après avoir essayé plusieurs couleurs dans le lac de Neuchâtel (Monochrome).</skos:example>
+    <skos:historyNote xml:lang="en">According to Monochrome, orange was first chosen for dive watches for its visibility under water, a quality that the same guide disputes: it is one of the first colours to disappear there.</skos:historyNote>
+    <skos:historyNote xml:lang="fr">Selon Monochrome, l'orange a d'abord été choisi pour les montres de plongée en raison de sa visibilité sous l'eau, qualité que le même guide conteste : c'est l'une des premières couleurs à y disparaître.</skos:historyNote>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
+    <skos:prefLabel xml:lang="en">Orange</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Orange</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/colours">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/colour-orange"/>
     <skos:prefLabel xml:lang="en">Colours</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Couleurs</skos:prefLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-orange">
-    <dcterms:source rdf:resource="https://monochrome-watches.com/history-heuer-and-tag-heuer-carrera-chronograph-evergreen-in-depth/"/>
-    <dcterms:source rdf:resource="https://timeandtidewatches.com/history-of-doxa-dive-watches/"/>
-    <dcterms:source rdf:resource="https://www.omegawatches.com/en-us/speedmaster-iconic-since-1957/watch/1968-ultraman"/>
-    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
-    <skos:definition xml:lang="en">Colour between red and yellow, common on chronograph hands and dive watches for legibility.</skos:definition>
-    <skos:definition xml:lang="fr">Couleur entre le rouge et le jaune, fréquente sur les aiguilles de chronographe et les montres de plongée pour la lisibilité.</skos:definition>
-    <skos:example xml:lang="en">Orange dial of the Doxa Sub 300 (1967), chosen for its legibility under water.</skos:example>
-    <skos:example xml:lang="fr">Cadran orange de la Doxa Sub 300 (1967), choisi pour sa lisibilité sous l'eau.</skos:example>
-    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
-    <skos:prefLabel xml:lang="en">Orange</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Orange</skos:prefLabel>
-    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/colours"/>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

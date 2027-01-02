@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/chrome-plated">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2617</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 660</dcterms:bibliographicCitation>
@@ -34,6 +27,13 @@
     <skos:prefLabel xml:lang="fr">Métal chromé</skos:prefLabel>
     <skos:scopeNote xml:lang="en">'Chromed steel' is not kept as a label: the sources describe chromium deposited on brass, and stainless steel already contains chromium.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">« Acier chromé » n'est pas retenu comme libellé : les sources décrivent du chrome déposé sur du laiton, et l'acier inoxydable contient déjà du chrome.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
     <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>

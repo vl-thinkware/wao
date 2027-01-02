@@ -52,6 +52,9 @@
       ],
       "dcterms:source": [
         {
+          "@id": "https://archive.horlogerie-suisse.com/Complications/Rolex/3135.html"
+        },
+        {
           "@id": "https://archive.org/details/watchclockmaker01britgoog"
         },
         {
@@ -74,6 +77,9 @@
         },
         {
           "@id": "https://monochrome-watches.com/rolex-datejust-complete-history/"
+        },
+        {
+          "@id": "https://monochrome-watches.com/the-rolex-regulator-or-how-the-crown-makes-its-watches-superlative-chronometers"
         },
         {
           "@id": "https://static.patek.com/pdf/pressreleases/en/2011_PatekPhilippe_Ref_Oscillomax.pdf"
@@ -103,6 +109,16 @@
         {
           "@language": "fr",
           "@value": "Balancier sur la serge duquel des masselottes se tournent sur place pour régler la marche, ce qui dispense de raquette (réglage sans raquette) : en tournant, elles changent le moment d'inertie, dont la marche dépend."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Open question: does the trade count as adjustable masses only the nuts and screws turned to regulate the rate in place of an index, as here, or also the mean-time screws of a watch that has an index, which would widen this value?"
+        },
+        {
+          "@language": "fr",
+          "@value": "Question ouverte : le métier compte-t-il comme masselottes les seuls écrous et vis que l'on tourne pour régler la marche à la place d'une raquette, comme ici, ou aussi les vis de réglage d'une montre qui a une raquette, ce qui élargirait cette valeur ?"
         }
       ],
       "skos:example": [
@@ -144,27 +160,27 @@
       "skos:topConceptOf": {
         "@id": "wav:balance-types"
       },
-      "vs:term_status": "testing"
+      "vs:term_status": "unstable"
     },
     {
       "@id": "https://w3id.org/wao/core",
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

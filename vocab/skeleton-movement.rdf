@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/skeleton-movement">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3148</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 66</dcterms:bibliographicCitation>
@@ -49,6 +42,13 @@
     <skos:related rdf:resource="https://w3id.org/wao/vocab/openworked-dial"/>
     <skos:scopeNote xml:lang="en">The value says what the movement is, not how it came to be so: a movement skeletonised after the fact, by its maker or by someone else, and a movement designed as a skeleton are both skeleton movements, whether they are cut by hand or by machine. It goes with any construction of the frame, and says nothing about the decoration of the metal that is left, often engraved or bevelled. A movement in which only the main plate, only the bridges or another single part of the frame is cut away, or whose main plate and bridges are opened at one place only, is openworked, even when it is sold as a skeleton. The Berner dictionary also calls skeleton a watch whose plate and bridges are made of a transparent material; here the transparent material is that of these parts, and does not by itself make a skeleton movement. Nor does a skeleton dial.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">La valeur dit ce qu'est le mouvement, non comment il l'est devenu : un mouvement squeletté après coup, par son fabricant ou par un autre, et un mouvement conçu comme un squelette sont l'un et l'autre des mouvements squelettes, découpés à la main ou à la machine. Elle va avec toute construction du bâti, et ne dit rien du décor du métal qui reste, souvent gravé ou anglé. Un mouvement dont seule la platine, seuls les ponts ou une seule autre pièce du bâti sont ajourés, ou dont la platine et les ponts ne sont ouverts qu'à un endroit, est un mouvement ajouré, même quand il est vendu comme squelette. Le Berner appelle aussi squelette une montre dont la platine et les ponts sont faits en matière transparente ; ici, la matière transparente est celle de ces pièces, et ne fait pas à elle seule un mouvement squelette. Un cadran squelette non plus.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/openworked-dial">
     <skos:prefLabel xml:lang="en">Skeleton dial</skos:prefLabel>

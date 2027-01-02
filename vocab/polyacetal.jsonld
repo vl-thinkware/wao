@@ -1,0 +1,213 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:plastics",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Plastics"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matières plastiques"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:polyacetal",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2666",
+        "Casio Computer Co Ltd, brevet US 4711584 A, « Movement of electronic watch of analog display type », 8 décembre 1987",
+        "Casio Computer Co Ltd, brevet US 4785434 A, « Slip structure of a timepiece », 15 novembre 1988",
+        "Swatch Group Research and Development SA, brevet US 12529997 B2, « Functional mechanical part », 20 janvier 2026"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2666&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2666&lang=fr"
+        },
+        {
+          "@id": "https://monochrome-watches.com/valjoux-7750-chronograph-history-50-years-technical-explanation-evolution-clones-in-depth-review/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US12529997B2/en"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US4711584A/en"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US4785434A/en"
+        },
+        {
+          "@id": "https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/"
+        },
+        {
+          "@id": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8992244/acetal"
+        },
+        {
+          "@id": "https://wornandwound.com/chronography-4-lemania-5100/"
+        },
+        {
+          "@id": "https://www.inrs.fr/dam/plastiques/PolymerePlastiques/PLASTIQUES_polymere_18-8.pdf"
+        },
+        {
+          "@id": "https://www.protolabs.com/fr-fr/matieres/plastique-pom/"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "POM"
+        },
+        {
+          "@language": "en",
+          "@value": "acetal"
+        },
+        {
+          "@language": "en",
+          "@value": "polyoxymethylene"
+        },
+        {
+          "@language": "fr",
+          "@value": "POM"
+        },
+        {
+          "@language": "fr",
+          "@value": "acétal"
+        },
+        {
+          "@language": "fr",
+          "@value": "polyoxyméthylène"
+        }
+      ],
+      "skos:broader": [
+        {
+          "@id": "wav:movement-materials"
+        },
+        {
+          "@id": "wav:plastics"
+        }
+      ],
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A thermoplastic made from formaldehyde, opaque and largely crystalline, which slides with little friction and resists wear; toothed wheels and other small parts of movements are moulded from it."
+        },
+        {
+          "@language": "fr",
+          "@value": "Matière thermoplastique obtenue à partir du formaldéhyde, opaque et en grande partie cristalline, qui glisse avec peu de frottement et résiste à l'usure ; on en moule des roues dentées et d'autres petites pièces de mouvement."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Lemania 5100: day and date wheel, cams and clutch wheel of the chronograph, of Delrin (Worn & Wound). Early Valjoux 7750: some parts of Delrin (Monochrome). Swatch Sistem51: moulded parts of the movement, according to a patent of the Swatch Group."
+        },
+        {
+          "@language": "fr",
+          "@value": "Lemania 5100 : roue des jours et des quantièmes, cames et roue d'embrayage du chronographe, en Delrin (Worn & Wound). Premiers Valjoux 7750 : certaines pièces en Delrin (Monochrome). Swatch Sistem51 : pièces moulées du mouvement, selon un brevet du Swatch Group."
+        }
+      ],
+      "skos:hiddenLabel": [
+        {
+          "@language": "en",
+          "@value": "Delrin"
+        },
+        {
+          "@language": "fr",
+          "@value": "Delrin"
+        },
+        {
+          "@language": "fr",
+          "@value": "polyoxométhylène"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polyacetal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polyacétal"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "'Delrin' is a trade name of one of its two forms, the homopolymer; the other is a copolymer. Polyacetal reinforced with fibres is not covered: with glass fibres it is 'Glass-fibre-reinforced plastic', with carbon fibres 'Carbon composite', with others a composite with nothing more specified."
+        },
+        {
+          "@language": "fr",
+          "@value": "« Delrin » est un nom commercial de l'une de ses deux formes, l'homopolymère ; l'autre est un copolymère. Le polyacétal renforcé de fibres n'est pas visé : avec des fibres de verre, c'est « Plastique renforcé de fibres de verre », avec des fibres de carbone, « Composite de carbone », avec d'autres, un composite sans autre précision."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    },
+    {
+      "@id": "wav:movement-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Movement alloys and materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliages et matériaux du mouvement"
+        }
+      ]
+    }
+  ]
+}

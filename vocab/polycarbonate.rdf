@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/polycarbonate">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2668</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2668&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2668&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2017/10/08/focus-technology-plastics-watches-likely-see/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/introducing-the-praesidus-montar-ranger-ana-digi-and-gmt/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/review/hands-on-the-d1-milano-polycarbon-sketch/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/plastics"/>
+    <skos:definition xml:lang="en">A thermoplastic made from bisphenol A, which withstands impacts well and is easily coloured, transparent when it is not; watch cases, bracelets, dials and buckles are made of it, and some transparent casebacks.</skos:definition>
+    <skos:definition xml:lang="fr">Matière thermoplastique obtenue à partir du bisphénol A, qui résiste bien aux chocs et se colore facilement, transparente quand elle n'est pas colorée ; on en fait des boîtes de montre, des bracelets, des cadrans et des boucles, et quelques fonds transparents.</skos:definition>
+    <skos:example xml:lang="en">D1 Milano Polycarbon Sketch: case and bracelet of polycarbonate with a soft-touch coating (Worn &amp; Wound).</skos:example>
+    <skos:example xml:lang="fr">D1 Milano Polycarbon Sketch : boîte et bracelet en polycarbonate à revêtement doux au toucher (Worn &amp; Wound).</skos:example>
+    <skos:hiddenLabel xml:lang="en">PC</skos:hiddenLabel>
+    <skos:hiddenLabel xml:lang="fr">PC</skos:hiddenLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Polycarbonate</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Polycarbonate</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Polycarbonate reinforced with fibres is not covered: with glass fibres it is 'Glass-fibre-reinforced plastic', with carbon fibres 'Carbon composite'. According to Quill &amp; Pad, watch crystals have also been made of polycarbonate.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le polycarbonate renforcé de fibres n'est pas visé : avec des fibres de verre, c'est « Plastique renforcé de fibres de verre », avec des fibres de carbone, « Composite de carbone ». Selon Quill &amp; Pad, on a fait aussi des glaces de montre en polycarbonate.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/plastics">
+    <skos:prefLabel xml:lang="en">Plastics</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matières plastiques</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

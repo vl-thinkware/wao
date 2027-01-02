@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/fineness-mark">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2638</dcterms:bibliographicCitation>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2638&amp;lang=en"/>
@@ -38,6 +31,13 @@
     <skos:scopeNote xml:lang="en">The value says that the fineness is marked, not the figure; 'case material' gives the fineness when a value has it ('18-carat gold', 'Sterling silver'), and the figure of another fineness, platinum of 950 thousandths for instance, has no property in this version. It does not say who applied the mark: in Switzerland it is already on the case when the case is submitted for hallmarking (Federal Office for Customs and Border Security); in the United Kingdom it is one of the marks of the hallmark (GOV.UK). A symbol without a figure, such as the traditional fineness symbol of the British assay offices, is not a fineness mark but belongs to the official hallmark. The common control mark that surrounds the figure with a pair of scales is both.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">La valeur dit que le titre est marqué, non le chiffre ; « matériau de boîte » donne le titre quand une valeur le porte (« Or 18 carats », « Argent sterling »), et le chiffre d'un autre titre, le platine à 950 millièmes par exemple, n'a pas de propriété dans cette version. Elle ne dit pas qui a apposé la marque : en Suisse, elle est déjà sur la boîte quand celle-ci est présentée au poinçonnement (Office fédéral de la douane et de la sécurité des frontières) ; au Royaume-Uni, elle est l'une des marques du « hallmark » (GOV.UK). Un symbole sans chiffre, comme le symbole de titre traditionnel des bureaux britanniques, n'est pas une indication de titre : il relève du poinçon officiel. Le poinçon commun qui entoure le chiffre d'une balance est les deux à la fois.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-markings">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/fineness-mark"/>

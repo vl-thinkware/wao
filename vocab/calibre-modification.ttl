@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:calibre-evolution skos:prefLabel "In-house evolution"@en,
         "Évolution maison"@fr ;
@@ -23,15 +23,18 @@ wav:calibre-modification a skos:Concept ;
         <https://dictionary.fhs.swiss/xhr/definition.php?id=2232&lang=fr>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=524&lang=fr>,
         <https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/>,
+        <https://monochrome-watches.com/omega-co-axial-escapement-technical-perspective>,
         <https://monochrome-watches.com/tudor-breitling-alliance-movements-exchange-opinion/>,
         <https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/>,
         <https://wornandwound.com/watchmakers-bench-are-all-chronographs-created-equal-integrated-versus-modular-chronographs/>,
         <https://www.fratellowatches.com/sunday-morning-showdown-tudor-vs-breitling/>,
         <https://www.patek.com/en/collection/movements/240> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "A derivation in which the derived calibre takes the architecture of the source calibre and differs from it in what it does or in its parts, not in its finish alone: an indication or a function is added or removed (a module, a counter, a date, a small seconds), or else parts of the source calibre are changed (the regulating organ, the escapement, the bridges) on behalf of a company other than its maker, which changes them itself or has them changed."@en,
         "Dérivation dans laquelle le calibre dérivé reprend l'architecture du calibre source et en diffère par ce qu'il fait ou par ses organes, et non par sa seule finition : une indication ou une fonction est ajoutée ou retirée (un module, un compteur, un quantième, une petite seconde), ou bien des organes du calibre source sont changés (l'organe réglant, l'échappement, les ponts) pour le compte d'une entreprise autre que son fabricant, laquelle les change elle-même ou les fait changer."@fr ;
+    skos:editorialNote "Open question: is an oscillating weight of the brand's own shape, fitted to a movement supplied to it, a part changed, which would bring that movement under this type, or a mere decoration, which would leave it under 'Supplied movement under the brand's own number'?"@en,
+        "Question ouverte : une masse oscillante d'une forme propre à la marque, montée sur un mouvement qui lui est fourni, est-elle un organe changé, ce qui ferait entrer ce mouvement sous ce type, ou une simple décoration, ce qui le laisserait sous « Mouvement fourni sous numéro de la marque » ?"@fr ;
     skos:example "ETA 2894-2: a 2892 to which a chronograph module is added (Worn & Wound)."@en,
         "FHF 691N with centre seconds, a derivative of the 69N without seconds, by the same maker (Berner dictionary)."@en,
         "Panerai OP I: a simplified variant of the ETA 6497-2, without small seconds, which the brand designates apart from the OP II, which keeps it (Monochrome)."@en,

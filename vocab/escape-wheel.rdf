@@ -9,13 +9,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
@@ -38,6 +31,13 @@
     <skos:prefLabel xml:lang="fr">Roue d'échappement</skos:prefLabel>
     <skos:scopeNote xml:lang="en">In the lever escapement it is also called, in French, the 'roue d'ancre'. In the verge escapement it is the wheel that English calls the 'crown wheel' (Berner dictionary, entry 1248): it is not the crown wheel of the winding mechanism, which carries the label 'Crown wheel' here.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Dans l'échappement à ancre, on l'appelle aussi « roue d'ancre ». Dans l'échappement à verge, c'est la roue de rencontre, que l'anglais appelle « crown wheel » (Berner, entrée 1248) : ce n'est pas la roue de couronne du mécanisme de remontage, qui porte ici le libellé « Crown wheel ».</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement">
     <skos:prefLabel xml:lang="en">Escapement</skos:prefLabel>

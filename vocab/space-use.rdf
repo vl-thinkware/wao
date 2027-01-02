@@ -8,16 +8,11 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/taxonomy"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/space-use">
     <dcterms:source rdf:resource="https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/visiting-nasa-and-axiom-space-in-houston-to-celebrate-the-60th-anniversary-of-the-speedmasters-flight-qualification/"/>
     <dcterms:source rdf:resource="https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster"/>
+    <dcterms:source rdf:resource="https://www.swatchgroup.com/en/services/archive/2025/moonswatch-1965"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
     <vs:term_status>testing</vs:term_status>
@@ -31,6 +26,13 @@
     <skos:scopeNote xml:lang="en">The use rests on qualification, not on having been worn in space: a watch taken along privately by an astronaut does not have this use on that ground alone, and the flight of a watch remains a fact about an individual watch. A qualification holds for the configurations it covers, not for those that came before them under the same name.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">L'usage tient à la qualification, non au fait d'avoir été portée dans l'espace : une montre emportée à titre personnel par un astronaute n'a pas cet usage de ce seul fait, et le vol d'une montre reste un fait sur un exemplaire. Une qualification vaut pour les configurations qu'elle vise, non pour celles qui les ont précédées sous le même nom.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/taxonomy"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-uses">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/space-use"/>

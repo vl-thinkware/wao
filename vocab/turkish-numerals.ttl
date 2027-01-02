@@ -6,17 +6,19 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:turkish-numerals a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 1799",
         "Berner, éd. FH, entrée 2256" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1799&lang=fr>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=2256&lang=fr>,
+        <https://mini-site.louvre.fr/breguet/EN/html/1.2.1.7.html>,
+        <https://revolutionwatch.com/the-watch-dial-numerals/>,
         <https://timeandtidewatches.com/eastern-arabic-numeral-watches-buying-guide/>,
         <https://watchesbysjx.com/2018/01/how-breguet-became-the-ottoman-empires-leading-watchmaker.html> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;

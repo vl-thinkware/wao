@@ -27,11 +27,11 @@ wav:hour-markers skos:prefLabel "Hour markers and numerals"@en,
         "Index et chiffres"@fr ;
     skos:related wav:applique .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:applied-marking skos:prefLabel "Applied"@en,
         "Appliqué"@fr ;
@@ -46,7 +46,8 @@ wav:watch-parts skos:prefLabel "Watch parts"@en,
 wav:applique a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 175" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=175&lang=fr>,
-        <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html> ;
+        <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html>,
+        <https://www.tatlerasia.com/style/watches/every-rolex-dial-is-a-fusion-of-craftsmanship-and-innovation> ;
     iso-thes:broaderPartitive wav:dial ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;

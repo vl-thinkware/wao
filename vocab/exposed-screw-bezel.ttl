@@ -10,11 +10,11 @@ wav:exclusive-bezel-fittings skos:member wav:exposed-screw-bezel ;
     skos:prefLabel "Fitting of a fixed bezel: exposed screws, or screwed onto the middle"@en,
         "Tenue d'une lunette fixe : vis apparentes, ou vissée sur la carrure"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:bezel-screw skos:prefLabel "Bezel screw"@en,
         "Vis de lunette"@fr .
@@ -34,13 +34,15 @@ wav:exposed-screw-bezel a skos:Concept ;
         <https://passion-horlogere.com/t/royal-oak/>,
         <https://timeandtidewatches.com/opinion-we-need-to-talk-about-bezel-screws/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "bezel secured by visible screws"@en,
         "exposed-screw bezel"@en,
         "lunette fixée par vis apparentes"@fr ;
     skos:broader wav:fixed-bezel ;
     skos:definition "Fixed bezel held against the case by screws, or by through-bolts tightened by nuts on the caseback side, whose heads remain visible on its face and are part of the watch's design."@en,
         "Lunette fixe tenue contre la boîte par des vis, ou par des tiges traversantes serrées par des écrous côté fond, dont les têtes restent visibles sur sa face et font partie du dessin de la montre."@fr ;
+    skos:editorialNote "Open question: are there rotating bezels held by screws whose heads are visible, which would widen this value, defined here as a kind of fixed bezel?"@en,
+        "Question ouverte : existe-t-il des lunettes tournantes tenues par des vis dont la tête est visible, ce qui élargirait cette valeur, définie ici comme une sorte de lunette fixe ?"@fr ;
     skos:example "Audemars Piguet Royal Oak (1972), whose eight hexagonal fasteners are tightened from the back; Hublot; Bell & Ross."@en,
         "Audemars Piguet Royal Oak (1972), dont les huit pièces hexagonales sont serrées depuis le fond ; Hublot ; Bell & Ross."@fr ;
     skos:inScheme wav:bezel-types ;

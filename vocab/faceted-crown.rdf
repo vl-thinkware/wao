@@ -9,11 +9,11 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
   <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/faceted-crown">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1468</dcterms:bibliographicCitation>
@@ -22,9 +22,11 @@
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=900&amp;lang=fr"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:definition xml:lang="en">Crown whose rim is cut into flat facets.</skos:definition>
     <skos:definition xml:lang="fr">Couronne dont le pourtour est taillé en facettes planes.</skos:definition>
+    <skos:editorialNote xml:lang="en">Open question: is a faceted crown named for the flats cut round its rim, as here, or for an angular profile, as the figure of the Berner dictionary (entry 900) may suggest, which would change the crowns that this value covers?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Question ouverte : la couronne à facettes tire-t-elle son nom des facettes taillées sur son pourtour, comme ici, ou d'un profil anguleux, comme peut le suggérer la figure du Berner (entrée 900), ce qui changerait les couronnes que couvre cette valeur ?</skos:editorialNote>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/crown-types"/>
     <skos:prefLabel xml:lang="en">Faceted crown</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Couronne à facettes</skos:prefLabel>

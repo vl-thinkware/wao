@@ -10,13 +10,6 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/calendar-mechanism">
     <skos:prefLabel xml:lang="en">Calendar mechanism</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Mécanisme de quantième</skos:prefLabel>
@@ -47,6 +40,13 @@
     <skos:prefLabel xml:lang="fr">Came de quantième perpétuel</skos:prefLabel>
     <skos:scopeNote xml:lang="en">A part peculiar to the perpetual calendar. In the construction that the Berner dictionary lists among the cams commonly found in complicated watches, it has forty-eight divisions, one for each month of the four-year cycle, and turns once in four years. Another construction uses a month cam with twelve steps, which turns once a year, and a satellite cam for the month of February, which advances a quarter of a turn each year.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Pièce propre au quantième perpétuel. Dans la construction que le Berner compte parmi les cames courantes des montres à complication, elle a quarante-huit divisions, une par mois du cycle de quatre ans, et fait un tour en quatre ans. Une autre construction emploie une came des mois de douze échelons, qui fait un tour par an, et une came satellite pour le mois de février, qui avance d'un quart de tour par an.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
     <rdfs:label xml:lang="en">about part</rdfs:label>

@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -257,6 +258,22 @@
       }
     },
     {
+      "@id": "wav:22k-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "22-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 22 carats"
+        }
+      ]
+    },
+    {
       "@id": "wav:ornamental-materials",
       "skos:inScheme": {
         "@id": "wav:materials"
@@ -413,6 +430,22 @@
         {
           "@language": "fr",
           "@value": "Alliages pour ressort-moteur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:polyacetal",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polyacetal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polyacétal"
         }
       ]
     },
@@ -608,6 +641,38 @@
         {
           "@language": "fr",
           "@value": "Or rose 14 carats"
+        }
+      ]
+    },
+    {
+      "@id": "wav:cellulose-acetate",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cellulose acetate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acétate de cellulose"
+        }
+      ]
+    },
+    {
+      "@id": "wav:21k-gold",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "21-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 21 carats"
         }
       ]
     },
@@ -825,6 +890,22 @@
         {
           "@language": "fr",
           "@value": "Glucydur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:polycarbonate",
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polycarbonate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polycarbonate"
         }
       ]
     },
@@ -1081,33 +1162,30 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "Classifies the materials of which the parts of a watch are made, in eight families: metals (including precious metals and plated metals), ceramics and composites, plastics, crystal materials, luminescent materials, movement alloys and materials, ornamental materials, soft materials. The criterion is the nature of the material; a material may belong to two families (brass, a metal and a movement material; acrylic and celluloid, plastics and crystal materials; flexible PVC, a plastic and a soft material; glass-fibre-reinforced plastic and carbon composite, plastics and composites). In the same way, '18-carat yellow gold', which gives the fineness and the colour of a gold, is a kind of '18-carat gold' and a kind of 'Yellow gold'. A material in which a polymer binds reinforcing fibres or beads, of carbon or of glass, or a ceramic powder, belongs to the composites; rubber and the other elastomers, to the soft materials. Kinds known by a trade name (Nivarox, Glucydur, Super-LumiNova) carry that name as an annotation. Six properties take their values from this scheme: 'material', 'case material', 'crystal material', 'balance material', 'balance spring material' and 'luminescent material'. Alternative value for each: only one per part, the most specific; a part made of two materials is described through its components. A plating or coating applied to a part (gilding, rhodium plating, PVD) belongs to the 'Surface treatments' scheme; plated metals (gold-plated, gold-filled), which are case materials, remain here."
+          "@value": "Classifies the materials of which the parts of a watch are made, in eight families: metals (including precious metals and plated metals), ceramics and composites, plastics, crystal materials, luminescent materials, movement alloys and materials, ornamental materials, soft materials. The criterion is the nature of the material; a material may belong to two families (brass, a metal and a movement material; polyacetal, a plastic and a movement material; acrylic, celluloid and cellulose acetate, plastics and crystal materials; flexible PVC, a plastic and a soft material; glass-fibre-reinforced plastic and carbon composite, plastics and composites). In the same way, '18-carat yellow gold', which gives the fineness and the colour of a gold, is a kind of '18-carat gold' and a kind of 'Yellow gold'. A material in which a polymer binds reinforcing fibres or beads, of carbon or of glass, or a ceramic powder, belongs to the composites; rubber and the other elastomers, to the soft materials. Kinds known by a trade name (Nivarox, Glucydur, Super-LumiNova) carry that name as an annotation. Six properties take their values from this scheme: 'material', 'case material', 'crystal material', 'balance material', 'balance spring material' and 'luminescent material'. Alternative value for each: only one per part, the most specific; a part made of two materials is described through its components. A plating or coating applied to a part (gilding, rhodium plating, PVD) belongs to the 'Surface treatments' scheme; plated metals (gold-plated, gold-filled), which are case materials, remain here."
         },
         {
           "@language": "fr",
-          "@value": "Classe les matières dont sont faites les pièces d'une montre, en huit familles : métaux (dont métaux précieux et métaux plaqués), céramiques et composites, matières plastiques, matériaux de glace, matières luminescentes, alliages et matériaux du mouvement, matières d'ornement, matières souples. Le critère est la nature de la matière ; une matière peut relever de deux familles (le laiton, métal et matériau du mouvement ; l'acrylique et le celluloïd, matières plastiques et matériaux de glace ; le PVC souple, matière plastique et matière souple ; le plastique renforcé de fibres de verre et le composite de carbone, matières plastiques et composites). De même, « Or jaune 18 carats », qui donne le titre et la couleur d'un or, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune ». Une matière où un polymère lie des fibres ou des billes de renfort, de carbone ou de verre, ou une poudre de céramique, relève des composites ; le caoutchouc et les autres élastomères, des matières souples. Les sortes connues sous un nom commercial (Nivarox, Glucydur, Super-LumiNova) portent ce nom en annotation. Six propriétés y prennent leurs valeurs : « matériau », « matériau de boîte », « matière de la glace », « matière du balancier », « matière du spiral » et « matière luminescente ». Valeur alternative pour chacune : une seule par pièce, la plus précise ; une pièce faite de deux matières se décrit par ses composants. Un dépôt ou un revêtement appliqué à une pièce (dorure, rhodiage, PVD) relève du schéma « Traitements de surface » ; les métaux plaqués (plaqué or, plaqué laminé), matières de boîte, restent ici."
-        }
-      ]
-    },
-    {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "Classe les matières dont sont faites les pièces d'une montre, en huit familles : métaux (dont métaux précieux et métaux plaqués), céramiques et composites, matières plastiques, matériaux de glace, matières luminescentes, alliages et matériaux du mouvement, matières d'ornement, matières souples. Le critère est la nature de la matière ; une matière peut relever de deux familles (le laiton, métal et matériau du mouvement ; le polyacétal, matière plastique et matériau du mouvement ; l'acrylique, le celluloïd et l'acétate de cellulose, matières plastiques et matériaux de glace ; le PVC souple, matière plastique et matière souple ; le plastique renforcé de fibres de verre et le composite de carbone, matières plastiques et composites). De même, « Or jaune 18 carats », qui donne le titre et la couleur d'un or, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune ». Une matière où un polymère lie des fibres ou des billes de renfort, de carbone ou de verre, ou une poudre de céramique, relève des composites ; le caoutchouc et les autres élastomères, des matières souples. Les sortes connues sous un nom commercial (Nivarox, Glucydur, Super-LumiNova) portent ce nom en annotation. Six propriétés y prennent leurs valeurs : « matériau », « matériau de boîte », « matière de la glace », « matière du balancier », « matière du spiral » et « matière luminescente ». Valeur alternative pour chacune : une seule par pièce, la plus précise ; une pièce faite de deux matières se décrit par ses composants. Un dépôt ou un revêtement appliqué à une pièce (dorure, rhodiage, PVD) relève du schéma « Traitements de surface » ; les métaux plaqués (plaqué or, plaqué laminé), matières de boîte, restent ici."
         }
       ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:nivaflex",
+      "skos:inScheme": {
+        "@id": "wav:materials"
       },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Nivaflex"
+        },
+        {
+          "@language": "fr",
+          "@value": "Nivaflex"
+        }
+      ]
     },
     {
       "@id": "wav:movement-materials",
@@ -1129,20 +1207,24 @@
       }
     },
     {
-      "@id": "wav:nivaflex",
-      "skos:inScheme": {
-        "@id": "wav:materials"
-      },
-      "skos:prefLabel": [
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
         {
           "@language": "en",
-          "@value": "Nivaflex"
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "Nivaflex"
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
-      ]
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:diamond",

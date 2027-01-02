@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/openworked-movement">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 66</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 67</dcterms:bibliographicCitation>
@@ -41,6 +34,13 @@
     <skos:scopeNote xml:lang="en">The generic value: it says neither how much of the metal is cut away nor which part is. An opening that the working or the assembly of the movement requires, for a wheel, a jewel or a screw, does not count. The names vary: some makers and magazines call skeleton movements 'openworked', others keep the word for a movement opened in part, which Sellita calls 'partially skeletonized', and it is also said of a watch whose dial alone is open or absent. Here, neither an opening in the dial alone nor an openworked oscillating weight makes an openworked movement.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">La valeur générique : elle ne dit ni combien de métal est enlevé, ni de quelle pièce. Une ouverture que demande le fonctionnement ou l'assemblage du mouvement, pour une roue, un rubis ou une vis, ne compte pas. Les noms varient : des fabricants et des revues appellent « ajourés » des mouvements squelettes, d'autres gardent le mot pour un mouvement ouvert en partie, que Sellita dit « partiellement squeletté », et l'anglais « openworked » se dit aussi d'une montre dont seul le cadran est ouvert ou absent. Ici, ni une ouverture dans le seul cadran, ni une masse oscillante ajourée ne font un mouvement ajouré.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/movement-architectures"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/skeleton-movement">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/openworked-movement"/>

@@ -10,11 +10,11 @@ wav:exclusive-interventions skos:member wav:untouched ;
     skos:prefLabel "'Untouched', 'Intervention undetermined' or 'Refinished, restored or modified': each excludes the others"@en,
         "« Non retravaillé », « Intervention non déterminée » ou « Refait, restauré ou modifié » : chacun exclut les autres"@fr .
 
-<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/individual> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/individual> ;
+    owl:versionInfo "0.4.0" .
 
 wav:intervention-statuses skos:hasTopConcept wav:untouched ;
     skos:prefLabel "Intervention statuses"@en,
@@ -26,7 +26,7 @@ wav:untouched a skos:Concept ;
         <https://wornandwound.com/opinion-fake-watches-arent-the-problem-you-think-they-are/>,
         <https://wornandwound.com/talking-vintage-watch-restoration-ethics-with-james-lamdin-eric-ku-and-eric-wind/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Status of a part fitted to an individual watch: a part that has not been reworked since it was made, neither refinished, nor relumed, nor restored, nor modified."@en,
         "Statut d'une pièce montée sur un exemplaire : pièce qui n'a pas été retravaillée depuis sa fabrication, ni refaite, ni relumée, ni restaurée, ni modifiée."@fr ;
     skos:editorialNote "The French label is composed on the definition. One French page was read, that of a dealer: it says « jamais touché » (never touched) of a dial that it calls original."@en,

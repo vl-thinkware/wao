@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/horizontal-grooves">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3168</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 870</dcterms:bibliographicCitation>
@@ -45,6 +38,13 @@
     <skos:scopeNote xml:lang="en">A dial decoration: the grooves run from 9 to 3 o'clock; they may be cut, engraved or stamped. The English-language press speaks of a 'teak' pattern for engraved parallel lines, vertical or horizontal. Distinct from Côtes de Genève, also called 'côtes droites', a decoration of bands with curved lines.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Décor de cadran : les sillons vont de 9 h à 3 h ; ils peuvent être taillés, gravés ou frappés. La presse de langue anglaise parle de motif « teck » pour des lignes parallèles gravées, verticales ou horizontales. À distinguer des Côtes de Genève, dites aussi « côtes droites », décor de bandes aux traits courbes.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/horizontal-grooves"/>

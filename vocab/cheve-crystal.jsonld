@@ -11,6 +11,26 @@
   },
   "@graph": [
     {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    },
+    {
       "@id": "wav:cheve-crystal",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
@@ -54,11 +74,11 @@
       "skos:editorialNote": [
         {
           "@language": "en",
-          "@value": "No source read says how the chevé crystal and the box crystal differ; whether they are two shapes is not settled."
+          "@value": "No source read says how the chevé crystal and the box crystal differ; whether they are two shapes is not settled. Open question: are the chevé crystal and the box crystal one shape, which would merge this value with 'Box crystal', or two? Another: is the flattened chevé, whose outline is also that of a domed crystal, a chevé crystal, as here, or only a domed one, which would narrow this value?"
         },
         {
           "@language": "fr",
-          "@value": "Aucune source lue ne dit en quoi la glace chevée et la glace « glassbox » diffèrent ; qu'il s'agisse de deux formes n'est pas établi."
+          "@value": "Aucune source lue ne dit en quoi la glace chevée et la glace « glassbox » diffèrent ; qu'il s'agisse de deux formes n'est pas établi. Question ouverte : la glace chevée et la glace « glassbox » ont-elles une seule forme, ce qui réunirait cette valeur et la glace « glassbox », ou deux ? Autre question : le chevé couché, dont le contour est aussi celui d'une glace bombée, est-il une glace chevée, comme ici, ou seulement une glace bombée, ce qui restreindrait cette valeur ?"
         }
       ],
       "skos:inScheme": {
@@ -90,7 +110,7 @@
       "skos:topConceptOf": {
         "@id": "wav:crystal-shapes"
       },
-      "vs:term_status": "testing"
+      "vs:term_status": "unstable"
     },
     {
       "@id": "wav:box-crystal",
@@ -123,26 +143,6 @@
           "@value": "Formes de glace"
         }
       ]
-    },
-    {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
     }
   ]
 }

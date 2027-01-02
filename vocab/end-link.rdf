@@ -9,18 +9,19 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/end-link">
+    <dcterms:bibliographicCitation>The Swatch Group Management Services AG, brevet US 9010593 B2, « System for connecting a bracelet to a watch case », 21 avril 2015</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>The Swatch Group Research and Development Ltd, brevet EP 3246765 B1, « Intermediate bracelet link for wrist watch », 6 février 2019</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/tudor-pelagos-ultra-1000m-titanium-dive-watch-metas-review/"/>
+    <dcterms:source rdf:resource="https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/EP3246765B1/en"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US9010593B2/en"/>
+    <dcterms:source rdf:resource="https://timeandtidewatches.com/taking-another-look-at-the-curiously-underrated-tudor-pelagos/"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/review/video-hands-on-the-tudor-pelagos-ultra/"/>
     <dcterms:source rdf:resource="https://www.fratellowatches.com/the-art-of-end-links"/>
     <dcterms:source rdf:resource="https://www.lesrhabilleurs.com/2017/02/bracelet-acier/"/>
     <dcterms:source rdf:resource="https://www.welovewatches.fr/antarctic-spider-green-nivada-x-ocarat-test-avis.html"/>
@@ -31,11 +32,22 @@
     <skos:altLabel xml:lang="en">end piece</skos:altLabel>
     <skos:altLabel xml:lang="fr">embout de bracelet</skos:altLabel>
     <skos:altLabel xml:lang="fr">pièce de bout</skos:altLabel>
-    <skos:definition xml:lang="en">The piece that joins the first link of a bracelet to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined.</skos:definition>
-    <skos:definition xml:lang="fr">Pièce qui relie le premier maillon d'un bracelet à la boîte, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée.</skos:definition>
+    <skos:definition xml:lang="en">The piece that joins the first link of a bracelet, or the end of a strap, of rubber for instance, to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined.</skos:definition>
+    <skos:definition xml:lang="fr">Pièce qui relie à la boîte le premier maillon d'un bracelet, ou l'extrémité d'un bracelet souple, de caoutchouc par exemple, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée.</skos:definition>
+    <skos:example xml:lang="en">Titanium end links of the rubber strap of the Tudor Pelagos Ultra.</skos:example>
+    <skos:example xml:lang="fr">Embouts en titane du bracelet de caoutchouc de la Tudor Pelagos Ultra.</skos:example>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">End link</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Embout</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">A piece distinct from the strap: the curved end of a rubber strap moulded to the shape of the case is not one. Patents of the Swatch Group also describe it for ceramic bracelets, and made of ceramic.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Pièce distincte du bracelet : l'extrémité incurvée d'un bracelet de caoutchouc moulé à la forme de la boîte n'en est pas un. Des brevets du Swatch Group le décrivent aussi pour des bracelets de céramique, et fait de céramique.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/bracelet-or-strap">
     <skos:prefLabel xml:lang="en">Bracelet or strap</skos:prefLabel>

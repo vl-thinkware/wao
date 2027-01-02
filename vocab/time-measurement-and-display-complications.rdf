@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/24-hour-indicator">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/time-measurement-and-display-complications"/>
     <skos:prefLabel xml:lang="en">24-hour indicator</skos:prefLabel>
@@ -37,6 +30,13 @@
     <skos:scopeNote xml:lang="en">The Berner dictionary also places here the hour, minute and seconds counters, which are parts of the chronograph, and display modes (digital, disc, roller, tape, linear, fluid), which are described by the display type and not by a complication. The 24-hour indicator, which the Berner dictionary does not list, is placed here.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Le Berner y range aussi les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe, et des modes d'affichage (numérique, à disque, à rouleau, à ruban, linéaire, fluidique), qui se décrivent par le type d'affichage et non par une complication. L'indicateur 24 heures, que le Berner ne cite pas, est rangé ici.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/complications"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/countdown-timer">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/time-measurement-and-display-complications"/>

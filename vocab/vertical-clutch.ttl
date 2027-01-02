@@ -7,11 +7,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:chronograph-coupling skos:prefLabel "Chronograph coupling"@en,
         "Embrayage du chronographe"@fr .
@@ -19,17 +19,21 @@ wav:chronograph-coupling skos:prefLabel "Chronograph coupling"@en,
 wav:vertical-clutch a skos:Concept ;
     dcterms:source <https://horopedia.org/fr/mesure-temps-courts/>,
         <https://patents.google.com/patent/CH720479A1/fr>,
+        <https://patents.google.com/patent/US7712953B2/en>,
         <https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/>,
+        <https://revolutionwatch.com/vertical-clutch-chronographs/>,
         <https://watchesbysjx.com/2024/09/chronograph-vertical-clutch-explained.html> ;
     iso-thes:broaderGeneric wav:chronograph-coupling ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
-    skos:definition "A friction chronograph clutch, coaxial with the chronograph seconds wheel: a spring presses a friction part against a flywheel driven by the going train, and pincers separate them on stopping; the drive involves no meshing of teeth and needs no separate brake lever."@en,
-        "Embrayage de chronographe à friction, coaxial au mobile de seconde du chronographe : un ressort presse une pièce de friction contre un volant entraîné par le rouage, et des pinces les séparent à l'arrêt ; l'entraînement se fait sans engrènement de dentures et aucun levier de frein séparé n'est nécessaire."@fr ;
+    skos:definition "A chronograph clutch that engages along its axis and drives by friction: when the chronograph starts, a spring presses together two coaxial parts, one driven by the going train, the other linked to the chronograph seconds wheel; when it stops, the two are moved apart, usually by pincers. One part drives the other without any meshing of teeth between them."@en,
+        "Embrayage de chronographe qui agit dans le sens de son axe et entraîne par friction : à la mise en marche, un ressort presse l'une contre l'autre deux pièces coaxiales, l'une entraînée par le rouage, l'autre liée au mobile de seconde du chronographe ; à l'arrêt, les deux sont écartées, d'ordinaire par des pinces. L'une entraîne l'autre sans engrènement de dentures entre elles."@fr ;
     skos:inScheme wav:chronograph-couplings,
         wav:watch-parts ;
     skos:prefLabel "Vertical clutch"@en,
         "Embrayage vertical"@fr ;
+    skos:scopeNote "The clutch may share the axis of the chronograph seconds wheel or stand beside that wheel and mesh with it, as in the TAG Heuer calibre Heuer 02 (Revolution). Some constructions hold the stopped chronograph by friction alone, without a brake; others have a brake, which one of the pincers may carry."@en,
+        "L'embrayage peut partager l'axe du mobile de seconde du chronographe, ou être placé à côté et engrener avec lui, comme dans le calibre Heuer 02 de TAG Heuer (Revolution). Certaines constructions retiennent le chronographe à l'arrêt par simple friction, sans frein ; d'autres ont un frein, que l'une des pinces peut porter."@fr ;
     skos:topConceptOf wav:chronograph-couplings .
 
 wav:watch-parts skos:prefLabel "Watch parts"@en,

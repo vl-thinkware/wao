@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/swivel-clasp">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1506</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2280</dcterms:bibliographicCitation>
@@ -26,18 +19,25 @@
     <dcterms:source rdf:resource="https://www.pmtime.com/howtowear/howtowear_straight.pdf"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:altLabel xml:lang="en">lobster clasp</skos:altLabel>
     <skos:altLabel xml:lang="en">swivel</skos:altLabel>
     <skos:altLabel xml:lang="fr">mousqueton</skos:altLabel>
     <skos:definition xml:lang="en">Clasp that hooks onto a ring and comes off it in one quick movement, thanks to a springy strip or a sprung catch on its metal loop; it is found mainly on chains, among them that of the pocket watch.</skos:definition>
     <skos:definition xml:lang="fr">Fermoir qui s'accroche à un anneau et s'en décroche d'un geste rapide, grâce à la languette élastique ou au taquet à ressort que porte sa boucle en métal ; on le trouve surtout sur des chaînes, dont celle de la montre de poche.</skos:definition>
-    <skos:editorialNote xml:lang="en">The English label is that of the Berner dictionary (entry 1506; 'swivel', entry 2280), whose English text is a translation. A dealer's guide to pocket-watch chains uses it too, of the clasp that holds the watch, and tells it from the modern 'lobster-claw style clip', which fastens the chain to the clothing. 'Lobster clasp' was read of jewellery, not of a watch.</skos:editorialNote>
-    <skos:editorialNote xml:lang="fr">Le libellé anglais est celui du Berner (entrée 1506 ; « swivel », entrée 2280), dont le texte anglais est une traduction. Le guide d'un marchand sur les chaînes de montre de poche l'emploie aussi, pour le fermoir qui tient la montre, et le distingue du « lobster-claw style clip », moderne, qui attache la chaîne au vêtement. « Lobster clasp » a été lu à propos de bijoux, non d'une montre.</skos:editorialNote>
+    <skos:editorialNote xml:lang="en">The English label is that of the Berner dictionary (entry 1506; 'swivel', entry 2280), whose English text is a translation. A dealer's guide to pocket-watch chains uses it too, of the clasp that holds the watch, and tells it from the modern 'lobster-claw style clip', which fastens the chain to the clothing. 'Lobster clasp' was read of jewellery, not of a watch. Open question: are the swivel clasp and the lobster clasp one fastening, as here, or two, which would narrow this value to the first?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Le libellé anglais est celui du Berner (entrée 1506 ; « swivel », entrée 2280), dont le texte anglais est une traduction. Le guide d'un marchand sur les chaînes de montre de poche l'emploie aussi, pour le fermoir qui tient la montre, et le distingue du « lobster-claw style clip », moderne, qui attache la chaîne au vêtement. « Lobster clasp » a été lu à propos de bijoux, non d'une montre. Question ouverte : le « swivel clasp » et le « lobster clasp » sont-ils un seul fermoir, comme ici, ou deux, ce qui restreindrait cette valeur au premier ?</skos:editorialNote>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
     <skos:prefLabel xml:lang="en">Swivel clasp</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Fermoir à mousqueton</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/clasp-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/clasp-types">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/swivel-clasp"/>

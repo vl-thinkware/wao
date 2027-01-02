@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -1091,7 +1092,8 @@
           "@language": "fr",
           "@value": "Thésaurus des pièces et des organes de la montre, de l'habillage au mouvement. Il part de la montre et descend par deux relations : la partie (la lunette est une partie de la boîte) et la sorte (l'échappement à ancre est une sorte d'échappement). Il nomme des sortes de pièces, non des pièces particulières. Une pièce y entre quand trois conditions sont réunies : elle a un nom attesté ; elle est générique, c'est-à-dire qu'on la rencontre dans les montres de plusieurs maisons indépendantes ou que le Berner en fait un terme à part entière ; et quelque chose se dit d'elle : une facette ou une complication porte sur elle, elle distingue deux concepts du vocabulaire, la définition ou la note de son tout, ou de la complication qu'elle sert, la nomme comme partie constitutive, des descriptions de montres relèvent sa présence, ou un réutilisateur l'a demandée. Les pièces de fixation et de rappel (vis, goupilles, ressorts de rappel) n'y entrent que pour l'une des deux premières de ces raisons. Le thésaurus s'arrête donc aux pièces et aux mécanismes qu'un dictionnaire d'horlogerie nomme : il ne descend ni aux fournitures sans emploi dans le vocabulaire, ni aux cotes d'une pièce, ni aux pièces propres à un calibre. Deux propriétés y prennent leurs valeurs : « type de composant », pour dire quelle sorte de pièce est un composant (valeur alternative : une seule par composant, la plus précise), et « comporte une pièce de type », pour dire qu'un type de montre, un calibre ou un composant comporte une pièce de cette sorte, sans la décrire (valeurs cumulatives). L'annotation « porte sur la pièce » y renvoie aussi, pour relier une classe, une propriété, un schéma ou un concept à la pièce qu'il décrit. Certains concepts appartiennent en outre à un schéma de facette (échappements, sources d'énergie, bases de temps, embrayages de chronographe…) : la même valeur nomme alors la pièce et caractérise le calibre ou la boîte qui en est équipé."
         }
-      ]
+      ],
+      "vs:term_status": "testing"
     },
     {
       "@id": "wav:bezel-screw",
@@ -2509,20 +2511,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:pallet-fork",
@@ -2829,18 +2831,18 @@
       ]
     },
     {
-      "@id": "wav:removable-spring-bars",
+      "@id": "wav:stepping-motor-rotor",
       "skos:inScheme": {
         "@id": "wav:watch-parts"
       },
       "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "Spring bars"
+          "@value": "Stepping motor rotor"
         },
         {
           "@language": "fr",
-          "@value": "Barrettes à ressort"
+          "@value": "Rotor de moteur pas à pas"
         }
       ]
     },
@@ -2937,6 +2939,22 @@
         {
           "@language": "fr",
           "@value": "Masse oscillante"
+        }
+      ]
+    },
+    {
+      "@id": "wav:removable-spring-bars",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spring bars"
+        },
+        {
+          "@language": "fr",
+          "@value": "Barrettes à ressort"
         }
       ]
     },
@@ -3437,18 +3455,18 @@
       ]
     },
     {
-      "@id": "wav:frame",
+      "@id": "wav:generator-rotor",
       "skos:inScheme": {
         "@id": "wav:watch-parts"
       },
       "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "Frame"
+          "@value": "Generator rotor"
         },
         {
           "@language": "fr",
-          "@value": "Bâti"
+          "@value": "Rotor de génératrice"
         }
       ]
     },
@@ -3481,6 +3499,22 @@
         {
           "@language": "fr",
           "@value": "Anses à fil"
+        }
+      ]
+    },
+    {
+      "@id": "wav:frame",
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Frame"
+        },
+        {
+          "@language": "fr",
+          "@value": "Bâti"
         }
       ]
     },

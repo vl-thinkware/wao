@@ -52,6 +52,16 @@
           "@value": "Dérivation dans laquelle le calibre dérivé est un état successif du calibre source, sous le même numéro, que le fabricant distingue le plus souvent par un suffixe : une pièce, une matière ou une cote change d'un état à l'autre, la désignation de base reste."
         }
       ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Open question: is a later state of a calibre, under the same number, that differs only by a surface treatment or by its finishing a version of it, which would widen this type? Another: has a company that buys the machines of a calibre, without the rights, taken that calibre over, which would place what it makes here and not under 'Clone by another maker'?"
+        },
+        {
+          "@language": "fr",
+          "@value": "Question ouverte : un état ultérieur d'un calibre, sous le même numéro, qui ne diffère que par un traitement de surface ou par la finition en est-il une version, ce qui élargirait ce type ? Autre question : une entreprise qui achète les machines d'un calibre, sans les droits, a-t-elle repris ce calibre, ce qui placerait ici ce qu'elle produit, et non sous « Clone par un autre fabricant » ?"
+        }
+      ],
       "skos:example": [
         {
           "@language": "en",
@@ -99,7 +109,7 @@
       "skos:topConceptOf": {
         "@id": "wav:derivation-types"
       },
-      "vs:term_status": "testing"
+      "vs:term_status": "unstable"
     },
     {
       "@id": "wav:derivation-types",
@@ -138,20 +148,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

@@ -9,13 +9,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-couplings">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/vertical-clutch"/>
     <skos:prefLabel xml:lang="en">Chronograph couplings</skos:prefLabel>
@@ -24,23 +17,34 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/vertical-clutch">
     <dcterms:source rdf:resource="https://horopedia.org/fr/mesure-temps-courts/"/>
     <dcterms:source rdf:resource="https://patents.google.com/patent/CH720479A1/fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US7712953B2/en"/>
     <dcterms:source rdf:resource="https://revolutionwatch.com/oscillating-pinion-the-unsung-chronograph-coupling-solution/"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/vertical-clutch-chronographs/"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2024/09/chronograph-vertical-clutch-explained.html"/>
     <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/chronograph-coupling"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
     <vs:term_status>testing</vs:term_status>
-    <skos:definition xml:lang="en">A friction chronograph clutch, coaxial with the chronograph seconds wheel: a spring presses a friction part against a flywheel driven by the going train, and pincers separate them on stopping; the drive involves no meshing of teeth and needs no separate brake lever.</skos:definition>
-    <skos:definition xml:lang="fr">Embrayage de chronographe à friction, coaxial au mobile de seconde du chronographe : un ressort presse une pièce de friction contre un volant entraîné par le rouage, et des pinces les séparent à l'arrêt ; l'entraînement se fait sans engrènement de dentures et aucun levier de frein séparé n'est nécessaire.</skos:definition>
+    <skos:definition xml:lang="en">A chronograph clutch that engages along its axis and drives by friction: when the chronograph starts, a spring presses together two coaxial parts, one driven by the going train, the other linked to the chronograph seconds wheel; when it stops, the two are moved apart, usually by pincers. One part drives the other without any meshing of teeth between them.</skos:definition>
+    <skos:definition xml:lang="fr">Embrayage de chronographe qui agit dans le sens de son axe et entraîne par friction : à la mise en marche, un ressort presse l'une contre l'autre deux pièces coaxiales, l'une entraînée par le rouage, l'autre liée au mobile de seconde du chronographe ; à l'arrêt, les deux sont écartées, d'ordinaire par des pinces. L'une entraîne l'autre sans engrènement de dentures entre elles.</skos:definition>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/chronograph-couplings"/>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Vertical clutch</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Embrayage vertical</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">The clutch may share the axis of the chronograph seconds wheel or stand beside that wheel and mesh with it, as in the TAG Heuer calibre Heuer 02 (Revolution). Some constructions hold the stopped chronograph by friction alone, without a brake; others have a brake, which one of the pincers may carry.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">L'embrayage peut partager l'axe du mobile de seconde du chronographe, ou être placé à côté et engrener avec lui, comme dans le calibre Heuer 02 de TAG Heuer (Revolution). Certaines constructions retiennent le chronographe à l'arrêt par simple friction, sans frein ; d'autres ont un frein, que l'une des pinces peut porter.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/chronograph-couplings"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-coupling">
     <skos:prefLabel xml:lang="en">Chronograph coupling</skos:prefLabel>

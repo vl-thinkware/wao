@@ -1,0 +1,189 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    },
+    {
+      "@id": "wav:reverser-types",
+      "skos:hasTopConcept": {
+        "@id": "wav:roller-reverser"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Reverser types"
+        },
+        {
+          "@language": "fr",
+          "@value": "Types d'inverseur"
+        }
+      ]
+    },
+    {
+      "@id": "wav:roller-reverser",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 1321",
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1321&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=1321&lang=fr"
+        },
+        {
+          "@id": "https://en.webchronos.net/features/121380/"
+        },
+        {
+          "@id": "https://horopedia.org/fr/galet/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/heritage-girard-perregaux-1957/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/CH329448A/fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/DE1141953B/de"
+        },
+        {
+          "@id": "https://patents.google.com/patent/EP0401160A1/fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/EP1134626A1/fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US3432016A/en"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US7287901B1/en"
+        },
+        {
+          "@id": "https://www.mpsag.com/en/watchmaking/ball-bearings/anti-magnetic-unidirectional-bearing-oneway-mx"
+        },
+        {
+          "@id": "https://www.mpsag.com/en/watchmaking/ball-bearings/spragway"
+        },
+        {
+          "@id": "https://www.mpsag.com/fileadmin/document/watch/MPS-WA_SSCPublication_11OneWay_FR_001.pdf"
+        },
+        {
+          "@id": "https://www.richardmille.com/collections/rm-07-01-automatic"
+        },
+        {
+          "@id": "https://www.richardmille.com/fr/collections/rm-07-01-automatic"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "roller-type reverser"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A reverser made of two one-way couplings, in each of which rollers or balls, not pawls, join two coaxial parts: when one part turns in one direction, they jam in a narrowing space and lock it to the other; in the opposite direction they come free. One coupling drives the winding while the other idles, depending on the direction in which the weight turns."
+        },
+        {
+          "@language": "fr",
+          "@value": "Inverseur fait de deux accouplements à sens unique, dans chacun desquels des galets ou des billes, et non des cliquets, relient deux parties coaxiales : quand l'une tourne dans un sens, ils se coincent dans un espace qui se resserre et la rendent solidaire de l'autre ; dans le sens contraire, ils se dégagent. L'un des accouplements entraîne le remontage pendant que l'autre tourne à vide, selon le sens de rotation de la masse."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "The English label is composed. The English names read are those of the coupling or of a family: 'roller clutch' in a United States patent (US3432016), 'radial ball clutch' at the maker MPS, 'roller mechanisms' among the reversers listed by another patent (US7287901). The Berner dictionary (entry 1321) has 'clutch wheels' for the two wheels, whatever locks them, and 'Gyromatic clutch' for that of Girard-Perregaux. Two names were read only in translations: 'roller-type reverser', from the French, on a Horopedia page, and 'one-way reverser', on a page of Chronos Japan, for that of MPS."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le libellé anglais est composé. Les noms anglais lus sont ceux de l'accouplement ou d'une famille : « roller clutch » dans un brevet des États-Unis (US3432016), « radial ball clutch » chez le fabricant MPS, « roller mechanisms » parmi les inverseurs qu'énumère un autre brevet (US7287901). Le Berner (entrée 1321) a « clutch wheels » pour les deux mobiles, quel que soit ce qui les bloque, et « Gyromatic clutch » pour celui de Girard-Perregaux. Deux noms n'ont été lus que dans des traductions : « roller-type reverser », du français, sur une page de Horopedia, et « one-way reverser », sur une page de Chronos Japan, pour celui de MPS."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Girard-Perregaux's Gyromatic winding, with rollers (Berner dictionary, Passion Horlogère); Richard Mille calibre CRMA2, in the RM 07-01, with the OneWay reverser and its ceramic balls (the maker)."
+        },
+        {
+          "@language": "fr",
+          "@value": "Remontage Gyromatic de Girard-Perregaux, à galets (Berner, Passion Horlogère) ; calibre CRMA2 de Richard Mille, dans la RM 07-01, à inverseur OneWay et billes de céramique (le fabricant)."
+        }
+      ],
+      "skos:hiddenLabel": [
+        {
+          "@language": "en",
+          "@value": "ball reverser"
+        },
+        {
+          "@language": "fr",
+          "@value": "inverseur à billes"
+        }
+      ],
+      "skos:historyNote": [
+        {
+          "@language": "en",
+          "@value": "A Swiss patent filed by Montres Perret et Berthoud in 1955 (CH329448) already describes rollers that wedge between a notched cam and a rim. Girard-Perregaux launched its Gyromatic winding in 1957 (Berner dictionary). MPS dates to 2006 its OneWay bearing, whose balls do the same work."
+        },
+        {
+          "@language": "fr",
+          "@value": "Un brevet suisse déposé par Montres Perret et Berthoud en 1955 (CH329448) décrit déjà des galets qui se coincent entre une came à encoches et une nervure annulaire. Girard-Perregaux a lancé son remontage Gyromatic en 1957 (Berner). MPS date de 2006 son roulement OneWay, dont les billes font le même office."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:reverser-types"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Roller reverser"
+        },
+        {
+          "@language": "fr",
+          "@value": "Inverseur à galets"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "The value covers balls as well as rollers and does not say which. They may act directly or through shoes, as in MPS's OneWay, whose balls press the segments of their cage against the inner ring. The two couplings may stand side by side or share one axis, even that of the weight. The ball bearing on which an oscillating weight turns does not make a roller reverser: its balls let the weight turn both ways. Nor do the rollers of a pawl winding such as Pellaton's, which follow a cam. Nor does a single coupling of this kind, in a winding that works in one direction only or between the automatic winding and the winding by hand: it does not turn two directions into one."
+        },
+        {
+          "@language": "fr",
+          "@value": "La valeur vaut pour les billes comme pour les galets, et ne dit pas lesquels. Ils peuvent agir directement ou par des patins, comme dans le OneWay de MPS, dont les billes pressent les segments de leur cage contre la bague intérieure. Les deux accouplements peuvent être côte à côte ou partager un même axe, fût-ce celui de la masse. Le roulement à billes sur lequel tourne une masse oscillante ne fait pas un inverseur à galets : ses billes laissent la masse tourner dans les deux sens. Les galets d'un remontage à cliquets comme celui de Pellaton, qui suivent une came, n'en font pas un non plus. Un seul accouplement de cette sorte, dans un remontage qui n'agit que dans un sens ou entre le remontage automatique et le remontage à la main, pas davantage : il ne ramène pas deux sens à un seul."
+        }
+      ],
+      "skos:topConceptOf": {
+        "@id": "wav:reverser-types"
+      },
+      "vs:term_status": "testing"
+    }
+  ]
+}

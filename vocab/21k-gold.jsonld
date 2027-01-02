@@ -1,0 +1,145 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:21k-gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 550",
+      "dcterms:source": [
+        {
+          "@id": "https://apchronicles.audemarspiguet.com/en/calibre/calibre-2124"
+        },
+        {
+          "@id": "https://apchronicles.audemarspiguet.com/fr/calibre/calibre-2120"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=550&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=550&lang=fr"
+        },
+        {
+          "@id": "https://en.worldtempus.com/article/watches/trends-and-style/audemars-piguet-jules-audemars-extra-thin-selfwinding-15044.html"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/pressreleases/en/2018_PatekPhilippe_Twenty4_Automatic_Ref_7300.pdf"
+        },
+        {
+          "@id": "https://static.patek.com/pdf/pressreleases/fr/2018_PatekPhilippe_Twenty4_Automatic_Ref_7300.pdf"
+        },
+        {
+          "@id": "https://www.patek.com/en/collection/movements"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "21K gold"
+      },
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A gold alloy of 875 parts per thousand, that is 21 parts of fine gold in 24."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage d'or au titre de 875 millièmes, soit 21 parts d'or fin sur 24."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Oscillating weight of the Patek Philippe calibre 324 S C and of the Audemars Piguet calibres 2120 and 2124."
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante du calibre 324 S C de Patek Philippe et des calibres 2120 et 2124 d'Audemars Piguet."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "21-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 21 carats"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Fineness states the proportion of fine gold in the alloy, not its colour, which stays unspecified when the fineness is stated alone. This fineness is not among those that the Berner dictionary gives as accepted for hallmarking in Switzerland."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le titre dit la proportion d'or fin de l'alliage, non sa couleur, qui reste non précisée quand le titre est dit seul. Ce titre n'est pas de ceux que le Berner donne pour admis au poinçonnage en Suisse."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    }
+  ]
+}

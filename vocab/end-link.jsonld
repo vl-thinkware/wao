@@ -27,7 +27,29 @@
     {
       "@id": "wav:end-link",
       "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "The Swatch Group Management Services AG, brevet US 9010593 B2, « System for connecting a bracelet to a watch case », 21 avril 2015",
+        "The Swatch Group Research and Development Ltd, brevet EP 3246765 B1, « Intermediate bracelet link for wrist watch », 6 février 2019"
+      ],
       "dcterms:source": [
+        {
+          "@id": "https://monochrome-watches.com/tudor-pelagos-ultra-1000m-titanium-dive-watch-metas-review/"
+        },
+        {
+          "@id": "https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/"
+        },
+        {
+          "@id": "https://patents.google.com/patent/EP3246765B1/en"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US9010593B2/en"
+        },
+        {
+          "@id": "https://timeandtidewatches.com/taking-another-look-at-the-curiously-underrated-tudor-pelagos/"
+        },
+        {
+          "@id": "https://wornandwound.com/review/video-hands-on-the-tudor-pelagos-ultra/"
+        },
         {
           "@id": "https://www.fratellowatches.com/the-art-of-end-links"
         },
@@ -61,11 +83,21 @@
       "skos:definition": [
         {
           "@language": "en",
-          "@value": "The piece that joins the first link of a bracelet to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined."
+          "@value": "The piece that joins the first link of a bracelet, or the end of a strap, of rubber for instance, to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined."
         },
         {
           "@language": "fr",
-          "@value": "Pièce qui relie le premier maillon d'un bracelet à la boîte, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée."
+          "@value": "Pièce qui relie à la boîte le premier maillon d'un bracelet, ou l'extrémité d'un bracelet souple, de caoutchouc par exemple, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Titanium end links of the rubber strap of the Tudor Pelagos Ultra."
+        },
+        {
+          "@language": "fr",
+          "@value": "Embouts en titane du bracelet de caoutchouc de la Tudor Pelagos Ultra."
         }
       ],
       "skos:inScheme": {
@@ -79,6 +111,16 @@
         {
           "@language": "fr",
           "@value": "Embout"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "A piece distinct from the strap: the curved end of a rubber strap moulded to the shape of the case is not one. Patents of the Swatch Group also describe it for ceramic bracelets, and made of ceramic."
+        },
+        {
+          "@language": "fr",
+          "@value": "Pièce distincte du bracelet : l'extrémité incurvée d'un bracelet de caoutchouc moulé à la forme de la boîte n'en est pas un. Des brevets du Swatch Group le décrivent aussi pour des bracelets de céramique, et fait de céramique."
         }
       ],
       "vs:term_status": "testing"
@@ -101,20 +143,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

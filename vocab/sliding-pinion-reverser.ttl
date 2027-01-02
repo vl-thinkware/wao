@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:sliding-pinion-reverser a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 1889" ;
@@ -20,14 +20,14 @@ wav:sliding-pinion-reverser a skos:Concept ;
         <https://patents.google.com/patent/CH456459A/fr>,
         <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
-    skos:altLabel "wig-wag reverser"@en,
-        "inverseur monté"@fr,
+    vs:term_status "unstable" ;
+    skos:altLabel "inverseur monté"@fr,
         "inverseur à pignon baladeur"@fr ;
     skos:definition "A reverser with a shifting member: when the weight changes direction, a pinion or a wheel leaves one wheel to engage another, moving along its arbor, in an opening, about a fixed post or with the rocker that carries it; the winding thus always goes the same way."@en,
         "Inverseur à mobile déplaçable : quand la masse change de sens, un pignon ou une roue quitte une roue pour venir en prise avec une autre, en se déplaçant le long de son axe, dans une ouverture, autour d'un tenon fixe ou avec la bascule qui le porte ; le remontage garde ainsi toujours le même sens."@fr ;
-    skos:editorialNote "The English label is composed. The English names read are those of a part or of a neighbour: 'mounted reverser', in the Berner dictionary (entry 1889), only of the form whose pinion or wheel sits on a rocker; 'wig-wag pinion', in a United States patent (US2707371), of a pinion of the automatic winding that shifts in two slots, there to uncouple and not to reverse. 'Sliding pinion' alone is, in Horopedia, the pinion driven by the square of the winding stem."@en,
-        "Le libellé anglais est composé. Les noms anglais lus sont ceux d'une partie ou d'un voisin : « mounted reverser », dans le Berner (entrée 1889), de la seule forme dont le pignon ou la roue est porté par une bascule ; « wig-wag pinion », dans un brevet des États-Unis (US2707371), d'un pignon du remontage automatique qui se déplace dans deux fentes, là pour désaccoupler et non pour inverser. « Sliding pinion » seul est, chez Horopedia, le pignon qu'entraîne le carré de la tige de remontoir."@fr ;
+    skos:editorialNote "The English label is composed. The English names read are those of a part or of a neighbour: 'mounted reverser', in the Berner dictionary (entry 1889), only of the form whose pinion or wheel sits on a rocker; 'wig-wag pinion', in a United States patent (US2707371), of a pinion of the automatic winding that shifts in two slots, there to uncouple and not to reverse. 'Sliding pinion' alone is, in Horopedia, the pinion driven by the square of the winding stem. Open question: is a device in which a wheel comes into the winding train when the weight turns one way, and leaves it when the weight turns the other, the same as this one, whose pinion or wheel engages one of two wheels in turn, which would widen this value?"@en,
+        "Le libellé anglais est composé. Les noms anglais lus sont ceux d'une partie ou d'un voisin : « mounted reverser », dans le Berner (entrée 1889), de la seule forme dont le pignon ou la roue est porté par une bascule ; « wig-wag pinion », dans un brevet des États-Unis (US2707371), d'un pignon du remontage automatique qui se déplace dans deux fentes, là pour désaccoupler et non pour inverser. « Sliding pinion » seul est, chez Horopedia, le pignon qu'entraîne le carré de la tige de remontoir. Question ouverte : un dispositif dont une roue entre dans le rouage de remontage quand la masse tourne dans un sens, et en sort quand elle tourne dans l'autre, est-il le même que celui-ci, dont le pignon ou la roue vient en prise tour à tour avec l'une de deux roues, ce qui élargirait cette valeur ?"@fr ;
+    skos:hiddenLabel "wig-wag reverser"@en ;
     skos:inScheme wav:reverser-types ;
     skos:prefLabel "Sliding-pinion reverser"@en,
         "Inverseur à translation"@fr ;

@@ -6,28 +6,33 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:reverser-wheels a skos:Concept ;
-    dcterms:source <https://archive.horlogerie-suisse.com/Complications/Rolex/3135.html>,
+    dcterms:source <https://archive.horlogerie-suisse.com/Complications/Chap3.htm>,
+        <https://archive.horlogerie-suisse.com/Complications/Rolex/3135.html>,
         <https://monochrome-watches.com/in-depth-history-eta-2892-a2-thin-automatic-movement-top-range-eta-review/>,
+        <https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/>,
         <https://revolutionwatch.com/a-guide-to-the-automatic-winding-system>,
-        <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html> ;
+        <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html>,
+        <https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
     skos:altLabel "reversing wheels"@en,
         "roues d'inverseur"@fr ;
-    skos:definition "A reverser made of wheels each combining a hollow outer wheel, an inner wheel with wolf teeth and two small pawls; fitted in pairs, meshed or stacked, one drives the winding while the other idles, depending on the direction in which the weight turns."@en,
-        "Inverseur fait de roues dont chacune réunit une roue extérieure creuse, une roue intérieure à dents de loup et deux petits cliquets ; montées par paire, engrenées ou superposées, l'une entraîne le remontage pendant que l'autre tourne à vide, selon le sens de rotation de la masse."@fr ;
+    skos:definition "A reverser made of wheels each combining two coaxial parts and, between them, two small pawls that lock one part to the other in one direction of rotation only; fitted in pairs, meshed or stacked, one drives the winding while the other idles, depending on the direction in which the weight turns."@en,
+        "Inverseur fait de roues dont chacune réunit deux parties coaxiales et, entre elles, deux petits cliquets qui ne les rendent solidaires que dans un sens de rotation ; montées par paire, engrenées ou superposées, l'une entraîne le remontage pendant que l'autre tourne à vide, selon le sens de rotation de la masse."@fr ;
     skos:example "Rolex calibres with two meshed reversers; ETA 2824 and Sellita SW200 (Watches by SJX)."@en,
         "Calibres Rolex à deux inverseurs engrenés ; ETA 2824 et Sellita SW200 (Watches by SJX)."@fr ;
     skos:inScheme wav:reverser-types ;
     skos:prefLabel "Reverser wheels"@en,
         "Roues d'inversion"@fr ;
+    skos:scopeNote "The pawls are part of the definition. Wheels whose two parts are locked together by rollers or balls are a 'Roller reverser'."@en,
+        "Les cliquets font partie de la définition. Des roues dont les deux parties sont rendues solidaires par des galets ou des billes forment un « Inverseur à galets »."@fr ;
     skos:topConceptOf wav:reverser-types .
 
 wav:reverser-types skos:hasTopConcept wav:reverser-wheels ;

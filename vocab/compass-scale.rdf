@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/compass">
     <skos:prefLabel xml:lang="en">Compass</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Boussole</skos:prefLabel>
@@ -38,6 +31,13 @@
     <skos:scopeNote xml:lang="en">Most often on a rotating bezel, external or internal: with the watch held flat, the hour hand is pointed at the Sun and, in the northern hemisphere, the south mark is brought halfway between that hand and twelve o'clock. The Berner dictionary also records cardinal points on the dial of twenty-four-hour pocket watches.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Le plus souvent sur une lunette tournante, extérieure ou intérieure : la montre tenue à plat, on pointe l'aiguille des heures vers le Soleil et l'on amène, dans l'hémisphère nord, le repère du sud à mi-chemin entre cette aiguille et midi. Le Berner signale aussi des points cardinaux sur le cadran de montres de poche à vingt-quatre heures.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/compass-scale"/>

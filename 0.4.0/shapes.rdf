@@ -1,0 +1,1197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:sh="http://www.w3.org/ns/shacl#"
+   xmlns:vann="http://purl.org/vocab/vann/"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#SingleNumber">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">A subject has a single value of a measurement, and of each of the two numbers of a scale. Values are compared as numbers: 42 and 42.0 are one value. Not on a configuration set, where several values stand for several configurations. A calibre with a qualified derivation is checked by wsh:SingleNumberInherited.</rdfs:comment>
+    <rdfs:label xml:lang="en">Measurement: a single value</rdfs:label>
+    <sh:sparql rdf:nodeID="cb153ad6b037cf25b90820ce7dbb0899a8e502819fbd0a4a2d7175610b0cc87609a"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseThicknessMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#frequencyHz"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#frequencyVph"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#jewelCount"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugToLugLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementCasingDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementFittingLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementFittingWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementHeightMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementOverallDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#powerReserveHours"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scaleBase"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scaleHighestValue"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#waterResistanceM"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#NumberDatatype">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The number is right, its datatype is not the expected one: a type derived from the integer (xsd:int, xsd:nonNegativeInteger...), or a decimal of whole value under a property whose range is xsd:integer. xsd:integer is expected.</rdfs:comment>
+    <rdfs:label xml:lang="en">Measurement: the expected datatype</rdfs:label>
+    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
+    <sh:sparql rdf:nodeID="cb172f0e2d86d3e9f7f0765d93174e1d257ddf5373f477aeb3b2050cdadd0b07790"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseThicknessMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#frequencyHz"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#frequencyVph"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#jewelCount"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugToLugLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementCasingDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementFittingLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementFittingWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementHeightMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementOverallDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#powerReserveHours"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scaleBase"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scaleHighestValue"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#waterResistanceM"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#AlternativeFacet">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">Under a facet whose reading is 'alternative', a subject has a single value once the values that are broader than another of its values are set aside, extension values included. Not on a configuration set, where several values stand for several configurations. A calibre with a qualified derivation is checked by wsh:AlternativeFacetInherited.</rdfs:comment>
+    <rdfs:label xml:lang="en">Alternative facet: a single value</rdfs:label>
+    <sh:sparql rdf:nodeID="cb1344192bad74e9133678ac15ac6ecdefd092c286c7f39883fa103dd32d507662b"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceSupport"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#bezelShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#calibreLayout"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseConstruction"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseOpening"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#casebackFixing"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographArchitecture"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographControl"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographCoupling"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#colour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownGuardShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownPosition"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#derivationType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialColour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#displayType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#escapementType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hairspringMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hairspringType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#luminescentMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#material"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#numeralStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#originality"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#partType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#regulatorType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#reverserType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#rotorType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#shockProtection"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#timeBase"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#watchFormat"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#windingDirection"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#windingSystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-01-02</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title xml:lang="en">Watch Anatomy Ontology: shapes</dcterms:title>
+    <vann:preferredNamespacePrefix>wsh</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://w3id.org/wao/shapes#</vann:preferredNamespaceUri>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">SHACL shapes that check data against the reading rules of the Watch Anatomy Ontology.</rdfs:comment>
+    <rdfs:label xml:lang="en">Watch Anatomy Ontology: shapes</rdfs:label>
+    <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/shapes"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+    <sh:declare rdf:nodeID="cb10cacc7b51c10f61bbb18da21c4b6f9fd2cfe45b90306b8a9704121eccef16af5"/>
+    <sh:declare rdf:nodeID="cb129158f1cdb28dca6e939c060979c4ec7ef714e9a00fa1fb91822754ffc834232"/>
+    <sh:declare rdf:nodeID="cb1499cf0ad5b0aba398b4d0327ab61b76099cab72b66fcc1bb5e4fd49a8d9233ca"/>
+    <sh:declare rdf:nodeID="cb7712a046a2c9b99470f5660bfeb53b1313714ed2650e1e1ddee6a7a7684bcc0a"/>
+    <sh:declare rdf:nodeID="cbb008eaf56a1b97935c32e329a55635016f64b75b11275aef454ec985b7a95861"/>
+    <sh:declare rdf:nodeID="cbbffb75fba31cafc674aba7e0fb78e043d4794cb73e3b1038843e9cd1abcdfb74"/>
+    <sh:declare rdf:nodeID="cbc7132787a8e439fe657eab0ffab01faa6f7d5a851bd671b726b32d32e8abcbc4"/>
+    <sh:declare rdf:nodeID="cbe7184f1ea8fc641ec72901a2c2b1c80286f1a2b4a0176990959cd5b0512087bb"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#FacetValue">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The value of a facet is a concept, given by its IRI or by a blank node. A literal is not one.</rdfs:comment>
+    <rdfs:label xml:lang="en">Facet: the value is a concept, not a text</rdfs:label>
+    <sh:sparql rdf:nodeID="cb105629d10ac7efe528a81dcb30c3b19286f0974d35df917516e9ec46132d5213e"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#applicationMode"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceSupport"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#bezelShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#bezelType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#braceletType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#calibreLayout"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseConstruction"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseFinish"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseMarking"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseOpening"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#casebackFixing"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#casebackProfile"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#certification"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographArchitecture"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographControl"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographCoupling"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#claspType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#colour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#colourScheme"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#condition"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownGuardShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownPosition"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#decorationProcess"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#derivationType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialColour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialDecoration"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialFinish"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialMarking"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialProfile"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#displayType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#energySource"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#escapementType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#graduationMode"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hairspringMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hairspringType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#handStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hasComplication"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hasPartOfType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#intervention"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#luminescentMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#markerType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#material"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementArchitecture"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#numeralStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#originality"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#partType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#printColour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#printingProcess"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#pusherType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#regulatorType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#reverserType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#rotorType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scale"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#shockProtection"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#strapAttachment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#subdialLayout"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#surfaceDecoration"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#surfaceFinish"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#surfaceTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#timeBase"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#watchFormat"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#watchStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#watchUse"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#windingDirection"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#windingSystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#FacetValueScheme">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The value of a facet belongs to the value scheme of the facet, or is attached by generic links to a concept of that scheme. A facet that declares no value scheme ('certification') is not checked.</rdfs:comment>
+    <rdfs:label xml:lang="en">Facet: the value comes from the value scheme</rdfs:label>
+    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
+    <sh:sparql rdf:nodeID="cb11611023fd69df110f37e813e4189f48b2a2d195478fede06c0e869d633517ae5"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#applicationMode"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceSupport"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#bezelShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#bezelType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#braceletType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#calibreLayout"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseConstruction"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseFinish"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseMarking"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseOpening"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#casebackFixing"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#casebackProfile"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographArchitecture"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographControl"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#chronographCoupling"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#claspType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#colour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#colourScheme"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#condition"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownGuardShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownPosition"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#decorationProcess"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#derivationType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialColour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialDecoration"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialFinish"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialMarking"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialProfile"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#dialTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#displayType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#energySource"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#escapementType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#graduationMode"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hairspringMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hairspringType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#handStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hasComplication"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#hasPartOfType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#intervention"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#luminescentMaterial"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#markerType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#material"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementArchitecture"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#numeralStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#originality"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#partType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#printColour"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#printingProcess"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#pusherType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#regulatorType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#reverserType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#rotorType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scale"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#shockProtection"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#strapAttachment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#subdialLayout"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#surfaceDecoration"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#surfaceFinish"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#surfaceTreatment"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#timeBase"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#watchFormat"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#watchStyle"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#watchUse"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#windingDirection"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#windingSystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#Frequency">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">On one calibre, the vibrations per hour are 7,200 times the frequency in hertz. A calibre whose time base is a quartz resonator or a tuning fork has a frequency in hertz only. A calibre with a qualified derivation is checked by wsh:FrequencyInherited.</rdfs:comment>
+    <rdfs:label xml:lang="en">Frequency: the two expressions agree, and vibrations are those of a mechanical oscillator</rdfs:label>
+    <sh:sparql rdf:nodeID="cb126dee0cd58e95ecf8219a83d6c25f0e0b5a18f23e7955c103bfca72d60d47d86"/>
+    <sh:sparql rdf:nodeID="cb1480f34680853be619cb5458e488651670a7c2fd372faf66aba2db4e887397d00"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#frequencyVph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#ExpectedClass">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">A subject typed by a class of WAO, or by a declared subclass of one, carries the properties of WAO that are expected on that class: schema:domainIncludes, or rdfs:domain, says on which. A property of an extension vocabulary is checked when it is declared expected on a class of WAO. A subject with no such type is not checked.</rdfs:comment>
+    <rdfs:label xml:lang="en">A property on a subject of an expected class</rdfs:label>
+    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
+    <sh:sparql rdf:nodeID="cb1101242a51c68655501758443215bf9fffac9ead76e9870be5ad9ef879b29c559"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#Calibre"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#CalibreDerivation"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#ComponentDesign"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#FittedPart"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#IndividualWatch"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#WatchConfiguration"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#WatchConfigurationSet"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cba6a6c41a8236f7c876c81ac57db7f28a21bde89b9ade1e64f298155535fefb08">
+    <sh:message xml:lang="en">{?path} '{?value}': the datatype expected is xsd:string, not {?datatype}.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?datatype
+    WHERE {
+      $this ?path ?value .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (isLiteral(?value) &amp;&amp; STRLEN(STR(?value)) IN (4, 7, 10) &amp;&amp; REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (DATATYPE(?value) AS ?datatype)
+      FILTER (?datatype != xsd:string)
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodLimits">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">No date that the start or the end cannot precede is after a date that it cannot follow: a start not before 1967 contradicts a start not after 1965, a start in 1965, an end in 1965 and an end not after 1965. Two dates are compared as in wsh:Period, which compares the start with the end. A start or an end stated beside a limit that it respects is not reported.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: the limits of its bounds agree</rdfs:label>
+    <sh:sparql rdf:nodeID="cb149466866b3d696bf827c9637b4ecbd394cca75a29c27f9e292714357a70943b1"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#DerivationLoop">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">Followed upwards, the derivations of a calibre, of whatever type, never lead back to it. In a loop of versions and executions a calibre would inherit from itself; in any loop its lineage has no root.</rdfs:comment>
+    <rdfs:label xml:lang="en">A calibre does not derive from itself</rdfs:label>
+    <sh:sparql rdf:nodeID="cbd61db2f18fd45566c09ea0e24a078526159f3565765bc19590355352282d0df7"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#derivedFrom"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb15ed95204ba487c55aadbf768e419bba26ad608ac747725346bd7e7cefd3045c6">
+    <sh:message xml:lang="en">The graph that is checked has no collection of exclusive values (wao:exclusiveValues): the mixed facets are not checked. Give the version of ontology/*.ttl published with these shapes.</sh:message>
+    <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+    <sh:path rdf:nodeID="cbf8abfdcc774e3a20038c5d1f89829422767d5e6ba94cbc9cb3f8411e6611b215"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#Number">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The value of a measurement, or of one of the two numbers of a scale, is an xsd:decimal or an xsd:integer literal, strictly positive; only a count (unit '1') may be zero. Under a property whose range is xsd:integer, the number is whole.</rdfs:comment>
+    <rdfs:label xml:lang="en">Measurement: a positive decimal or integer number</rdfs:label>
+    <sh:sparql rdf:nodeID="cb108a3939a18625e0d76f10d92012a7f9e7bbf9a3d61353eb9233fc99ce6833c1d"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseThicknessMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#caseWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#frequencyHz"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#frequencyVph"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#jewelCount"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugToLugLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#lugWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementCasingDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementFittingLengthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementFittingWidthMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementHeightMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementOverallDiameterMm"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#powerReserveHours"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scaleBase"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#scaleHighestValue"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#waterResistanceM"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#SingleCalibre">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">On a watch configuration, 'powered by' holds for every watch, and on an individual watch it states the calibre of that watch: two calibres say that one watch carries both. That is possible for a watch with two different movements, and otherwise a sign that each calibre powers some of the watches only, which a dated fitment or a configuration set states. A calibre and one of its versions or executions are not two calibres, whatever the number of links between them, provided that each is that of a version or an execution. Nothing is then reported, although the version is said to be on every watch. Not on a configuration set; a subject whose class is not attached to a class of WAO is read as a configuration.</rdfs:comment>
+    <rdfs:label xml:lang="en">One calibre on every watch</rdfs:label>
+    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
+    <sh:sparql rdf:nodeID="cbbd89e48273082de8e66b9bbe637de4a7e27e2f34824541c7390188e379b95394"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#poweredBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb10cacc7b51c10f61bbb18da21c4b6f9fd2cfe45b90306b8a9704121eccef16af5">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/1999/02/22-rdf-syntax-ns#</sh:namespace>
+    <sh:prefix>rdf</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#FrequencyInherited">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The rules of wsh:Frequency, on a calibre with a qualified derivation: the frequencies and the time base that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
+    <rdfs:label xml:lang="en">Frequency: the rules of wsh:Frequency, inherited values included</rdfs:label>
+    <sh:sparql rdf:nodeID="cb103a9d3f9c5b8086a2f623836065f67ffe406a614ce18e0527158c34b9c3fc15e"/>
+    <sh:sparql rdf:nodeID="cb1a45ed6c10779531baaec1b43824cc9ea39aa919f1b32f2aff66a0667fd739bf5"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#MixedFacet">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">Under a mixed facet some values combine and others exclude one another; the collections given by 'mutually exclusive values' hold the latter. Each value is brought to the member of the collection nearest to it: itself, or a broader value. Two values brought to two different members exclude each other, unless one is a broader value of the other. Two kinds of one member are not told apart, and a value under no member combines with everything. Not on a configuration set. A calibre with a qualified derivation is checked by wsh:MixedFacetInherited.</rdfs:comment>
+    <rdfs:label xml:lang="en">Mixed facet: no two values that exclude each other</rdfs:label>
+    <sh:sparql rdf:nodeID="cbf8e025f4b290662a09650d14f05934b2d1721bbf0e638f358698595bb72f45f3"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#balanceType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#bezelType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#braceletType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#casebackProfile"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#colourScheme"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crownType"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#crystalShape"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#graduationMode"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#intervention"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#movementArchitecture"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#subdialLayout"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb3c8985c14297143705e410ea8d456cd9dec707d81d87885c407b675440cabcb7">
+    <sh:message xml:lang="en">{?path}: {?value} (under {?member}) and {?other} (under {?otherMember}), stated here or on the original calibre, exclude each other.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?member ?other ?otherMember
+    WHERE {
+      {
+        {
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier, ?otherCarrier .
+          ?carrier ?path ?value .
+          ?otherCarrier ?path ?other .
+          FILTER EXISTS { ?path wao:exclusiveValues ?anyGroup }
+        }
+        ?path wao:exclusiveValues ?group .
+        ?group skos:member ?member, ?otherMember .
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?member .
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherMember .
+        # Each pair once.
+        FILTER (STR(?member) &lt; STR(?otherMember))
+      }
+      # Neither value is a broader value of the other.
+      FILTER NOT EXISTS { ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?other }
+      FILTER NOT EXISTS { ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?value }
+      # Each is the member nearest to its value: no other one lies between them.
+      FILTER NOT EXISTS {
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?nearer .
+        ?group skos:member ?nearer .
+        ?nearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?member .
+        FILTER (?nearer != ?member)
+      }
+      FILTER NOT EXISTS {
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherNearer .
+        ?group skos:member ?otherNearer .
+        ?otherNearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?otherMember .
+        FILTER (?otherNearer != ?otherMember)
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # What a calibre above states counts only under a facet that calibres inherit.
+      FILTER (?carrier = $this &amp;&amp; ?otherCarrier = $this || EXISTS {
+        ?path schema:domainIncludes wao:Calibre ; rdfs:range skos:Concept .
+        FILTER NOT EXISTS { ?path wao:valueScheme/wao:definingFacet ?anyFacet }
+      })
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this &amp;&amp; ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#VocabularyLoaded">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The other shapes read the declarations and the hierarchies of WAO. Without them they would find nothing, and any data would conform. This one looks for a concept in the value scheme of 'time base'.</rdfs:comment>
+    <rdfs:label xml:lang="en">The vocabulary of WAO is read with the data</rdfs:label>
+    <sh:property rdf:nodeID="cbe71b397ba2804264e02b2f0b6721f06ffd35f221bc32be40d81b54c90ab4fc09"/>
+    <sh:targetNode rdf:resource="https://w3id.org/wao/ont#timeBase"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#MixedFacetInherited">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The rule of wsh:MixedFacet, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
+    <rdfs:label xml:lang="en">Mixed facet: no two values that exclude each other, inherited values included</rdfs:label>
+    <sh:sparql rdf:nodeID="cb3c8985c14297143705e410ea8d456cd9dec707d81d87885c407b675440cabcb7"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb11611023fd69df110f37e813e4189f48b2a2d195478fede06c0e869d633517ae5">
+    <sh:message xml:lang="en">{?value} is not a value of the scheme of {?path}, and no generic link attaches it to one. (A value of an extension is read with its vocabulary, given with the data.)</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      ?path wao:valueScheme ?anyScheme .
+      FILTER (!isLiteral(?value))
+      FILTER NOT EXISTS {
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?concept .
+        ?concept skos:inScheme ?scheme .
+        ?path wao:valueScheme ?scheme .
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb149466866b3d696bf827c9637b4ecbd394cca75a29c27f9e292714357a70943b1">
+    <sh:message xml:lang="en">{?path} '{?value}' and {?otherPath} '{?other}' contradict each other: the first date is after the second.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?otherPath ?other
+    WHERE {
+      $this ?path ?value ; ?otherPath ?other .
+      FILTER ((?path = wao:startNotBefore &amp;&amp; ?otherPath IN (schema:startDate, wao:startNotAfter, schema:endDate, wao:endNotAfter))
+           || (?path = schema:startDate &amp;&amp; ?otherPath IN (wao:startNotAfter, wao:endNotAfter))
+           || (?path = wao:endNotBefore &amp;&amp; ?otherPath IN (schema:endDate, wao:endNotAfter))
+           || (?path = schema:endDate &amp;&amp; ?otherPath = wao:endNotAfter))
+      FILTER (REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$") &amp;&amp; REGEX(STR(?other), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (IF (STRLEN(STR(?value)) &lt; STRLEN(STR(?other)), STRLEN(STR(?value)), STRLEN(STR(?other))) AS ?length)
+      FILTER (SUBSTR(STR(?value), 1, ?length) &gt; SUBSTR(STR(?other), 1, ?length))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb105629d10ac7efe528a81dcb30c3b19286f0974d35df917516e9ec46132d5213e">
+    <sh:message xml:lang="en">The value of {?path} is a concept, not a text: '{?value}'.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      ?path wao:facetReading ?reading .
+      FILTER (isLiteral(?value))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#SingleNumberInherited">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The rule of wsh:SingleNumber, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
+    <rdfs:label xml:lang="en">Measurement: a single value, inherited values included</rdfs:label>
+    <sh:sparql rdf:nodeID="cbb2b25b3ee87057fc69f3d27ea87fc1dc8e64618853491645b6000174d0dd62a3"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb126dee0cd58e95ecf8219a83d6c25f0e0b5a18f23e7955c103bfca72d60d47d86">
+    <sh:message xml:lang="en">wao:frequencyVph {?value}: vibrations per hour on a calibre whose time base, {?timeBase}, is not a mechanical oscillator.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?timeBase
+    WHERE {
+      $this wao:frequencyVph ?value ; wao:timeBase ?timeBase .
+      FILTER (isNumeric(?value))
+      FILTER EXISTS { ?timeBase (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind . FILTER (?kind IN (wav:quartz-resonator, wav:tuning-fork)) }
+      FILTER NOT EXISTS { $this wao:timeBase/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:mechanical-oscillator }
+      # On a configuration set the two values may be those of two configurations.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbbffb75fba31cafc674aba7e0fb78e043d4794cb73e3b1038843e9cd1abcdfb74">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/wao/vocab/</sh:namespace>
+    <sh:prefix>wav</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodDatatype">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The date has the right form, but it is not a plain text (xsd:string): it is a number, a text with a language, or has a datatype such as xsd:gYear or xsd:date. For most engines it is then not equal to the same date written as a text.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: the expected datatype</rdfs:label>
+    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
+    <sh:sparql rdf:nodeID="cba6a6c41a8236f7c876c81ac57db7f28a21bde89b9ade1e64f298155535fefb08"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbc7132787a8e439fe657eab0ffab01faa6f7d5a851bd671b726b32d32e8abcbc4">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/2004/02/skos/core#</sh:namespace>
+    <sh:prefix>skos</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbb008eaf56a1b97935c32e329a55635016f64b75b11275aef454ec985b7a95861">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/2001/XMLSchema#</sh:namespace>
+    <sh:prefix>xsd</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb12bc861f75bc2010a7cabb282f9477b257f3911af4348597cf17e60ea4c62b350">
+    <sh:message xml:lang="en">The start of the period, {?value}, is after its end, {?end}.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this (schema:startDate AS ?path) ?value ?end
+    WHERE {
+      $this schema:startDate ?value ; schema:endDate ?end .
+      FILTER (REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$") &amp;&amp; REGEX(STR(?end), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+      BIND (IF (STRLEN(STR(?value)) &lt; STRLEN(STR(?end)), STRLEN(STR(?value)), STRLEN(STR(?end))) AS ?length)
+      FILTER (SUBSTR(STR(?value), 1, ?length) &gt; SUBSTR(STR(?end), 1, ?length))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbf8e025f4b290662a09650d14f05934b2d1721bbf0e638f358698595bb72f45f3">
+    <sh:message xml:lang="en">{?path}: {?value} (under {?member}) and {?other} (under {?otherMember}) exclude each other.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?member ?other ?otherMember
+    WHERE {
+      {
+        { $this ?path ?value, ?other . ?path wao:exclusiveValues ?group }
+        ?group skos:member ?member, ?otherMember .
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?member .
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherMember .
+        # Each pair once.
+        FILTER (STR(?member) &lt; STR(?otherMember))
+      }
+      # Neither value is a broader value of the other.
+      FILTER NOT EXISTS { ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?other }
+      FILTER NOT EXISTS { ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?value }
+      # Each is the member nearest to its value: no other one lies between them.
+      FILTER NOT EXISTS {
+        ?value (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?nearer .
+        ?group skos:member ?nearer .
+        ?nearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?member .
+        FILTER (?nearer != ?member)
+      }
+      FILTER NOT EXISTS {
+        ?other (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?otherNearer .
+        ?group skos:member ?otherNearer .
+        ?otherNearer (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?otherMember .
+        FILTER (?otherNearer != ?otherMember)
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#AlternativeFacetInherited">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The rule of wsh:AlternativeFacet, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
+    <rdfs:label xml:lang="en">Alternative facet: a single value, inherited values included</rdfs:label>
+    <sh:sparql rdf:nodeID="cbc10ebace36e48b86fe2747736580d41e08ff4dd830a05d0b198c991dd64d754c"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodDate">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The start and the end of a dated fitment, and the dates that limit them, have the form of ISO 8601: '1990', '1990-06' or '1990-06-15'. 29 February is accepted in every year.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: a year, a month or a day</rdfs:label>
+    <sh:sparql rdf:nodeID="cbf6ae4002054d64fe7f3ce2364c1d1f5a57e912c3e0e9cb12df53687caafb73d9"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1a45ed6c10779531baaec1b43824cc9ea39aa919f1b32f2aff66a0667fd739bf5">
+    <sh:message xml:lang="en">wao:frequencyVph {?value}: vibrations per hour on a calibre whose time base, {?timeBase}, is not a mechanical oscillator; one or the other may be stated on the original calibre.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?timeBase
+    WHERE {
+      {
+        { $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier . ?carrier wao:frequencyVph ?value . FILTER (isNumeric(?value)) }
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+        ?otherCarrier wao:timeBase ?timeBase .
+        FILTER EXISTS { ?timeBase (skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind . FILTER (?kind IN (wav:quartz-resonator, wav:tuning-fork)) }
+      }
+      # On a configuration set the two values may be those of two configurations.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this &amp;&amp; ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?thirdCarrier .
+        FILTER EXISTS { ?thirdCarrier wao:timeBase/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* wav:mechanical-oscillator }
+        # Any calibre above that is counted here is one $this inherits from.
+        FILTER NOT EXISTS {
+          $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+          FILTER (?above != $this &amp;&amp; ?above IN (?thirdCarrier))
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+          FILTER NOT EXISTS {
+            ?from wao:qualifiedDerivation ?link .
+            ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+            FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link1 .
+            ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+            FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link2 .
+            ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+            FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+            FILTER EXISTS {
+              ?middle wao:qualifiedDerivation ?link3 .
+              ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+              FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+            }
+          }
+        }
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#PeriodNamespace">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The date is given under http://schema.org/, not https://schema.org/: it is another property, and no other shape reads it.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: the address of schema.org</rdfs:label>
+    <sh:severity rdf:resource="http://www.w3.org/ns/shacl#Warning"/>
+    <sh:sparql rdf:nodeID="cbe7a32e5071619f3fffe5eb8306542c6fce8960bd76fc36b2bb71dbd0bb2a89c9"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#Period">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">A dated fitment has a single start and a single end, a single value of each date that limits them, and the start is not after the end. Two dates are compared at the precision of the less precise one: a period from June 1990 to 1990 is in order. A date of a wrong form is refused by wsh:PeriodDate: it is not compared with the other bound.</rdfs:comment>
+    <rdfs:label xml:lang="en">Period of a dated fitment: one start, one end, in order</rdfs:label>
+    <sh:sparql rdf:nodeID="cb12bc861f75bc2010a7cabb282f9477b257f3911af4348597cf17e60ea4c62b350"/>
+    <sh:sparql rdf:nodeID="cbcf06e11752abcbb549536665dc12b4bf68260a09f14c0c6eff6755ce6072ab66"/>
+    <sh:targetClass rdf:resource="https://w3id.org/wao/ont#DatedFitment"/>
+    <sh:targetObjectsOf rdf:resource="https://w3id.org/wao/ont#hasDatedFitment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbd7c96744b860be374134b6eeace4a6009e3d5947219e59b3c009836ad1012775">
+    <rdf:first rdf:nodeID="cbb4c1ba277a09207256e053267704032da133c8b4daa618080806b77a6c966cad"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1101242a51c68655501758443215bf9fffac9ead76e9870be5ad9ef879b29c559">
+    <sh:message xml:lang="en">{?path} is not expected on a subject of this class: its schema:domainIncludes, or rdfs:domain, names others.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path
+    WHERE {
+      $this ?path ?anyValue .
+      ?path schema:domainIncludes|rdfs:domain ?expected .
+      FILTER (STRSTARTS(STR(?expected), STR(wao:)))
+      FILTER NOT EXISTS {
+        $this rdf:type/rdfs:subClassOf* ?class .
+        ?path schema:domainIncludes|rdfs:domain ?class .
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#ExclusiveValuesLoaded">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The shapes of the mixed facets read the collections given by 'mutually exclusive values'. With a vocabulary that does not have them they would find nothing. This one looks for a member in a collection of 'crown type'.</rdfs:comment>
+    <rdfs:label xml:lang="en">The collections of exclusive values are read with the data</rdfs:label>
+    <sh:property rdf:nodeID="cb15ed95204ba487c55aadbf768e419bba26ad608ac747725346bd7e7cefd3045c6"/>
+    <sh:targetNode rdf:resource="https://w3id.org/wao/ont#crownType"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbf8abfdcc774e3a20038c5d1f89829422767d5e6ba94cbc9cb3f8411e6611b215">
+    <rdf:first rdf:resource="https://w3id.org/wao/ont#exclusiveValues"/>
+    <rdf:rest rdf:nodeID="cb1142224b5c2c2b031a70957404a842f368b384fcb2fbb8e20780344182319e374"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbbd89e48273082de8e66b9bbe637de4a7e27e2f34824541c7390188e379b95394">
+    <sh:message xml:lang="en">wao:poweredBy: {?value} and {?other} are both stated, which says, except on a configuration set, that one watch carries both.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this (wao:poweredBy AS ?path) ?value ?other
+    WHERE {
+      $this wao:poweredBy ?value, ?other .
+      # Each pair once; a blank node has no text to be ordered by.
+      FILTER (!sameTerm(?value, ?other) &amp;&amp; (isBlank(?value) || isBlank(?other) || STR(?value) &lt; STR(?other)))
+      # On a configuration set several calibres are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # Neither is a version or an execution of the other.
+      FILTER NOT EXISTS {
+        ?state wao:qualifiedDerivation ?link .
+        ?link wao:derivationSource ?source ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+        FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        FILTER (?state = ?value &amp;&amp; ?source = ?other || ?state = ?other &amp;&amp; ?source = ?value)
+      }
+      FILTER NOT EXISTS {
+        ?state wao:qualifiedDerivation ?link1 .
+        ?link1 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+        ?middle wao:qualifiedDerivation ?link2 .
+        ?link2 wao:derivationSource ?source ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+        FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution) &amp;&amp; ?type2 IN (wav:calibre-version, wav:calibre-execution))
+        FILTER (?state = ?value &amp;&amp; ?source = ?other || ?state = ?other &amp;&amp; ?source = ?value)
+      }
+      # Through three links or more, when every link of every chain between the two is that of a version or an execution.
+      FILTER NOT EXISTS {
+        ?value (wao:qualifiedDerivation/wao:derivationSource)+ ?other .
+        FILTER NOT EXISTS {
+          ?value (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation ?step .
+          ?step wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?other .
+          FILTER NOT EXISTS {
+            ?step wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind .
+            FILTER (?kind IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+      FILTER NOT EXISTS {
+        ?other (wao:qualifiedDerivation/wao:derivationSource)+ ?value .
+        FILTER NOT EXISTS {
+          ?other (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation ?step .
+          ?step wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?value .
+          FILTER NOT EXISTS {
+            ?step wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?kind .
+            FILTER (?kind IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb172f0e2d86d3e9f7f0765d93174e1d257ddf5373f477aeb3b2050cdadd0b07790">
+    <sh:message xml:lang="en">{?path} '{?value}': the datatype expected is xsd:integer, not {?datatype}.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?datatype
+    WHERE {
+      $this ?path ?value .
+      FILTER (isNumeric(?value))
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      BIND (DATATYPE(?value) AS ?datatype)
+      FILTER (?datatype NOT IN (xsd:integer, xsd:decimal, xsd:float, xsd:double)
+              || (?datatype = xsd:decimal &amp;&amp; !REGEX(STR(?value), "[.][0-9]*[1-9]") &amp;&amp; EXISTS { ?path rdfs:range xsd:integer }))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbcf06e11752abcbb549536665dc12b4bf68260a09f14c0c6eff6755ce6072ab66">
+    <sh:message xml:lang="en">{?path} takes a single value, but '{?value}' and '{?other}' are both stated.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      $this ?path ?value ; ?path ?other .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (STR(?value) &lt; STR(?other))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1344192bad74e9133678ac15ac6ecdefd092c286c7f39883fa103dd32d507662b">
+    <sh:message xml:lang="en">{?path} takes a single value, but {?value} and {?other} are both stated.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        { $this ?path ?value . FILTER EXISTS { ?path wao:facetReading "alternative" } }
+        $this ?path ?other .
+        # Each pair once; a blank node has no text to be ordered by.
+        FILTER (!sameTerm(?value, ?other) &amp;&amp; (isBlank(?value) || isBlank(?other) || STR(?value) &lt; STR(?other)))
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+      # Neither is a broader value of a value that the subject has: that one says it already.
+      FILTER NOT EXISTS {
+        $this ?path ?third .
+        FILTER EXISTS { ?third (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?broader . FILTER (?broader IN (?value, ?other)) }
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb153ad6b037cf25b90820ce7dbb0899a8e502819fbd0a4a2d7175610b0cc87609a">
+    <sh:message xml:lang="en">{?path} takes a single value, but {?value} and {?other} are both stated.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        { $this ?path ?value . FILTER (isNumeric(?value) &amp;&amp; REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$")) }
+        $this ?path ?other .
+        FILTER (isNumeric(?other) &amp;&amp; REGEX(STR(?other), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (?value &lt; ?other)
+      }
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      # A floating-point number, or an ill-formed one, is refused by wsh:Number, and is not compared.
+      FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) &amp;&amp; DATATYPE(?other) NOT IN (xsd:float, xsd:double))
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb103a9d3f9c5b8086a2f623836065f67ffe406a614ce18e0527158c34b9c3fc15e">
+    <sh:message xml:lang="en">wao:frequencyVph {?value} does not agree with wao:frequencyHz {?hertz}, stated here or on the original calibre: 7200 x {?hertz} = {?expected}.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?hertz ?expected
+    WHERE {
+      # The product is calculated only on the numbers that wsh:Number accepts.
+      {
+        {
+          { $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier . ?carrier wao:frequencyVph ?value }
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+          ?otherCarrier wao:frequencyHz ?hertz .
+          FILTER (isNumeric(?value) &amp;&amp; REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+          FILTER (isNumeric(?hertz) &amp;&amp; REGEX(STR(?hertz), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+          FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) &amp;&amp; DATATYPE(?hertz) NOT IN (xsd:float, xsd:double))
+        }
+        BIND (7200 * ?hertz AS ?expected)
+        FILTER (?value != ?expected)
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this &amp;&amp; ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb129158f1cdb28dca6e939c060979c4ec7ef714e9a00fa1fb91822754ffc834232">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://www.w3.org/2000/01/rdf-schema#</sh:namespace>
+    <sh:prefix>rdfs</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1142224b5c2c2b031a70957404a842f368b384fcb2fbb8e20780344182319e374">
+    <rdf:first rdf:resource="http://www.w3.org/2004/02/skos/core#member"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbc10ebace36e48b86fe2747736580d41e08ff4dd830a05d0b198c991dd64d754c">
+    <sh:message xml:lang="en">{?path} takes a single value, but {?value} and {?other} are both stated, here or on the original calibre.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        {
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier .
+          ?carrier ?path ?value .
+          FILTER EXISTS { ?path wao:facetReading "alternative" }
+        }
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+        ?otherCarrier ?path ?other .
+        # Each pair once; a blank node has no text to be ordered by.
+        FILTER (!sameTerm(?value, ?other) &amp;&amp; (isBlank(?value) || isBlank(?other) || STR(?value) &lt; STR(?other)))
+      }
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # What a calibre above states counts only under a facet that calibres inherit.
+      FILTER (?carrier = $this &amp;&amp; ?otherCarrier = $this || EXISTS {
+        ?path schema:domainIncludes wao:Calibre ; rdfs:range skos:Concept .
+        FILTER NOT EXISTS { ?path wao:valueScheme/wao:definingFacet ?anyFacet }
+      })
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this &amp;&amp; ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+      # Neither is a broader value of a value that the calibre has: that one says it already.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?thirdCarrier .
+        ?thirdCarrier ?path ?third .
+        FILTER EXISTS { ?third (skos:broader|isothes:broaderGeneric|skos:broadMatch)+ ?broader . FILTER (?broader IN (?value, ?other)) }
+        # What a calibre above states counts only under a facet that calibres inherit.
+        FILTER (?thirdCarrier = $this || EXISTS {
+          ?path schema:domainIncludes wao:Calibre ; rdfs:range skos:Concept .
+          FILTER NOT EXISTS { ?path wao:valueScheme/wao:definingFacet ?anyFacet }
+        })
+        # Any calibre above that is counted here is one $this inherits from.
+        FILTER NOT EXISTS {
+          $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+          FILTER (?above != $this &amp;&amp; ?above IN (?thirdCarrier))
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+          ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+          ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+          FILTER NOT EXISTS {
+            ?from wao:qualifiedDerivation ?link .
+            ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+            FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link1 .
+            ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+            FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+          }
+          FILTER NOT EXISTS {
+            $this wao:qualifiedDerivation ?link2 .
+            ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+            FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+            FILTER EXISTS {
+              ?middle wao:qualifiedDerivation ?link3 .
+              ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+              FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+            }
+          }
+        }
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbe71b397ba2804264e02b2f0b6721f06ffd35f221bc32be40d81b54c90ab4fc09">
+    <sh:message xml:lang="en">The WAO vocabulary is not in the graph that is checked: give ontology/*.ttl as data, with your own files.</sh:message>
+    <sh:minCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</sh:minCount>
+    <sh:path rdf:nodeID="cb0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbd61db2f18fd45566c09ea0e24a078526159f3565765bc19590355352282d0df7">
+    <sh:message xml:lang="en">The calibre derives from itself: its derivation from {?value} leads back to it.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?value
+    WHERE {
+      $this (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource) ?value .
+      ?value (wao:derivedFrom|wao:qualifiedDerivation/wao:derivationSource)* $this .
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbf6ae4002054d64fe7f3ce2364c1d1f5a57e912c3e0e9cb12df53687caafb73d9">
+    <sh:message xml:lang="en">{?path} '{?value}': a year, a month or a day is expected, in the form 1990, 1990-06 or 1990-06-15.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      FILTER (?path IN (schema:startDate, schema:endDate, wao:startNotBefore, wao:startNotAfter, wao:endNotBefore, wao:endNotAfter))
+      FILTER (!isLiteral(?value) || STRLEN(STR(?value)) NOT IN (4, 7, 10) || !REGEX(STR(?value), "^[0-9]{4}(-(0[1-9]|1[0-2])|-(0[1-9]|1[0-2])-(0[1-9]|1[0-9]|2[0-9])|-(0[13-9]|1[0-2])-30|-(0[13578]|1[02])-3[01])?$"))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb7712a046a2c9b99470f5660bfeb53b1313714ed2650e1e1ddee6a7a7684bcc0a">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">http://purl.org/iso25964/skos-thes#</sh:namespace>
+    <sh:prefix>isothes</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbb4c1ba277a09207256e053267704032da133c8b4daa618080806b77a6c966cad">
+    <sh:inversePath rdf:resource="http://www.w3.org/2004/02/skos/core#inScheme"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbb2b25b3ee87057fc69f3d27ea87fc1dc8e64618853491645b6000174d0dd62a3">
+    <sh:message xml:lang="en">{?path} takes a single value, but {?value} and {?other} are both stated, here or on the original calibre.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?other
+    WHERE {
+      {
+        {
+          $this (wao:qualifiedDerivation/wao:derivationSource)* ?carrier .
+          ?carrier ?path ?value .
+          FILTER (isNumeric(?value) &amp;&amp; REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        }
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?otherCarrier .
+        ?otherCarrier ?path ?other .
+        FILTER (isNumeric(?other) &amp;&amp; REGEX(STR(?other), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (?value &lt; ?other)
+      }
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      # A floating-point number, or an ill-formed one, is refused by wsh:Number, and is not compared.
+      FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) &amp;&amp; DATATYPE(?other) NOT IN (xsd:float, xsd:double))
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      # What a calibre above states counts only under a measurement of the calibre.
+      FILTER (?carrier = $this &amp;&amp; ?otherCarrier = $this
+              || EXISTS { ?path schema:domainIncludes wao:Calibre ; wao:measurementUnit ?anyUnit })
+      # Any calibre above that is counted here is one $this inherits from.
+      FILTER NOT EXISTS {
+        $this (wao:qualifiedDerivation/wao:derivationSource)+ ?above .
+        FILTER (?above != $this &amp;&amp; ?above IN (?carrier, ?otherCarrier))
+        $this (wao:qualifiedDerivation/wao:derivationSource)* ?from .
+        ?from wao:qualifiedDerivation/wao:derivationSource ?to .
+        ?to (wao:qualifiedDerivation/wao:derivationSource)* ?above .
+        FILTER NOT EXISTS {
+          ?from wao:qualifiedDerivation ?link .
+          ?link wao:derivationSource ?to ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type .
+          FILTER (?type IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link1 .
+          ?link1 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type1 .
+          FILTER (?type1 IN (wav:calibre-version, wav:calibre-execution))
+        }
+        FILTER NOT EXISTS {
+          $this wao:qualifiedDerivation ?link2 .
+          ?link2 wao:derivationSource ?middle ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type2 .
+          FILTER (?type2 IN (wav:calibre-version, wav:calibre-execution))
+          FILTER EXISTS {
+            ?middle wao:qualifiedDerivation ?link3 .
+            ?link3 wao:derivationSource ?above ; wao:derivationType/(skos:broader|isothes:broaderGeneric|skos:broadMatch)* ?type3 .
+            FILTER (?type3 IN (wav:calibre-version, wav:calibre-execution))
+          }
+        }
+      }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1480f34680853be619cb5458e488651670a7c2fd372faf66aba2db4e887397d00">
+    <sh:message xml:lang="en">wao:frequencyVph {?value} does not agree with wao:frequencyHz {?hertz}: 7200 x {?hertz} = {?expected}.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this (wao:frequencyVph AS ?path) ?value ?hertz ?expected
+    WHERE {
+      # The product is calculated only on the numbers that wsh:Number accepts.
+      {
+        $this wao:frequencyVph ?value ; wao:frequencyHz ?hertz .
+        FILTER (isNumeric(?value) &amp;&amp; REGEX(STR(?value), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (isNumeric(?hertz) &amp;&amp; REGEX(STR(?hertz), "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$"))
+        FILTER (DATATYPE(?value) NOT IN (xsd:float, xsd:double) &amp;&amp; DATATYPE(?hertz) NOT IN (xsd:float, xsd:double))
+      }
+      BIND (7200 * ?hertz AS ?expected)
+      FILTER (?value != ?expected)
+      # On a configuration set several values are accepted.
+      FILTER NOT EXISTS { $this rdf:type/rdfs:subClassOf* wao:WatchConfigurationSet }
+      FILTER NOT EXISTS { $this wao:qualifiedDerivation ?anyLink }
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb108a3939a18625e0d76f10d92012a7f9e7bbf9a3d61353eb9233fc99ce6833c1d">
+    <sh:message xml:lang="en">{?path} '{?value}' ({?datatype}): {?expected} is expected.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value ?datatype ?expected
+    WHERE {
+      $this ?path ?value .
+      FILTER (EXISTS { ?path wao:measurementUnit ?unit } || ?path IN (wao:scaleBase, wao:scaleHighestValue))
+      # The form is tested as well as the type: for some engines, "4.5E0" and "4,5" pass as xsd:decimal numbers.
+      # A point has no place in an xsd:integer, nor in a type derived from it. The sign too is read in the text: an engine
+      # may give no value to "-3"^^xsd:nonNegativeInteger.
+      BIND (IF (!isNumeric(?value) || DATATYPE(?value) IN (xsd:float, xsd:double)
+                || !REGEX(STR(?value), IF (DATATYPE(?value) = xsd:decimal, "^[+-]?([0-9]+([.][0-9]*)?|[.][0-9]+)$", "^[+-]?[0-9]+$")),
+              "a well-formed xsd:decimal or xsd:integer number",
+            IF (REGEX(STR(?value), "^-.*[1-9]") || (!REGEX(STR(?value), "[1-9]") &amp;&amp; NOT EXISTS { ?path wao:measurementUnit "1" }),
+              "a positive number (only a count may be zero)",
+            IF (REGEX(STR(?value), "[.][0-9]*[1-9]") &amp;&amp; EXISTS { ?path rdfs:range xsd:integer },
+              "a whole number", ""))) AS ?expected)
+      FILTER (?expected != "")
+      BIND (IF (isLiteral(?value), STR(DATATYPE(?value)), "not a literal") AS ?datatype)
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbe7a32e5071619f3fffe5eb8306542c6fce8960bd76fc36b2bb71dbd0bb2a89c9">
+    <sh:message xml:lang="en">{?path}: the property expected begins with https://schema.org/.</sh:message>
+    <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
+    <sh:select>
+    SELECT DISTINCT $this ?path ?value
+    WHERE {
+      $this ?path ?value .
+      FILTER (?path IN (&lt;http://schema.org/startDate&gt;, &lt;http://schema.org/endDate&gt;))
+    }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cbe7184f1ea8fc641ec72901a2c2b1c80286f1a2b4a0176990959cd5b0512087bb">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://schema.org/</sh:namespace>
+    <sh:prefix>schema</sh:prefix>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb0">
+    <rdf:first rdf:resource="https://w3id.org/wao/ont#valueScheme"/>
+    <rdf:rest rdf:nodeID="cbd7c96744b860be374134b6eeace4a6009e3d5947219e59b3c009836ad1012775"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="cb1499cf0ad5b0aba398b4d0327ab61b76099cab72b66fcc1bb5e4fd49a8d9233ca">
+    <sh:namespace rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/wao/ont#</sh:namespace>
+    <sh:prefix>wao</sh:prefix>
+  </rdf:Description>
+</rdf:RDF>

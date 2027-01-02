@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:calibre-clone a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 827",
@@ -20,9 +20,11 @@ wav:calibre-clone a skos:Concept ;
         <https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/>,
         <https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "A derivation in which another maker reproduces the construction of the source calibre and manufactures it itself, without being supplied with it, as a rule once the patents have expired."@en,
         "Dérivation dans laquelle un autre fabricant reproduit la construction du calibre source et la produit lui-même, sans en être fourni, en règle générale après l'expiration des brevets."@fr ;
+    skos:editorialNote "Open question: does a company that buys the machines of a calibre, without the rights, make a clone of it, or has it taken that calibre over, which would narrow this type in favour of 'Version of a calibre'?"@en,
+        "Question ouverte : une entreprise qui achète les machines d'un calibre, sans les droits, en fait-elle un clone, ou a-t-elle repris ce calibre, ce qui restreindrait ce type au profit de « Version d'un calibre » ?"@fr ;
     skos:example "Sellita SW200, a clone of the ETA 2824-2, from which it differs by one more jewel (Monochrome)."@en,
         "Sellita SW200, clone de l'ETA 2824-2, dont il diffère par un rubis de plus (Monochrome)."@fr ;
     skos:inScheme wav:derivation-types ;

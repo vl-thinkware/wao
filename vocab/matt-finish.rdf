@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/matt-finish">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1084</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2117</dcterms:bibliographicCitation>
@@ -40,6 +33,13 @@
     <skos:scopeNote xml:lang="en">States the matt look and nothing more, of a dial, a case or a coating: neither a grain nor lines, nor what gives the look. Grained, sandblasted, bead-blasted and, often, satin finishes look matt; they are described separately, by the grain or the lines that are seen, and are not placed under this value, because that look is not constant in them: the Berner dictionary knows a 'bright grained' finish. On vintage dials, matt is the opposite of the gloss of a varnish or a lacquer.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Dit l'aspect mat et rien de plus, d'un cadran, d'une boîte ou d'un revêtement : ni un grain, ni des traits, ni ce qui donne cet aspect. Le grené, le sablé, le microbillé et, souvent, le satiné ont un aspect mat ; ils sont décrits à part, par le grain ou les traits que l'on voit, et ne sont pas rangés sous cette valeur, parce que cet aspect ne leur est pas constant : le Berner connaît un « grené brillant ». Sur les cadrans d'époque, le mat s'oppose au brillant d'un vernis ou d'une laque.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/gloss-finish">
     <skos:prefLabel xml:lang="en">Gloss finish</skos:prefLabel>

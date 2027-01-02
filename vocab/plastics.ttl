@@ -18,6 +18,10 @@ wav:celluloid skos:broader wav:plastics ;
     skos:prefLabel "Celluloid"@en,
         "Celluloïd"@fr .
 
+wav:cellulose-acetate skos:broader wav:plastics ;
+    skos:prefLabel "Cellulose acetate"@en,
+        "Acétate de cellulose"@fr .
+
 wav:flexible-pvc skos:broader wav:plastics ;
     skos:prefLabel "Flexible PVC"@en,
         "PVC souple"@fr .
@@ -26,11 +30,19 @@ wav:glass-fibre-reinforced-plastic skos:broader wav:plastics ;
     skos:prefLabel "Glass-fibre-reinforced plastic"@en,
         "Plastique renforcé de fibres de verre"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+wav:polyacetal skos:broader wav:plastics ;
+    skos:prefLabel "Polyacetal"@en,
+        "Polyacétal"@fr .
+
+wav:polycarbonate skos:broader wav:plastics ;
+    skos:prefLabel "Polycarbonate"@en,
+        "Polycarbonate"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:materials skos:hasTopConcept wav:plastics ;
     skos:prefLabel "Materials"@en,
@@ -55,7 +67,9 @@ wav:plastics a skos:Concept ;
         <https://dictionary.fhs.swiss/xhr/definition.php?id=293&lang=fr>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=572&lang=en>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=572&lang=fr>,
-        <https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8355296/plastique> ;
+        <https://patents.google.com/patent/US12529997B2/en>,
+        <https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8355296/plastique>,
+        <https://www.watchonista.com/editorial/in-depth/tissot-astrolon-the-synthetic-revolution/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
     skos:altLabel "plastic"@en,
@@ -63,12 +77,12 @@ wav:plastics a skos:Concept ;
         "plastique"@fr ;
     skos:definition "Materials whose essential ingredient is a polymer, of natural or synthetic origin, to which fillers and additives may be added, and which are shaped by flow, by moulding for instance, at some stage of their making."@en,
         "Matières dont l'ingrédient essentiel est un polymère, d'origine naturelle ou synthétique, auquel peuvent s'ajouter des charges et des additifs, et que l'on met en forme par écoulement, par moulage par exemple, à une étape de leur transformation."@fr ;
-    skos:example "Bakelite watch cases of the Art Deco period; celluloid dials and crystals of inexpensive watches of the early twentieth century; polycarbonate dials and buckles; polyacetal toothed wheels (Berner dictionary)."@en,
-        "Boîtes de montre en bakélite de l'époque Art déco ; cadrans et glaces en celluloïd de montres bon marché du début du XXe siècle ; cadrans et boucles en polycarbonate ; roues dentées en polyacétal (Berner)."@fr ;
+    skos:example "Bakelite watch cases of the Art Deco period (Berner dictionary); case and movement of the Tissot Astrolon, nearly all of whose parts are moulded from plastic (Watchonista)."@en,
+        "Boîtes de montre en bakélite de l'époque Art déco (Berner) ; boîte et mouvement de la Tissot Astrolon, dont presque toutes les pièces sont moulées en matière plastique (Watchonista)."@fr ;
     skos:inScheme wav:materials ;
     skos:prefLabel "Plastics"@en,
         "Matières plastiques"@fr ;
-    skos:scopeNote "A generic term: it designates a plastic, whatever its polymer, with nothing more specified; the synthetic resins such as Bakelite are among them. Acrylic, celluloid, flexible PVC, glass-fibre-reinforced plastic and carbon composite are kinds of it; the last two are composites as well. A plastic may contain additives and fillers, such as the wood powder of Bakelite. Not covered: the other materials in which a polymer binds reinforcing fibres or beads, or a ceramic powder, which belong to 'Ceramics and composites'; cloth or webbing of synthetic fibres, which belongs to 'Textile'; rubber, silicone and the other elastomers, which some sources count among the synthetic materials and others set apart from the plastics, and which are placed among the soft materials."@en,
-        "Terme générique : il désigne une matière plastique, quel qu'en soit le polymère, sans autre précision ; les résines de synthèse comme la bakélite en sont. L'acrylique, le celluloïd, le PVC souple, le plastique renforcé de fibres de verre et le composite de carbone en sont des sortes ; les deux derniers sont aussi des composites. Une matière plastique peut contenir des additifs et des charges, comme la poudre de bois de la bakélite. Ne sont pas visés : les autres matières où un polymère lie des fibres ou des billes de renfort, ou une poudre de céramique, qui relèvent de « Céramiques et composites » ; la toile ou la sangle de fibres synthétiques, qui relève de « Textile » ; le caoutchouc, le silicone et les autres élastomères, que certaines sources comptent parmi les matières synthétiques et que d'autres distinguent des plastiques, et qui sont rangés parmi les matières souples."@fr ;
+    skos:scopeNote "A generic term: it designates a plastic, whatever its polymer, with nothing more specified; the synthetic resins such as Bakelite are among them. Acrylic, celluloid, cellulose acetate, polyacetal, polycarbonate, flexible PVC, glass-fibre-reinforced plastic and carbon composite are kinds of it; the last two are composites as well. A plastic may contain additives and fillers, such as the wood powder of Bakelite. Not covered: the other materials in which a polymer binds reinforcing fibres or beads, or a ceramic powder, which belong to 'Ceramics and composites'; cloth or webbing of synthetic fibres, which belongs to 'Textile'; rubber, silicone and the other elastomers, which some sources count among the synthetic materials and others set apart from the plastics, and which are placed among the soft materials."@en,
+        "Terme générique : il désigne une matière plastique, quel qu'en soit le polymère, sans autre précision ; les résines de synthèse comme la bakélite en sont. L'acrylique, le celluloïd, l'acétate de cellulose, le polyacétal, le polycarbonate, le PVC souple, le plastique renforcé de fibres de verre et le composite de carbone en sont des sortes ; les deux derniers sont aussi des composites. Une matière plastique peut contenir des additifs et des charges, comme la poudre de bois de la bakélite. Ne sont pas visés : les autres matières où un polymère lie des fibres ou des billes de renfort, ou une poudre de céramique, qui relèvent de « Céramiques et composites » ; la toile ou la sangle de fibres synthétiques, qui relève de « Textile » ; le caoutchouc, le silicone et les autres élastomères, que certaines sources comptent parmi les matières synthétiques et que d'autres distinguent des plastiques, et qui sont rangés parmi les matières souples."@fr ;
     skos:topConceptOf wav:materials .
 

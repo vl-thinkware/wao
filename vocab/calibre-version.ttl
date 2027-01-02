@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:calibre-evolution skos:prefLabel "In-house evolution"@en,
         "Évolution maison"@fr ;
@@ -20,13 +20,15 @@ wav:calibre-version a skos:Concept ;
     dcterms:source <https://monochrome-watches.com/history-eta-unitas-6497-and-6498-hand-wound-lepine-savonette-movements-technical-guide/>,
         <https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "calibre version"@en,
         "version"@en,
         "version"@fr,
         "version du calibre"@fr ;
     skos:definition "A derivation in which the derived calibre is a successive state of the source calibre, under the same number, which the maker most often marks with a suffix: a part, a material or a dimension changes from one state to the next, while the base designation stays."@en,
         "Dérivation dans laquelle le calibre dérivé est un état successif du calibre source, sous le même numéro, que le fabricant distingue le plus souvent par un suffixe : une pièce, une matière ou une cote change d'un état à l'autre, la désignation de base reste."@fr ;
+    skos:editorialNote "Open question: is a later state of a calibre, under the same number, that differs only by a surface treatment or by its finishing a version of it, which would widen this type? Another: has a company that buys the machines of a calibre, without the rights, taken that calibre over, which would place what it makes here and not under 'Clone by another maker'?"@en,
+        "Question ouverte : un état ultérieur d'un calibre, sous le même numéro, qui ne diffère que par un traitement de surface ou par la finition en est-il une version, ce qui élargirait ce type ? Autre question : une entreprise qui achète les machines d'un calibre, sans les droits, a-t-elle repris ce calibre, ce qui placerait ici ce qu'elle produit, et non sous « Clone par un autre fabricant » ?"@fr ;
     skos:example "ETA 2824 (1971), 2824-1 (1979) and 2824-2 (1982), which differ in jewel count and in the keyless works (Monochrome)."@en,
         "ETA 6497-1 and 6497-2: the second, raised to 21,600 vibrations per hour, coexisted with the first (Monochrome)."@en,
         "ETA 2824 (1971), 2824-1 (1979) et 2824-2 (1982), qui diffèrent par le nombre de rubis et par le mécanisme de remontoir (Monochrome)."@fr,

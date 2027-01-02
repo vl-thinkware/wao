@@ -6,15 +6,9 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/black-and-gold-dial">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/colour-schemes"/>
     <skos:prefLabel xml:lang="en">Black and gold</skos:prefLabel>
@@ -40,6 +34,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/colour-schemes">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/black-and-gold-dial"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/gradient-dial"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/panda-dial"/>
@@ -49,6 +44,13 @@
     <skos:scopeNote xml:lang="en">Classifies the colour combinations of a dial that have a name: panda, reverse panda, black and gold, gradient. A named combination states of the whole dial what would otherwise be described zone by zone (sub-dials, minute track), on components of their own. A single colour belongs to the 'Colours' scheme. The 'colour scheme' property takes its values from this scheme. Mixed reading: a gradient, which states the variation of the background, may combine with a value that states the contrast between the background and its zones (panda, reverse panda, black and gold); panda, whose background is light, excludes reverse panda, its inverse, and black and gold, whose background is black.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Classe les combinaisons de couleurs d'un cadran qui ont un nom : panda, panda inversé, noir et or, dégradé. Une combinaison nommée dit du cadran entier ce qui se décrirait autrement zone par zone (cadrans auxiliaires, minuterie), sur des composants à part. Une couleur simple relève du schéma « Couleurs ». La propriété « combinaison de couleurs » y prend ses valeurs. Lecture mixte : un dégradé, qui dit la variation du fond, peut se combiner avec une valeur qui dit le contraste entre le fond et ses zones (panda, panda inversé, noir et or) ; panda, dont le fond est clair, exclut panda inversé, son inverse, et noir et or, dont le fond est noir.</skos:scopeNote>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/dial"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
     <rdfs:label xml:lang="en">about part</rdfs:label>

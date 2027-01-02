@@ -9,19 +9,13 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-tube">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2505</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Swatch Group Management Services AG, brevet US 7651259 B2, « Watch with rotating element », 26 janvier 2010</dcterms:bibliographicCitation>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2505&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://horopedia.org/crown/"/>
     <dcterms:source rdf:resource="https://horopedia.org/fr/couronne/"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US5383166A/en"/>
     <dcterms:source rdf:resource="https://patents.google.com/patent/US7651259B2/en"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2026/09/insight-watch-crowns-water-resistance.html"/>
     <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/middle-case"/>
@@ -38,6 +32,13 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-crown">
     <skos:prefLabel xml:lang="en">Screw-down crown</skos:prefLabel>

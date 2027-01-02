@@ -340,6 +340,7 @@
     <dcterms:source rdf:resource="https://nomos-glashuette.com/en/tetra/tetra-27-401"/>
     <dcterms:source rdf:resource="https://timeandtidewatches.com/lug-to-lug/"/>
     <dcterms:source rdf:resource="https://www.breguet.com/en/watches/heritage/heritage-5410/5410bb129vv"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/two-years-later-how-good-is-the-current-speedmaster-professional-moonwatch/"/>
     <dcterms:source rdf:resource="https://www.gearpatrol.com/watches/watches-lug-to-lug/"/>
     <dcterms:source rdf:resource="https://www.omegawatches.com/fr-fr/watch-omega-speedmaster-moonwatch-professional-co-axial-master-chronometer-chronograph-42-mm-31030425001002"/>
     <dcterms:source rdf:resource="https://www.seikowatches.com/fr-fr/products/prospex/spb155j1"/>
@@ -356,8 +357,8 @@
     <skos:altLabel xml:lang="en">lug-to-lug (mm)</skos:altLabel>
     <skos:altLabel xml:lang="fr">corne à corne (mm)</skos:altLabel>
     <skos:altLabel xml:lang="fr">hauteur corne à corne (mm)</skos:altLabel>
-    <skos:example xml:lang="en">Omega Speedmaster Moonwatch Professional 42 mm: 47.50 mm lug to lug, for a case diameter of 42 mm and a lug width of 20 mm.</skos:example>
-    <skos:example xml:lang="fr">Omega Speedmaster Moonwatch Professional 42 mm : 47,50 mm de corne à corne, pour un diamètre de boîte de 42 mm et un entre-cornes de 20 mm.</skos:example>
+    <skos:example xml:lang="en">Omega Speedmaster Moonwatch Professional, reference 310.30.42.50.01.002: 47.5 mm lug to lug, for a case diameter of 42 mm and a lug width of 20 mm (Fratello).</skos:example>
+    <skos:example xml:lang="fr">Omega Speedmaster Moonwatch Professional, référence 310.30.42.50.01.002 : 47,5 mm de corne à corne, pour un diamètre de boîte de 42 mm et un entre-cornes de 20 mm (Fratello).</skos:example>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#ComponentDesign"/>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#IndividualWatch"/>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#WatchConfiguration"/>
@@ -749,6 +750,7 @@
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 90</dcterms:bibliographicCitation>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1618&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=90&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/frederique-constant-slimline-monolithic-manufacture-video-review-technical-guide-specs-price/"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2021/03/frederique-constant-slimline-monolithic-manufacture-40hz-silicon.html"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
     <rdfs:comment xml:lang="en">Frequency of the calibre's mechanical oscillator, usually a balance and balance spring, in vibrations per hour, a vibration being a half-oscillation (Berner, entries 90 and 1618). 28,800 vibrations per hour correspond to 4 Hz, 18,000 to 2.5 Hz. It is expected on a calibre whose time base is a balance and balance spring, and on one in which a mechanical oscillator of another kind takes its place: a compliant silicon oscillator, without a balance, beating at 40 Hz is stated at 288,000 vibrations per hour. For a quartz resonator or a tuning fork, the frequency is given in hertz only, by 'oscillator frequency (Hz)'. When both expressions are given on one calibre, they must agree: the number of vibrations per hour is 7,200 times the frequency in hertz. A measurement, read by the rule written under 'measurement unit'. Expected on a calibre.</rdfs:comment>
@@ -854,10 +856,13 @@
     <dcterms:source rdf:resource="https://cdn.uc.assets.prezly.com/35c6225a-7354-4ff7-a63d-def942930a92/-/inline/no/LONGINES_2025_MINI%20DOLCEVITA%20BICOLOR_TECHNICAL%20SHEET_FR.pdf"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1166&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=397&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://junghans.de/fr/montres/junghans-max-bill/max-bill-quarz/max-bill-quarz-10"/>
     <dcterms:source rdf:resource="https://nomos-glashuette.com/en/tangente/tangente-38-164"/>
     <dcterms:source rdf:resource="https://nomos-glashuette.com/fr/tetra/tetra-27-401"/>
+    <dcterms:source rdf:resource="https://wornandwound.com/review/oris-artelier-calibre-111-anthracite-review/"/>
     <dcterms:source rdf:resource="https://www.breguet.com/en/watches/heritage/heritage-5410/5410bb129vv"/>
     <dcterms:source rdf:resource="https://www.omegawatches.com/fr-fr/watch-omega-speedmaster-moonwatch-professional-co-axial-master-chronometer-chronograph-42-mm-31030425001002"/>
+    <dcterms:source rdf:resource="https://www.stowa.de/flieger-classic-6498"/>
     <dcterms:source rdf:resource="https://www.tissotwatches.com/en-gb/t1374101104100.html"/>
     <dcterms:source rdf:resource="https://www.tissotwatches.com/fr-fr/t1374101104100.html"/>
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
@@ -956,7 +961,7 @@
     <rdfs:label xml:lang="en">intervention status</rdfs:label>
     <rdfs:label xml:lang="fr">intervention subie</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#FittedPart"/>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
     <wao:exclusiveValues rdf:resource="https://w3id.org/wao/vocab/exclusive-interventions"/>
@@ -1000,11 +1005,27 @@
     <rdfs:label xml:lang="en">originality status</rdfs:label>
     <rdfs:label xml:lang="fr">statut d'originalité</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#FittedPart"/>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
     <wao:facetReading>alternative</wao:facetReading>
     <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-01-02</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title xml:lang="en">Watch Anatomy Ontology: classes and properties</dcterms:title>
+    <dcterms:title xml:lang="fr">Watch Anatomy Ontology : classes et propriétés</dcterms:title>
+    <vann:preferredNamespacePrefix>wao</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://w3id.org/wao/ont#</vann:preferredNamespaceUri>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">The classes and the properties of every module, measurements included, with their reading rules. The values of the facets are concepts of the vocabulary, which is in three other files: core, taxonomy and individual watch. No term has been reviewed by a watchmaker.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">Les classes et les propriétés de tous les modules, mesures comprises, avec leurs règles de lecture. Les valeurs des facettes sont des concepts du vocabulaire, qui tient dans trois autres fichiers : noyau, taxonomie et exemplaire. Aucun terme n'a été relu par un horloger.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/ont"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#scale">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
@@ -1506,22 +1527,6 @@
     <wao:facetReading>alternative</wao:facetReading>
     <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/colours"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</dcterms:issued>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dcterms:title xml:lang="en">Watch Anatomy Ontology: classes and properties</dcterms:title>
-    <dcterms:title xml:lang="fr">Watch Anatomy Ontology : classes et propriétés</dcterms:title>
-    <vann:preferredNamespacePrefix>wao</vann:preferredNamespacePrefix>
-    <vann:preferredNamespaceUri>https://w3id.org/wao/ont#</vann:preferredNamespaceUri>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <rdfs:comment xml:lang="en">The classes and the properties of every module, measurements included, with their reading rules. The values of the facets are concepts of the vocabulary, which is in three other files: core, taxonomy and individual watch. No term has been reviewed by a watchmaker.</rdfs:comment>
-    <rdfs:comment xml:lang="fr">Les classes et les propriétés de tous les modules, mesures comprises, avec leurs règles de lecture. Les valeurs des facettes sont des concepts du vocabulaire, qui tient dans trois autres fichiers : noyau, taxonomie et exemplaire. Aucun terme n'a été relu par un horloger.</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/ont"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#windingDirection">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3398</dcterms:bibliographicCitation>
@@ -1911,7 +1916,7 @@
     <rdfs:label xml:lang="en">engraved inscription</rdfs:label>
     <rdfs:label xml:lang="fr">inscription gravée</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#FittedPart"/>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#IndividualWatch"/>
   </rdf:Description>
@@ -1945,7 +1950,7 @@
     <rdfs:label xml:lang="en">condition</rdfs:label>
     <rdfs:label xml:lang="fr">état</rdfs:label>
     <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#FittedPart"/>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/watch"/>
     <wao:facetReading>cumulative</wao:facetReading>
@@ -2038,7 +2043,7 @@
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/ont"/>
     <rdfs:label xml:lang="en">Fitted part</rdfs:label>
     <rdfs:label xml:lang="fr">Pièce montée sur un exemplaire</rdfs:label>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:definition xml:lang="en">A qualified link between an individual watch and a part it carries: it states which part, belonging to which component or calibre, is fitted to that watch. It is a fact about an individual; it, and not the component design, carries the originality status of the part, the interventions it has undergone and its condition.</skos:definition>
     <skos:definition xml:lang="fr">Lien qualifié entre un exemplaire et une pièce qu'il porte : il dit quelle pièce, relevant de quel composant ou de quel calibre, est montée sur cette montre. C'est un fait sur un individu ; c'est lui, et non le composant type, qui porte le statut d'originalité de la pièce, les interventions qu'elle a subies et son état.</skos:definition>
   </rdf:Description>
@@ -2050,7 +2055,7 @@
     <rdfs:label xml:lang="en">has fitted part</rdfs:label>
     <rdfs:label xml:lang="fr">a pour pièce montée</rdfs:label>
     <rdfs:range rdf:resource="https://w3id.org/wao/ont#FittedPart"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <schema:domainIncludes rdf:resource="https://w3id.org/wao/ont#IndividualWatch"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#colourScheme">

@@ -19,11 +19,15 @@ wav:coil skos:prefLabel "Coil"@en,
         "Bobine"@fr ;
     skos:related wav:generator .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+wav:generator-rotor iso-thes:broaderPartitive wav:generator ;
+    skos:prefLabel "Generator rotor"@en,
+        "Rotor de génératrice"@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:motor-organ skos:prefLabel "Motor organ"@en,
         "Organe moteur"@fr .
@@ -44,6 +48,8 @@ wav:generator a skos:Concept ;
         "Berner, éd. FH, entrée 2181" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1675&lang=fr>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=fr>,
+        <https://patents.google.com/patent/US6097675A/en>,
+        <https://patents.google.com/patent/US6124649A/en>,
         <https://www.grand-seiko.com/uk-en/about/movement/springdrive> ;
     iso-thes:broaderPartitive wav:motor-organ ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
@@ -59,5 +65,7 @@ wav:generator a skos:Concept ;
     skos:prefLabel "Generator"@en,
         "Génératrice"@fr ;
     skos:related wav:rotor ;
+    skos:scopeNote "Its rotor, which carries the magnets, is the 'Generator rotor'; it turns near one or more coils ('Coil'). The stator, the part that stays still, is formed of the coils in some constructions and is a piece apart from them in others."@en,
+        "Son rotor, qui porte les aimants, est le « Rotor de génératrice » ; il tourne près d'une ou de plusieurs bobines (« Bobine »). Le stator, partie immobile, est formé des bobines dans certaines constructions et en est distinct dans d'autres."@fr ;
     skos:topConceptOf wav:energy-sources .
 

@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -74,6 +75,7 @@
           "@value": "Classe les cornes de la boîte selon leur tracé (droites, en goutte d'eau, en griffe, coudées dites « dog-leg », incurvées et effilées dites « cornes de vache », torsadées, à ailettes) et selon leur façon ou leur construction (rondes, à facettes, à gradins, à couvre-anses, articulées). Les cornes rondes, de section arrondie, s'opposent aux cornes à facettes : c'est une façon, non un tracé, à la différence des cornes en goutte d'eau, dont le contour s'effile. Les cornes à ailettes, étroites, ne se confondent pas avec les anses à fil et les anses plates, qui disent comment la corne est faite et relèvent, comme la manière dont le bracelet s'y fixe, du schéma « Attaches du bracelet ». La propriété « forme des cornes » y prend ses valeurs. Valeurs cumulatives : un tracé et une façon peuvent se dire des mêmes cornes."
         }
       ],
+      "vs:term_status": "testing",
       "wao:aboutPart": {
         "@id": "wav:lug"
       }
@@ -328,20 +330,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:twisted-lugs",

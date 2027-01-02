@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:louis-xv-hands a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 55" ;
@@ -19,9 +19,11 @@ wav:louis-xv-hands a skos:Concept ;
         <https://timeandtidewatches.com/watch-hand-style-guide-watch-education/>,
         <https://www.patek.com/en/glossary> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Ornamental hands in the Louis XV style, pierced in scrolls and finely worked with the chasing tool; on fine watches they are often of gold."@en,
         "Aiguilles ornementales de style Louis XV, ajourées en volutes qu'une fine ciselure détaille ; sur les montres soignées, elles sont souvent en or."@fr ;
+    skos:editorialNote "Open question: does a feature of shape separate these hands from the Louis XVI hands that the Berner dictionary names beside them (entry 55), which would narrow this value, or are the two names given to one style, which would widen it?"@en,
+        "Question ouverte : un trait de forme sépare-t-il ces aiguilles des aiguilles Louis XVI que le Berner nomme à côté d'elles (entrée 55), ce qui restreindrait cette valeur, ou les deux noms se donnent-ils à un seul style, ce qui l'élargirait ?"@fr ;
     skos:inScheme wav:hand-styles ;
     skos:prefLabel "Louis XV hands"@en,
         "Aiguilles Louis XV"@fr ;

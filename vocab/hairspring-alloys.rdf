@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-materials">
     <skos:prefLabel xml:lang="en">Movement alloys and materials</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Alliages et matériaux du mouvement</skos:prefLabel>
@@ -26,6 +19,9 @@
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1301&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=264&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3140&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/technical-perspective-guide-regulating-organ/"/>
+    <dcterms:source rdf:resource="https://museum.seiko.co.jp/en/knowledge/MechanicalTimepieces07/"/>
+    <dcterms:source rdf:resource="https://quillandpad.com/2015/12/11/a-look-inside-the-rolex-caliber-3135/"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2025/07/hairspring-materials-evolution-part-1.html"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -57,6 +53,13 @@
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/hairspring-alloys"/>
     <skos:prefLabel xml:lang="en">Nivarox</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Nivarox</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/silicon">
     <skos:prefLabel xml:lang="en">Silicon</skos:prefLabel>

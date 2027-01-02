@@ -319,10 +319,13 @@ wao:caseThicknessMm a owl:DatatypeProperty ;
         <https://cdn.uc.assets.prezly.com/35c6225a-7354-4ff7-a63d-def942930a92/-/inline/no/LONGINES_2025_MINI%20DOLCEVITA%20BICOLOR_TECHNICAL%20SHEET_FR.pdf>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=1166&lang=fr>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=397&lang=fr>,
+        <https://junghans.de/fr/montres/junghans-max-bill/max-bill-quarz/max-bill-quarz-10>,
         <https://nomos-glashuette.com/en/tangente/tangente-38-164>,
         <https://nomos-glashuette.com/fr/tetra/tetra-27-401>,
+        <https://wornandwound.com/review/oris-artelier-calibre-111-anthracite-review/>,
         <https://www.breguet.com/en/watches/heritage/heritage-5410/5410bb129vv>,
         <https://www.omegawatches.com/fr-fr/watch-omega-speedmaster-moonwatch-professional-co-axial-master-chronometer-chronograph-42-mm-31030425001002>,
+        <https://www.stowa.de/flieger-classic-6498>,
         <https://www.tissotwatches.com/en-gb/t1374101104100.html>,
         <https://www.tissotwatches.com/fr-fr/t1374101104100.html> ;
     rdfs:comment "Thickness of the case, in millimetres, taken in side view between the caseback and the top of the crystal. Not every maker says whether a domed crystal or a protruding caseback is included: the property carries the stated value without saying so. Of a thickness given by the maker both with and without the crystal, the value is the one that includes it. Some makers call it the 'height' of the case; a height given beside a thickness is another dimension, from 12 to 6 o'clock. A measurement, read by the rule written under 'measurement unit'. Expected on the case component, or directly on a watch configuration, a configuration set or an individual watch. The height of the movement is given by 'movement height (mm)'."@en,
@@ -523,7 +526,7 @@ wao:condition a owl:ObjectProperty ;
         "Relie une pièce montée sur un exemplaire à son état physique, dû au temps ou à l'usage : tropical, patiné, oxydé, délavé, craquelé (concepts du schéma « États »). Facette cumulative : une même pièce peut être patinée et craquelée. C'est un fait sur un individu : un état ne se dit ni d'un composant type, ni d'une configuration de montre. Une intervention (cadran repeint, pièce refaite) se dit par « intervention subie » ; ce n'est pas un état. Attendue sur une pièce montée. Module Exemplaire, expérimental."@fr ;
     rdfs:isDefinedBy <https://w3id.org/wao/ont> ;
     rdfs:range skos:Concept ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     schema:domainIncludes wao:FittedPart ;
     wao:aboutPart wav:watch ;
     wao:facetReading "cumulative" ;
@@ -862,7 +865,7 @@ wao:engravedInscription a owl:DatatypeProperty ;
         "Texte gravé propre à un exemplaire (une dédicace, un marquage de dotation, un numéro d'inventaire), transcrit tel qu'il se lit. C'est un fait sur un individu. Plusieurs valeurs sont possibles, une par inscription. Attendue sur l'exemplaire, ou sur la pièce montée qui porte la gravure, le fond le plus souvent. Le numéro de série se donne par schema:serialNumber ; un texte du cadran ou de l'insert de lunette commun à toutes les montres d'un type, par « texte imprimé » ; un poinçon officiel, une indication de titre ou un poinçon de maître sur la boîte, par « marquage de la boîte ». Le texte d'une gravure commune à toutes les montres d'un type, sur un fond par exemple, n'a pas de propriété dans cette version. Module Exemplaire, expérimental."@fr ;
     rdfs:isDefinedBy <https://w3id.org/wao/ont> ;
     rdfs:range xsd:string ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     schema:domainIncludes wao:FittedPart,
         wao:IndividualWatch .
 
@@ -928,6 +931,7 @@ wao:frequencyVph a owl:DatatypeProperty ;
         "Berner, éd. FH, entrée 90" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=1618&lang=fr>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=90&lang=fr>,
+        <https://monochrome-watches.com/frederique-constant-slimline-monolithic-manufacture-video-review-technical-guide-specs-price/>,
         <https://watchesbysjx.com/2021/03/frederique-constant-slimline-monolithic-manufacture-40hz-silicon.html> ;
     rdfs:comment "Frequency of the calibre's mechanical oscillator, usually a balance and balance spring, in vibrations per hour, a vibration being a half-oscillation (Berner, entries 90 and 1618). 28,800 vibrations per hour correspond to 4 Hz, 18,000 to 2.5 Hz. It is expected on a calibre whose time base is a balance and balance spring, and on one in which a mechanical oscillator of another kind takes its place: a compliant silicon oscillator, without a balance, beating at 40 Hz is stated at 288,000 vibrations per hour. For a quartz resonator or a tuning fork, the frequency is given in hertz only, by 'oscillator frequency (Hz)'. When both expressions are given on one calibre, they must agree: the number of vibrations per hour is 7,200 times the frequency in hertz. A measurement, read by the rule written under 'measurement unit'. Expected on a calibre."@en,
         "Fréquence de l'oscillateur mécanique du calibre, d'ordinaire un balancier-spiral, en alternances par heure, l'alternance étant une demi-oscillation (Berner, entrées 90 et 1618). 28 800 alternances par heure correspondent à 4 Hz, 18 000 à 2,5 Hz. Elle est attendue sur un calibre dont la base de temps est un balancier-spiral, et sur celui où un oscillateur mécanique d'un autre genre en tient lieu : un oscillateur flexible en silicium, sans balancier, qui bat à 40 Hz est annoncé à 288 000 alternances par heure. Pour un résonateur à quartz ou un diapason, la fréquence se donne en hertz seulement, par « fréquence de l'oscillateur (Hz) ». Quand les deux expressions sont données sur un même calibre, elles doivent concorder : le nombre d'alternances par heure vaut 7 200 fois la fréquence en hertz. Mesure, lue selon la règle écrite sous « unité de mesure ». Attendue sur un calibre."@fr ;
@@ -1032,7 +1036,7 @@ wao:hasFittedPart a owl:ObjectProperty ;
         "Relie un exemplaire à une pièce montée : le lien qualifié qui dit quelle pièce cette montre porte, avec son statut d'originalité, les interventions qu'elle a subies et son état. Plusieurs valeurs sont possibles, une par pièce décrite. C'est un fait sur un individu. Pendant, pour un exemplaire, de « a pour montage daté ». Module Exemplaire, expérimental."@fr ;
     rdfs:isDefinedBy <https://w3id.org/wao/ont> ;
     rdfs:range wao:FittedPart ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     schema:domainIncludes wao:IndividualWatch .
 
 wao:hasPartOfType a owl:ObjectProperty ;
@@ -1067,7 +1071,7 @@ wao:intervention a owl:ObjectProperty ;
         "Relie une pièce montée sur un exemplaire à l'intervention qu'elle a subie, c'est-à-dire à ce qui lui a été fait depuis sa fabrication : cadran repeint, relumé, autrement refait, restauré ou modifié, ou bien non retravaillé, ou non déterminé (concepts du schéma « Interventions subies »). Facette mixte : plusieurs interventions se combinent (un cadran à la fois repeint et relumé) ; « non retravaillé » et « intervention non déterminée » s'excluent et excluent toute intervention. La provenance de la pièce se dit par « statut d'originalité », et aucune des deux facettes ne dit rien de l'autre : un cadran relumé n'est pas dit d'origine pour autant. Sans valeur ici, rien n'est dit d'une intervention : seul « non retravaillé » dit qu'il n'y en a pas eu. C'est un fait sur un individu : il ne se dit jamais d'un composant type. Attendue sur une pièce montée. Module Exemplaire, expérimental."@fr ;
     rdfs:isDefinedBy <https://w3id.org/wao/ont> ;
     rdfs:range skos:Concept ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     schema:domainIncludes wao:FittedPart ;
     wao:aboutPart wav:watch ;
     wao:exclusiveValues wav:exclusive-interventions ;
@@ -1115,6 +1119,7 @@ wao:lugToLugLengthMm a owl:DatatypeProperty ;
         <https://nomos-glashuette.com/en/tetra/tetra-27-401>,
         <https://timeandtidewatches.com/lug-to-lug/>,
         <https://www.breguet.com/en/watches/heritage/heritage-5410/5410bb129vv>,
+        <https://www.fratellowatches.com/two-years-later-how-good-is-the-current-speedmaster-professional-moonwatch/>,
         <https://www.gearpatrol.com/watches/watches-lug-to-lug/>,
         <https://www.omegawatches.com/fr-fr/watch-omega-speedmaster-moonwatch-professional-co-axial-master-chronometer-chronograph-42-mm-31030425001002>,
         <https://www.seikowatches.com/fr-fr/products/prospex/spb155j1>,
@@ -1128,8 +1133,8 @@ wao:lugToLugLengthMm a owl:DatatypeProperty ;
     skos:altLabel "lug-to-lug (mm)"@en,
         "corne à corne (mm)"@fr,
         "hauteur corne à corne (mm)"@fr ;
-    skos:example "Omega Speedmaster Moonwatch Professional 42 mm: 47.50 mm lug to lug, for a case diameter of 42 mm and a lug width of 20 mm."@en,
-        "Omega Speedmaster Moonwatch Professional 42 mm : 47,50 mm de corne à corne, pour un diamètre de boîte de 42 mm et un entre-cornes de 20 mm."@fr ;
+    skos:example "Omega Speedmaster Moonwatch Professional, reference 310.30.42.50.01.002: 47.5 mm lug to lug, for a case diameter of 42 mm and a lug width of 20 mm (Fratello)."@en,
+        "Omega Speedmaster Moonwatch Professional, référence 310.30.42.50.01.002 : 47,5 mm de corne à corne, pour un diamètre de boîte de 42 mm et un entre-cornes de 20 mm (Fratello)."@fr ;
     schema:domainIncludes wao:ComponentDesign,
         wao:IndividualWatch,
         wao:WatchConfiguration,
@@ -1420,7 +1425,7 @@ wao:originality a owl:ObjectProperty ;
         "Relie une pièce montée sur un exemplaire à son statut d'originalité, qui dit d'où vient la pièce : d'origine, remplacement d'époque, pièce de service, pièce aftermarket, ou non déterminé (concepts du schéma « Statuts d'originalité »). Facette alternative : une seule valeur par pièce montée. Ce que la pièce a subi depuis sa fabrication se dit par « intervention subie » : un cadran d'origine qui a été relumé reste celui d'origine. Sans valeur ici, rien n'est dit de la provenance de la pièce. C'est un fait sur un individu : il ne se dit jamais d'un composant type, que plusieurs montres partagent. Attendue sur une pièce montée. Module Exemplaire, expérimental."@fr ;
     rdfs:isDefinedBy <https://w3id.org/wao/ont> ;
     rdfs:range skos:Concept ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     schema:domainIncludes wao:FittedPart ;
     wao:aboutPart wav:watch ;
     wao:facetReading "alternative" ;
@@ -1952,7 +1957,7 @@ wao:FittedPart a owl:Class ;
     rdfs:comment "The individual watch points to it by 'has fitted part'; the fitted part points by 'fitted component' to the component or calibre it belongs to. The physical part itself, which may pass from one watch to another, has no class in this version. Individual watch module, experimental."@en,
         "L'exemplaire y renvoie par « a pour pièce montée » ; la pièce montée renvoie par « composant monté » au composant ou au calibre dont elle relève. La pièce physique elle-même, qui peut passer d'une montre à une autre, n'a pas de classe dans cette version. Module Exemplaire, expérimental."@fr ;
     rdfs:isDefinedBy <https://w3id.org/wao/ont> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "A qualified link between an individual watch and a part it carries: it states which part, belonging to which component or calibre, is fitted to that watch. It is a fact about an individual; it, and not the component design, carries the originality status of the part, the interventions it has undergone and its condition."@en,
         "Lien qualifié entre un exemplaire et une pièce qu'il porte : il dit quelle pièce, relevant de quel composant ou de quel calibre, est montée sur cette montre. C'est un fait sur un individu ; c'est lui, et non le composant type, qui porte le statut d'originalité de la pièce, les interventions qu'elle a subies et son état."@fr .
 
@@ -2012,9 +2017,9 @@ wao:WatchConfiguration a owl:Class ;
         "Type de montre défini par une combinaison fixe de caractéristiques, qu'il porte ou non une désignation propre : ce qu'une facette en dit (la matière et la forme de la boîte, la couleur du cadran, le style des aiguilles…) est commun à toutes ses montres. Une facette posée sur une configuration se lit de façon universelle : elle vaut pour toutes les montres de cette configuration. Deux liens se lisent de la même façon : celui qui mène au calibre qui l'anime, et celui qui mène à un composant qu'ont toutes ses montres ; les autres liens à un composant se lisent de façon existentielle. Une mesure posée sur une configuration est la valeur nominale commune à ses montres : elle n'en porte qu'une."@fr .
 
 <https://w3id.org/wao/ont> a owl:Ontology ;
-    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
-    dcterms:issued "2026-12-31"^^xsd:date ;
+    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
+    dcterms:issued "2027-01-02"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:title "Watch Anatomy Ontology: classes and properties"@en,
         "Watch Anatomy Ontology : classes et propriétés"@fr ;
@@ -2023,6 +2028,6 @@ wao:WatchConfiguration a owl:Class ;
     rdfs:comment "The classes and the properties of every module, measurements included, with their reading rules. The values of the facets are concepts of the vocabulary, which is in three other files: core, taxonomy and individual watch. No term has been reviewed by a watchmaker."@en,
         "Les classes et les propriétés de tous les modules, mesures comprises, avec leurs règles de lecture. Les valeurs des facettes sont des concepts du vocabulaire, qui tient dans trois autres fichiers : noyau, taxonomie et exemplaire. Aucun terme n'a été relu par un horloger."@fr ;
     rdfs:seeAlso <https://watchanatomyontology.org/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/ont> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/ont> ;
+    owl:versionInfo "0.4.0" .
 

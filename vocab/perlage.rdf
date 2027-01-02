@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/perlage">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2530</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2533</dcterms:bibliographicCitation>
@@ -43,6 +36,13 @@
     <skos:scopeNote xml:lang="en">Carried mostly by the main plates, the bottoms of recesses and the bridges of a movement, sometimes by the inside of a caseback or by a seconds dial. The English 'circular graining' names it in the Berner dictionary; some makers give this same name to the circular satin finish of wheels.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Porté surtout par les platines, les fonds de creusure et les ponts d'un mouvement, parfois par l'intérieur d'un fond de boîte ou par un cadran des secondes. L'anglais « circular graining » le désigne dans le Berner ; des fabricants donnent ce même nom au satiné circulaire des roues.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/circular-satin-finish">
     <skos:prefLabel xml:lang="en">Circular satin finish</skos:prefLabel>

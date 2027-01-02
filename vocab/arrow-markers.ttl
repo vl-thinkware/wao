@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:triangle-markers skos:prefLabel "Triangle markers"@en,
         "Index triangulaires"@fr ;
@@ -24,11 +24,11 @@ wav:arrow-markers a skos:Concept ;
         <https://www.fratellowatches.com/why-i-bought-this-1952-omega-constellation/>,
         <https://www.swisswatchexpo.com/thewatchclub/2020/10/08/watch-hour-marker-types/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Markers shaped as an arrowhead pointing to the centre of the dial."@en,
         "Index en pointe de flèche dirigée vers le centre du cadran."@fr ;
-    skos:editorialNote "No source read says what separates an arrowhead marker from a triangular one; whether they are two shapes is not settled."@en,
-        "Aucune source lue ne dit ce qui sépare un index flèche d'un index triangulaire ; qu'il s'agisse de deux formes n'est pas établi."@fr ;
+    skos:editorialNote "No source read says what separates an arrowhead marker from a triangular one; whether they are two shapes is not settled. Open question: are arrowhead markers and triangle markers one shape, which would merge this value with 'Triangle markers', or two?"@en,
+        "Aucune source lue ne dit ce qui sépare un index flèche d'un index triangulaire ; qu'il s'agisse de deux formes n'est pas établi. Question ouverte : les index flèches et les index triangulaires ont-ils une seule forme, ce qui réunirait cette valeur et « Index triangulaires », ou deux ?"@fr ;
     skos:inScheme wav:marker-types ;
     skos:prefLabel "Arrowhead markers"@en,
         "Index flèches"@fr ;

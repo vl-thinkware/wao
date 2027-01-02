@@ -9,13 +9,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
@@ -27,6 +20,8 @@
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2273&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://www.europastar.com/watch-knowledge/1004082406-light-powered-watches.html"/>
+    <dcterms:source rdf:resource="https://www.witschi.com/wp-content/uploads/firmwares/DaK6C3cC/20251118_witschi_methodes-de-controle-des-montres-electroniques_fr.pdf"/>
+    <dcterms:source rdf:resource="https://www.witschi.com/wp-content/uploads/firmwares/tZUXd9gL/20251125_witschi_testing-methods-for-electronic-watches_en.pdf"/>
     <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/electromechanical-transducer"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
@@ -37,9 +32,23 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Stepping motor</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Moteur pas à pas</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Its rotor, which carries the magnet, is the 'Stepping motor rotor'. The coil ('Coil') creates a magnetic field, which the stator, the part that stays still, leads to the rotor.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Son rotor, qui porte l'aimant, est le « Rotor de moteur pas à pas ». La bobine (« Bobine ») crée un champ magnétique, que le stator, partie immobile, conduit au rotor.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/electromechanical-transducer">
     <skos:prefLabel xml:lang="en">Electromechanical transducer</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Transducteur électromécanique</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stepping-motor-rotor">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/stepping-motor"/>
+    <skos:prefLabel xml:lang="en">Stepping motor rotor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rotor de moteur pas à pas</skos:prefLabel>
   </rdf:Description>
 </rdf:RDF>

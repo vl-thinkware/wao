@@ -3,6 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wao: <https://w3id.org/wao/ont#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
@@ -20,11 +21,11 @@ wav:magic-lever skos:inScheme wav:reverser-types ;
     skos:prefLabel "Magic Lever"@en,
         "Magic Lever"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:pawl-winding skos:inScheme wav:reverser-types ;
     skos:prefLabel "Pawl winding"@en,
@@ -39,6 +40,11 @@ wav:reverser-wheels skos:inScheme wav:reverser-types ;
         "Roues d'inversion"@fr ;
     skos:topConceptOf wav:reverser-types .
 
+wav:roller-reverser skos:inScheme wav:reverser-types ;
+    skos:prefLabel "Roller reverser"@en,
+        "Inverseur à galets"@fr ;
+    skos:topConceptOf wav:reverser-types .
+
 wav:sliding-pinion-reverser skos:inScheme wav:reverser-types ;
     skos:prefLabel "Sliding-pinion reverser"@en,
         "Inverseur à translation"@fr ;
@@ -46,12 +52,14 @@ wav:sliding-pinion-reverser skos:inScheme wav:reverser-types ;
 
 wav:reverser-types a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
     skos:hasTopConcept wav:pawl-winding,
         wav:reverser-wheels,
+        wav:roller-reverser,
         wav:sliding-pinion-reverser ;
     skos:prefLabel "Reverser types"@en,
         "Types d'inverseur"@fr ;
-    skos:scopeNote "Classifies the devices which, in automatic winding, transmit the rotation of the oscillating weight to the barrel while bringing it to a single direction: reverser wheels, sliding-pinion reverser, pawl winding (including the Magic Lever). The winding direction belongs to the 'Winding directions' scheme. The 'reverser type' property takes its values from this scheme. Alternative value: only one per calibre, the most specific."@en,
-        "Classe les dispositifs qui, dans un remontage automatique, transmettent au barillet la rotation de la masse oscillante en la ramenant à un seul sens : roues d'inversion, inverseur à translation, remontage à cliquets (dont le Magic Lever). Le sens du remontage relève du schéma « Sens du remontage ». La propriété « type d'inverseur » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise."@fr ;
+    skos:scopeNote "Classifies the devices which, in automatic winding, transmit the rotation of the oscillating weight to the barrel while bringing it to a single direction: reverser wheels, roller reverser, sliding-pinion reverser, pawl winding (including the Magic Lever). The winding direction belongs to the 'Winding directions' scheme. The 'reverser type' property takes its values from this scheme. Alternative value: only one per calibre, the most specific."@en,
+        "Classe les dispositifs qui, dans un remontage automatique, transmettent au barillet la rotation de la masse oscillante en la ramenant à un seul sens : roues d'inversion, inverseur à galets, inverseur à translation, remontage à cliquets (dont le Magic Lever). Le sens du remontage relève du schéma « Sens du remontage ». La propriété « type d'inverseur » y prend ses valeurs. Valeur alternative : une seule par calibre, la plus précise."@fr ;
     wao:aboutPart wav:reverser .
 

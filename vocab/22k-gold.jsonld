@@ -1,0 +1,151 @@
+{
+  "@context": {
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
+    "wav": "https://w3id.org/wao/vocab/"
+  },
+  "@graph": [
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "wav:22k-gold",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2405",
+        "Berner, éd. FH, entrée 550"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=550&lang=en"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=550&lang=fr"
+        },
+        {
+          "@id": "https://gphg.org/fr/watches/millenary-collection-for-men"
+        },
+        {
+          "@id": "https://objects-prod.cdn.chopard.com/image/upload/PDFs/manuals-customer-service/Instruction_manual_LUC_2023.pdf"
+        },
+        {
+          "@id": "https://swisswatches-magazine.com/micro-rotor-watch-novelties-2026/"
+        },
+        {
+          "@id": "https://www.europastar.com/swisstime/1004094975-patek-philippe-ellipse-d-or.html"
+        },
+        {
+          "@id": "https://www.patek.com/en/collection/movements"
+        }
+      ],
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:altLabel": {
+        "@language": "en",
+        "@value": "22K gold"
+      },
+      "skos:broader": {
+        "@id": "wav:gold"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "A gold alloy of 916 parts per thousand, that is 22 parts of fine gold in 24."
+        },
+        {
+          "@language": "fr",
+          "@value": "Alliage d'or au titre de 916 millièmes, soit 22 parts d'or fin sur 24."
+        }
+      ],
+      "skos:example": [
+        {
+          "@language": "en",
+          "@value": "Oscillating weight of the Chopard calibre L.U.C 96.01-L, of the Audemars Piguet calibre 3120 and of the Patek Philippe calibre 240."
+        },
+        {
+          "@language": "fr",
+          "@value": "Masse oscillante du calibre L.U.C 96.01-L de Chopard, du calibre 3120 d'Audemars Piguet et du calibre 240 de Patek Philippe."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "22-carat gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or 22 carats"
+        }
+      ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Fineness states the proportion of fine gold in the alloy, not its colour, which stays unspecified when the fineness is stated alone."
+        },
+        {
+          "@language": "fr",
+          "@value": "Le titre dit la proportion d'or fin de l'alliage, non sa couleur, qui reste non précisée quand le titre est dit seul."
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:gold",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Gold"
+        },
+        {
+          "@language": "fr",
+          "@value": "Or"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    }
+  ]
+}

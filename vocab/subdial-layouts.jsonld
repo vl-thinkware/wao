@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -126,6 +127,7 @@
           "@value": "Classe les dispositions des cadrans auxiliaires et des indications d'un cadran : nombre de compteurs d'un chronographe (un, deux, trois, quatre) et leur place (à 3 et 9 h ; à 3, 6 et 9 h ; à 6, 9 et 12 h ; à 3, 6, 9 et 12 h), place de la petite seconde (à 3, 6 ou 9 h), affichage régulateur. Un compteur est ici tout cadran auxiliaire du cadran d'un chronographe, quoi qu'il montre : les minutes ou les heures du temps mesuré, la petite seconde, la date, une indication sur 24 heures ; un cadran auxiliaire qui donne deux indications compte pour un. Un totalisateur qui se lit par une aiguille au centre du cadran n'en est pas un, ni un guichet, qui n'a pas d'aiguille à lui. La liste est ouverte : aucune valeur ne dit un chronographe qui n'a aucun cadran auxiliaire. La propriété « disposition des compteurs » y prend ses valeurs. Lecture mixte : trois critères s'y combinent, la disposition des compteurs, la place de la petite seconde et l'affichage régulateur : une valeur de chacun, la plus précise, peut se dire du même cadran ; deux dispositions de compteurs s'excluent, de même qu'une disposition et une petite seconde à une place qui n'est pas l'une des siennes (compteurs à 3 et 9 h, petite seconde à 6 h)."
         }
       ],
+      "vs:term_status": "testing",
       "wao:aboutPart": {
         "@id": "wav:subdial"
       }
@@ -346,20 +348,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

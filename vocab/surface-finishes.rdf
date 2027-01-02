@@ -9,13 +9,6 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
     <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
@@ -34,6 +27,13 @@
     <skos:scopeNote xml:lang="fr">Classe les états de surface, c'est-à-dire l'aspect donné à toute une surface, quelle que soit la pièce (boîte, bracelet, cadran, aiguilles, ponts, platine, roues) : le satiné et ses sortes (satiné droit, satiné circulaire, satiné soleil), le grené et ses sortes (sablé, microbillé), le mat et le brillant, qui disent un aspect et rien de ce qui le donne ; le poli, brillant obtenu par polissage, est une sorte du brillant et a ses propres sortes (poli miroir, poli noir, polissage Zaratsu). Le critère est ce que l'on voit d'une surface entière : un éclat, un grain, ou les traits fins et serrés d'un abrasif, qui couvrent toute la surface. Les trois sortes de satiné sont celles que le Berner donne au satinage (droit, circulaire, soleil) ; tout autre tracé fait de bandes, de cercles répétés, de rayons arqués, de sillons taillés ou de relief (Côtes de Genève, perlage, colimaçonnage, azuré, guilloché) relève du schéma « Décors de surface ». Une couche déposée ou une transformation de la surface (dorure, rhodiage, PVD, laque, bleuissage) relève du schéma « Traitements de surface » et se combine avec une finition. Le Berner compte plusieurs de ces états parmi les décors du mouvement (sablage, adouci droit) : ils sont réunis ici parce qu'ils qualifient la surface entière. Les propriétés « finition de surface », « finition de la boîte » et « finition du cadran » y prennent leurs valeurs. Valeurs cumulatives : une même pièce alterne souvent des surfaces polies et des surfaces satinées.</skos:scopeNote>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/polished-finish">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>

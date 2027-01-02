@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -974,20 +975,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:gmt",
@@ -1177,7 +1178,8 @@
           "@language": "fr",
           "@value": "Le schéma suit les huit catégories du Berner (entrée « complication ») : complications calendaires, de mesure et d'affichage du temps, astronomiques, géographiques, sonores, de gestion de la montre, techniques, et non horlogères associées. Pour le Berner, c'est l'indication supplémentaire qui fait la complication, non la difficulté de fabrication, et le mode de remontage, manuel ou automatique, n'y change rien ; il admet par exception le tourbillon et le carrousel, qui n'indiquent rien, et range aussi le remontoir d'égalité et l'automate parmi les complications techniques. Le schéma y joint la résonance, par analogie. Restent hors du schéma : les modes d'affichage que le Berner range avec la mesure du temps (affichage numérique, à disque, à rouleau, à ruban, linéaire, fluidique) : ils disent la manière dont l'heure se lit, non une indication de plus, et aucun n'est une complication de ce schéma ; les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe ; la règle à calcul et, plus largement, toute fonction qui tient à une échelle portée par l'habillage (une lunette tournante graduée), qui se dit par les schémas « Échelles » et « Types de lunette » ; la petite seconde, qui est une disposition du cadran. La propriété « a pour complication » prend ses valeurs dans ce schéma. Valeurs cumulatives : un calibre peut réunir plusieurs complications, chacune dite par le concept le plus précis. L'annotation « porte sur la pièce » relie une complication au mécanisme ou à la pièce du thésaurus « Composants de la montre » qui la réalise ou qui la porte. Une complication sans pièce n'est pas un oubli ; elle relève de l'une des règles suivantes. Une tête de famille, simple catégorie, n'a pas de pièce : ses spécifiques portent les liens, même quand un seul mécanisme sert toute la famille, comme le mécanisme de quantième pour les complications calendaires. Un instrument non horloger incorporé (altimètre, baromètre, boussole, profondimètre, thermomètre) est un instrument entier logé dans la montre : ses organes ne sont pas des pièces de montre et n'ont pas de place au thésaurus. Une indication pour laquelle les sources ne nomment pas de pièce qui lui soit propre n'en a pas : elle se lit, selon la montre, par une aiguille, dans un guichet ou sur un disque. C'est le cas des signes du zodiaque, des équinoxes et solstices, du temps sidéral, du lever et du coucher de la lune, du compte à rebours et de l'indication de fonction. Le remontoir d'égalité est lui-même le mécanisme, et ses organes changent d'une construction à l'autre : il n'a pas de pièce propre, à la différence du tourbillon et du carrousel, qui ont leur cage."
         }
-      ]
+      ],
+      "vs:term_status": "testing"
     },
     {
       "@id": "wav:half-quarter-repeater",

@@ -3,6 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wao: <https://w3id.org/wao/ont#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
@@ -437,6 +438,10 @@ wav:generator skos:inScheme wav:watch-parts ;
     skos:prefLabel "Generator"@en,
         "Génératrice"@fr .
 
+wav:generator-rotor skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Generator rotor"@en,
+        "Rotor de génératrice"@fr .
+
 wav:going-train skos:inScheme wav:watch-parts ;
     skos:prefLabel "Going train"@en,
         "Rouage de finissage"@fr .
@@ -765,6 +770,10 @@ wav:stepping-motor skos:inScheme wav:watch-parts ;
     skos:prefLabel "Stepping motor"@en,
         "Moteur pas à pas"@fr .
 
+wav:stepping-motor-rotor skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Stepping motor rotor"@en,
+        "Rotor de moteur pas à pas"@fr .
+
 wav:stop-seconds-mechanism skos:inScheme wav:watch-parts ;
     skos:prefLabel "Stop-seconds mechanism"@en,
         "Stop-seconde"@fr .
@@ -869,11 +878,11 @@ wav:yoke skos:inScheme wav:watch-parts ;
     skos:prefLabel "Yoke"@en,
         "Bascule"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:watch skos:inScheme wav:watch-parts ;
     skos:prefLabel "Watch"@en,
@@ -882,6 +891,7 @@ wav:watch skos:inScheme wav:watch-parts ;
 
 wav:watch-parts a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
     skos:hasTopConcept wav:watch ;
     skos:prefLabel "Watch parts"@en,
         "Composants de la montre"@fr ;

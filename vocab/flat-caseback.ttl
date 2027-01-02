@@ -10,11 +10,11 @@ wav:exclusive-caseback-faces skos:member wav:flat-caseback ;
     skos:prefLabel "Face of the caseback: flat or domed"@en,
         "Face du fond : plate ou bombée"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:caseback-profiles skos:hasTopConcept wav:flat-caseback ;
     skos:prefLabel "Caseback profiles"@en,
@@ -27,13 +27,14 @@ wav:flat-caseback a skos:Concept ;
         <https://dictionary.fhs.swiss/xhr/definition.php?id=2621&lang=fr>,
         <https://monochrome-watches.com/lug-to-lug-size-and-why-we-dont-rely-on-it-letter-from-the-editor/>,
         <https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/>,
+        <https://wornandwound.com/review/review-monta-atlas-gmt-opalin-silver-dial/>,
         <https://www.ablogtowatch.com/hands-on-loci-pacific-coast-highway-watch/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
     skos:definition "Back whose outer face is flat, with no doming, so that the watch lies flat on the wrist."@en,
         "Fond dont la face extérieure est plane, sans bombé, de sorte que la montre repose à plat sur le poignet."@fr ;
-    skos:example "IWC Portugieser; TAG Heuer Monaco."@en,
-        "IWC Portugieser ; TAG Heuer Monaco."@fr ;
+    skos:example "IWC Portugieser Chronograph; TAG Heuer Monaco (Monochrome)."@en,
+        "IWC Portugieser Chronographe ; TAG Heuer Monaco (Monochrome)."@fr ;
     skos:inScheme wav:caseback-profiles ;
     skos:prefLabel "Flat caseback"@en,
         "Fond plat"@fr ;

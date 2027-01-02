@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:applique skos:prefLabel "Applique"@en,
         "Applique"@fr ;
@@ -24,7 +24,8 @@ wav:applied-marking a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 175" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=175&lang=fr>,
         <https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html>,
-        <https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-145-022-68-transitional-a> ;
+        <https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-145-022-68-transitional-a>,
+        <https://www.tatlerasia.com/style/watches/every-rolex-dial-is-a-fusion-of-craftsmanship-and-innovation> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
     skos:definition "Markers, numerals or logo that stand in relief on the dial because each is a separate piece, cut from metal and held by riveted feet or by glue."@en,

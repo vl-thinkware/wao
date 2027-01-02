@@ -9,19 +9,16 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/etachron">
     <dcterms:source rdf:resource="https://archive.horlogerie-suisse.com/Complications/valgrangesA07111/mouvement-Valgranges-ETA-A07111.html"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/"/>
+    <dcterms:source rdf:resource="https://patrimoine.bourgognefranchecomte.fr/documents/ETA_6497-1.pdf"/>
     <dcterms:source rdf:resource="https://portal.eta.ch/technicaldocuments/index/pdf/id/1883"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2025/03/rate-regulators-mechanical-movement.html"/>
+    <dcterms:source rdf:resource="https://www.awci.com/watchmaking-excellen/hairsprings/"/>
     <dcterms:source rdf:resource="https://www.eta.ch/sites/default/files/downloads-items/ETA_Catalogue_Mecaline_2016_0.pdf"/>
     <dcterms:source rdf:resource="https://www.fratellowatches.com/aramar-walrus-200m-a-vintage-inspired-dive-watch/"/>
+    <dcterms:source rdf:resource="https://www.sellita.ch/scripts/calibres/images/DocTec_SW200-1_7.pdf"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
     <vs:term_status>testing</vs:term_status>
@@ -41,6 +38,13 @@
     <skos:scopeNote xml:lang="fr">C'est un réglage par raquette : un calibre qui en est équipé n'est pas à réglage sans raquette. Les variantes (avec correcteur de raquette, avec dispositif de réglage fin) ne sont pas distinguées.</skos:scopeNote>
     <wao:tradeName>Etachron</wao:tradeName>
     <wao:tradeNameHolder>ETA SA Manufacture Horlogère Suisse</wao:tradeNameHolder>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
     <rdfs:label xml:lang="en">trade name holder</rdfs:label>

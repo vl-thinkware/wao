@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -137,7 +138,8 @@
           "@language": "fr",
           "@value": "Classe les manières dont un calibre dérive d'un autre : version ou exécution sous le même numéro, évolution sous un autre numéro, modification, mouvement fourni sous le numéro de la marque, ébauche finie par la marque, version sans marque, clone par un autre fabricant. Le critère tient à ce qui change (la fonction, le numéro, la construction, la finition) et à qui fait ou fait faire le changement (le fabricant d'origine, la marque cliente, un tiers). Le fabricant d'un calibre s'entend de l'entreprise qui le désigne, celle sous le nom et le numéro de laquelle il est connu : quand un fournisseur produit un mouvement sous le numéro d'une marque, le fabricant de ce calibre est la marque, et le fournisseur est le fabricant du calibre source s'il lui donne sa propre désignation. Deux sociétés d'un même groupe qui désignent chacune leurs calibres sont deux fabricants, sauf que la société du groupe qui vend une version sans marque compte pour le fabricant. Deux calibres qu'un même fournisseur produit pour deux marques ne dérivent pas l'un de l'autre de ce seul fait. L'entreprise qui reprend un calibre et le poursuit sous son propre nom est tenue pour le même fabricant, même au sein d'un groupe. La fonction s'entend de ce que le calibre fait et montre : chaque indication (heure, minute, seconde au centre ou petite seconde, quantième, compteur), le remontage automatique et toute complication. Un suffixe est toute marque ajoutée à la suite de la désignation de base, qui reste lisible : chiffre après un trait d'union, lettre accolée au numéro ou séparée de lui. Un chiffre accolé directement au numéro, devant ou derrière, donne un autre numéro, non un suffixe. Quand deux types pourraient convenir, l'ordre est le suivant. Le clone l'emporte dès qu'un autre fabricant reproduit le calibre sans en être fourni. Sinon la fonction passe avant le numéro et avant l'auteur : une indication ou une fonction ajoutée ou retirée fait une modification, même sous le numéro de base suivi d'un suffixe, même par le fabricant d'origine. À fonctions égales, le numéro et son titulaire décident : même fabricant et même numéro de base, version (états successifs) ou exécution (niveaux de qualité offerts en même temps, ou mouvement ajouré à côté de celui qui ne l'est pas) ; même fabricant et autre numéro, évolution, ou version sans marque si le fabricant, qui monte le calibre dans ses propres montres sous un numéro, le vend à d'autres marques sous cet autre numéro, lui-même ou par une société de son groupe ; numéro d'une marque sur le calibre d'un autre fabricant, mouvement fourni, ou ébauche finie si la marque termine elle-même un mouvement livré incomplet, ou modification si des organes de ce calibre sont changés, par la marque ou pour elle. Les parties que la marque ajoute à une ébauche livrée sans elles (l'organe réglant, le ressort moteur) ne sont pas des organes changés ; dès qu'une pièce de l'ébauche elle-même est redessinée, la modification l'emporte sur l'ébauche finie. La propriété « type de dérivation » y prend ses valeurs, sur une dérivation de calibre. Valeur alternative : une seule par dérivation. Les types « Version d'un calibre » et « Exécution d'un calibre » sont ceux qu'emploie la règle des versions et exécutions du calibre."
         }
-      ]
+      ],
+      "vs:term_status": "testing"
     },
     {
       "@id": "wav:calibre-modification",
@@ -176,20 +178,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:calibre-execution",

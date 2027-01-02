@@ -287,6 +287,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-styles">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dress-watch"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/jewellery-watch"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/sports-watch"/>
@@ -372,6 +373,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/display-types">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/analogue-display"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/digital-display"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/hybrid-display"/>
@@ -396,6 +398,27 @@
     <skos:prefLabel xml:lang="en">Brooch watch</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Montre-broche</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/medical-use">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 768</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=768&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://watchesbysjx.com/2020/08/history-pulsations-pulsometer-chronograph-watch.html"/>
+    <dcterms:source rdf:resource="https://www.analogshift.com/blogs/transmissions/a-brief-history-of-the-doctor-s-watch"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/tbt-vintage-pulsation-watches-for-your-wishlist/"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">doctor's watch</skos:altLabel>
+    <skos:altLabel xml:lang="fr">montre de médecin</skos:altLabel>
+    <skos:definition xml:lang="en">Watch for doctors and nurses, used to take a pulse and to time care: a chronograph or timer with a pulsometer scale, or a watch with a large, easily read seconds display.</skos:definition>
+    <skos:definition xml:lang="fr">Montre destinée aux médecins et aux soignants pour prendre le pouls et minuter des soins : chronographe ou compteur à échelle pulsométrique, ou montre à grande seconde bien lisible.</skos:definition>
+    <skos:example xml:lang="en">Rolex Prince and Gruen Techni-Quadron, with an enlarged seconds dial, which SJX counts among doctors' watches without a chronograph.</skos:example>
+    <skos:example xml:lang="fr">Rolex Prince et Gruen Techni-Quadron, à grand cadran des secondes, que SJX range parmi les montres de médecin sans chronographe.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
+    <skos:prefLabel xml:lang="en">Medical care</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Soins médicaux</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/pulsometer-scale"/>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/tactile-display">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
@@ -447,6 +470,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-formats">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/brooch-watch"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/chatelaine-watch"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/dashboard-watch"/>
@@ -463,7 +487,9 @@
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/space-use">
     <dcterms:source rdf:resource="https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/visiting-nasa-and-axiom-space-in-houston-to-celebrate-the-60th-anniversary-of-the-speedmasters-flight-qualification/"/>
     <dcterms:source rdf:resource="https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster"/>
+    <dcterms:source rdf:resource="https://www.swatchgroup.com/en/services/archive/2025/moonswatch-1965"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
     <vs:term_status>testing</vs:term_status>
@@ -501,6 +527,23 @@
     <skos:prefLabel xml:lang="fr">Montre-chevalet</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-formats"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-01-02</dcterms:issued>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <dcterms:title xml:lang="en">Watch Anatomy Ontology: taxonomy vocabulary</dcterms:title>
+    <dcterms:title xml:lang="fr">Watch Anatomy Ontology : vocabulaire de la taxonomie</dcterms:title>
+    <vann:preferredNamespacePrefix>wav</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri>https://w3id.org/wao/vocab/</vann:preferredNamespaceUri>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment xml:lang="en">The formats, the displays, the uses and the styles of watches. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker.</rdfs:comment>
+    <rdfs:comment xml:lang="fr">Les formats, les affichages, les usages et les styles de montres. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
+    <owl:imports rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/taxonomy"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/dress-watch">
     <dcterms:source rdf:resource="https://monochrome-watches.com/the-abcs-of-time-the-most-populard-watch-styles-explained/"/>
     <dcterms:source rdf:resource="https://www.welovewatches.fr/seiko-presage-cocktail-time-la-glace-pilee-sinvite-sur-les-cadrans-de-tokyo.html"/>
@@ -513,23 +556,6 @@
     <skos:prefLabel xml:lang="en">Dress watch</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Montre habillée</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-styles"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/taxonomy">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</dcterms:issued>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <dcterms:title xml:lang="en">Watch Anatomy Ontology: taxonomy vocabulary</dcterms:title>
-    <dcterms:title xml:lang="fr">Watch Anatomy Ontology : vocabulaire de la taxonomie</dcterms:title>
-    <vann:preferredNamespacePrefix>wav</vann:preferredNamespacePrefix>
-    <vann:preferredNamespaceUri>https://w3id.org/wao/vocab/</vann:preferredNamespaceUri>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <rdfs:comment xml:lang="en">The formats, the displays, the uses and the styles of watches. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker.</rdfs:comment>
-    <rdfs:comment xml:lang="fr">Les formats, les affichages, les usages et les styles de montres. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger.</rdfs:comment>
-    <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
-    <owl:imports rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/taxonomy"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/dashboard-watch">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2256</dcterms:bibliographicCitation>
@@ -550,6 +576,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-uses">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/aviation-use"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/diving-use"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/exploration-use"/>
@@ -597,25 +624,6 @@
     <skos:prefLabel xml:lang="en">LED display</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Affichage à LED</skos:prefLabel>
     <skos:related rdf:resource="https://w3id.org/wao/vocab/electronic-display"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/medical-use">
-    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 768</dcterms:bibliographicCitation>
-    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=768&amp;lang=fr"/>
-    <dcterms:source rdf:resource="https://watchesbysjx.com/2020/08/history-pulsations-pulsometer-chronograph-watch.html"/>
-    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
-    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/taxonomy"/>
-    <vs:term_status>testing</vs:term_status>
-    <skos:altLabel xml:lang="en">doctor's watch</skos:altLabel>
-    <skos:altLabel xml:lang="fr">montre de médecin</skos:altLabel>
-    <skos:definition xml:lang="en">Watch for doctors and nurses, used to take a pulse and to time care: a chronograph or timer with a pulsometer scale, or a watch with a large, easily read seconds display.</skos:definition>
-    <skos:definition xml:lang="fr">Montre destinée aux médecins et aux soignants pour prendre le pouls et minuter des soins : chronographe ou compteur à échelle pulsométrique, ou montre à grande seconde bien lisible.</skos:definition>
-    <skos:example xml:lang="en">Rolex Prince and Gruen Techni-Quadron, with an enlarged seconds dial, which SJX counts among doctors' watches without a chronograph.</skos:example>
-    <skos:example xml:lang="fr">Rolex Prince et Gruen Techni-Quadron, à grand cadran des secondes, que SJX range parmi les montres de médecin sans chronographe.</skos:example>
-    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
-    <skos:prefLabel xml:lang="en">Medical care</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Soins médicaux</skos:prefLabel>
-    <skos:related rdf:resource="https://w3id.org/wao/vocab/pulsometer-scale"/>
-    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/watch-uses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/roller-display">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>

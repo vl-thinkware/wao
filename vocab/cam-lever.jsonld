@@ -25,35 +25,6 @@
       ]
     },
     {
-      "@id": "wav:chronograph-controls",
-      "skos:hasTopConcept": {
-        "@id": "wav:cam-lever"
-      },
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Chronograph controls"
-        },
-        {
-          "@language": "fr",
-          "@value": "Commandes de chronographe"
-        }
-      ]
-    },
-    {
-      "@id": "wav:chronograph-control",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Chronograph control"
-        },
-        {
-          "@language": "fr",
-          "@value": "Commande du chronographe"
-        }
-      ]
-    },
-    {
       "@id": "wav:cam-lever",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
@@ -144,24 +115,53 @@
       "vs:term_status": "testing"
     },
     {
+      "@id": "wav:chronograph-controls",
+      "skos:hasTopConcept": {
+        "@id": "wav:cam-lever"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph controls"
+        },
+        {
+          "@language": "fr",
+          "@value": "Commandes de chronographe"
+        }
+      ]
+    },
+    {
+      "@id": "wav:chronograph-control",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Chronograph control"
+        },
+        {
+          "@language": "fr",
+          "@value": "Commande du chronographe"
+        }
+      ]
+    },
+    {
       "@id": "https://w3id.org/wao/core",
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

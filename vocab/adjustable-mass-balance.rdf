@@ -8,17 +8,11 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/adjustable-mass-balance">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2114</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 298</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Britten, The Watch &amp; Clock Makers' Handbook, 1896, p. 92 et 143</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://archive.horlogerie-suisse.com/Complications/Rolex/3135.html"/>
     <dcterms:source rdf:resource="https://archive.org/details/watchclockmaker01britgoog"/>
     <dcterms:source rdf:resource="https://audemarspiguet.picturepark.com/d/Ry3fWBbo/5d73dcdb88c1453d8ba37aa1e03d8eb3/Original"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2114&amp;lang=fr"/>
@@ -27,15 +21,18 @@
     <dcterms:source rdf:resource="https://horopedia.org/fr/balancier/"/>
     <dcterms:source rdf:resource="https://monochrome-watches.com/history-rolex-explorer-from-1953-36mm-1016-14270-114270-214270-124270-in-depth-review/"/>
     <dcterms:source rdf:resource="https://monochrome-watches.com/rolex-datejust-complete-history/"/>
+    <dcterms:source rdf:resource="https://monochrome-watches.com/the-rolex-regulator-or-how-the-crown-makes-its-watches-superlative-chronometers"/>
     <dcterms:source rdf:resource="https://static.patek.com/pdf/pressreleases/en/2011_PatekPhilippe_Ref_Oscillomax.pdf"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2025/03/rate-regulators-mechanical-movement.html"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:altLabel xml:lang="en">variable-inertia balance</skos:altLabel>
     <skos:altLabel xml:lang="fr">balancier à inertie réglable</skos:altLabel>
     <skos:definition xml:lang="en">A balance on whose rim masses are turned in place to regulate the rate, so that no index is needed (free-sprung): as they turn, they change the moment of inertia, on which the rate depends.</skos:definition>
     <skos:definition xml:lang="fr">Balancier sur la serge duquel des masselottes se tournent sur place pour régler la marche, ce qui dispense de raquette (réglage sans raquette) : en tournant, elles changent le moment d'inertie, dont la marche dépend.</skos:definition>
+    <skos:editorialNote xml:lang="en">Open question: does the trade count as adjustable masses only the nuts and screws turned to regulate the rate in place of an index, as here, or also the mean-time screws of a watch that has an index, which would widen this value?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Question ouverte : le métier compte-t-il comme masselottes les seuls écrous et vis que l'on tourne pour régler la marche à la place d'une raquette, comme ici, ou aussi les vis de réglage d'une montre qui a une raquette, ce qui élargirait cette valeur ?</skos:editorialNote>
     <skos:example xml:lang="en">Patek Philippe's Gyromax balance, with C-shaped masses; Rolex's Microstella balance, with timing nuts set inside the rim (Watches by SJX).</skos:example>
     <skos:example xml:lang="fr">Balancier Gyromax de Patek Philippe, à masselottes en C ; balancier Microstella de Rolex, à écrous de réglage logés à l'intérieur de la serge (Watches by SJX).</skos:example>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/balance-types"/>
@@ -50,6 +47,13 @@
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/adjustable-mass-balance"/>
     <skos:prefLabel xml:lang="en">Balance types</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Types de balancier</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/free-sprung">
     <skos:prefLabel xml:lang="en">Free-sprung</skos:prefLabel>

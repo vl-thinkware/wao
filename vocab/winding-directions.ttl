@@ -3,6 +3,7 @@
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wao: <https://w3id.org/wao/ont#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
@@ -16,11 +17,11 @@ wao:windingDirection rdfs:label "winding direction"@en,
         "sens du remontage"@fr ;
     wao:valueScheme wav:winding-directions .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:automatic-winding skos:prefLabel "Automatic winding"@en,
         "Remontage automatique"@fr .
@@ -37,6 +38,7 @@ wav:unidirectional-winding skos:inScheme wav:winding-directions ;
 
 wav:winding-directions a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
     skos:hasTopConcept wav:bidirectional-winding,
         wav:unidirectional-winding ;
     skos:prefLabel "Winding directions"@en,

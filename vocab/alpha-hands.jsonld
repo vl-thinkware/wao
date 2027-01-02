@@ -11,6 +11,58 @@
   },
   "@graph": [
     {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    },
+    {
+      "@id": "wav:lance-hands",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Lance hands"
+        },
+        {
+          "@language": "fr",
+          "@value": "Aiguilles lance"
+        }
+      ],
+      "skos:related": {
+        "@id": "wav:alpha-hands"
+      }
+    },
+    {
+      "@id": "wav:hand-styles",
+      "skos:hasTopConcept": {
+        "@id": "wav:alpha-hands"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Hand styles"
+        },
+        {
+          "@language": "fr",
+          "@value": "Styles d'aiguilles"
+        }
+      ]
+    },
+    {
       "@id": "wav:alpha-hands",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": "Berner, éd. FH, entrée 55",
@@ -48,6 +100,16 @@
         {
           "@language": "fr",
           "@value": "Aiguilles dont le corps, relié au centre par une tige étroite, s'élargit aussitôt puis s'effile régulièrement jusqu'à la pointe, en triangle allongé."
+        }
+      ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Open question: are alpha hands and lance hands one shape, which would merge this value with 'Lance hands', or two, told apart by the place where the body begins, close to the centre or towards the middle of the hand?"
+        },
+        {
+          "@language": "fr",
+          "@value": "Question ouverte : les aiguilles alpha et les aiguilles lance ont-elles une seule forme, ce qui réunirait cette valeur et « Aiguilles lance », ou deux, que distingue l'endroit où commence le corps, près du centre ou vers le milieu de l'aiguille ?"
         }
       ],
       "skos:example": [
@@ -89,59 +151,7 @@
       "skos:topConceptOf": {
         "@id": "wav:hand-styles"
       },
-      "vs:term_status": "testing"
-    },
-    {
-      "@id": "wav:lance-hands",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Lance hands"
-        },
-        {
-          "@language": "fr",
-          "@value": "Aiguilles lance"
-        }
-      ],
-      "skos:related": {
-        "@id": "wav:alpha-hands"
-      }
-    },
-    {
-      "@id": "wav:hand-styles",
-      "skos:hasTopConcept": {
-        "@id": "wav:alpha-hands"
-      },
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Hand styles"
-        },
-        {
-          "@language": "fr",
-          "@value": "Styles d'aiguilles"
-        }
-      ]
-    },
-    {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
+      "vs:term_status": "unstable"
     }
   ]
 }

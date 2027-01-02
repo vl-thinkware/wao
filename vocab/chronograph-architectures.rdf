@@ -6,18 +6,13 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-architectures">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/chronograph-module"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/integrated-chronograph"/>
     <skos:prefLabel xml:lang="en">Chronograph architectures</skos:prefLabel>
@@ -26,24 +21,12 @@
     <skos:scopeNote xml:lang="fr">Classe les calibres de chronographe selon la place du mécanisme de chronographe : intégré au mouvement dès sa conception, ou rapporté sous la forme d'un module sur un calibre de base. Le module chronographe est aussi un membre du thésaurus « Composants de la montre », où il désigne la pièce. La propriété « architecture du chronographe » y prend ses valeurs. Valeur alternative : une seule par calibre.</skos:scopeNote>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/chronograph-mechanism"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
-    <rdfs:label xml:lang="en">about part</rdfs:label>
-    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
-    <rdfs:label xml:lang="en">value scheme</rdfs:label>
-    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-module">
-    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
-    <skos:prefLabel xml:lang="en">Chronograph module</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Module chronographe</skos:prefLabel>
-    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont#chronographArchitecture">
-    <rdfs:label xml:lang="en">chronograph architecture</rdfs:label>
-    <rdfs:label xml:lang="fr">architecture du chronographe</rdfs:label>
-    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/integrated-chronograph">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
@@ -51,8 +34,27 @@
     <skos:prefLabel xml:lang="fr">Chronographe intégré</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#chronographArchitecture">
+    <rdfs:label xml:lang="en">chronograph architecture</rdfs:label>
+    <rdfs:label xml:lang="fr">architecture du chronographe</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#aboutPart">
+    <rdfs:label xml:lang="en">about part</rdfs:label>
+    <rdfs:label xml:lang="fr">porte sur la pièce</rdfs:label>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-mechanism">
     <skos:prefLabel xml:lang="en">Chronograph mechanism</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Mécanisme de chronographe</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/chronograph-module">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
+    <skos:prefLabel xml:lang="en">Chronograph module</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Module chronographe</skos:prefLabel>
+    <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/chronograph-architectures"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#valueScheme">
+    <rdfs:label xml:lang="en">value scheme</rdfs:label>
+    <rdfs:label xml:lang="fr">schéma des valeurs</rdfs:label>
   </rdf:Description>
 </rdf:RDF>

@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:cheve-crystal skos:prefLabel "Chevé crystal"@en,
         "Glace chevée"@fr ;
@@ -27,7 +27,7 @@ wav:box-crystal a skos:Concept ;
         <https://www.gphg.org/en/watches/elka-x-02>,
         <https://www.watchgecko.com/blogs/magazine/watch-crystals-clearly-an-interesting-subject-1> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "box-shaped crystal"@en,
         "glass box"@en,
         "top-hat crystal"@en,
@@ -36,8 +36,8 @@ wav:box-crystal a skos:Concept ;
         "verre glassbox"@fr ;
     skos:definition "Crystal whose side, often straight, stands above the bezel as a wall, like the lid of a box; its top may be domed and its upper edge rounded."@en,
         "Glace dont le flanc, souvent droit, se dresse au-dessus de la lunette comme le couvercle d'une boîte ; le dessus peut être bombé et l'arête supérieure arrondie."@fr ;
-    skos:editorialNote "Whether the box crystal and the chevé crystal are two shapes is not settled. 'Verre cheminée' was read in one source only, WorldTempus, which also writes 'verres cheminée, ou chevés'; its English text has 'top-hat or concave profiles' there."@en,
-        "Que la glace « glassbox » et la glace chevée soient deux formes n'est pas établi. « Verre cheminée » n'a été lu que dans une source, WorldTempus, qui écrit aussi « verres cheminée, ou chevés » ; son texte anglais porte à cet endroit « top-hat or concave profiles »."@fr ;
+    skos:editorialNote "Whether the box crystal and the chevé crystal are two shapes is not settled. 'Verre cheminée' was read in one source only, WorldTempus, which also writes 'verres cheminée, ou chevés'; its English text has 'top-hat or concave profiles' there. Open question: are the box crystal and the chevé crystal one shape, which would merge this value with 'Chevé crystal', or two?"@en,
+        "Que la glace « glassbox » et la glace chevée soient deux formes n'est pas établi. « Verre cheminée » n'a été lu que dans une source, WorldTempus, qui écrit aussi « verres cheminée, ou chevés » ; son texte anglais porte à cet endroit « top-hat or concave profiles ». Question ouverte : la glace « glassbox » et la glace chevée ont-elles une seule forme, ce qui réunirait cette valeur et « Glace chevée », ou deux ?"@fr ;
     skos:inScheme wav:crystal-shapes ;
     skos:prefLabel "Box crystal"@en,
         "Glace « glassbox »"@fr ;

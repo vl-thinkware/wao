@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/calibre-clone">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 827</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 844</dcterms:bibliographicCitation>
@@ -24,9 +17,11 @@
     <dcterms:source rdf:resource="https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:definition xml:lang="en">A derivation in which another maker reproduces the construction of the source calibre and manufactures it itself, without being supplied with it, as a rule once the patents have expired.</skos:definition>
     <skos:definition xml:lang="fr">Dérivation dans laquelle un autre fabricant reproduit la construction du calibre source et la produit lui-même, sans en être fourni, en règle générale après l'expiration des brevets.</skos:definition>
+    <skos:editorialNote xml:lang="en">Open question: does a company that buys the machines of a calibre, without the rights, make a clone of it, or has it taken that calibre over, which would narrow this type in favour of 'Version of a calibre'?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Question ouverte : une entreprise qui achète les machines d'un calibre, sans les droits, en fait-elle un clone, ou a-t-elle repris ce calibre, ce qui restreindrait ce type au profit de « Version d'un calibre » ?</skos:editorialNote>
     <skos:example xml:lang="en">Sellita SW200, a clone of the ETA 2824-2, from which it differs by one more jewel (Monochrome).</skos:example>
     <skos:example xml:lang="fr">Sellita SW200, clone de l'ETA 2824-2, dont il diffère par un rubis de plus (Monochrome).</skos:example>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
@@ -35,6 +30,13 @@
     <skos:scopeNote xml:lang="en">A clone is sold under the name of its own maker. A copy that bears the mark of the original maker is a counterfeit, not a type of derivation.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Le clone est vendu sous le nom de son propre fabricant. Une copie qui porte la marque du fabricant d'origine est une contrefaçon, non un type de dérivation.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/derivation-types">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/calibre-clone"/>

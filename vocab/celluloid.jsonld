@@ -24,32 +24,6 @@
       ]
     },
     {
-      "@id": "wav:crystal-materials",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Crystal materials"
-        },
-        {
-          "@language": "fr",
-          "@value": "Matériaux de glace"
-        }
-      ]
-    },
-    {
-      "@id": "wav:materials",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Materials"
-        },
-        {
-          "@language": "fr",
-          "@value": "Matériaux"
-        }
-      ]
-    },
-    {
       "@id": "wav:celluloid",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
@@ -121,34 +95,60 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "The unbreakable crystals of the First World War are not all of celluloid: some are of a plastic based on cellulose acetate, less flammable, which is not covered."
+          "@value": "The unbreakable crystals of the First World War are not all of celluloid: some are of a plastic based on cellulose acetate, less flammable, which is 'Cellulose acetate'."
         },
         {
           "@language": "fr",
-          "@value": "Les glaces incassables de la Première Guerre mondiale ne sont pas toutes en celluloïd : certaines sont d'une matière plastique à base d'acétate de cellulose, moins inflammable, qui n'est pas visée."
+          "@value": "Les glaces incassables de la Première Guerre mondiale ne sont pas toutes en celluloïd : certaines sont d'une matière plastique à base d'acétate de cellulose, moins inflammable, qui est « Acétate de cellulose »."
         }
       ],
       "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:crystal-materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux de glace"
+        }
+      ]
+    },
+    {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
     },
     {
       "@id": "https://w3id.org/wao/core",
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

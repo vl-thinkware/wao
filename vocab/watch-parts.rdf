@@ -6,6 +6,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/pusher">
@@ -263,6 +264,13 @@
     <skos:prefLabel xml:lang="en">Pare-chute</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Pare-chute</skos:prefLabel>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/coil">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Coil</skos:prefLabel>
@@ -272,6 +280,11 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Swiss lever escapement</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Échappement à ancre suisse</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/generator-rotor">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Generator rotor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rotor de génératrice</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/aperture">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
@@ -331,6 +344,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/watch"/>
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
@@ -366,13 +380,6 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Generator</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Génératrice</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/surprise-piece">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
@@ -934,6 +941,11 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Half-hunter case</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Boîte demi-savonnette</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stepping-motor-rotor">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Stepping motor rotor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rotor de moteur pas à pas</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-bars">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>

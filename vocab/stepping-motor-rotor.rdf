@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:iso-thes="http://purl.org/iso25964/skos-thes#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stepping-motor-rotor">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2990</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>ETA SA, communication technique CT E03001, calibre E03.001, 10 août 2015</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Ebauchesfabrik ETA AG, brevet CH 680552 B5, micromoteur électromagnétique pour mouvement de montre, 31 mars 1993</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Ebauchesfabrik ETA AG, brevet EP 0027288 B1, « Montre électronique à moteur pas à pas et circuit d'alarme », 18 décembre 1985</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Eta SA Fabriques d'Ebauches, brevet EP 0393605 B1, « Pièce d'horlogerie comportant au moins deux moteurs », 8 juillet 1992</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Eta SA Fabriques d'Ebauches, brevet US 4733384 A, « Perpetual calendar watch having two motors », 22 mars 1988</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Seiko Epson Corp, brevet CH 679968 B5, « Pièce d'horlogerie électronique », 30 novembre 1992</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Seiko, « Parts catalogue / Technical guide », calibres 7T62A, 7T92A et 7T94A</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Timex Corp, brevet US 4700091 A, « Bipolar stepping motor rotor with drive pinion and method of manufacture », 13 octobre 1987</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Timex Corp, brevet US 4888507 A, « Stepping motor rotor assembly for an electronic timepiece », 19 décembre 1989</dcterms:bibliographicCitation>
+    <dcterms:bibliographicCitation>Witschi Electronic AG, « Méthodes de contrôle des montres électroniques », 2025</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2990&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://juwelier.seiko.nl/Download/techguides/02037T62A.pdf"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/CH679968B5/fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/CH680552B5/fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/EP0027288B1/fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/EP0393605B1/fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US4700091A/en"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US4733384A/en"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US4888507A/en"/>
+    <dcterms:source rdf:resource="https://www.beco-technic.com/media/a4/85/a2/1619813751/eta_e03001_de_en_fr.pdf"/>
+    <dcterms:source rdf:resource="https://www.witschi.com/wp-content/uploads/firmwares/DaK6C3cC/20251118_witschi_methodes-de-controle-des-montres-electroniques_fr.pdf"/>
+    <dcterms:source rdf:resource="https://www.witschi.com/wp-content/uploads/firmwares/tZUXd9gL/20251125_witschi_testing-methods-for-electronic-watches_en.pdf"/>
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/stepping-motor"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:definition xml:lang="en">The rotating part of a stepping motor: a permanent magnet on an arbor, which drives the hands or another display, such as the date, most often by a pinion and a train of wheels. At each pulse sent into the coil it turns through a fixed angle, half a turn in the Lavet motor, and between two pulses it stays at rest.</skos:definition>
+    <skos:definition xml:lang="fr">Partie tournante d'un moteur pas à pas : un aimant permanent monté sur un axe, qui entraîne les aiguilles ou un autre affichage, comme celui du quantième, le plus souvent par un pignon et un rouage. À chaque impulsion envoyée dans la bobine, elle tourne d'un angle fixe, un demi-tour dans le moteur Lavet, et entre deux impulsions elle reste au repos.</skos:definition>
+    <skos:example xml:lang="en">Rotor of the ETA calibre E03.001, a part of its own in the maker's list; the four rotors of the Seiko calibre 7T62: for the time, the alarm, and the minutes and seconds of the chronograph.</skos:example>
+    <skos:example xml:lang="fr">Rotor du calibre E03.001 d'ETA, pièce à part entière dans la liste du fabricant ; les quatre rotors du calibre 7T62 de Seiko : pour l'heure, pour l'alarme, et pour les minutes et les secondes du chronographe.</skos:example>
+    <skos:hiddenLabel xml:lang="en">step rotor</skos:hiddenLabel>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
+    <skos:prefLabel xml:lang="en">Stepping motor rotor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rotor de moteur pas à pas</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/coil"/>
+    <skos:scopeNote xml:lang="en">Not the 'Oscillating weight', which is also called a rotor, nor the 'Generator rotor', whose rotation produces a current, whereas a current turns this one. The parts list of an ETA calibre calls it 'rotor' with nothing more; a technical guide of Seiko has 'step rotor'. A movement with several stepping motors has at least one for each.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Ce n'est ni la « Masse oscillante », dite aussi rotor, ni le « Rotor de génératrice », dont la rotation produit un courant, alors qu'un courant fait tourner celui-ci. La liste des fournitures d'un calibre ETA le nomme « rotor » sans autre précision ; un guide technique de Seiko dit « step rotor ». Un mouvement à plusieurs moteurs pas à pas en a au moins un pour chacun.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
+    <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/coil">
+    <skos:prefLabel xml:lang="en">Coil</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Bobine</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/stepping-motor">
+    <skos:prefLabel xml:lang="en">Stepping motor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Moteur pas à pas</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

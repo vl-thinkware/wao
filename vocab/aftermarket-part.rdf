@@ -16,7 +16,7 @@
     <dcterms:source rdf:resource="https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/individual"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:altLabel xml:lang="en">aftermarket</skos:altLabel>
     <skos:altLabel xml:lang="fr">pièce d'un tiers</skos:altLabel>
     <skos:definition xml:lang="en">Status of a part fitted to an individual watch: it was not on the watch when it left the factory and does not come from the manufacturer of the watch, but from a third party (aftermarket dial, hands, bezel insert or bracelet).</skos:definition>
@@ -31,11 +31,11 @@
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/originality-statuses"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/individual">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/individual"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/individual"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/originality-statuses">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/aftermarket-part"/>

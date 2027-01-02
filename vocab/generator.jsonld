@@ -90,6 +90,22 @@
       }
     },
     {
+      "@id": "wav:generator-rotor",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:generator"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Generator rotor"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rotor de génératrice"
+        }
+      ]
+    },
+    {
       "@id": "wav:generator",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
@@ -102,6 +118,12 @@
         },
         {
           "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2181&lang=fr"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US6097675A/en"
+        },
+        {
+          "@id": "https://patents.google.com/patent/US6124649A/en"
         },
         {
           "@id": "https://www.grand-seiko.com/uk-en/about/movement/springdrive"
@@ -164,6 +186,16 @@
       "skos:related": {
         "@id": "wav:rotor"
       },
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Its rotor, which carries the magnets, is the 'Generator rotor'; it turns near one or more coils ('Coil'). The stator, the part that stays still, is formed of the coils in some constructions and is a piece apart from them in others."
+        },
+        {
+          "@language": "fr",
+          "@value": "Son rotor, qui porte les aimants, est le « Rotor de génératrice » ; il tourne près d'une ou de plusieurs bobines (« Bobine »). Le stator, partie immobile, est formé des bobines dans certaines constructions et en est distinct dans d'autres."
+        }
+      ],
       "skos:topConceptOf": {
         "@id": "wav:energy-sources"
       },
@@ -174,20 +206,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:motor-organ",

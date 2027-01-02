@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-shapes">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/concave-crystal"/>
     <skos:prefLabel xml:lang="en">Crystal shapes</skos:prefLabel>
@@ -38,5 +31,12 @@
     <skos:scopeNote xml:lang="en">The hollow may be on either face. The Berner dictionary counts the concave crystal among the shapes of crystals, round or shaped, without saying which face is hollow; its figure shows the underside hollowed, under a flat top and upright sides. The name is also given to a crystal whose outer face is hollow, that of the Sablier Grand Cru. A domed crystal may be hollow underneath too: its convex outer face tells the two apart. The box crystal is defined by an upright side, which the crystals of the Berner figure also have; how far the two overlap is not settled.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Le creux peut être sur l'une ou l'autre face. Le Berner compte la glace concave parmi les formes de glaces, rondes ou de forme, sans dire laquelle de ses faces est creuse ; sa figure montre un dessous creusé, sous un dessus plat et des flancs dressés. Le nom est donné aussi à une glace dont la face extérieure est creuse, celle de la Sablier Grand Cru. Une glace bombée peut aussi être creuse en dessous : sa face extérieure convexe distingue les deux. La glace « glassbox » se définit par un flanc dressé, que les glaces de la figure du Berner ont aussi ; jusqu'où les deux se recouvrent n'est pas établi.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crystal-shapes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

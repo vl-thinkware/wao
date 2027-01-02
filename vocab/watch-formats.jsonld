@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -28,20 +29,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/taxonomy"
+        "@id": "https://w3id.org/wao/0.4.0/taxonomy"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:watch",
@@ -162,6 +163,7 @@
           "@value": "Classe les montres selon la manière dont elles se portent, se fixent ou se posent : montre-bracelet, montre de poche, montre-pendentif, montre châtelaine, montre-broche, montre-bague, montre de tableau de bord, montre-chevalet. La montre connectée y figure comme une sorte de montre-bracelet, bien qu'elle s'en distingue par sa technique et non par la manière de la porter. Les pendules, les horloges et les chronomètres de marine en boîte ne sont pas des montres et n'y figurent pas. La propriété « format de montre » y prend ses valeurs. Valeur alternative : une seule par type de montre, la plus précise."
         }
       ],
+      "vs:term_status": "testing",
       "wao:aboutPart": {
         "@id": "wav:watch"
       }

@@ -100,8 +100,8 @@
     <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#windingSystem"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/shapes">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-31</dcterms:issued>
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2027-01-02</dcterms:issued>
     <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
     <dcterms:title xml:lang="en">Watch Anatomy Ontology: shapes</dcterms:title>
     <vann:preferredNamespacePrefix>wsh</vann:preferredNamespacePrefix>
@@ -110,8 +110,8 @@
     <rdfs:comment xml:lang="en">SHACL shapes that check data against the reading rules of the Watch Anatomy Ontology.</rdfs:comment>
     <rdfs:label xml:lang="en">Watch Anatomy Ontology: shapes</rdfs:label>
     <rdfs:seeAlso rdf:resource="https://watchanatomyontology.org/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/shapes"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/shapes"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
     <sh:declare rdf:nodeID="cb10cacc7b51c10f61bbb18da21c4b6f9fd2cfe45b90306b8a9704121eccef16af5"/>
     <sh:declare rdf:nodeID="cb129158f1cdb28dca6e939c060979c4ec7ef714e9a00fa1fb91822754ffc834232"/>
     <sh:declare rdf:nodeID="cb1499cf0ad5b0aba398b4d0327ab61b76099cab72b66fcc1bb5e4fd49a8d9233ca"/>
@@ -528,13 +528,6 @@
       FILTER (SUBSTR(STR(?value), 1, ?length) &gt; SUBSTR(STR(?other), 1, ?length))
     }</sh:select>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/shapes#SingleNumberInherited">
-    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
-    <rdfs:comment xml:lang="en">The rule of wsh:SingleNumber, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
-    <rdfs:label xml:lang="en">Measurement: a single value, inherited values included</rdfs:label>
-    <sh:sparql rdf:nodeID="cbb2b25b3ee87057fc69f3d27ea87fc1dc8e64618853491645b6000174d0dd62a3"/>
-    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
-  </rdf:Description>
   <rdf:Description rdf:nodeID="cb105629d10ac7efe528a81dcb30c3b19286f0974d35df917516e9ec46132d5213e">
     <sh:message xml:lang="en">The value of {?path} is a concept, not a text: '{?value}'.</sh:message>
     <sh:prefixes rdf:resource="https://w3id.org/wao/shapes"/>
@@ -545,6 +538,13 @@
       ?path wao:facetReading ?reading .
       FILTER (isLiteral(?value))
     }</sh:select>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/shapes#SingleNumberInherited">
+    <rdf:type rdf:resource="http://www.w3.org/ns/shacl#NodeShape"/>
+    <rdfs:comment xml:lang="en">The rule of wsh:SingleNumber, on a calibre with a qualified derivation: the values that a version or an execution takes from its original calibre count with its own.</rdfs:comment>
+    <rdfs:label xml:lang="en">Measurement: a single value, inherited values included</rdfs:label>
+    <sh:sparql rdf:nodeID="cbb2b25b3ee87057fc69f3d27ea87fc1dc8e64618853491645b6000174d0dd62a3"/>
+    <sh:targetSubjectsOf rdf:resource="https://w3id.org/wao/ont#qualifiedDerivation"/>
   </rdf:Description>
   <rdf:Description rdf:nodeID="cb126dee0cd58e95ecf8219a83d6c25f0e0b5a18f23e7955c103bfca72d60d47d86">
     <sh:message xml:lang="en">wao:frequencyVph {?value}: vibrations per hour on a calibre whose time base, {?timeBase}, is not a mechanical oscillator.</sh:message>

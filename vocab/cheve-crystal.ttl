@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:box-crystal skos:prefLabel "Box crystal"@en,
         "Glace « glassbox »"@fr ;
@@ -25,12 +25,12 @@ wav:cheve-crystal a skos:Concept ;
         <https://monochrome-watches.com/elka-watch-co-launches-a-vintage-looking-series-with-the-tour-des-chavannes/>,
         <https://www.gphg.org/fr/watches/clifton-1830> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "rounded-edge crystal"@en ;
     skos:definition "Crystal with a rounded edge, whatever the degree of the rounding (square or flattened chevé)."@en,
         "Glace à bord arrondi, quel que soit le degré de l'arrondi (chevé carré ou chevé couché)."@fr ;
-    skos:editorialNote "No source read says how the chevé crystal and the box crystal differ; whether they are two shapes is not settled."@en,
-        "Aucune source lue ne dit en quoi la glace chevée et la glace « glassbox » diffèrent ; qu'il s'agisse de deux formes n'est pas établi."@fr ;
+    skos:editorialNote "No source read says how the chevé crystal and the box crystal differ; whether they are two shapes is not settled. Open question: are the chevé crystal and the box crystal one shape, which would merge this value with 'Box crystal', or two? Another: is the flattened chevé, whose outline is also that of a domed crystal, a chevé crystal, as here, or only a domed one, which would narrow this value?"@en,
+        "Aucune source lue ne dit en quoi la glace chevée et la glace « glassbox » diffèrent ; qu'il s'agisse de deux formes n'est pas établi. Question ouverte : la glace chevée et la glace « glassbox » ont-elles une seule forme, ce qui réunirait cette valeur et la glace « glassbox », ou deux ? Autre question : le chevé couché, dont le contour est aussi celui d'une glace bombée, est-il une glace chevée, comme ici, ou seulement une glace bombée, ce qui restreindrait cette valeur ?"@fr ;
     skos:inScheme wav:crystal-shapes ;
     skos:prefLabel "Chevé crystal"@en,
         "Glace chevée"@fr ;

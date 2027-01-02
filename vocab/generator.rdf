@@ -10,13 +10,6 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/rotor">
     <skos:prefLabel xml:lang="en">Oscillating weight</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Masse oscillante</skos:prefLabel>
@@ -27,6 +20,8 @@
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2181</dcterms:bibliographicCitation>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=1675&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2181&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US6097675A/en"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/US6124649A/en"/>
     <dcterms:source rdf:resource="https://www.grand-seiko.com/uk-en/about/movement/springdrive"/>
     <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/motor-organ"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
@@ -43,6 +38,8 @@
     <skos:prefLabel xml:lang="en">Generator</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Génératrice</skos:prefLabel>
     <skos:related rdf:resource="https://w3id.org/wao/vocab/rotor"/>
+    <skos:scopeNote xml:lang="en">Its rotor, which carries the magnets, is the 'Generator rotor'; it turns near one or more coils ('Coil'). The stator, the part that stays still, is formed of the coils in some constructions and is a piece apart from them in others.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Son rotor, qui porte les aimants, est le « Rotor de génératrice » ; il tourne près d'une ou de plusieurs bobines (« Bobine »). Le stator, partie immobile, est formé des bobines dans certaines constructions et en est distinct dans d'autres.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/energy-sources"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/automatic-quartz-movement">
@@ -54,9 +51,21 @@
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#definingValue">
     <rdfs:label xml:lang="en">defining value</rdfs:label>
     <rdfs:label xml:lang="fr">valeur qui définit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/generator-rotor">
+    <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/generator"/>
+    <skos:prefLabel xml:lang="en">Generator rotor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rotor de génératrice</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/coil">
     <skos:prefLabel xml:lang="en">Coil</skos:prefLabel>

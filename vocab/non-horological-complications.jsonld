@@ -81,6 +81,22 @@
       "vs:term_status": "testing"
     },
     {
+      "@id": "wav:barometer",
+      "skos:broader": {
+        "@id": "wav:non-horological-complications"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Barometer"
+        },
+        {
+          "@language": "fr",
+          "@value": "Baromètre"
+        }
+      ]
+    },
+    {
       "@id": "wav:depth-gauge",
       "skos:broader": {
         "@id": "wav:non-horological-complications"
@@ -145,20 +161,24 @@
       ]
     },
     {
-      "@id": "wav:barometer",
-      "skos:broader": {
-        "@id": "wav:non-horological-complications"
-      },
-      "skos:prefLabel": [
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
         {
           "@language": "en",
-          "@value": "Barometer"
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "Baromètre"
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
-      ]
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:altimeter",
@@ -175,26 +195,6 @@
           "@value": "Altimètre"
         }
       ]
-    },
-    {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
     }
   ]
 }

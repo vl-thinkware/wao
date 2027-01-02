@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-scale">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 1250</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2047</dcterms:bibliographicCitation>
@@ -38,6 +31,13 @@
     <skos:scopeNote xml:lang="en">On the dial it is carried by the minute track, which the 'Watch parts' thesaurus describes as a part, with its form. On a rotating bezel it has the same pitch as that of the dial and serves to measure a time elapsed or to mark a deadline; the 60-minute dive scale is one kind of it.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Sur le cadran, elle est portée par la minuterie, que le thésaurus « Composants de la montre » décrit comme une pièce, avec sa forme. Sur une lunette tournante, elle reprend le pas de celle du cadran et sert à mesurer un temps écoulé ou à marquer une échéance ; l'échelle de plongée 60 minutes en est une sorte.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/minute-track">
     <skos:prefLabel xml:lang="en">Minute track</skos:prefLabel>

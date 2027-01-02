@@ -11,20 +11,24 @@
   },
   "@graph": [
     {
-      "@id": "wav:crystal-shapes",
-      "skos:hasTopConcept": {
-        "@id": "wav:box-crystal"
-      },
-      "skos:prefLabel": [
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
         {
           "@language": "en",
-          "@value": "Crystal shapes"
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "Formes de glace"
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
-      ]
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:cheve-crystal",
@@ -41,6 +45,22 @@
       "skos:related": {
         "@id": "wav:box-crystal"
       }
+    },
+    {
+      "@id": "wav:crystal-shapes",
+      "skos:hasTopConcept": {
+        "@id": "wav:box-crystal"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Crystal shapes"
+        },
+        {
+          "@language": "fr",
+          "@value": "Formes de glace"
+        }
+      ]
     },
     {
       "@id": "wav:box-crystal",
@@ -116,11 +136,11 @@
       "skos:editorialNote": [
         {
           "@language": "en",
-          "@value": "Whether the box crystal and the chevé crystal are two shapes is not settled. 'Verre cheminée' was read in one source only, WorldTempus, which also writes 'verres cheminée, ou chevés'; its English text has 'top-hat or concave profiles' there."
+          "@value": "Whether the box crystal and the chevé crystal are two shapes is not settled. 'Verre cheminée' was read in one source only, WorldTempus, which also writes 'verres cheminée, ou chevés'; its English text has 'top-hat or concave profiles' there. Open question: are the box crystal and the chevé crystal one shape, which would merge this value with 'Chevé crystal', or two?"
         },
         {
           "@language": "fr",
-          "@value": "Que la glace « glassbox » et la glace chevée soient deux formes n'est pas établi. « Verre cheminée » n'a été lu que dans une source, WorldTempus, qui écrit aussi « verres cheminée, ou chevés » ; son texte anglais porte à cet endroit « top-hat or concave profiles »."
+          "@value": "Que la glace « glassbox » et la glace chevée soient deux formes n'est pas établi. « Verre cheminée » n'a été lu que dans une source, WorldTempus, qui écrit aussi « verres cheminée, ou chevés » ; son texte anglais porte à cet endroit « top-hat or concave profiles ». Question ouverte : la glace « glassbox » et la glace chevée ont-elles une seule forme, ce qui réunirait cette valeur et « Glace chevée », ou deux ?"
         }
       ],
       "skos:inScheme": {
@@ -152,27 +172,7 @@
       "skos:topConceptOf": {
         "@id": "wav:crystal-shapes"
       },
-      "vs:term_status": "testing"
-    },
-    {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
+      "vs:term_status": "unstable"
     }
   ]
 }

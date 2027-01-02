@@ -6,6 +6,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/plated-metals">
@@ -17,6 +18,18 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">18-carat pink gold</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Or rose 18 carats</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/22k-gold">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">22-carat gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or 22 carats</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/acrylic">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
@@ -80,6 +93,11 @@
     <skos:prefLabel xml:lang="en">Ceramic</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Céramique</skos:prefLabel>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/polycarbonate">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Polycarbonate</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Polycarbonate</skos:prefLabel>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/18k-white-gold">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">18-carat white gold</skos:prefLabel>
@@ -134,6 +152,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/ceramics-and-composites"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/crystal-materials"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/luminescent-materials"/>
@@ -144,8 +163,8 @@
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/soft-materials"/>
     <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
-    <skos:scopeNote xml:lang="en">Classifies the materials of which the parts of a watch are made, in eight families: metals (including precious metals and plated metals), ceramics and composites, plastics, crystal materials, luminescent materials, movement alloys and materials, ornamental materials, soft materials. The criterion is the nature of the material; a material may belong to two families (brass, a metal and a movement material; acrylic and celluloid, plastics and crystal materials; flexible PVC, a plastic and a soft material; glass-fibre-reinforced plastic and carbon composite, plastics and composites). In the same way, '18-carat yellow gold', which gives the fineness and the colour of a gold, is a kind of '18-carat gold' and a kind of 'Yellow gold'. A material in which a polymer binds reinforcing fibres or beads, of carbon or of glass, or a ceramic powder, belongs to the composites; rubber and the other elastomers, to the soft materials. Kinds known by a trade name (Nivarox, Glucydur, Super-LumiNova) carry that name as an annotation. Six properties take their values from this scheme: 'material', 'case material', 'crystal material', 'balance material', 'balance spring material' and 'luminescent material'. Alternative value for each: only one per part, the most specific; a part made of two materials is described through its components. A plating or coating applied to a part (gilding, rhodium plating, PVD) belongs to the 'Surface treatments' scheme; plated metals (gold-plated, gold-filled), which are case materials, remain here.</skos:scopeNote>
-    <skos:scopeNote xml:lang="fr">Classe les matières dont sont faites les pièces d'une montre, en huit familles : métaux (dont métaux précieux et métaux plaqués), céramiques et composites, matières plastiques, matériaux de glace, matières luminescentes, alliages et matériaux du mouvement, matières d'ornement, matières souples. Le critère est la nature de la matière ; une matière peut relever de deux familles (le laiton, métal et matériau du mouvement ; l'acrylique et le celluloïd, matières plastiques et matériaux de glace ; le PVC souple, matière plastique et matière souple ; le plastique renforcé de fibres de verre et le composite de carbone, matières plastiques et composites). De même, « Or jaune 18 carats », qui donne le titre et la couleur d'un or, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune ». Une matière où un polymère lie des fibres ou des billes de renfort, de carbone ou de verre, ou une poudre de céramique, relève des composites ; le caoutchouc et les autres élastomères, des matières souples. Les sortes connues sous un nom commercial (Nivarox, Glucydur, Super-LumiNova) portent ce nom en annotation. Six propriétés y prennent leurs valeurs : « matériau », « matériau de boîte », « matière de la glace », « matière du balancier », « matière du spiral » et « matière luminescente ». Valeur alternative pour chacune : une seule par pièce, la plus précise ; une pièce faite de deux matières se décrit par ses composants. Un dépôt ou un revêtement appliqué à une pièce (dorure, rhodiage, PVD) relève du schéma « Traitements de surface » ; les métaux plaqués (plaqué or, plaqué laminé), matières de boîte, restent ici.</skos:scopeNote>
+    <skos:scopeNote xml:lang="en">Classifies the materials of which the parts of a watch are made, in eight families: metals (including precious metals and plated metals), ceramics and composites, plastics, crystal materials, luminescent materials, movement alloys and materials, ornamental materials, soft materials. The criterion is the nature of the material; a material may belong to two families (brass, a metal and a movement material; polyacetal, a plastic and a movement material; acrylic, celluloid and cellulose acetate, plastics and crystal materials; flexible PVC, a plastic and a soft material; glass-fibre-reinforced plastic and carbon composite, plastics and composites). In the same way, '18-carat yellow gold', which gives the fineness and the colour of a gold, is a kind of '18-carat gold' and a kind of 'Yellow gold'. A material in which a polymer binds reinforcing fibres or beads, of carbon or of glass, or a ceramic powder, belongs to the composites; rubber and the other elastomers, to the soft materials. Kinds known by a trade name (Nivarox, Glucydur, Super-LumiNova) carry that name as an annotation. Six properties take their values from this scheme: 'material', 'case material', 'crystal material', 'balance material', 'balance spring material' and 'luminescent material'. Alternative value for each: only one per part, the most specific; a part made of two materials is described through its components. A plating or coating applied to a part (gilding, rhodium plating, PVD) belongs to the 'Surface treatments' scheme; plated metals (gold-plated, gold-filled), which are case materials, remain here.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Classe les matières dont sont faites les pièces d'une montre, en huit familles : métaux (dont métaux précieux et métaux plaqués), céramiques et composites, matières plastiques, matériaux de glace, matières luminescentes, alliages et matériaux du mouvement, matières d'ornement, matières souples. Le critère est la nature de la matière ; une matière peut relever de deux familles (le laiton, métal et matériau du mouvement ; le polyacétal, matière plastique et matériau du mouvement ; l'acrylique, le celluloïd et l'acétate de cellulose, matières plastiques et matériaux de glace ; le PVC souple, matière plastique et matière souple ; le plastique renforcé de fibres de verre et le composite de carbone, matières plastiques et composites). De même, « Or jaune 18 carats », qui donne le titre et la couleur d'un or, est une sorte d'« Or 18 carats » et une sorte d'« Or jaune ». Une matière où un polymère lie des fibres ou des billes de renfort, de carbone ou de verre, ou une poudre de céramique, relève des composites ; le caoutchouc et les autres élastomères, des matières souples. Les sortes connues sous un nom commercial (Nivarox, Glucydur, Super-LumiNova) portent ce nom en annotation. Six propriétés y prennent leurs valeurs : « matériau », « matériau de boîte », « matière de la glace », « matière du balancier », « matière du spiral » et « matière luminescente ». Valeur alternative pour chacune : une seule par pièce, la plus précise ; une pièce faite de deux matières se décrit par ses composants. Un dépôt ou un revêtement appliqué à une pièce (dorure, rhodiage, PVD) relève du schéma « Traitements de surface » ; les métaux plaqués (plaqué or, plaqué laminé), matières de boîte, restent ici.</skos:scopeNote>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivarox">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
@@ -162,15 +181,15 @@
     <skos:prefLabel xml:lang="en">Alligator leather</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Cuir d'alligator</skos:prefLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont#crystalMaterial">
-    <rdfs:label xml:lang="en">crystal material</rdfs:label>
-    <rdfs:label xml:lang="fr">matière de la glace</rdfs:label>
-    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/crocodile-leather">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">Crocodile leather</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Cuir de crocodile</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#crystalMaterial">
+    <rdfs:label xml:lang="en">crystal material</rdfs:label>
+    <rdfs:label xml:lang="fr">matière de la glace</rdfs:label>
+    <wao:valueScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/rubber">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
@@ -248,13 +267,6 @@
     <skos:prefLabel xml:lang="en">Diamond</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Diamant</skos:prefLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/18k-gold">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">18-carat gold</skos:prefLabel>
@@ -265,16 +277,16 @@
     <skos:prefLabel xml:lang="en">White gold</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Or gris</skos:prefLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/elastomers">
-    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
-    <skos:prefLabel xml:lang="en">Elastomers</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Élastomères</skos:prefLabel>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-materials">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">Movement alloys and materials</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Alliages et matériaux du mouvement</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/materials"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/elastomers">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Elastomers</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Élastomères</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/aluminium">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
@@ -291,15 +303,20 @@
     <skos:prefLabel xml:lang="en">Chrome-plated base metal</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Métal chromé</skos:prefLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/14k-yellow-gold">
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/cellulose-acetate">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
-    <skos:prefLabel xml:lang="en">14-carat yellow gold</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Or jaune 14 carats</skos:prefLabel>
+    <skos:prefLabel xml:lang="en">Cellulose acetate</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Acétate de cellulose</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/fkm">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">FKM rubber</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Caoutchouc FKM</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/14k-yellow-gold">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">14-carat yellow gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or jaune 14 carats</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/silicon">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
@@ -356,6 +373,11 @@
     <skos:prefLabel xml:lang="en">Photoluminescent pigments</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Pigments photoluminescents</skos:prefLabel>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/polyacetal">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">Polyacetal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Polyacétal</skos:prefLabel>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/crystal-materials">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">Crystal materials</skos:prefLabel>
@@ -371,6 +393,11 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">Nylon</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Nylon</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/21k-gold">
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">21-carat gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or 21 carats</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/calfskin">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>

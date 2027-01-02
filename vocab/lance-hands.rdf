@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/lance-hands">
     <dcterms:source rdf:resource="https://monochrome-watches.com/glashutte-original-senator-excellence-perpetual-calendar-bucherer-blue-editions-price/"/>
     <dcterms:source rdf:resource="https://monochrome-watches.com/hands-time-guide-names-used-watch-hands"/>
@@ -29,11 +22,11 @@
     <dcterms:source rdf:resource="https://www.themodestman.com/types-of-watch-hands"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:definition xml:lang="en">Hands whose body, borne by a narrow stem, tapers to the tip like the head of a lance.</skos:definition>
     <skos:definition xml:lang="fr">Aiguilles dont le corps, porté par une tige étroite, s'effile jusqu'à la pointe comme un fer de lance.</skos:definition>
-    <skos:editorialNote xml:lang="en">No source read gives a difference from alpha hands that can be read on a watch; whether they are two shapes is not settled.</skos:editorialNote>
-    <skos:editorialNote xml:lang="fr">Aucune source lue ne donne avec les aiguilles alpha une différence qui se lise sur une montre ; qu'il s'agisse de deux formes n'est pas établi.</skos:editorialNote>
+    <skos:editorialNote xml:lang="en">No source read gives a difference from alpha hands that can be read on a watch; whether they are two shapes is not settled. Open question: are lance hands and alpha hands one shape, which would merge this value with 'Alpha hands', or two, told apart by the place where the body begins, close to the centre or towards the middle of the hand?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Aucune source lue ne donne avec les aiguilles alpha une différence qui se lise sur une montre ; qu'il s'agisse de deux formes n'est pas établi. Question ouverte : les aiguilles lance et les aiguilles alpha ont-elles une seule forme, ce qui réunirait cette valeur et « Aiguilles alpha », ou deux, que distingue l'endroit où commence le corps, près du centre ou vers le milieu de l'aiguille ?</skos:editorialNote>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
     <skos:prefLabel xml:lang="en">Lance hands</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Aiguilles lance</skos:prefLabel>
@@ -41,6 +34,13 @@
     <skos:scopeNote xml:lang="en">The sources disagree: two give 'lance' as another name for alpha hands; one says that lance hands are thinner, another that their width is more even. The name is given to hands that also meet the definition of alpha hands (Glashütte Original Senator Excellence, Tissot Chemin des Tourelles) and to hands whose body begins only after a long stem, towards the middle of the hand (Tutima Patria, Moritz Grossmann Corner Stone).</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Les sources ne s'accordent pas : deux donnent « lance » pour un autre nom des aiguilles alpha ; une dit les aiguilles lance plus minces, une autre de largeur plus égale. Le nom est donné à des aiguilles qui répondent aussi à la définition des aiguilles alpha (Glashütte Original Senator Excellence, Tissot Chemin des Tourelles) et à d'autres dont le corps ne commence qu'après une longue tige, vers le milieu de l'aiguille (Tutima Patria, Moritz Grossmann Corner Stone).</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/hand-styles"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/alpha-hands">
     <skos:prefLabel xml:lang="en">Alpha hands</skos:prefLabel>

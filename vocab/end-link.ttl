@@ -8,7 +8,15 @@
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
 wav:end-link a skos:Concept ;
-    dcterms:source <https://www.fratellowatches.com/the-art-of-end-links>,
+    dcterms:bibliographicCitation "The Swatch Group Management Services AG, brevet US 9010593 B2, « System for connecting a bracelet to a watch case », 21 avril 2015",
+        "The Swatch Group Research and Development Ltd, brevet EP 3246765 B1, « Intermediate bracelet link for wrist watch », 6 février 2019" ;
+    dcterms:source <https://monochrome-watches.com/tudor-pelagos-ultra-1000m-titanium-dive-watch-metas-review/>,
+        <https://passion-horlogere.com/essai-de-la-p6780-montre-de-plongee-par-porsche-design/>,
+        <https://patents.google.com/patent/EP3246765B1/en>,
+        <https://patents.google.com/patent/US9010593B2/en>,
+        <https://timeandtidewatches.com/taking-another-look-at-the-curiously-underrated-tudor-pelagos/>,
+        <https://wornandwound.com/review/video-hands-on-the-tudor-pelagos-ultra/>,
+        <https://www.fratellowatches.com/the-art-of-end-links>,
         <https://www.lesrhabilleurs.com/2017/02/bracelet-acier/>,
         <https://www.welovewatches.fr/antarctic-spider-green-nivada-x-ocarat-test-avis.html> ;
     iso-thes:broaderPartitive wav:bracelet-or-strap ;
@@ -17,17 +25,21 @@ wav:end-link a skos:Concept ;
     skos:altLabel "end piece"@en,
         "embout de bracelet"@fr,
         "pièce de bout"@fr ;
-    skos:definition "The piece that joins the first link of a bracelet to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined."@en,
-        "Pièce qui relie le premier maillon d'un bracelet à la boîte, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée."@fr ;
+    skos:definition "The piece that joins the first link of a bracelet, or the end of a strap, of rubber for instance, to the case, following the profile of the middle between the lugs; that of metal bracelets, once hollow and folded from sheet metal, is now mostly solid and machined."@en,
+        "Pièce qui relie à la boîte le premier maillon d'un bracelet, ou l'extrémité d'un bracelet souple, de caoutchouc par exemple, en épousant le profil de la carrure entre les cornes ; celle des bracelets de métal, autrefois creuse, en tôle pliée, est aujourd'hui le plus souvent pleine et usinée."@fr ;
+    skos:example "Titanium end links of the rubber strap of the Tudor Pelagos Ultra."@en,
+        "Embouts en titane du bracelet de caoutchouc de la Tudor Pelagos Ultra."@fr ;
     skos:inScheme wav:watch-parts ;
     skos:prefLabel "End link"@en,
-        "Embout"@fr .
+        "Embout"@fr ;
+    skos:scopeNote "A piece distinct from the strap: the curved end of a rubber strap moulded to the shape of the case is not one. Patents of the Swatch Group also describe it for ceramic bracelets, and made of ceramic."@en,
+        "Pièce distincte du bracelet : l'extrémité incurvée d'un bracelet de caoutchouc moulé à la forme de la boîte n'en est pas un. Des brevets du Swatch Group le décrivent aussi pour des bracelets de céramique, et fait de céramique."@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:bracelet-or-strap skos:prefLabel "Bracelet or strap"@en,
         "Bracelet"@fr .

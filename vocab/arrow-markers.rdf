@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/arrow-markers">
     <dcterms:source rdf:resource="https://teddybaldassarre.com/en-int/blogs/watches/longines-conquest-38-review"/>
     <dcterms:source rdf:resource="https://timeandtidewatches.com/trematic-ref-502-blue-hands-on/"/>
@@ -24,11 +17,11 @@
     <dcterms:source rdf:resource="https://www.swisswatchexpo.com/thewatchclub/2020/10/08/watch-hour-marker-types/"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:definition xml:lang="en">Markers shaped as an arrowhead pointing to the centre of the dial.</skos:definition>
     <skos:definition xml:lang="fr">Index en pointe de flèche dirigée vers le centre du cadran.</skos:definition>
-    <skos:editorialNote xml:lang="en">No source read says what separates an arrowhead marker from a triangular one; whether they are two shapes is not settled.</skos:editorialNote>
-    <skos:editorialNote xml:lang="fr">Aucune source lue ne dit ce qui sépare un index flèche d'un index triangulaire ; qu'il s'agisse de deux formes n'est pas établi.</skos:editorialNote>
+    <skos:editorialNote xml:lang="en">No source read says what separates an arrowhead marker from a triangular one; whether they are two shapes is not settled. Open question: are arrowhead markers and triangle markers one shape, which would merge this value with 'Triangle markers', or two?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Aucune source lue ne dit ce qui sépare un index flèche d'un index triangulaire ; qu'il s'agisse de deux formes n'est pas établi. Question ouverte : les index flèches et les index triangulaires ont-ils une seule forme, ce qui réunirait cette valeur et « Index triangulaires », ou deux ?</skos:editorialNote>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/marker-types"/>
     <skos:prefLabel xml:lang="en">Arrowhead markers</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Index flèches</skos:prefLabel>
@@ -46,5 +39,12 @@
     <skos:prefLabel xml:lang="en">Triangle markers</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Index triangulaires</skos:prefLabel>
     <skos:related rdf:resource="https://w3id.org/wao/vocab/arrow-markers"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
 </rdf:RDF>

@@ -10,13 +10,6 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
     <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
@@ -53,6 +46,13 @@
     <skos:scopeNote xml:lang="en">Two readings of one concept. As a value of the 'winding system' property ('Winding systems' scheme), it states that the mainspring of a calibre is wound by the movements of the wearer; the labels « Automatique » and 'Automatic' name this reading. As a part in the 'Watch parts' thesaurus, it is the device itself, which the Berner dictionary calls 'automatic winding mechanism' (entry 2889), of which the oscillating weight and the reverser are parts and to which the 'winding system' and 'winding direction' properties refer. The two readings go together: a calibre that carries the value has the device. A borderline case: in an automatic quartz movement the oscillating weight serves to produce current through a generator; that is not automatic winding in the sense of the value, and the energy source of such a calibre states the generator.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Deux lectures d'un même concept. Valeur de la propriété « remontage » (schéma « Remontages ») : elle dit d'un calibre que son ressort de barillet s'arme par les mouvements du porteur ; les libellés « Automatique » et « Automatic » nomment cette lecture. Pièce du thésaurus « Composants de la montre » : le dispositif lui-même, que le Berner appelle « remontoir automatique » (entrée 2889), dont la masse oscillante et l'inverseur sont des parties et sur lequel portent les propriétés « remontage » et « sens du remontage ». Les deux lectures vont ensemble : un calibre qui porte la valeur comporte le dispositif. Cas limite : dans un mouvement automatique à quartz, la masse oscillante sert à produire du courant par une génératrice ; ce n'est pas un remontage automatique au sens de la valeur, et la source d'énergie de ce calibre dit la génératrice.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/winding-systems"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#windingDirection">
     <rdfs:label xml:lang="en">winding direction</rdfs:label>

@@ -68,35 +68,6 @@
       ]
     },
     {
-      "@id": "wav:disc",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Disc"
-        },
-        {
-          "@language": "fr",
-          "@value": "Disque"
-        }
-      ]
-    },
-    {
-      "@id": "wav:world-time",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "World time"
-        },
-        {
-          "@language": "fr",
-          "@value": "Heure universelle"
-        }
-      ],
-      "wao:aboutPart": {
-        "@id": "wav:24-hour-disc"
-      }
-    },
-    {
       "@id": "wav:24-hour-disc",
       "@type": "skos:Concept",
       "dcterms:source": [
@@ -181,24 +152,53 @@
       "vs:term_status": "testing"
     },
     {
+      "@id": "wav:disc",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disc"
+        },
+        {
+          "@language": "fr",
+          "@value": "Disque"
+        }
+      ]
+    },
+    {
+      "@id": "wav:world-time",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "World time"
+        },
+        {
+          "@language": "fr",
+          "@value": "Heure universelle"
+        }
+      ],
+      "wao:aboutPart": {
+        "@id": "wav:24-hour-disc"
+      }
+    },
+    {
       "@id": "https://w3id.org/wao/core",
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

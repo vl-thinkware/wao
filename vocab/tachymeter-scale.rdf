@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/spiral-tachymeter-scale">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/tachymeter-scale"/>
     <skos:prefLabel xml:lang="en">Spiral tachymeter scale</skos:prefLabel>
@@ -47,6 +40,13 @@
     <skos:scopeNote xml:lang="en">The scale has no unit of its own: it gives units per hour, kilometres or miles according to the distance timed. The word 'base' has two uses. In the Berner dictionary it is the distance on which the division is calculated (1,000 m, or another distance): it is given by 'scale base'. In the specialist press, a 'base 500' scale is one whose highest value is 500 units per hour, read after 3,600/500 seconds: it is given by 'highest value of the scale', always by a number. Two narrower concepts name kinds that do not depend on that value: the scale that bears the inscription 'Base 1000' and the scale drawn as a spiral.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">L'échelle n'a pas d'unité propre : elle donne des unités par heure, kilomètres ou milles selon la distance chronométrée. Le mot « base » a deux emplois. Dans le Berner, c'est la distance sur laquelle la division est calculée (1 000 m, ou une autre distance) : elle se dit par « base de l'échelle ». Dans la presse spécialisée, une échelle « base 500 » est celle dont la valeur la plus haute est 500 unités par heure, lue après 3 600/500 secondes : elle se dit par « valeur la plus haute de l'échelle », toujours par un nombre. Deux concepts plus étroits nomment des sortes qui ne tiennent pas à cette valeur : l'échelle qui porte l'inscription « Base 1000 » et l'échelle tracée en spirale.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/scales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/scales">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/tachymeter-scale"/>

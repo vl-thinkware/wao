@@ -10,13 +10,6 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/tri-synchro-regulator">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 317</dcterms:bibliographicCitation>
     <dcterms:source rdf:resource="https://cdn.ocp.richemont.com/api/public/content/pdf__ldgPlOy47dvLCHnfky1jnYh6GdY85Y75"/>
@@ -40,8 +33,8 @@
     <skos:altLabel xml:lang="fr">régulateur Spring Drive</skos:altLabel>
     <skos:definition xml:lang="en">A regulating device that takes the place of escapement and balance in a spring-driven movement: the last wheel of the train, called the glide wheel, turns continuously and generates in a coil the current that powers a quartz crystal and an integrated circuit; the circuit compares the speed of the wheel with the frequency of the quartz and brakes it electromagnetically.</skos:definition>
     <skos:definition xml:lang="fr">Dispositif de régulation qui tient lieu d'échappement et de balancier dans un mouvement à ressort : la dernière roue du rouage, dite roue glissante, tourne en continu et produit dans une bobine le courant qui alimente un quartz et un circuit intégré ; le circuit compare la vitesse de la roue à la fréquence du quartz et la freine par voie électromagnétique.</skos:definition>
-    <skos:editorialNote xml:lang="en">For the regulating device of the Piaget calibre 700P, the sources read have several names and none in common: 'electromechanical regulator' (SJX), 'quartz regulator' (Quill &amp; Pad), 'quartz generator escapement' (Piaget). Openers names the rotor of its generator, at the end of the going train; 'glide wheel' was read only of the Seiko construction.</skos:editorialNote>
-    <skos:editorialNote xml:lang="fr">Pour le dispositif réglant du calibre 700P de Piaget, les sources lues ont plusieurs noms et aucun en commun : « electromechanical regulator » (SJX), « quartz regulator » (Quill &amp; Pad), « échappement quartz » (Piaget). Openers nomme le rotor de sa génératrice, au bout du rouage ; « roue glissante » n'a été lu que de la construction de Seiko.</skos:editorialNote>
+    <skos:editorialNote xml:lang="en">No name common to the Seiko construction and to that of the Piaget calibre 700P was read. For the regulating device of the 700P, the sources have 'quartz regulator' (SJX, Quill &amp; Pad), 'electromechanical regulator' (SJX) and 'quartz generator escapement' (Piaget). 'Quartz regulator' is also in the title of a Richemont patent (CH 707005) on a movement whose barrel drives a generator, but was not read of the Seiko construction, which Grand Seiko also calls an 'electronic speed-regulating unit'. 'Electronic regulator' is also said, in a patent of Asulab (US 7016265), of a device that corrects a balance.</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Aucun nom commun à la construction de Seiko et à celle du calibre 700P de Piaget n'a été lu. Pour le dispositif réglant du 700P, les sources ont « quartz regulator » (SJX, Quill &amp; Pad), « electromechanical regulator » (SJX) et « échappement quartz » (Piaget). « Régulateur à quartz » est aussi dans le titre d'un brevet de Richemont (CH 707005) sur un mouvement dont le barillet entraîne une génératrice, mais n'a pas été lu de la construction de Seiko, que Grand Seiko appelle aussi « electronic speed-regulating unit ». « Régulateur électronique » se dit également, dans un brevet d'Asulab (EP 1521142), d'un dispositif qui corrige un balancier.</skos:editorialNote>
     <skos:historyNote xml:lang="en">According to Europa Star, the idea came from the engineer Yoshikazu Akahane, of Seiko Epson, whose first sketches date from 1977 and first prototype from 1982; a hand-wound prototype was shown in Basel in 1998.</skos:historyNote>
     <skos:historyNote xml:lang="fr">Selon Europa Star, l'idée revient à l'ingénieur Yoshikazu Akahane, de Seiko Epson, dont les premiers croquis datent de 1977 et le premier prototype de 1982 ; un prototype à remontage manuel a été montré à Bâle en 1998.</skos:historyNote>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
@@ -59,9 +52,21 @@
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/quartz-resonator">
     <skos:prefLabel xml:lang="en">Quartz resonator</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Résonateur à quartz</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/generator-rotor">
+    <skos:prefLabel xml:lang="en">Generator rotor</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Rotor de génératrice</skos:prefLabel>
+    <skos:related rdf:resource="https://w3id.org/wao/vocab/tri-synchro-regulator"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
     <rdfs:label xml:lang="en">trade name holder</rdfs:label>
@@ -71,12 +76,12 @@
     <skos:prefLabel xml:lang="en">Integrated circuit</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Circuit intégré</skos:prefLabel>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
-    <rdfs:label xml:lang="en">trade name</rdfs:label>
-    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/escapement-oscillator">
     <skos:prefLabel xml:lang="en">Escapement and oscillator assembly</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Ensemble échappement-oscillateur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
   </rdf:Description>
 </rdf:RDF>

@@ -60,6 +60,16 @@
           "@value": "Dérivation dans laquelle un autre fabricant reproduit la construction du calibre source et la produit lui-même, sans en être fourni, en règle générale après l'expiration des brevets."
         }
       ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Open question: does a company that buys the machines of a calibre, without the rights, make a clone of it, or has it taken that calibre over, which would narrow this type in favour of 'Version of a calibre'?"
+        },
+        {
+          "@language": "fr",
+          "@value": "Question ouverte : une entreprise qui achète les machines d'un calibre, sans les droits, en fait-elle un clone, ou a-t-elle repris ce calibre, ce qui restreindrait ce type au profit de « Version d'un calibre » ?"
+        }
+      ],
       "skos:example": [
         {
           "@language": "en",
@@ -96,27 +106,27 @@
       "skos:topConceptOf": {
         "@id": "wav:derivation-types"
       },
-      "vs:term_status": "testing"
+      "vs:term_status": "unstable"
     },
     {
       "@id": "https://w3id.org/wao/core",
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

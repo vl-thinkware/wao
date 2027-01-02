@@ -27,6 +27,26 @@
       ]
     },
     {
+      "@id": "https://w3id.org/wao/taxonomy",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/taxonomy"
+      },
+      "owl:versionInfo": "0.4.0"
+    },
+    {
       "@id": "wav:space-use",
       "@type": "skos:Concept",
       "dcterms:source": [
@@ -34,7 +54,13 @@
           "@id": "https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/"
         },
         {
+          "@id": "https://www.fratellowatches.com/visiting-nasa-and-axiom-space-in-houston-to-celebrate-the-60th-anniversary-of-the-speedmasters-flight-qualification/"
+        },
+        {
           "@id": "https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster"
+        },
+        {
+          "@id": "https://www.swatchgroup.com/en/services/archive/2025/moonswatch-1965"
         }
       ],
       "rdfs:isDefinedBy": {
@@ -87,26 +113,6 @@
         "@id": "wav:watch-uses"
       },
       "vs:term_status": "testing"
-    },
-    {
-      "@id": "https://w3id.org/wao/taxonomy",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/taxonomy"
-      },
-      "owl:versionInfo": "0.3.0"
     }
   ]
 }

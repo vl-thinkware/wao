@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -73,6 +74,7 @@
           "@value": "Classe les boîtes de montre de poche selon la manière dont elles couvrent ou laissent voir le cadran : boîte lépine, sans couvercle, boîte savonnette, à couvercle, boîte demi-savonnette, à couvercle percé. Les boîtes lépine, savonnette et demi-savonnette sont aussi des membres du thésaurus « Composants de la montre », où elles désignent la pièce. La disposition du mouvement relève du schéma « Dispositions de calibre ». La propriété « ouverture de la boîte » y prend ses valeurs. Valeur alternative : une seule par boîte."
         }
       ],
+      "vs:term_status": "testing",
       "wao:aboutPart": {
         "@id": "wav:case"
       }
@@ -162,20 +164,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

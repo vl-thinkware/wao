@@ -6,17 +6,17 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/individual> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/individual> ;
+    owl:versionInfo "0.4.0" .
 
 wav:oxidised a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 2442" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2442&lang=fr> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Condition of a metal part fitted to an individual watch that has been attacked by oxidation, usually through moisture: rust on hands or other steel parts, stains."@en,
         "État d'une pièce métallique montée sur un exemplaire qu'a attaquée l'oxydation, en général sous l'effet de l'humidité : rouille des aiguilles ou d'autres pièces en acier, taches."@fr ;
     skos:inScheme wav:conditions ;

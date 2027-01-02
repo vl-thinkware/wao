@@ -12,6 +12,19 @@
   },
   "@graph": [
     {
+      "@id": "wav:watch-parts",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Watch parts"
+        },
+        {
+          "@language": "fr",
+          "@value": "Composants de la montre"
+        }
+      ]
+    },
+    {
       "@id": "wav:stepping-motor",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
@@ -30,6 +43,12 @@
         },
         {
           "@id": "https://www.europastar.com/watch-knowledge/1004082406-light-powered-watches.html"
+        },
+        {
+          "@id": "https://www.witschi.com/wp-content/uploads/firmwares/DaK6C3cC/20251118_witschi_methodes-de-controle-des-montres-electroniques_fr.pdf"
+        },
+        {
+          "@id": "https://www.witschi.com/wp-content/uploads/firmwares/tZUXd9gL/20251125_witschi_testing-methods-for-electronic-watches_en.pdf"
         }
       ],
       "iso-thes:broaderGeneric": {
@@ -65,7 +84,53 @@
           "@value": "Moteur pas à pas"
         }
       ],
+      "skos:scopeNote": [
+        {
+          "@language": "en",
+          "@value": "Its rotor, which carries the magnet, is the 'Stepping motor rotor'. The coil ('Coil') creates a magnetic field, which the stator, the part that stays still, leads to the rotor."
+        },
+        {
+          "@language": "fr",
+          "@value": "Son rotor, qui porte l'aimant, est le « Rotor de moteur pas à pas ». La bobine (« Bobine ») crée un champ magnétique, que le stator, partie immobile, conduit au rotor."
+        }
+      ],
       "vs:term_status": "testing"
+    },
+    {
+      "@id": "wav:stepping-motor-rotor",
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:stepping-motor"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Stepping motor rotor"
+        },
+        {
+          "@language": "fr",
+          "@value": "Rotor de moteur pas à pas"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:electromechanical-transducer",
@@ -79,39 +144,6 @@
           "@value": "Transducteur électromécanique"
         }
       ]
-    },
-    {
-      "@id": "wav:watch-parts",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Watch parts"
-        },
-        {
-          "@language": "fr",
-          "@value": "Composants de la montre"
-        }
-      ]
-    },
-    {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
     }
   ]
 }

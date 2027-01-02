@@ -6,17 +6,17 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/individual> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/individual> ;
+    owl:versionInfo "0.4.0" .
 
 wav:period-replacement a skos:Concept ;
     dcterms:source <https://www.bobswatches.com/rolex-blog/editorial/rolex-replacement-parts-and-value.html>,
         <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Status of a part fitted to an individual watch: a genuine part from the manufacturer, correct for the model and period of the watch, but fitted later in place of the original one."@en,
         "Statut d'une pièce montée sur un exemplaire : pièce authentique du fabricant, conforme au modèle et à l'époque de l'exemplaire, mais montée plus tard à la place de celle d'origine."@fr ;
     skos:editorialNote "The French label is composed. Two pages of Verygoodlord on buying vintage or second-hand watches speak of parts « d'époque » and « de service », without a name for a genuine part of the period fitted later."@en,

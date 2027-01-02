@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/bead-blasted-finish">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/grained-finish"/>
     <skos:prefLabel xml:lang="en">Bead-blasted finish</skos:prefLabel>
@@ -53,6 +46,13 @@
     <skos:scopeNote xml:lang="en">Found on dials, bridges, main plates and external parts. The grain is obtained with a wire brush, by sandblasting, by bead blasting, by shot blasting or chemically; sandblasted and bead-blasted finishes are kinds of it named after the process. The 'bright grained' finish of the Berner dictionary keeps the grain with more sparkle. The English-language press calls 'frosting' a fine grained finish obtained by the same means, a name some makers prefer to 'graining'. Distinct from the satin finish, made of fine lines, and from perlage, made of small circles.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Se rencontre sur des cadrans, des ponts, des platines et des pièces d'habillage. Le grain s'obtient à la brosse métallique, par sablage, par microbillage, par grenaillage ou par voie chimique ; le sablé et le microbillé en sont des sortes nommées d'après le procédé. Le « grené brillant » du Berner garde le grain avec plus d'éclat. La presse de langue anglaise appelle « frosting » un grené fin obtenu par les mêmes moyens, nom que des fabricants préfèrent à « graining ». À distinguer du satiné, fait de fines raies, et du perlage, fait de petits cercles.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/surface-finishes"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-finishes">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/grained-finish"/>

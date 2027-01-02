@@ -13,21 +13,23 @@ wav:14k-white-gold a skos:Concept ;
         <https://timeandtidewatches.com/hamilton-watches-extensive-cameos-film/>,
         <https://www.fratellowatches.com/in-depth-researching-the-vintage-movado-museum-watch/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "14K white gold"@en ;
     skos:broader wav:14k-gold,
         wav:white-gold ;
     skos:definition "A 14-carat gold alloy (585 parts per thousand) whitened by one or more white metals."@en,
         "Alliage d'or à 14 carats (585 millièmes), blanchi par un ou plusieurs métaux blancs."@fr ;
+    skos:editorialNote "Open question: is gold of 583 parts per thousand, which is 14 parts in 24, also a 14-carat gold, which would widen this value, given here at 585?"@en,
+        "Question ouverte : l'or à 583 millièmes, soit 14 parts sur 24, est-il aussi un or 14 carats, ce qui élargirait cette valeur, donnée ici à 585 ?"@fr ;
     skos:inScheme wav:materials ;
     skos:prefLabel "14-carat white gold"@en,
         "Or gris 14 carats"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:14k-gold skos:prefLabel "14-carat gold"@en,
         "Or 14 carats"@fr .

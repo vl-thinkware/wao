@@ -11,6 +11,22 @@
   },
   "@graph": [
     {
+      "@id": "wav:cellulose-acetate",
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cellulose acetate"
+        },
+        {
+          "@language": "fr",
+          "@value": "Acétate de cellulose"
+        }
+      ]
+    },
+    {
       "@id": "wav:plastics",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
@@ -59,7 +75,13 @@
           "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=572&lang=fr"
         },
         {
+          "@id": "https://patents.google.com/patent/US12529997B2/en"
+        },
+        {
           "@id": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8355296/plastique"
+        },
+        {
+          "@id": "https://www.watchonista.com/editorial/in-depth/tissot-astrolon-the-synthetic-revolution/"
         }
       ],
       "rdfs:isDefinedBy": {
@@ -92,11 +114,11 @@
       "skos:example": [
         {
           "@language": "en",
-          "@value": "Bakelite watch cases of the Art Deco period; celluloid dials and crystals of inexpensive watches of the early twentieth century; polycarbonate dials and buckles; polyacetal toothed wheels (Berner dictionary)."
+          "@value": "Bakelite watch cases of the Art Deco period (Berner dictionary); case and movement of the Tissot Astrolon, nearly all of whose parts are moulded from plastic (Watchonista)."
         },
         {
           "@language": "fr",
-          "@value": "Boîtes de montre en bakélite de l'époque Art déco ; cadrans et glaces en celluloïd de montres bon marché du début du XXe siècle ; cadrans et boucles en polycarbonate ; roues dentées en polyacétal (Berner)."
+          "@value": "Boîtes de montre en bakélite de l'époque Art déco (Berner) ; boîte et mouvement de la Tissot Astrolon, dont presque toutes les pièces sont moulées en matière plastique (Watchonista)."
         }
       ],
       "skos:inScheme": {
@@ -115,11 +137,11 @@
       "skos:scopeNote": [
         {
           "@language": "en",
-          "@value": "A generic term: it designates a plastic, whatever its polymer, with nothing more specified; the synthetic resins such as Bakelite are among them. Acrylic, celluloid, flexible PVC, glass-fibre-reinforced plastic and carbon composite are kinds of it; the last two are composites as well. A plastic may contain additives and fillers, such as the wood powder of Bakelite. Not covered: the other materials in which a polymer binds reinforcing fibres or beads, or a ceramic powder, which belong to 'Ceramics and composites'; cloth or webbing of synthetic fibres, which belongs to 'Textile'; rubber, silicone and the other elastomers, which some sources count among the synthetic materials and others set apart from the plastics, and which are placed among the soft materials."
+          "@value": "A generic term: it designates a plastic, whatever its polymer, with nothing more specified; the synthetic resins such as Bakelite are among them. Acrylic, celluloid, cellulose acetate, polyacetal, polycarbonate, flexible PVC, glass-fibre-reinforced plastic and carbon composite are kinds of it; the last two are composites as well. A plastic may contain additives and fillers, such as the wood powder of Bakelite. Not covered: the other materials in which a polymer binds reinforcing fibres or beads, or a ceramic powder, which belong to 'Ceramics and composites'; cloth or webbing of synthetic fibres, which belongs to 'Textile'; rubber, silicone and the other elastomers, which some sources count among the synthetic materials and others set apart from the plastics, and which are placed among the soft materials."
         },
         {
           "@language": "fr",
-          "@value": "Terme générique : il désigne une matière plastique, quel qu'en soit le polymère, sans autre précision ; les résines de synthèse comme la bakélite en sont. L'acrylique, le celluloïd, le PVC souple, le plastique renforcé de fibres de verre et le composite de carbone en sont des sortes ; les deux derniers sont aussi des composites. Une matière plastique peut contenir des additifs et des charges, comme la poudre de bois de la bakélite. Ne sont pas visés : les autres matières où un polymère lie des fibres ou des billes de renfort, ou une poudre de céramique, qui relèvent de « Céramiques et composites » ; la toile ou la sangle de fibres synthétiques, qui relève de « Textile » ; le caoutchouc, le silicone et les autres élastomères, que certaines sources comptent parmi les matières synthétiques et que d'autres distinguent des plastiques, et qui sont rangés parmi les matières souples."
+          "@value": "Terme générique : il désigne une matière plastique, quel qu'en soit le polymère, sans autre précision ; les résines de synthèse comme la bakélite en sont. L'acrylique, le celluloïd, l'acétate de cellulose, le polyacétal, le polycarbonate, le PVC souple, le plastique renforcé de fibres de verre et le composite de carbone en sont des sortes ; les deux derniers sont aussi des composites. Une matière plastique peut contenir des additifs et des charges, comme la poudre de bois de la bakélite. Ne sont pas visés : les autres matières où un polymère lie des fibres ou des billes de renfort, ou une poudre de céramique, qui relèvent de « Céramiques et composites » ; la toile ou la sangle de fibres synthétiques, qui relève de « Textile » ; le caoutchouc, le silicone et les autres élastomères, que certaines sources comptent parmi les matières synthétiques et que d'autres distinguent des plastiques, et qui sont rangés parmi les matières souples."
         }
       ],
       "skos:topConceptOf": {
@@ -128,18 +150,18 @@
       "vs:term_status": "testing"
     },
     {
-      "@id": "wav:carbon-composite",
+      "@id": "wav:acrylic",
       "skos:broader": {
         "@id": "wav:plastics"
       },
       "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "Carbon composite"
+          "@value": "Acrylic"
         },
         {
           "@language": "fr",
-          "@value": "Composite de carbone"
+          "@value": "Acrylique"
         }
       ]
     },
@@ -160,34 +182,34 @@
       ]
     },
     {
-      "@id": "wav:celluloid",
+      "@id": "wav:carbon-composite",
       "skos:broader": {
         "@id": "wav:plastics"
       },
       "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "Celluloid"
+          "@value": "Carbon composite"
         },
         {
           "@language": "fr",
-          "@value": "Celluloïd"
+          "@value": "Composite de carbone"
         }
       ]
     },
     {
-      "@id": "wav:acrylic",
+      "@id": "wav:polycarbonate",
       "skos:broader": {
         "@id": "wav:plastics"
       },
       "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "Acrylic"
+          "@value": "Polycarbonate"
         },
         {
           "@language": "fr",
-          "@value": "Acrylique"
+          "@value": "Polycarbonate"
         }
       ]
     },
@@ -208,24 +230,36 @@
       ]
     },
     {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
+      "@id": "wav:polyacetal",
+      "skos:broader": {
+        "@id": "wav:plastics"
+      },
+      "skos:prefLabel": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "Polyacetal"
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "Polyacétal"
         }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "@id": "wav:celluloid",
+      "skos:broader": {
+        "@id": "wav:plastics"
       },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Celluloid"
+        },
+        {
+          "@language": "fr",
+          "@value": "Celluloïd"
+        }
+      ]
     },
     {
       "@id": "wav:glass-fibre-reinforced-plastic",
@@ -242,6 +276,26 @@
           "@value": "Plastique renforcé de fibres de verre"
         }
       ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

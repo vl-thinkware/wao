@@ -18,18 +18,20 @@ wav:quick-release-spring-bars a skos:Concept ;
     vs:term_status "testing" ;
     skos:altLabel "pompes flash"@fr ;
     skos:broader wav:removable-spring-bars ;
-    skos:definition "Spring bars with a small lever that retracts the pivot by hand, so the strap can be changed without a tool; widespread since about 2015."@en,
-        "Barrettes munies d'un petit levier qui rétracte le pivot à la main, pour changer de bracelet sans outil ; répandues depuis 2015 environ."@fr ;
+    skos:definition "Spring bars with a small lever that retracts the pivot by hand, so the strap can be changed without a tool."@en,
+        "Barrettes munies d'un petit levier qui rétracte le pivot à la main, pour changer de bracelet sans outil."@fr ;
+    skos:historyNote "According to Monochrome, their popularity and widespread use date from about 2015."@en,
+        "Selon Monochrome, leur succès et leur emploi courant datent de 2015 environ."@fr ;
     skos:inScheme wav:strap-attachments,
         wav:watch-parts ;
     skos:prefLabel "Quick-release spring bars"@en,
         "Barrettes à dégagement rapide"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:strap-attachments skos:prefLabel "Strap attachments"@en,
         "Attaches du bracelet"@fr .

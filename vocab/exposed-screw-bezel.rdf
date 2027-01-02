@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/screw-down-bezel">
     <skos:prefLabel xml:lang="en">Screw-down bezel</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Lunette vissée</skos:prefLabel>
@@ -26,13 +19,15 @@
     <dcterms:source rdf:resource="https://timeandtidewatches.com/opinion-we-need-to-talk-about-bezel-screws/"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:altLabel xml:lang="en">bezel secured by visible screws</skos:altLabel>
     <skos:altLabel xml:lang="en">exposed-screw bezel</skos:altLabel>
     <skos:altLabel xml:lang="fr">lunette fixée par vis apparentes</skos:altLabel>
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/fixed-bezel"/>
     <skos:definition xml:lang="en">Fixed bezel held against the case by screws, or by through-bolts tightened by nuts on the caseback side, whose heads remain visible on its face and are part of the watch's design.</skos:definition>
     <skos:definition xml:lang="fr">Lunette fixe tenue contre la boîte par des vis, ou par des tiges traversantes serrées par des écrous côté fond, dont les têtes restent visibles sur sa face et font partie du dessin de la montre.</skos:definition>
+    <skos:editorialNote xml:lang="en">Open question: are there rotating bezels held by screws whose heads are visible, which would widen this value, defined here as a kind of fixed bezel?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Question ouverte : existe-t-il des lunettes tournantes tenues par des vis dont la tête est visible, ce qui élargirait cette valeur, définie ici comme une sorte de lunette fixe ?</skos:editorialNote>
     <skos:example xml:lang="en">Audemars Piguet Royal Oak (1972), whose eight hexagonal fasteners are tightened from the back; Hublot; Bell &amp; Ross.</skos:example>
     <skos:example xml:lang="fr">Audemars Piguet Royal Oak (1972), dont les huit pièces hexagonales sont serrées depuis le fond ; Hublot ; Bell &amp; Ross.</skos:example>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/bezel-types"/>
@@ -42,6 +37,13 @@
     <skos:related rdf:resource="https://w3id.org/wao/vocab/screw-down-bezel"/>
     <skos:scopeNote xml:lang="en">Not to be confused with a screw-down bezel, which itself screws onto a thread of the middle and shows no screws. Screws hidden on the flanks of the case do not fall under this value either.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">À ne pas confondre avec une lunette vissée, qui se visse elle-même sur un filetage de la carrure et ne montre aucune vis. Des vis cachées sur les flancs de la boîte ne relèvent pas non plus de cette valeur.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/exclusive-bezel-fittings">
     <skos:member rdf:resource="https://w3id.org/wao/vocab/exposed-screw-bezel"/>

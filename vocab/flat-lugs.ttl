@@ -7,20 +7,22 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:flat-lugs a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 146" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=146&lang=fr> ;
     iso-thes:broaderGeneric wav:lug ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Lugs for the strap, obtained by cutting out or by stamping, in shapes that vary, and usually soldered to the case."@en,
         "Anses pour le bracelet, obtenues par découpage ou par étampage, dans des formes qui varient, et soudées d'ordinaire à la boîte."@fr ;
+    skos:editorialNote "Open question: is a flat lug always a single piece with its crossbar, as in the figure of the Berner dictionary (entry 146), which would narrow this value, or is the name also given to two separate lugs?"@en,
+        "Question ouverte : une anse plate est-elle toujours d'une seule pièce avec sa traverse, comme dans la figure du Berner (entrée 146), ce qui restreindrait cette valeur, ou le nom se donne-t-il aussi à deux cornes séparées ?"@fr ;
     skos:inScheme wav:strap-attachments,
         wav:watch-parts ;
     skos:prefLabel "Flat lugs"@en,

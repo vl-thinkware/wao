@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/official-hallmark">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2638</dcterms:bibliographicCitation>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2638&amp;lang=en"/>
@@ -41,6 +34,13 @@
     <skos:scopeNote xml:lang="en">The value says that the case bears such a mark, not which one. In Switzerland an official hallmark is compulsory on every watch case of gold, silver, platinum or palladium sold there, wherever it was made, except those that bear an Italian identification mark, and optional on a case that combines precious and other metals (Federal Office for Customs and Border Security). British usage calls 'hallmark' the whole set of marks, of which the sponsor's mark and the fineness mark are part (GOV.UK); here, of these marks, only that of the assay office is meant, and the two others are values of their own. French customs call it « poinçon de garantie »; the Berner dictionary uses that name more widely, for marks official or not. The design of some official hallmarks answers to one metal and one fineness, as in the former Swiss hallmarks (Berner): such a mark is an official hallmark, and not a fineness mark as well unless the figure is part of it. The hallmarks that certify the quality of a movement, such as the Poinçon de Genève, are quality labels.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">La valeur dit que la boîte porte un tel poinçon, non lequel. En Suisse, le poinçonnement officiel est obligatoire pour toute boîte de montre en or, en argent, en platine ou en palladium qui y est vendue, où qu'elle ait été faite, sauf celles qui portent une marque d'identification italienne, et facultatif pour une boîte qui réunit métaux précieux et métaux communs (Office fédéral de la douane et de la sécurité des frontières). L'usage britannique appelle « hallmark » l'ensemble des marques, dont le poinçon de maître et l'indication de titre font partie (GOV.UK) ; ici, de ces marques, seule celle du bureau de contrôle est visée, et les deux autres sont des valeurs à part. La douane française l'appelle « poinçon de garantie » ; le Berner emploie ce nom plus largement, pour des poinçons officiels ou non. Le dessin de certains poinçons officiels répond à un métal et à un titre, comme dans les anciens poinçons suisses (Berner) : une telle marque est un poinçon officiel, et n'est pas en plus une indication de titre, sauf si le chiffre en fait partie. Les poinçons qui attestent la qualité d'un mouvement, comme le Poinçon de Genève, sont des labels de qualité.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/case-markings"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/case-markings">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/official-hallmark"/>

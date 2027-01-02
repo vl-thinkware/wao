@@ -6,15 +6,17 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/taxonomy> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/taxonomy> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/taxonomy> ;
+    owl:versionInfo "0.4.0" .
 
 wav:space-use a skos:Concept ;
     dcterms:source <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
-        <https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster> ;
+        <https://www.fratellowatches.com/visiting-nasa-and-axiom-space-in-houston-to-celebrate-the-60th-anniversary-of-the-speedmasters-flight-qualification/>,
+        <https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster>,
+        <https://www.swatchgroup.com/en/services/archive/2025/moonswatch-1965> ;
     rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
     vs:term_status "testing" ;
     skos:definition "Watch qualified for crewed spaceflight: a space agency has put it through qualification tests (extreme swings of temperature, a pure-oxygen atmosphere, shocks) and approved it for its missions."@en,

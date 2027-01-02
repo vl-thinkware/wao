@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/individual> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/individual> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/individual> ;
+    owl:versionInfo "0.4.0" .
 
 wav:aftermarket-part a skos:Concept ;
     dcterms:source <https://quillandpad.com/2019/11/14/dial-restoration-aesthetics-or-functionality-and-how-to-decide/>,
@@ -19,7 +19,7 @@ wav:aftermarket-part a skos:Concept ;
         <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/>,
         <https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "aftermarket"@en,
         "pièce d'un tiers"@fr ;
     skos:definition "Status of a part fitted to an individual watch: it was not on the watch when it left the factory and does not come from the manufacturer of the watch, but from a third party (aftermarket dial, hands, bezel insert or bracelet)."@en,

@@ -100,6 +100,52 @@
       ]
     },
     {
+      "@id": "wav:bearing",
+      "@type": "skos:Concept",
+      "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2454",
+        "Berner, éd. FH, entrée 905"
+      ],
+      "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2454&lang=fr"
+        },
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=905&lang=fr"
+        }
+      ],
+      "iso-thes:broaderPartitive": {
+        "@id": "wav:movement"
+      },
+      "rdfs:isDefinedBy": {
+        "@id": "https://w3id.org/wao/core"
+      },
+      "skos:definition": [
+        {
+          "@language": "en",
+          "@value": "The support of a turning part: the pieces that carry it and guide its rotation. In a watch it is most often a bush, usually a jewel, in which a pivot turns; the oscillating weight of an automatic watch may turn on a ball bearing."
+        },
+        {
+          "@language": "fr",
+          "@value": "Point d'appui d'un mobile tournant : les pièces qui le portent et le guident dans sa rotation. Dans la montre, c'est le plus souvent un coussinet, d'ordinaire une pierre, dans lequel tourne un pivot ; la masse oscillante d'une montre automatique peut tourner sur un palier à billes."
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "wav:watch-parts"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Bearing"
+        },
+        {
+          "@language": "fr",
+          "@value": "Palier"
+        }
+      ],
+      "vs:term_status": "testing"
+    },
+    {
       "@id": "wav:chaton",
       "iso-thes:broaderPartitive": {
         "@id": "wav:bearing"
@@ -148,70 +194,24 @@
       ]
     },
     {
-      "@id": "wav:bearing",
-      "@type": "skos:Concept",
-      "dcterms:bibliographicCitation": [
-        "Berner, éd. FH, entrée 2454",
-        "Berner, éd. FH, entrée 905"
-      ],
-      "dcterms:source": [
-        {
-          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2454&lang=fr"
-        },
-        {
-          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=905&lang=fr"
-        }
-      ],
-      "iso-thes:broaderPartitive": {
-        "@id": "wav:movement"
-      },
-      "rdfs:isDefinedBy": {
-        "@id": "https://w3id.org/wao/core"
-      },
-      "skos:definition": [
-        {
-          "@language": "en",
-          "@value": "The support of a turning part: the pieces that carry it and guide its rotation. In a watch it is most often a bush, usually a jewel, in which a pivot turns; the oscillating weight of an automatic watch may turn on a ball bearing."
-        },
-        {
-          "@language": "fr",
-          "@value": "Point d'appui d'un mobile tournant : les pièces qui le portent et le guident dans sa rotation. Dans la montre, c'est le plus souvent un coussinet, d'ordinaire une pierre, dans lequel tourne un pivot ; la masse oscillante d'une montre automatique peut tourner sur un palier à billes."
-        }
-      ],
-      "skos:inScheme": {
-        "@id": "wav:watch-parts"
-      },
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Bearing"
-        },
-        {
-          "@language": "fr",
-          "@value": "Palier"
-        }
-      ],
-      "vs:term_status": "testing"
-    },
-    {
       "@id": "https://w3id.org/wao/core",
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     }
   ]
 }

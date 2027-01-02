@@ -1,0 +1,55 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix iso-thes: <http://purl.org/iso25964/skos-thes#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:generator-rotor a skos:Concept ;
+    dcterms:bibliographicCitation "Asulab SA, brevet EP 0822470 B1, « Pièce d'horlogerie électronique comportant une génératrice entraînée par un barillet à ressort », 11 octobre 2000",
+        "Asulab SA, brevet US 7016265 B2, « Timepiece having a mechanical movement associated with an electronic regulator », 21 mars 2006",
+        "Richemont International SA, brevet CH 707005 B1, « Mouvement de montre-chronographe avec barillet et régulateur à quartz », 15 février 2023",
+        "Seiko Epson Corp, brevet US 4939707 A, « Electronic wristwatch with generator », 3 juillet 1990" ;
+    dcterms:source <https://openers.jp/en/watch-and-jewelry/watch-and-jewelry_sihh-and-basel/1467286>,
+        <https://patents.google.com/patent/CH707005B1/fr>,
+        <https://patents.google.com/patent/EP0822470B1/fr>,
+        <https://patents.google.com/patent/US4939707A/en>,
+        <https://patents.google.com/patent/US7016265B2/en>,
+        <https://www.grand-seiko.com/fr-fr/about/movement/springdrive>,
+        <https://www.grand-seiko.com/uk-en/about/movement/springdrive> ;
+    iso-thes:broaderPartitive wav:generator ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:altLabel "rotor du générateur"@fr ;
+    skos:definition "The rotating part of a generator: it carries one or more permanent magnets, whose rotation induces the current in the coil or coils. The oscillating weight drives it in an automatic quartz movement; in a spring-driven movement regulated by a quartz crystal, it is at the end of the going train, and the electronic circuit brakes it to hold its speed."@en,
+        "Partie tournante d'une génératrice : elle porte un ou plusieurs aimants permanents, dont la rotation induit le courant dans la ou les bobines. La masse oscillante l'entraîne dans un mouvement automatique à quartz ; dans un mouvement à ressort régulé par un quartz, elle est au bout du rouage, et le circuit électronique la freine pour tenir sa vitesse."@fr ;
+    skos:example "Glide wheel of the Seiko Spring Drive, which makes eight turns a second; rotor of the Piaget calibre 700P, which makes 5.33."@en,
+        "Roue glissante du Spring Drive de Seiko, qui fait huit tours par seconde ; rotor du calibre 700P de Piaget, qui en fait 5,33."@fr ;
+    skos:inScheme wav:watch-parts ;
+    skos:prefLabel "Generator rotor"@en,
+        "Rotor de génératrice"@fr ;
+    skos:related wav:coil,
+        wav:tri-synchro-regulator ;
+    skos:scopeNote "Not the 'Oscillating weight', which is also called a rotor and winds a mainspring or drives this one through gears, nor the 'Stepping motor rotor', which turns the hands. 'Glide wheel' is Seiko's name for the one in its Spring Drive movements."@en,
+        "Ce n'est ni la « Masse oscillante », dite aussi rotor, qui arme un ressort ou entraîne celui-ci par des engrenages, ni le « Rotor de moteur pas à pas », qui fait tourner les aiguilles. « Roue glissante » est le nom que Seiko donne à celui de ses mouvements Spring Drive."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
+
+wav:coil skos:prefLabel "Coil"@en,
+        "Bobine"@fr .
+
+wav:generator skos:prefLabel "Generator"@en,
+        "Génératrice"@fr .
+
+wav:tri-synchro-regulator skos:prefLabel "Tri-synchro regulator"@en,
+        "Régulateur Tri-synchro"@fr .
+
+wav:watch-parts skos:prefLabel "Watch parts"@en,
+        "Composants de la montre"@fr .
+

@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/function-indicator">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3254</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 762</dcterms:bibliographicCitation>
@@ -39,6 +32,13 @@
     <skos:prefLabel xml:lang="fr">Indication de fonction</skos:prefLabel>
     <skos:scopeNote xml:lang="en">The Berner dictionary lists the function indication among the watch management complications without defining it; it gives an entry to the alarm set indicator. At least one manufacturer calls ‘function indicator’ the display of the crown position. The definition brings these two uses together.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Le Berner cite l'indication de fonction parmi les complications de gestion de la montre sans la définir ; il donne une entrée au témoin de sonnerie. Un fabricant au moins nomme « function indicator » l'affichage de la position de la couronne. La définition réunit ces deux emplois.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-management-complications">
     <skos:prefLabel xml:lang="en">Watch management complications</skos:prefLabel>

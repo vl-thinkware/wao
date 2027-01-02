@@ -6,6 +6,7 @@
     "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
+    "vs": "http://www.w3.org/2003/06/sw-vocab-status/ns#",
     "wao": "https://w3id.org/wao/ont#",
     "wav": "https://w3id.org/wao/vocab/"
   },
@@ -145,6 +146,7 @@
           "@value": "Classe les cadrans selon le dessin d'ensemble de leur tracé : cadran secteur, à réticule, à zones, squelette, cadrans B-Uhr de type A et de type B. Le cadran squelette, qui tient à la construction autant qu'au tracé, y est rangé parce qu'il se cumule avec un dessin. Le relief (à trottoir, sandwich) relève du schéma « Profils de cadran », le style des chiffres du schéma « Styles de chiffres », la combinaison de couleurs du schéma « Combinaisons de couleurs ». La propriété « style de cadran » y prend ses valeurs. Valeurs cumulatives : deux dessins peuvent se superposer (un cadran secteur à réticule)."
         }
       ],
+      "vs:term_status": "testing",
       "wao:aboutPart": {
         "@id": "wav:dial"
       }
@@ -183,20 +185,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:crosshair-dial",

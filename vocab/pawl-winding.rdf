@@ -8,20 +8,17 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/pawl-winding">
     <dcterms:source rdf:resource="https://archive.horlogerie-suisse.com/Complications/Chap2.htm"/>
     <dcterms:source rdf:resource="https://fr.worldtempus.com/article/iwc-portugaise-calendrier-perpetuel-7396.html"/>
     <dcterms:source rdf:resource="https://monochrome-watches.com/h-moser-cie-streamliner-tourbillon-vantablack-red-gold-introducing-specs-price/"/>
     <dcterms:source rdf:resource="https://passion-horlogere.com/sihh-2015-iwc-nouvelle-collection-portugieser/"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/CH254578A/en"/>
+    <dcterms:source rdf:resource="https://patents.google.com/patent/CH284841A/en"/>
     <dcterms:source rdf:resource="https://patents.google.com/patent/EP2634650A2/fr"/>
+    <dcterms:source rdf:resource="https://revolutionwatch.com/a-guide-to-the-automatic-winding-system"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html"/>
+    <dcterms:source rdf:resource="https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/"/>
     <dcterms:source rdf:resource="https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9r20th/chapter7/index"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
@@ -35,14 +32,21 @@
     <skos:prefLabel xml:lang="fr">Remontage à cliquets</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/reverser-types"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reverser-types">
-    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pawl-winding"/>
-    <skos:prefLabel xml:lang="en">Reverser types</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Types d'inverseur</skos:prefLabel>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/magic-lever">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/pawl-winding"/>
     <skos:prefLabel xml:lang="en">Magic Lever</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Magic Lever</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/reverser-types">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/pawl-winding"/>
+    <skos:prefLabel xml:lang="en">Reverser types</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Types d'inverseur</skos:prefLabel>
   </rdf:Description>
 </rdf:RDF>

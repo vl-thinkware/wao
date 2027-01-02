@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/flexible-pvc">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2669</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Eta SA Fabriques d'Ebauches, brevet US 5060834, « Wristlet of plastic material », 29 octobre 1991</dcterms:bibliographicCitation>
@@ -42,6 +35,13 @@
     <skos:prefLabel xml:lang="fr">PVC souple</skos:prefLabel>
     <skos:scopeNote xml:lang="en">The plasticised material, that of straps. Rigid PVC, which is not a soft material, is not covered: it is a plastic, with nothing more specified.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">La matière plastifiée, celle des bracelets. Le PVC rigide, qui n'est pas une matière souple, n'est pas visé : c'est une matière plastique, sans autre précision.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
     <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>

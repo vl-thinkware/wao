@@ -11,11 +11,11 @@ wav:exclusive-frame-constructions skos:member wav:three-quarter-plate ;
     skos:prefLabel "Construction of the frame: full plate, three-quarter plate or bridges"@en,
         "Construction du bâti : pleine platine, platine trois-quarts ou ponts"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:bridge skos:prefLabel "Bridge"@en,
         "Pont"@fr .
@@ -36,7 +36,8 @@ wav:three-quarter-plate a skos:Concept ;
         <https://lenouveaureveil.com/glashutte-original-sixties-chronograph-annual-edition-2026/>,
         <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
         <https://quillandpad.com/glossary/>,
-        <https://watchesbysjx.com/2013/08/lange-and-the-hallmarks-of-german-watchmaking-explaining-their-background-and-history.html> ;
+        <https://watchesbysjx.com/2013/08/lange-and-the-hallmarks-of-german-watchmaking-explaining-their-background-and-history.html>,
+        <https://www.luxuo.com/style/watches/warm-glow-a-lange-sohnes-connection-to-german-silver.html> ;
     iso-thes:broaderGeneric wav:bridge ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;

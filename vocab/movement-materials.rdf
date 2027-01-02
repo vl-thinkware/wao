@@ -8,22 +8,12 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mainspring-alloys">
-    <skos:broader rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>
-    <skos:prefLabel xml:lang="en">Mainspring alloys</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Alliages pour ressort-moteur</skos:prefLabel>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement-materials">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2666</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 2921</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3102</dcterms:bibliographicCitation>
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 3140</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2666&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=2921&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3102&amp;lang=fr"/>
     <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=3140&amp;lang=fr"/>
@@ -31,17 +21,34 @@
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
     <vs:term_status>testing</vs:term_status>
-    <skos:definition xml:lang="en">Materials of movement parts: brass or German silver for plates and bridges, steels for pinions and springs, special alloys for balance springs, balances and mainsprings, ruby for jewels, silicon for balance springs and escapement parts.</skos:definition>
-    <skos:definition xml:lang="fr">Matières des pièces du mouvement : laiton ou maillechort des platines et des ponts, aciers des pignons et des ressorts, alliages spéciaux des spiraux, des balanciers et des ressorts-moteurs, rubis des pierres, silicium de spiraux et de pièces d'échappement.</skos:definition>
+    <skos:definition xml:lang="en">Materials of movement parts: brass or German silver for plates and bridges, steels for pinions and springs, special alloys for balance springs, balances and mainsprings, ruby for jewels, silicon for balance springs and escapement parts, polyacetal for some moulded wheels.</skos:definition>
+    <skos:definition xml:lang="fr">Matières des pièces du mouvement : laiton ou maillechort des platines et des ponts, aciers des pignons et des ressorts, alliages spéciaux des spiraux, des balanciers et des ressorts-moteurs, rubis des pierres, silicium de spiraux et de pièces d'échappement, polyacétal de certaines roues moulées.</skos:definition>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
     <skos:prefLabel xml:lang="en">Movement alloys and materials</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Alliages et matériaux du mouvement</skos:prefLabel>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/materials"/>
   </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/mainspring-alloys">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>
+    <skos:prefLabel xml:lang="en">Mainspring alloys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages pour ressort-moteur</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/polyacetal">
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>
+    <skos:prefLabel xml:lang="en">Polyacetal</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Polyacétal</skos:prefLabel>
+  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/silicon">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>
     <skos:prefLabel xml:lang="en">Silicon</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Silicium</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/movement-materials"/>

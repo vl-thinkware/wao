@@ -9,12 +9,10 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachments">
+    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/flat-lugs"/>
+    <skos:prefLabel xml:lang="en">Strap attachments</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Attaches du bracelet</skos:prefLabel>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/flat-lugs">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 146</dcterms:bibliographicCitation>
@@ -22,9 +20,11 @@
     <iso-thes:broaderGeneric rdf:resource="https://w3id.org/wao/vocab/lug"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
-    <vs:term_status>testing</vs:term_status>
+    <vs:term_status>unstable</vs:term_status>
     <skos:definition xml:lang="en">Lugs for the strap, obtained by cutting out or by stamping, in shapes that vary, and usually soldered to the case.</skos:definition>
     <skos:definition xml:lang="fr">Anses pour le bracelet, obtenues par découpage ou par étampage, dans des formes qui varient, et soudées d'ordinaire à la boîte.</skos:definition>
+    <skos:editorialNote xml:lang="en">Open question: is a flat lug always a single piece with its crossbar, as in the figure of the Berner dictionary (entry 146), which would narrow this value, or is the name also given to two separate lugs?</skos:editorialNote>
+    <skos:editorialNote xml:lang="fr">Question ouverte : une anse plate est-elle toujours d'une seule pièce avec sa traverse, comme dans la figure du Berner (entrée 146), ce qui restreindrait cette valeur, ou le nom se donne-t-il aussi à deux cornes séparées ?</skos:editorialNote>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/watch-parts"/>
     <skos:prefLabel xml:lang="en">Flat lugs</skos:prefLabel>
@@ -33,14 +33,16 @@
     <skos:scopeNote xml:lang="fr">L'une des deux sortes d'anses que distingue le Berner, avec les anses à fil.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/strap-attachments"/>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/strap-attachments">
-    <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/flat-lugs"/>
-    <skos:prefLabel xml:lang="en">Strap attachments</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Attaches du bracelet</skos:prefLabel>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/lug">
     <skos:prefLabel xml:lang="en">Lug</skos:prefLabel>

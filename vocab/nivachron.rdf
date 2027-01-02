@@ -9,18 +9,13 @@
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/nivachron">
     <dcterms:source rdf:resource="https://lenouveaureveil.com/rado-anatom-montres-colorees/"/>
     <dcterms:source rdf:resource="https://monochrome-watches.com/a-technical-perspective-the-latest-evolution-of-the-iconic-valjoux-7750-chronograph-by-tissot/"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2018/08/swatch-group-and-audemars-piguet-develop-non-magnetic-balance-spring-alloy.html"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2025/08/hairspring-materials-evolution-part-2.html"/>
+    <dcterms:source rdf:resource="https://www.swatchgroup.com/en/services/archive/2018/swatch-group-again-innovator"/>
+    <dcterms:source rdf:resource="https://www.timeandwatches.com/2018/08/swatch-group-and-audemars-piguet.html"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
     <vs:term_status>testing</vs:term_status>
@@ -36,13 +31,12 @@
     <wao:tradeNameHolder>Nivarox-FAR</wao:tradeNameHolder>
     <wao:tradeNameHolder>Swatch Group</wao:tradeNameHolder>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
-    <rdfs:label xml:lang="en">trade name</rdfs:label>
-    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-alloys">
-    <skos:prefLabel xml:lang="en">Balance-spring alloys</skos:prefLabel>
-    <skos:prefLabel xml:lang="fr">Alliages pour spiral</skos:prefLabel>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
     <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
@@ -51,5 +45,13 @@
   <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeNameHolder">
     <rdfs:label xml:lang="en">trade name holder</rdfs:label>
     <rdfs:label xml:lang="fr">titulaire du nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/ont#tradeName">
+    <rdfs:label xml:lang="en">trade name</rdfs:label>
+    <rdfs:label xml:lang="fr">nom commercial</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/hairspring-alloys">
+    <skos:prefLabel xml:lang="en">Balance-spring alloys</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Alliages pour spiral</skos:prefLabel>
   </rdf:Description>
 </rdf:RDF>

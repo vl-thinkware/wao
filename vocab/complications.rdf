@@ -6,6 +6,7 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/complications">
@@ -16,6 +17,7 @@
     <dcterms:source rdf:resource="https://monochrome-watches.com/glossary/complication/"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:definition xml:lang="en">Scheme of watch complications: the functions and devices that a watch adds to the indication of the hour, the minute and the second.</skos:definition>
     <skos:definition xml:lang="fr">Schéma des complications horlogères : les fonctions et les dispositifs qu'une montre ajoute à l'indication de l'heure, de la minute et de la seconde.</skos:definition>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/astronomical-complications"/>
@@ -30,6 +32,13 @@
     <skos:prefLabel xml:lang="fr">Complications</skos:prefLabel>
     <skos:scopeNote xml:lang="en">The scheme follows the eight categories of the Berner dictionary (entry 'complication'): calendar complications, complications measuring and displaying time, astronomical, geographic, sound, watch management, technical and non-horological complications. For the Berner dictionary, it is the additional indication that makes a complication, not the difficulty of manufacture, and the way the watch is wound, by hand or automatically, makes no difference; it admits as exceptions the tourbillon and the carrousel, which indicate nothing, and also counts the remontoire and the automaton among the technical complications. The scheme adds resonance to them, by analogy. Left outside the scheme: the display modes that the Berner dictionary places with the measurement of time (digital, disc, roller, tape, linear and fluid displays): they state the way the time is read, not an additional indication, and none is a complication of this scheme; the hour, minute and seconds counters, which are parts of the chronograph; the slide rule and, more broadly, any function that rests on a scale carried by the external parts (a graduated rotating bezel), which is stated by the 'Scales' and 'Bezel types' schemes; the small seconds, which is a dial layout. The 'has complication' property takes its values from this scheme. Cumulative values: a calibre may combine several complications, each stated by the most specific concept. The 'about part' annotation ties a complication to the mechanism or the part of the 'Watch parts' thesaurus that performs it or carries it. A complication with no part is not an oversight; it falls under one of the following rules. The head of a family, a mere category, has no part: its specific complications carry the links, even where a single mechanism serves the whole family, as the calendar mechanism does for the calendar complications. A built-in non-horological instrument (altimeter, barometer, compass, depth gauge, thermometer) is a complete instrument housed in the watch: its components are not watch parts and have no place in the thesaurus. An indication for which the sources name no part of its own has none: depending on the watch, it is read by a hand, through an aperture or on a disc. This is the case of the signs of the zodiac, the equinoxes and solstices, sidereal time, moonrise and moonset, the countdown and the function indicator. The remontoire is itself the mechanism, and its components change from one construction to another: it has no part of its own, unlike the tourbillon and the carrousel, which have their carriage.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Le schéma suit les huit catégories du Berner (entrée « complication ») : complications calendaires, de mesure et d'affichage du temps, astronomiques, géographiques, sonores, de gestion de la montre, techniques, et non horlogères associées. Pour le Berner, c'est l'indication supplémentaire qui fait la complication, non la difficulté de fabrication, et le mode de remontage, manuel ou automatique, n'y change rien ; il admet par exception le tourbillon et le carrousel, qui n'indiquent rien, et range aussi le remontoir d'égalité et l'automate parmi les complications techniques. Le schéma y joint la résonance, par analogie. Restent hors du schéma : les modes d'affichage que le Berner range avec la mesure du temps (affichage numérique, à disque, à rouleau, à ruban, linéaire, fluidique) : ils disent la manière dont l'heure se lit, non une indication de plus, et aucun n'est une complication de ce schéma ; les compteurs d'heures, de minutes et de secondes, qui sont des pièces du chronographe ; la règle à calcul et, plus largement, toute fonction qui tient à une échelle portée par l'habillage (une lunette tournante graduée), qui se dit par les schémas « Échelles » et « Types de lunette » ; la petite seconde, qui est une disposition du cadran. La propriété « a pour complication » prend ses valeurs dans ce schéma. Valeurs cumulatives : un calibre peut réunir plusieurs complications, chacune dite par le concept le plus précis. L'annotation « porte sur la pièce » relie une complication au mécanisme ou à la pièce du thésaurus « Composants de la montre » qui la réalise ou qui la porte. Une complication sans pièce n'est pas un oubli ; elle relève de l'une des règles suivantes. Une tête de famille, simple catégorie, n'a pas de pièce : ses spécifiques portent les liens, même quand un seul mécanisme sert toute la famille, comme le mécanisme de quantième pour les complications calendaires. Un instrument non horloger incorporé (altimètre, baromètre, boussole, profondimètre, thermomètre) est un instrument entier logé dans la montre : ses organes ne sont pas des pièces de montre et n'ont pas de place au thésaurus. Une indication pour laquelle les sources ne nomment pas de pièce qui lui soit propre n'en a pas : elle se lit, selon la montre, par une aiguille, dans un guichet ou sur un disque. C'est le cas des signes du zodiaque, des équinoxes et solstices, du temps sidéral, du lever et du coucher de la lune, du compte à rebours et de l'indication de fonction. Le remontoir d'égalité est lui-même le mécanisme, et ses organes changent d'une construction à l'autre : il n'a pas de pièce propre, à la différence du tourbillon et du carrousel, qui ont leur cage.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/barometer">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
@@ -231,13 +240,6 @@
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>
     <skos:prefLabel xml:lang="en">Perpetual calendar</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Quantième perpétuel</skos:prefLabel>
-  </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/full-calendar">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/complications"/>

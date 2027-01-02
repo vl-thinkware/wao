@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-on-the-left">
     <dcterms:source rdf:resource="https://deployant.com/review-the-return-of-the-fugu-citizen-promaster-ny008-aka-fugu/"/>
     <dcterms:source rdf:resource="https://fr.worldtempus.com/article/lheure-du-savoir/tag-heuer-monaco-surtout-ne-jamais-la-rendre-raisonnable-tag-heuer-83037.html"/>
@@ -39,6 +32,13 @@
     <skos:scopeNote xml:lang="en">Generic term for the positions of the crown on the left-hand side (at about 8, at 9, at about 10, at about 11 o'clock): it states the side without stating the hour. The left-hand side is here that of the hours from 7 to 11: a crown at 12 or at 6 o'clock is on neither side. Sources use it of the winding crown; an additional crown placed on that side, at 10 o'clock for instance, comes under it by its place alone. The press, in English as in French, calls 'destro', from the Italian for 'right', a watch whose winding crown is on the left, made for the right wrist.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Terme générique des positions de la couronne du côté gauche (vers 8 h, à 9 h, vers 10 h, vers 11 h) : il dit le côté sans dire l'heure. Le côté gauche est ici celui des heures de 7 h à 11 h : une couronne à 12 h ou à 6 h n'est d'aucun côté. Les sources le disent de la couronne de remontoir ; une couronne de plus placée de ce côté, à 10 h par exemple, en relève par sa seule place. La presse, de langue anglaise comme de langue française, dit « destro », de l'italien « droit », la montre dont la couronne de remontoir est à gauche, faite pour le poignet droit.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/crown-positions"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/crown-at-8">
     <skos:broader rdf:resource="https://w3id.org/wao/vocab/crown-on-the-left"/>

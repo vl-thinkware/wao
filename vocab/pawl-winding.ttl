@@ -10,19 +10,23 @@ wav:magic-lever skos:broader wav:pawl-winding ;
     skos:prefLabel "Magic Lever"@en,
         "Magic Lever"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:pawl-winding a skos:Concept ;
     dcterms:source <https://archive.horlogerie-suisse.com/Complications/Chap2.htm>,
         <https://fr.worldtempus.com/article/iwc-portugaise-calendrier-perpetuel-7396.html>,
         <https://monochrome-watches.com/h-moser-cie-streamliner-tourbillon-vantablack-red-gold-introducing-specs-price/>,
         <https://passion-horlogere.com/sihh-2015-iwc-nouvelle-collection-portugieser/>,
+        <https://patents.google.com/patent/CH254578A/en>,
+        <https://patents.google.com/patent/CH284841A/en>,
         <https://patents.google.com/patent/EP2634650A2/fr>,
+        <https://revolutionwatch.com/a-guide-to-the-automatic-winding-system>,
         <https://watchesbysjx.com/2026/07/automatic-winding-efficiency.html>,
+        <https://www.fratellowatches.com/how-watches-work-what-is-an-automatic-watch-and-what-different-types-of-winding-weights-are-there/>,
         <https://www.grand-seiko.com/fr-fr/worldofgrandseiko/manufacture/9r20th/chapter7/index> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;

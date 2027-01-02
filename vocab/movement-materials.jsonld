@@ -123,6 +123,22 @@
       ]
     },
     {
+      "@id": "wav:polyacetal",
+      "skos:broader": {
+        "@id": "wav:movement-materials"
+      },
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Polyacetal"
+        },
+        {
+          "@language": "fr",
+          "@value": "Polyacétal"
+        }
+      ]
+    },
+    {
       "@id": "wav:hairspring-alloys",
       "skos:broader": {
         "@id": "wav:movement-materials"
@@ -143,30 +159,34 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:movement-materials",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
+        "Berner, éd. FH, entrée 2666",
         "Berner, éd. FH, entrée 2921",
         "Berner, éd. FH, entrée 3102",
         "Berner, éd. FH, entrée 3140"
       ],
       "dcterms:source": [
+        {
+          "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2666&lang=fr"
+        },
         {
           "@id": "https://dictionary.fhs.swiss/xhr/definition.php?id=2921&lang=fr"
         },
@@ -186,11 +206,11 @@
       "skos:definition": [
         {
           "@language": "en",
-          "@value": "Materials of movement parts: brass or German silver for plates and bridges, steels for pinions and springs, special alloys for balance springs, balances and mainsprings, ruby for jewels, silicon for balance springs and escapement parts."
+          "@value": "Materials of movement parts: brass or German silver for plates and bridges, steels for pinions and springs, special alloys for balance springs, balances and mainsprings, ruby for jewels, silicon for balance springs and escapement parts, polyacetal for some moulded wheels."
         },
         {
           "@language": "fr",
-          "@value": "Matières des pièces du mouvement : laiton ou maillechort des platines et des ponts, aciers des pignons et des ressorts, alliages spéciaux des spiraux, des balanciers et des ressorts-moteurs, rubis des pierres, silicium de spiraux et de pièces d'échappement."
+          "@value": "Matières des pièces du mouvement : laiton ou maillechort des platines et des ponts, aciers des pignons et des ressorts, alliages spéciaux des spiraux, des balanciers et des ressorts-moteurs, rubis des pierres, silicium de spiraux et de pièces d'échappement, polyacétal de certaines roues moulées."
         }
       ],
       "skos:inScheme": {

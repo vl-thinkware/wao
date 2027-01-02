@@ -24,19 +24,6 @@
       ]
     },
     {
-      "@id": "wav:materials",
-      "skos:prefLabel": [
-        {
-          "@language": "en",
-          "@value": "Materials"
-        },
-        {
-          "@language": "fr",
-          "@value": "Matériaux"
-        }
-      ]
-    },
-    {
       "@id": "wav:german-silver",
       "@type": "skos:Concept",
       "dcterms:bibliographicCitation": [
@@ -52,6 +39,9 @@
         },
         {
           "@id": "https://watchesbysjx.com/2013/08/lange-and-the-hallmarks-of-german-watchmaking-explaining-their-background-and-history.html"
+        },
+        {
+          "@id": "https://www.luxuo.com/style/watches/warm-glow-a-lange-sohnes-connection-to-german-silver.html"
         }
       ],
       "rdfs:isDefinedBy": {
@@ -105,6 +95,39 @@
       "vs:term_status": "testing"
     },
     {
+      "@id": "wav:materials",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Materials"
+        },
+        {
+          "@language": "fr",
+          "@value": "Matériaux"
+        }
+      ]
+    },
+    {
+      "@id": "https://w3id.org/wao/core",
+      "dc:rights": [
+        {
+          "@language": "en",
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
+        },
+        {
+          "@language": "fr",
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
+        }
+      ],
+      "dcterms:license": {
+        "@id": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "owl:versionIRI": {
+        "@id": "https://w3id.org/wao/0.4.0/core"
+      },
+      "owl:versionInfo": "0.4.0"
+    },
+    {
       "@id": "wav:movement-materials",
       "skos:prefLabel": [
         {
@@ -116,26 +139,6 @@
           "@value": "Alliages et matériaux du mouvement"
         }
       ]
-    },
-    {
-      "@id": "https://w3id.org/wao/core",
-      "dc:rights": [
-        {
-          "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
-        },
-        {
-          "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
-        }
-      ],
-      "dcterms:license": {
-        "@id": "https://creativecommons.org/licenses/by/4.0/"
-      },
-      "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
-      },
-      "owl:versionInfo": "0.3.0"
     }
   ]
 }

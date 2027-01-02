@@ -6,15 +6,9 @@
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
    xmlns:wao="https://w3id.org/wao/ont#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/movement">
     <skos:prefLabel xml:lang="en">Movement</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Mouvement</skos:prefLabel>
@@ -34,6 +28,7 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/surface-decorations">
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/anglage"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/azurage"/>
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/cotes-de-geneve"/>
@@ -50,6 +45,13 @@
     <skos:scopeNote xml:lang="fr">Classe les décors, c'est-à-dire les motifs et les ornements que porte une surface, quelle que soit la pièce : Côtes de Genève, perlage, colimaçonnage, azuré, guilloché et ses motifs (flinqué, clous de Paris, grain d'orge), vagues, toilé, rainures horizontales, gravure, anglage. Le critère est ce que l'on voit : un dessin dont on distingue les éléments (bandes, cercles répétés, rayons arqués, sillons taillés, relief), sans préjuger du procédé qui l'a produit. Un même motif peut être guilloché à la main, usiné ou frappé ; le procédé se dit à part, par un concept du schéma « Procédés de décoration ». L'anglage, ornement d'une arête et non d'une surface, y est rangé par usage. L'état donné à toute une surface (poli, satiné, grené, mat), y compris les traits droits, circulaires ou rayonnants d'un satiné, relève du schéma « Finitions de surface » ; une couche déposée (dorure, laque, PVD) du schéma « Traitements de surface ». L'émail, qui recouvre souvent un décor, est une matière. Les propriétés « décor de surface » et « décor du cadran » y prennent leurs valeurs. Valeurs cumulatives : plusieurs décors peuvent se côtoyer sur une même pièce.</skos:scopeNote>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/external-parts"/>
     <wao:aboutPart rdf:resource="https://w3id.org/wao/vocab/movement"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/horizontal-grooves">
     <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/surface-decorations"/>

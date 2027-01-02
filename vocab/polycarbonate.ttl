@@ -1,0 +1,42 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
+@prefix wav: <https://w3id.org/wao/vocab/> .
+
+wav:polycarbonate a skos:Concept ;
+    dcterms:bibliographicCitation "Berner, éd. FH, entrée 2668" ;
+    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2668&lang=en>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=2668&lang=fr>,
+        <https://quillandpad.com/2017/10/08/focus-technology-plastics-watches-likely-see/>,
+        <https://wornandwound.com/introducing-the-praesidus-montar-ranger-ana-digi-and-gmt/>,
+        <https://wornandwound.com/review/hands-on-the-d1-milano-polycarbon-sketch/> ;
+    rdfs:isDefinedBy <https://w3id.org/wao/core> ;
+    vs:term_status "testing" ;
+    skos:broader wav:plastics ;
+    skos:definition "A thermoplastic made from bisphenol A, which withstands impacts well and is easily coloured, transparent when it is not; watch cases, bracelets, dials and buckles are made of it, and some transparent casebacks."@en,
+        "Matière thermoplastique obtenue à partir du bisphénol A, qui résiste bien aux chocs et se colore facilement, transparente quand elle n'est pas colorée ; on en fait des boîtes de montre, des bracelets, des cadrans et des boucles, et quelques fonds transparents."@fr ;
+    skos:example "D1 Milano Polycarbon Sketch: case and bracelet of polycarbonate with a soft-touch coating (Worn & Wound)."@en,
+        "D1 Milano Polycarbon Sketch : boîte et bracelet en polycarbonate à revêtement doux au toucher (Worn & Wound)."@fr ;
+    skos:hiddenLabel "PC"@en,
+        "PC"@fr ;
+    skos:inScheme wav:materials ;
+    skos:prefLabel "Polycarbonate"@en,
+        "Polycarbonate"@fr ;
+    skos:scopeNote "Polycarbonate reinforced with fibres is not covered: with glass fibres it is 'Glass-fibre-reinforced plastic', with carbon fibres 'Carbon composite'. According to Quill & Pad, watch crystals have also been made of polycarbonate."@en,
+        "Le polycarbonate renforcé de fibres n'est pas visé : avec des fibres de verre, c'est « Plastique renforcé de fibres de verre », avec des fibres de carbone, « Composite de carbone ». Selon Quill & Pad, on a fait aussi des glaces de montre en polycarbonate."@fr .
+
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
+
+wav:materials skos:prefLabel "Materials"@en,
+        "Matériaux"@fr .
+
+wav:plastics skos:prefLabel "Plastics"@en,
+        "Matières plastiques"@fr .
+

@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:calibre-modification skos:prefLabel "Modification of a calibre"@en,
         "Modification d'un calibre"@fr ;
@@ -27,18 +27,20 @@ wav:derivation-types skos:hasTopConcept wav:calibre-evolution ;
 wav:calibre-evolution a skos:Concept ;
     dcterms:source <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
         <https://monochrome-watches.com/the-history-of-the-eta-2824-the-mundane-calibre-that-shaped-the-industry/>,
+        <https://revolutionwatch.com/the-complete-history-of-the-chronograph-movement-1940s-1980s/>,
         <https://www.fratellowatches.com/back-to-basics-making-sense-of-ebauche-time-only-and-time-and-date-movements/>,
-        <https://www.omegawatches.com/en-us/speedmaster-iconic-since-1957/watch/1968-racing-dial> ;
+        <https://www.omegawatches.com/en-us/speedmaster-iconic-since-1957/watch/1968-racing-dial>,
+        <https://www.weclarkwatchrepairs.co.uk/blog/lemania-873-omega-1861/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
     skos:definition "A derivation in which the maker of a calibre, itself or through its supplier, draws another calibre from it, under another number of its own, which does and shows the same things: the architecture and the functions are kept, and most often parts are redesigned, for performance (power reserve, frequency, adjustment) or for manufacture."@en,
         "Dérivation dans laquelle le fabricant d'un calibre en tire, lui-même ou par son fournisseur, un autre calibre, sous un autre de ses propres numéros, qui fait et montre la même chose : l'architecture et les fonctions sont gardées, et le plus souvent des organes sont redessinés, pour les performances (réserve de marche, fréquence, réglage) ou pour la fabrication."@fr ;
     skos:example "ETA C07.111, known as the Powermatic 80, drawn from the ETA 2824-2: same architecture, power reserve extended to 80 hours, frequency lowered to 21,600 vibrations per hour (Monochrome, Fratello)."@en,
         "Omega 1861: the 861 renumbered in 1996-1997, when rhodium plating replaced the former yellow plating (Monochrome)."@en,
-        "Omega 861 (1968), drawn from the 321: the same chronograph functions, a cam in place of the column wheel, frequency raised to 21,600 vibrations per hour; both are produced by Lemania for Omega (Monochrome, Omega)."@en,
+        "Omega 861 (1968), drawn from the 321: the same chronograph functions, a cam in place of the column wheel, frequency raised to 21,600 vibrations per hour; both are produced by Lemania for Omega (Monochrome, Revolution, W.E. Clark & Son)."@en,
         "ETA C07.111, dit Powermatic 80, tiré de l'ETA 2824-2 : même architecture, réserve de marche portée à 80 heures, fréquence abaissée à 21 600 alternances par heure (Monochrome, Fratello)."@fr,
         "Omega 1861 : le 861 renuméroté en 1996-1997, quand un rhodiage remplace l'ancien placage jaune (Monochrome)."@fr,
-        "Omega 861 (1968), tiré du 321 : mêmes fonctions de chronographe, came à la place de la roue à colonnes, fréquence portée à 21 600 alternances par heure ; tous deux sont produits par Lemania pour Omega (Monochrome, Omega)."@fr ;
+        "Omega 861 (1968), tiré du 321 : mêmes fonctions de chronographe, came à la place de la roue à colonnes, fréquence portée à 21 600 alternances par heure ; tous deux sont produits par Lemania pour Omega (Monochrome, Revolution, W.E. Clark & Son)."@fr ;
     skos:inScheme wav:derivation-types ;
     skos:prefLabel "In-house evolution"@en,
         "Évolution maison"@fr ;

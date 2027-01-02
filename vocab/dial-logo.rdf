@@ -9,13 +9,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial">
     <skos:prefLabel xml:lang="en">Dial</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Cadran</skos:prefLabel>
@@ -23,6 +16,13 @@
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/watch-parts">
     <skos:prefLabel xml:lang="en">Watch parts</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Composants de la montre</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/dial-logo">
     <dcterms:bibliographicCitation>Berner, éd. FH, entrée 175</dcterms:bibliographicCitation>
@@ -34,6 +34,7 @@
     <dcterms:source rdf:resource="https://thewatchobserver.ouest-france.fr/actualites-montres/longines-ultra-chron-classic-la-haute-frequence-en-costume-trois-pieces/"/>
     <dcterms:source rdf:resource="https://watchesbysjx.com/2024/12/rolex-dial-making-explained.html"/>
     <dcterms:source rdf:resource="https://wornandwound.com/review/owners-review-the-grand-seiko-sbga375-video/"/>
+    <dcterms:source rdf:resource="https://www.tatlerasia.com/style/watches/every-rolex-dial-is-a-fusion-of-craftsmanship-and-innovation"/>
     <iso-thes:broaderPartitive rdf:resource="https://w3id.org/wao/vocab/dial"/>
     <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
     <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>

@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:cotes-de-geneve a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 1024",
@@ -21,7 +21,7 @@ wav:cotes-de-geneve a skos:Concept ;
         <https://monochrome-watches.com/guide-movement-decorations-in-watchmaking-abcs-of-time/>,
         <https://www.alange-soehne.com/es-en/manufactory/art-of-watchmaking/finishing-and-engraving> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "Geneva stripes"@en,
         "Geneva waves"@en,
         "côtes droites"@fr,
@@ -29,8 +29,8 @@ wav:cotes-de-geneve a skos:Concept ;
         "vagues de Genève"@fr ;
     skos:definition "Decoration of parallel, more rarely concentric, bands traced with an abrasive and slightly overlapping: their curved lines recall waves."@en,
         "Décor de bandes parallèles, plus rarement concentriques, tracées à l'abrasif et qui se chevauchent légèrement : leurs traits courbes rappellent des vagues."@fr ;
-    skos:editorialNote "'Fausses côtes' is kept as an alternative label as a term of French-language catalogues; the Berner dictionary does not give it."@en,
-        "« Fausses côtes » est gardé en libellé alternatif comme terme de catalogues de langue française ; le Berner ne le donne pas."@fr ;
+    skos:editorialNote "'Fausses côtes' is kept as an alternative label as a term of French-language catalogues; the Berner dictionary does not give it. Open question: are the bands cut with a tool that the Berner dictionary shows as 'côtes mécaniques' (entry 1024) still Côtes de Genève, which would widen this value, defined here by bands traced with an abrasive?"@en,
+        "« Fausses côtes » est gardé en libellé alternatif comme terme de catalogues de langue française ; le Berner ne le donne pas. Question ouverte : les bandes taillées à l'outil que le Berner montre sous le nom de « côtes mécaniques » (entrée 1024) sont-elles encore des côtes de Genève, ce qui élargirait cette valeur, définie ici par des bandes tracées à l'abrasif ?"@fr ;
     skos:inScheme wav:surface-decorations ;
     skos:prefLabel "Côtes de Genève"@en,
         "Côtes de Genève"@fr ;

@@ -13,7 +13,7 @@
 
 wav:exclusive-interventions a skos:Collection ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:member wav:reworked,
         wav:undetermined-intervention,
         wav:untouched ;
@@ -27,7 +27,7 @@ wav:faded a skos:Concept ;
         <https://www.lesrhabilleurs.com/2018/06/montres-anciennes-nostalgie/>,
         <https://www.sothebys.com/en/buy/watches/rolex/_rolex-reference-65361-submariner-small-crown-james-bond-a-stainless-steel-automatic-wristwatch-circa-1959-b4c8> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "ghost bezel"@en,
         "ghost dial"@en,
         "passé"@fr ;
@@ -49,7 +49,7 @@ wav:redial a skos:Concept ;
         <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/>,
         <https://www.vintagewatchstraps.com/dialsandhands.php> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "repainted dial"@en,
         "cadran refait"@fr ;
     skos:broader wav:reworked ;
@@ -66,7 +66,7 @@ wav:relumed a skos:Concept ;
         <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
         <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:broader wav:reworked ;
     skos:definition "Status of a part fitted to an individual watch (dial, hands): the luminous compound it carried has been removed and replaced with new compound."@en,
         "Statut d'une pièce montée sur un exemplaire (cadran, aiguilles) : la matière luminescente qu'elle portait a été retirée et remplacée par une nouvelle."@fr ;
@@ -80,7 +80,7 @@ wav:tropical a skos:Concept ;
         <https://www.fratellowatches.com/speedmaster-tropical-dial-parade/>,
         <https://www.lesrhabilleurs.com/2017/07/montre-cadran-tropical/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "tropical dial"@en,
         "cadran tropical"@fr ;
     skos:broader wav:patinated ;
@@ -97,7 +97,7 @@ wav:aftermarket-part a skos:Concept ;
         <https://www.lesrhabilleurs.com/2018/10/vestiaire-collective-montres-vintage/>,
         <https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "aftermarket"@en,
         "pièce d'un tiers"@fr ;
     skos:definition "Status of a part fitted to an individual watch: it was not on the watch when it left the factory and does not come from the manufacturer of the watch, but from a third party (aftermarket dial, hands, bezel insert or bracelet)."@en,
@@ -119,7 +119,7 @@ wav:original-to-the-watch a skos:Concept ;
         <https://wristreview.com/golden-era-important-originality/>,
         <https://www.bobswatches.com/rolex-blog/resources/definitive-guide-to-rolex-bezels.html> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "original"@en,
         "d'origine"@fr ;
     skos:definition "Status of a part fitted to an individual watch: it is the one the watch had when it left the factory, whether or not it has been reworked since."@en,
@@ -137,7 +137,7 @@ wav:oxidised a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 2442" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2442&lang=fr> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Condition of a metal part fitted to an individual watch that has been attacked by oxidation, usually through moisture: rust on hands or other steel parts, stains."@en,
         "État d'une pièce métallique montée sur un exemplaire qu'a attaquée l'oxydation, en général sous l'effet de l'humidité : rouille des aiguilles ou d'autres pièces en acier, taches."@fr ;
     skos:inScheme wav:conditions ;
@@ -151,7 +151,7 @@ wav:period-replacement a skos:Concept ;
     dcterms:source <https://www.bobswatches.com/rolex-blog/editorial/rolex-replacement-parts-and-value.html>,
         <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Status of a part fitted to an individual watch: a genuine part from the manufacturer, correct for the model and period of the watch, but fitted later in place of the original one."@en,
         "Statut d'une pièce montée sur un exemplaire : pièce authentique du fabricant, conforme au modèle et à l'époque de l'exemplaire, mais montée plus tard à la place de celle d'origine."@fr ;
     skos:editorialNote "The French label is composed. Two pages of Verygoodlord on buying vintage or second-hand watches speak of parts « d'époque » and « de service », without a name for a genuine part of the period fitted later."@en,
@@ -167,7 +167,7 @@ wav:service-part a skos:Concept ;
         <https://speedmaster101.com/blog/why-dont-we-want-service-parts-a-quick-guide-for-a-newcomer/>,
         <https://verygoodlord.com/montre-doccasion-5-erreurs-a-eviter/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "service dial"@en,
         "service hands"@en,
         "aiguilles de service"@fr,
@@ -182,7 +182,7 @@ wav:service-part a skos:Concept ;
 wav:spider-cracked a skos:Concept ;
     dcterms:source <https://fratellowatches.com/spider-dial-watches-pencils-17> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "spider dial"@en ;
     skos:definition "Condition of a dial fitted to an individual watch whose lacquer has crazed into a fine web of cracks, like a spider's web."@en,
         "État d'un cadran monté sur un exemplaire dont la laque s'est fendillée en un fin réseau de craquelures, comme une toile d'araignée."@fr ;
@@ -199,7 +199,7 @@ wav:undetermined-originality a skos:Concept ;
     dcterms:source <https://speedmaster101.com/blog/aq-auction-november-2021/>,
         <https://www.getty.edu/publications/categories-description-works-art/general-guidelines/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "originality undetermined"@en,
         "originalité non déterminée"@fr ;
     skos:definition "Status of a part fitted to an individual watch: examination and the available sources do not allow one to say where it comes from, that is, whether it is original, a period-correct replacement, a service part or an aftermarket part."@en,
@@ -216,7 +216,7 @@ wav:undetermined-intervention a skos:Concept ;
         <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
         <https://www.getty.edu/publications/categories-description-works-art/general-guidelines/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Status of a part fitted to an individual watch: examination and the available sources do not allow one to say whether it has been reworked since it was made."@en,
         "Statut d'une pièce montée sur un exemplaire : l'examen et les sources disponibles ne permettent pas de dire si elle a été retravaillée depuis sa fabrication."@fr ;
     skos:editorialNote "The label is composed in both languages, on that of 'Undetermined' among the originality statuses."@en,
@@ -234,7 +234,7 @@ wav:untouched a skos:Concept ;
         <https://wornandwound.com/opinion-fake-watches-arent-the-problem-you-think-they-are/>,
         <https://wornandwound.com/talking-vintage-watch-restoration-ethics-with-james-lamdin-eric-ku-and-eric-wind/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Status of a part fitted to an individual watch: a part that has not been reworked since it was made, neither refinished, nor relumed, nor restored, nor modified."@en,
         "Statut d'une pièce montée sur un exemplaire : pièce qui n'a pas été retravaillée depuis sa fabrication, ni refaite, ni relumée, ni restaurée, ni modifiée."@fr ;
     skos:editorialNote "The French label is composed on the definition. One French page was read, that of a dealer: it says « jamais touché » (never touched) of a dial that it calls original."@en,
@@ -254,7 +254,7 @@ wav:patinated a skos:Concept ;
         <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
         <https://www.sothebys.com/en/buy/auction/2019/omega-speedmaster-to-the-moon-and-back/omega-speedmaster-ref-105-002-62-sc-a-stainless> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Condition of a part fitted to an individual watch whose tint or surface has changed slowly and naturally over time: yellowed or browned luminous compound, darkened dial or metal."@en,
         "État d'une pièce montée sur un exemplaire dont la teinte ou la surface s'est modifiée lentement et naturellement avec le temps : matière luminescente jaunie ou brunie, cadran ou métal assombri."@fr ;
     skos:inScheme wav:conditions ;
@@ -273,7 +273,7 @@ wav:reworked a skos:Concept ;
         <https://www.fratellowatches.com/to-restore-or-not-to-restore-what-kind-of-watch-restoration-can-and-should-you-get-done/>,
         <https://www.sothebys.com/en/articles/editorial-guide-gem-set-rolex-what-every-collector-should-know> ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "refinished or restored"@en,
         "reworked"@en,
         "refait ou restauré"@fr,
@@ -289,6 +289,7 @@ wav:reworked a skos:Concept ;
 
 wav:conditions a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "unstable" ;
     skos:hasTopConcept wav:oxidised,
         wav:patinated,
         wav:spider-cracked ;
@@ -300,7 +301,7 @@ wav:conditions a skos:ConceptScheme ;
 
 wav:intervention-statuses a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:hasTopConcept wav:reworked,
         wav:undetermined-intervention,
         wav:untouched ;
@@ -312,6 +313,7 @@ wav:intervention-statuses a skos:ConceptScheme ;
 
 wav:originality-statuses a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/individual> ;
+    vs:term_status "unstable" ;
     skos:hasTopConcept wav:aftermarket-part,
         wav:original-to-the-watch,
         wav:period-replacement,
@@ -324,9 +326,9 @@ wav:originality-statuses a skos:ConceptScheme ;
     wao:aboutPart wav:watch .
 
 <https://w3id.org/wao/individual> a owl:Ontology ;
-    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
-    dcterms:issued "2026-12-31"^^xsd:date ;
+    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
+    dcterms:issued "2027-01-02"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:title "Watch Anatomy Ontology: individual watch vocabulary"@en,
         "Watch Anatomy Ontology : vocabulaire de l'exemplaire"@fr ;
@@ -335,7 +337,7 @@ wav:originality-statuses a skos:ConceptScheme ;
     rdfs:comment "The originality statuses, the intervention statuses and the conditions of the parts of an individual watch. Experimental module. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker."@en,
         "Les statuts d'originalité, les statuts d'intervention et les états des pièces d'un exemplaire. Module expérimental. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger."@fr ;
     rdfs:seeAlso <https://watchanatomyontology.org/> ;
-    owl:imports <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/individual> ;
-    owl:versionInfo "0.3.0" .
+    owl:imports <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionIRI <https://w3id.org/wao/0.4.0/individual> ;
+    owl:versionInfo "0.4.0" .
 

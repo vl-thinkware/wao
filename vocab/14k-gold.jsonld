@@ -60,20 +60,20 @@
       "dc:rights": [
         {
           "@language": "en",
-          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."
+          "@value": "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."
         },
         {
           "@language": "fr",
-          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."
+          "@value": "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."
         }
       ],
       "dcterms:license": {
         "@id": "https://creativecommons.org/licenses/by/4.0/"
       },
       "owl:versionIRI": {
-        "@id": "https://w3id.org/wao/0.3.0/core"
+        "@id": "https://w3id.org/wao/0.4.0/core"
       },
-      "owl:versionInfo": "0.3.0"
+      "owl:versionInfo": "0.4.0"
     },
     {
       "@id": "wav:14k-gold",
@@ -120,6 +120,16 @@
           "@value": "Alliage d'or au titre de 585 millièmes, soit 14 parts d'or fin sur 24."
         }
       ],
+      "skos:editorialNote": [
+        {
+          "@language": "en",
+          "@value": "Open question: is gold of 583 parts per thousand, which is 14 parts in 24, also a 14-carat gold, which would widen this value, given here at 585?"
+        },
+        {
+          "@language": "fr",
+          "@value": "Question ouverte : l'or à 583 millièmes, soit 14 parts sur 24, est-il aussi un or 14 carats, ce qui élargirait cette valeur, donnée ici à 585 ?"
+        }
+      ],
       "skos:inScheme": {
         "@id": "wav:materials"
       },
@@ -143,7 +153,7 @@
           "@value": "Le titre dit la proportion d'or fin de l'alliage, non sa couleur : à titre égal, un alliage d'or peut être jaune, rose ou gris selon les métaux qui complètent l'or. La couleur reste non précisée quand le titre est dit seul. « Or jaune 14 carats », « Or rose 14 carats » et « Or gris 14 carats », qui donnent les deux, en sont des sortes."
         }
       ],
-      "vs:term_status": "testing"
+      "vs:term_status": "unstable"
     },
     {
       "@id": "wav:gold",

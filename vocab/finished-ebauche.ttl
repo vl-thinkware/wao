@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:supplied-movement skos:prefLabel "Supplied movement under the brand's own number"@en,
         "Mouvement fourni sous numéro de la marque"@fr ;
@@ -24,8 +24,11 @@ wav:finished-ebauche a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 1231",
         "Berner, éd. FH, entrée 1415" ;
     dcterms:source <https://ablogtowatch.com/truth-watch-movement-advertising-defining-watch-caliber-origins>,
+        <https://aquastar.ch/journal/swiss-watch-movement-makers/>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=1231&lang=fr>,
-        <https://dictionary.fhs.swiss/xhr/definition.php?id=1415&lang=fr> ;
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=1415&lang=fr>,
+        <https://monochrome-watches.com/glossary/ebauche/>,
+        <https://www.horando.de/en/blogs/uhrenwissen/knowledge-thursday-10-what-is-a-manufacture-caliber> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
     vs:term_status "testing" ;
     skos:definition "A derivation in which the source calibre is delivered as an ébauche, that is an incomplete movement, which the brand finishes itself: it adds the missing parts, adjusts and decorates it, and gives it its own calibre number."@en,

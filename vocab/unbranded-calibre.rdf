@@ -8,13 +8,6 @@
    xmlns:skos="http://www.w3.org/2004/02/skos/core#"
    xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
 >
-  <rdf:Description rdf:about="https://w3id.org/wao/core">
-    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors.</dc:rights>
-    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs.</dc:rights>
-    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
-    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.3.0/core"/>
-    <owl:versionInfo>0.3.0</owl:versionInfo>
-  </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/supplied-movement">
     <skos:prefLabel xml:lang="en">Supplied movement under the brand's own number</skos:prefLabel>
     <skos:prefLabel xml:lang="fr">Mouvement fourni sous numéro de la marque</skos:prefLabel>
@@ -37,6 +30,13 @@
     <skos:scopeNote xml:lang="en">In a supplied movement under the brand's own number, the buyer gives the number. The source is the calibre that the maker fits to its own watches, the derived calibre the one sold to other brands, whichever came first.</skos:scopeNote>
     <skos:scopeNote xml:lang="fr">Dans un mouvement fourni sous numéro de la marque, c'est l'acheteur qui donne le numéro. La source est le calibre que le fabricant monte dans ses propres montres, le calibre dérivé celui qui est vendu à d'autres marques, quel que soit le premier apparu.</skos:scopeNote>
     <skos:topConceptOf rdf:resource="https://w3id.org/wao/vocab/derivation-types"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/wao/vocab/derivation-types">
     <skos:hasTopConcept rdf:resource="https://w3id.org/wao/vocab/unbranded-calibre"/>

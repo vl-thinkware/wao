@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:lance-hands skos:prefLabel "Lance hands"@en,
         "Aiguilles lance"@fr ;
@@ -26,9 +26,11 @@ wav:alpha-hands a skos:Concept ;
         <https://www.lesrhabilleurs.com/2016/09/montres-omega-icones/>,
         <https://www.themodestman.com/types-of-watch-hands> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Hands whose body, joined to the centre by a narrow stem, widens at once and then tapers evenly to the tip, as an elongated triangle."@en,
         "Aiguilles dont le corps, relié au centre par une tige étroite, s'élargit aussitôt puis s'effile régulièrement jusqu'à la pointe, en triangle allongé."@fr ;
+    skos:editorialNote "Open question: are alpha hands and lance hands one shape, which would merge this value with 'Lance hands', or two, told apart by the place where the body begins, close to the centre or towards the middle of the hand?"@en,
+        "Question ouverte : les aiguilles alpha et les aiguilles lance ont-elles une seule forme, ce qui réunirait cette valeur et « Aiguilles lance », ou deux, que distingue l'endroit où commence le corps, près du centre ou vers le milieu de l'aiguille ?"@fr ;
     skos:example "Omega Speedmaster CK 2998."@en,
         "Omega Speedmaster CK 2998."@fr ;
     skos:inScheme wav:hand-styles ;

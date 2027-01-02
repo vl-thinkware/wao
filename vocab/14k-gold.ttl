@@ -18,11 +18,11 @@ wav:14k-yellow-gold skos:broader wav:14k-gold ;
     skos:prefLabel "14-carat yellow gold"@en,
         "Or jaune 14 carats"@fr .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:gold skos:prefLabel "Gold"@en,
         "Or"@fr .
@@ -36,13 +36,15 @@ wav:14k-gold a skos:Concept ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=2405&lang=fr>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=550&lang=fr> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "14K gold"@en,
         "585 gold"@en,
         "or 585"@fr ;
     skos:broader wav:gold ;
     skos:definition "A gold alloy of 585 parts per thousand, that is 14 parts of fine gold in 24."@en,
         "Alliage d'or au titre de 585 millièmes, soit 14 parts d'or fin sur 24."@fr ;
+    skos:editorialNote "Open question: is gold of 583 parts per thousand, which is 14 parts in 24, also a 14-carat gold, which would widen this value, given here at 585?"@en,
+        "Question ouverte : l'or à 583 millièmes, soit 14 parts sur 24, est-il aussi un or 14 carats, ce qui élargirait cette valeur, donnée ici à 585 ?"@fr ;
     skos:inScheme wav:materials ;
     skos:prefLabel "14-carat gold"@en,
         "Or 14 carats"@fr ;

@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:swivel-clasp a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 1506",
@@ -22,14 +22,14 @@ wav:swivel-clasp a skos:Concept ;
         <https://www.langantiques.com/university/lobster-claw/>,
         <https://www.pmtime.com/howtowear/howtowear_straight.pdf> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:altLabel "lobster clasp"@en,
         "swivel"@en,
         "mousqueton"@fr ;
     skos:definition "Clasp that hooks onto a ring and comes off it in one quick movement, thanks to a springy strip or a sprung catch on its metal loop; it is found mainly on chains, among them that of the pocket watch."@en,
         "Fermoir qui s'accroche à un anneau et s'en décroche d'un geste rapide, grâce à la languette élastique ou au taquet à ressort que porte sa boucle en métal ; on le trouve surtout sur des chaînes, dont celle de la montre de poche."@fr ;
-    skos:editorialNote "The English label is that of the Berner dictionary (entry 1506; 'swivel', entry 2280), whose English text is a translation. A dealer's guide to pocket-watch chains uses it too, of the clasp that holds the watch, and tells it from the modern 'lobster-claw style clip', which fastens the chain to the clothing. 'Lobster clasp' was read of jewellery, not of a watch."@en,
-        "Le libellé anglais est celui du Berner (entrée 1506 ; « swivel », entrée 2280), dont le texte anglais est une traduction. Le guide d'un marchand sur les chaînes de montre de poche l'emploie aussi, pour le fermoir qui tient la montre, et le distingue du « lobster-claw style clip », moderne, qui attache la chaîne au vêtement. « Lobster clasp » a été lu à propos de bijoux, non d'une montre."@fr ;
+    skos:editorialNote "The English label is that of the Berner dictionary (entry 1506; 'swivel', entry 2280), whose English text is a translation. A dealer's guide to pocket-watch chains uses it too, of the clasp that holds the watch, and tells it from the modern 'lobster-claw style clip', which fastens the chain to the clothing. 'Lobster clasp' was read of jewellery, not of a watch. Open question: are the swivel clasp and the lobster clasp one fastening, as here, or two, which would narrow this value to the first?"@en,
+        "Le libellé anglais est celui du Berner (entrée 1506 ; « swivel », entrée 2280), dont le texte anglais est une traduction. Le guide d'un marchand sur les chaînes de montre de poche l'emploie aussi, pour le fermoir qui tient la montre, et le distingue du « lobster-claw style clip », moderne, qui attache la chaîne au vêtement. « Lobster clasp » a été lu à propos de bijoux, non d'une montre. Question ouverte : le « swivel clasp » et le « lobster clasp » sont-ils un seul fermoir, comme ici, ou deux, ce qui restreindrait cette valeur au premier ?"@fr ;
     skos:inScheme wav:clasp-types ;
     skos:prefLabel "Swivel clasp"@en,
         "Fermoir à mousqueton"@fr ;

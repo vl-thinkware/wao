@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vs="http://www.w3.org/2003/06/sw-vocab-status/ns#"
+>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/21k-gold">
+    <dcterms:bibliographicCitation>Berner, éd. FH, entrée 550</dcterms:bibliographicCitation>
+    <dcterms:source rdf:resource="https://apchronicles.audemarspiguet.com/en/calibre/calibre-2124"/>
+    <dcterms:source rdf:resource="https://apchronicles.audemarspiguet.com/fr/calibre/calibre-2120"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=550&amp;lang=en"/>
+    <dcterms:source rdf:resource="https://dictionary.fhs.swiss/xhr/definition.php?id=550&amp;lang=fr"/>
+    <dcterms:source rdf:resource="https://en.worldtempus.com/article/watches/trends-and-style/audemars-piguet-jules-audemars-extra-thin-selfwinding-15044.html"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/pressreleases/en/2018_PatekPhilippe_Twenty4_Automatic_Ref_7300.pdf"/>
+    <dcterms:source rdf:resource="https://static.patek.com/pdf/pressreleases/fr/2018_PatekPhilippe_Twenty4_Automatic_Ref_7300.pdf"/>
+    <dcterms:source rdf:resource="https://www.patek.com/en/collection/movements"/>
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/wao/core"/>
+    <vs:term_status>testing</vs:term_status>
+    <skos:altLabel xml:lang="en">21K gold</skos:altLabel>
+    <skos:broader rdf:resource="https://w3id.org/wao/vocab/gold"/>
+    <skos:definition xml:lang="en">A gold alloy of 875 parts per thousand, that is 21 parts of fine gold in 24.</skos:definition>
+    <skos:definition xml:lang="fr">Alliage d'or au titre de 875 millièmes, soit 21 parts d'or fin sur 24.</skos:definition>
+    <skos:example xml:lang="en">Oscillating weight of the Patek Philippe calibre 324 S C and of the Audemars Piguet calibres 2120 and 2124.</skos:example>
+    <skos:example xml:lang="fr">Masse oscillante du calibre 324 S C de Patek Philippe et des calibres 2120 et 2124 d'Audemars Piguet.</skos:example>
+    <skos:inScheme rdf:resource="https://w3id.org/wao/vocab/materials"/>
+    <skos:prefLabel xml:lang="en">21-carat gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or 21 carats</skos:prefLabel>
+    <skos:scopeNote xml:lang="en">Fineness states the proportion of fine gold in the alloy, not its colour, which stays unspecified when the fineness is stated alone. This fineness is not among those that the Berner dictionary gives as accepted for hallmarking in Switzerland.</skos:scopeNote>
+    <skos:scopeNote xml:lang="fr">Le titre dit la proportion d'or fin de l'alliage, non sa couleur, qui reste non précisée quand le titre est dit seul. Ce titre n'est pas de ceux que le Berner donne pour admis au poinçonnage en Suisse.</skos:scopeNote>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/core">
+    <dc:rights xml:lang="en">© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors.</dc:rights>
+    <dc:rights xml:lang="fr">© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs.</dc:rights>
+    <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/wao/0.4.0/core"/>
+    <owl:versionInfo>0.4.0</owl:versionInfo>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/materials">
+    <skos:prefLabel xml:lang="en">Materials</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Matériaux</skos:prefLabel>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/wao/vocab/gold">
+    <skos:prefLabel xml:lang="en">Gold</skos:prefLabel>
+    <skos:prefLabel xml:lang="fr">Or</skos:prefLabel>
+  </rdf:Description>
+</rdf:RDF>

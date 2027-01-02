@@ -35,11 +35,11 @@ wav:sunrise-sunset skos:prefLabel "Sunrise and sunset"@en,
         "Lever et coucher du soleil"@fr ;
     wao:aboutPart wav:cam .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:movement skos:prefLabel "Movement"@en,
         "Mouvement"@fr .
@@ -49,7 +49,8 @@ wav:watch-parts skos:prefLabel "Watch parts"@en,
 
 wav:cam a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 535" ;
-    dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=en>,
+    dcterms:source <https://catalog.antiquorum.swiss/en/lots/patek-philippe-lot-51-301>,
+        <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=en>,
         <https://dictionary.fhs.swiss/xhr/definition.php?id=535&lang=fr>,
         <https://revolutionwatch.com/a-closer-look-patek-philippe-celestial-sunrise-and-sunset-ref-6105g/>,
         <https://watchesbysjx.com/2019/01/krayon-everywhere-explained.html>,

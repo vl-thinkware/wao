@@ -6,11 +6,11 @@
 @prefix vs: <http://www.w3.org/2003/06/sw-vocab-status/ns#> .
 @prefix wav: <https://w3id.org/wao/vocab/> .
 
-<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
+<https://w3id.org/wao/core> dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionInfo "0.3.0" .
+    owl:versionIRI <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionInfo "0.4.0" .
 
 wav:alpha-hands skos:prefLabel "Alpha hands"@en,
         "Aiguilles alpha"@fr ;
@@ -33,11 +33,11 @@ wav:lance-hands a skos:Concept ;
         <https://www.gphg.org/en/watches/hamatic-vintage-gold-hands>,
         <https://www.themodestman.com/types-of-watch-hands> ;
     rdfs:isDefinedBy <https://w3id.org/wao/core> ;
-    vs:term_status "testing" ;
+    vs:term_status "unstable" ;
     skos:definition "Hands whose body, borne by a narrow stem, tapers to the tip like the head of a lance."@en,
         "Aiguilles dont le corps, porté par une tige étroite, s'effile jusqu'à la pointe comme un fer de lance."@fr ;
-    skos:editorialNote "No source read gives a difference from alpha hands that can be read on a watch; whether they are two shapes is not settled."@en,
-        "Aucune source lue ne donne avec les aiguilles alpha une différence qui se lise sur une montre ; qu'il s'agisse de deux formes n'est pas établi."@fr ;
+    skos:editorialNote "No source read gives a difference from alpha hands that can be read on a watch; whether they are two shapes is not settled. Open question: are lance hands and alpha hands one shape, which would merge this value with 'Alpha hands', or two, told apart by the place where the body begins, close to the centre or towards the middle of the hand?"@en,
+        "Aucune source lue ne donne avec les aiguilles alpha une différence qui se lise sur une montre ; qu'il s'agisse de deux formes n'est pas établi. Question ouverte : les aiguilles lance et les aiguilles alpha ont-elles une seule forme, ce qui réunirait cette valeur et « Aiguilles alpha », ou deux, que distingue l'endroit où commence le corps, près du centre ou vers le milieu de l'aiguille ?"@fr ;
     skos:inScheme wav:hand-styles ;
     skos:prefLabel "Lance hands"@en,
         "Aiguilles lance"@fr ;

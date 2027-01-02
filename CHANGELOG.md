@@ -3,6 +3,24 @@
 What each part of a version number means is said in `docs/scope.md`, section 7. The files of a published version never change:
 `https://w3id.org/wao/0.1.0/core` always gives the core of version 0.1.0.
 
+## 0.4.0 (2027-01-02)
+
+- **Eight new concepts**: the materials `polycarbonate`, `cellulose-acetate`, `polyacetal`, `21k-gold` and `22k-gold`; the parts `stepping-motor-rotor` and `generator-rotor`, the second being the one that an electronic
+  circuit brakes in a Spring Drive; and a reverser type, `roller-reverser`, that of the Gyromatic.
+- **Three meanings widened**: `end-link` (also of a rubber or other soft strap), `vertical-clutch` (also one that stands beside the chronograph seconds wheel, and with or without a brake) and `reverser-wheels` (the
+  shape of the teeth is no longer part of the definition). No data to convert.
+- **Sources**: 50 terms have one or more further sources. The dates of Nivarox are given with their sources. 'wig-wag reverser', read nowhere, is no longer
+  displayed as a name in use.
+- **Texts corrected, same meaning**: `colour-orange` (that orange is legible under water is now attributed, and its contradiction given), `quick-release-spring-bars` (their date leaves the definition for a note), and the
+  examples of `calibre-evolution`, `flat-caseback` and `lugToLugLengthMm`.
+- **Nivachoc**: the holder of the trade name is now given, Nivarox-FAR (Swatch Group), from the Swiss trade mark register. No data to convert.
+- **The addresses answer**: `https://w3id.org/wao/` and the address of every term, since 1 January 2027, for the published versions too.
+- **Contributions**: `CONTRIBUTING.md` says how to propose a correction or a text, and on which terms.
+- **Status of the terms** (`docs/scope.md`, section 7): what `unstable`, `testing`, `stable` and `archaic` mean here. The terms of the individual watch module are now `unstable`, as are
+  the 25 concepts below, on whose meaning a question is open: the editorial note of each gives the question. The others are `testing`. 57 schemes had no status; they have one. No term has
+  been reviewed by a watchmaker, so none is `stable`. No meaning changes: no data to convert.
+- **Concepts with an open question**: `14k-gold`, `14k-pink-gold`, `14k-white-gold`, `14k-yellow-gold`, `18k-pink-gold`, `adjustable-mass-balance`, `alpha-hands`, `arrow-markers`, `box-crystal`, `calibre-clone`, `calibre-modification`, `calibre-version`, `cheve-crystal`, `cotes-de-geneve`, `exposed-screw-bezel`, `faceted-crown`, `flat-dial`, `flat-lugs`, `lance-hands`, `louis-xv-hands`, `pink-gold`, `sliding-pinion-reverser`, `supplied-movement`, `swivel-clasp`, `triangle-markers`.
+
 ## 0.3.0 (2026-12-31)
 
 - **Limits of a period**: four properties, `startNotBefore`, `startNotAfter`, `endNotBefore` and `endNotAfter`, for a dated fitment whose start or end falls

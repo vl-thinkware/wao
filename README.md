@@ -19,7 +19,7 @@ The vocabulary is bilingual, French and English. The documentation is in English
 | `ontology/wao.ttl` | classes and properties, measurements included (OWL, with reading rules in the comments) |
 | `ontology/vocab-core.ttl` | core vocabulary: the thesaurus of watch parts (SKOS, ISO 25964), the value schemes of the facets, materials, complications |
 | `ontology/vocab-taxonomy.ttl` | watch formats, displays, uses and styles |
-| `ontology/vocab-individual.ttl` | individual watch module: fitted parts, originality statuses, intervention statuses, conditions (experimental) |
+| `ontology/vocab-individual.ttl` | individual watch module: fitted parts, originality statuses, intervention statuses, conditions (experimental: its terms are `unstable`) |
 | `ontology/context.jsonld` | JSON-LD context: write data about watches in JSON |
 | `ontology/modules.tsv` | the classes and properties that belong to a module other than the core |
 | `ontology/version-inheritance.rq` | reference query: what a version or an execution of a calibre takes from its original calibre |
@@ -30,6 +30,7 @@ The vocabulary is bilingual, French and English. The documentation is in English
 | `shapes/wao-shapes.ttl` | SHACL shapes: check a dataset against the reading rules |
 | `examples/` | twenty-two questions with their answers, on invented watches; the main reading rules, right and wrong |
 | `CHANGELOG.md` | what each version brings, and its known limits |
+| `CONTRIBUTING.md` | how to propose a correction, and the terms for contributions |
 
 ## Namespaces
 
@@ -41,8 +42,8 @@ The vocabulary is bilingual, French and English. The documentation is in English
 The five Turtle files share one version number, given at the head of each (`owl:versionInfo`). `docs/scope.md`, section 7, says what each part of the number
 (`MAJOR.MINOR.PATCH`) means, and `CHANGELOG.md` what each version brings.
 
-> **Until the addresses answer.** Their registration at w3id.org has been asked for. In the meantime, the same files are at the same paths under
-> `https://vl-thinkware.github.io/wao/`, with the extension: `https://vl-thinkware.github.io/wao/core.ttl`, `https://vl-thinkware.github.io/wao/context.jsonld`.
+Each term says how far its meaning is settled (`vs:term_status`). `unstable`: it belongs to the experimental module, or a question is open, which its editorial note gives.
+`testing`: no such question is recorded, but no specialist has reviewed the term. No term is `stable` yet. An `unstable` term changes under the same rule of numbers as any other.
 
 An address without a number gives the latest version. With the number, it gives files that never change: `https://w3id.org/wao/0.1.0/` for the whole,
 `https://w3id.org/wao/0.1.0/core` for one file. The terms themselves have no number: `https://w3id.org/wao/vocab/crown` is the crown in every version.
@@ -154,7 +155,9 @@ the specialised press. Each concept lists the sources that were read.
 ## Licence
 
 © 2026 Thinkware, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may reuse and adapt WAO, commercially too, if you credit
-Thinkware. The licence covers our own texts; quotations remain the property of their authors. See `LICENSE.md`.
+Thinkware. The licence covers the texts of WAO; quotations remain the property of their authors. See `LICENSE.md`.
 
-The terms for outside contributions are not set yet: open an [issue](https://github.com/vl-thinkware/wao/issues) rather than a pull
-request.
+## Contributing
+
+Corrections are welcome, a watchmaker's first of all: open an [issue](https://github.com/vl-thinkware/wao/issues), not a pull request. [CONTRIBUTING.md](CONTRIBUTING.md) says what helps, and on which terms we
+take in a text.

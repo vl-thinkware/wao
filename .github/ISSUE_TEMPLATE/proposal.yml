@@ -1,0 +1,48 @@
+name: Propose a text
+description: A definition, a label, a note, a query or a shape that WAO could take in. English or French.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        To ask a question or to report an error, choose 'Blank issue' instead. This form is for a text that WAO could take in.
+        This issue will be public. Do not name the owner of a watch, nor give anything private.
+  - type: input
+    id: term
+    attributes:
+      label: Term or terms
+      description: Name or address. For a term that is missing, the name you would give it.
+      placeholder: https://w3id.org/wao/vocab/crown
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: What is wrong or missing
+    validations:
+      required: true
+  - type: textarea
+    id: text
+    attributes:
+      label: The text you propose
+      description: In your own words, in English, in French or in both. Put a quotation between quotation marks, with its source. Put Turtle or SPARQL between two lines of ```.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: "A title and a page, or an address. If you know it from the bench, say so. For a query or a shape: the rule that it checks."
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name for the release notes
+      description: Leave this empty if you do not want to be named.
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: "I wrote this text or have the right to propose it, and I agree to the [terms for contributions](https://github.com/vl-thinkware/wao/blob/v0.4.0/CONTRIBUTING.md#terms-for-contributions) of WAO, version 1.0: it is published under CC BY 4.0, and Thinkware may later put WAO under another open licence or in the public domain."
+          required: true

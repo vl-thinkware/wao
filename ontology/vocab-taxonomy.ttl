@@ -350,7 +350,9 @@ wav:mechanical-digital-display a skos:Concept ;
 wav:medical-use a skos:Concept ;
     dcterms:bibliographicCitation "Berner, éd. FH, entrée 768" ;
     dcterms:source <https://dictionary.fhs.swiss/xhr/definition.php?id=768&lang=fr>,
-        <https://watchesbysjx.com/2020/08/history-pulsations-pulsometer-chronograph-watch.html> ;
+        <https://watchesbysjx.com/2020/08/history-pulsations-pulsometer-chronograph-watch.html>,
+        <https://www.analogshift.com/blogs/transmissions/a-brief-history-of-the-doctor-s-watch>,
+        <https://www.fratellowatches.com/tbt-vintage-pulsation-watches-for-your-wishlist/> ;
     rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
     vs:term_status "testing" ;
     skos:altLabel "doctor's watch"@en,
@@ -450,7 +452,9 @@ wav:sailing-use a skos:Concept ;
 
 wav:space-use a skos:Concept ;
     dcterms:source <https://monochrome-watches.com/a-guide-to-the-evolution-of-the-omega-speedmaster-moonwatch-reference-by-reference/>,
-        <https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster> ;
+        <https://www.fratellowatches.com/visiting-nasa-and-axiom-space-in-houston-to-celebrate-the-60th-anniversary-of-the-speedmasters-flight-qualification/>,
+        <https://www.omegawatches.com/chronicle/1965-nasa-tests-and-qualifies-the-speedmaster>,
+        <https://www.swatchgroup.com/en/services/archive/2025/moonswatch-1965> ;
     rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
     vs:term_status "testing" ;
     skos:definition "Watch qualified for crewed spaceflight: a space agency has put it through qualification tests (extreme swings of temperature, a pure-oxygen atmosphere, shocks) and approved it for its missions."@en,
@@ -585,6 +589,7 @@ wav:digital-display a skos:Concept ;
 
 wav:watch-styles a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
     skos:hasTopConcept wav:dress-watch,
         wav:jewellery-watch,
         wav:sports-watch,
@@ -597,6 +602,7 @@ wav:watch-styles a skos:ConceptScheme ;
 
 wav:display-types a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
     skos:hasTopConcept wav:analogue-display,
         wav:digital-display,
         wav:hybrid-display,
@@ -609,6 +615,7 @@ wav:display-types a skos:ConceptScheme ;
 
 wav:watch-formats a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
     skos:hasTopConcept wav:brooch-watch,
         wav:chatelaine-watch,
         wav:dashboard-watch,
@@ -625,6 +632,7 @@ wav:watch-formats a skos:ConceptScheme ;
 
 wav:watch-uses a skos:ConceptScheme ;
     rdfs:isDefinedBy <https://w3id.org/wao/taxonomy> ;
+    vs:term_status "testing" ;
     skos:hasTopConcept wav:aviation-use,
         wav:diving-use,
         wav:exploration-use,
@@ -642,9 +650,9 @@ wav:watch-uses a skos:ConceptScheme ;
     wao:aboutPart wav:watch .
 
 <https://w3id.org/wao/taxonomy> a owl:Ontology ;
-    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers our own texts; quotations remain the property of their authors."@en,
-        "© 2026 Thinkware, CC BY 4.0. La licence porte sur nos textes ; les citations restent à leurs auteurs."@fr ;
-    dcterms:issued "2026-12-31"^^xsd:date ;
+    dc:rights "© 2026 Thinkware, CC BY 4.0. The licence covers the texts of WAO; quotations remain the property of their authors."@en,
+        "© 2026 Thinkware, CC BY 4.0. La licence porte sur les textes de WAO ; les citations restent à leurs auteurs."@fr ;
+    dcterms:issued "2027-01-02"^^xsd:date ;
     dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcterms:title "Watch Anatomy Ontology: taxonomy vocabulary"@en,
         "Watch Anatomy Ontology : vocabulaire de la taxonomie"@fr ;
@@ -653,7 +661,7 @@ wav:watch-uses a skos:ConceptScheme ;
     rdfs:comment "The formats, the displays, the uses and the styles of watches. Compiled from the sources cited with each concept; no term has been reviewed by a watchmaker."@en,
         "Les formats, les affichages, les usages et les styles de montres. Établi à partir des sources citées pour chaque concept ; aucun terme n'a été relu par un horloger."@fr ;
     rdfs:seeAlso <https://watchanatomyontology.org/> ;
-    owl:imports <https://w3id.org/wao/0.3.0/core> ;
-    owl:versionIRI <https://w3id.org/wao/0.3.0/taxonomy> ;
-    owl:versionInfo "0.3.0" .
+    owl:imports <https://w3id.org/wao/0.4.0/core> ;
+    owl:versionIRI <https://w3id.org/wao/0.4.0/taxonomy> ;
+    owl:versionInfo "0.4.0" .
 

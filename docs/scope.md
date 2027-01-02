@@ -20,7 +20,7 @@ its scope.
 |---|---|---|
 | **Core (anatomy)** | 'Watch parts' thesaurus, facets and their properties, materials, measurements, complications, generic classes, reading rules | Open |
 | **Taxonomy** | Formats, displays, uses and styles of watches | Open |
-| **Individual watch** | Fitted part, originality statuses, intervention statuses, conditions | Open, experimental |
+| **Individual watch** | Fitted part, originality statuses, intervention statuses, conditions | Open, experimental: its terms are `unstable` (§ 7) |
 | **Extension graph** (outside WAO) | Entities, evidence, curation, named certifications, **appellations specific to one house**, reference-specific markings, rules for data entry and for sources | Specific to each user |
 
 Appellations specific to one house (Parachrom, Triplock, Rolex bracelets…) do not form a module of WAO: they
@@ -453,7 +453,7 @@ configuration, of a set or of a calibre; the year in which an individual watch w
 ## 6. What enters, module by module
 
 ### Core
-- **'Watch parts' thesaurus** (214 concepts, ISO 25964).
+- **'Watch parts' thesaurus** (216 concepts, ISO 25964).
 - **Anatomical facets** and their properties, for the external parts and for the movement.
 - **Cross-cutting schemes**: materials, complications, colours, colour schemes, shapes.
 - **Named kinds in general use**: Incabloc, KIF, Novodiac, Etachoc, Etachron regulator system, Diashock,
@@ -496,7 +496,7 @@ from the absence of an intervention (§ 4, G2). Stated gaps: a part known not to
 being known which kind of replacement it is; a genuine part of the right period that is not correct for the model;
 that one kind of intervention only is ruled out or in doubt (a case said to be unpolished); whether a cleaning is
 an intervention; who carried out an intervention. The module was tried on parts described in the specialist press,
-not yet on a dataset, hence the word 'experimental'.
+not yet on a dataset, hence the word 'experimental' and the status `unstable` of its terms (§ 7).
 
 ## 7. Versions
 
@@ -524,7 +524,7 @@ written from the files above at each publication, with their number, licence and
 |---|---|---|
 | `MAJOR` | incompatible change: data that followed the rules may have to be corrected, or no longer mean the same | a term withdrawn; a meaning narrowed; a value taken out of a facet; a broader value removed; a reading rule added or made stricter (a new exclusion, a cumulative facet that becomes mixed or alternative) |
 | `MINOR` | something new, compatible: data that followed the rules still do, but more can be said, found or reported | a new term; a value added to a facet; a broader value added, if no new exclusion follows; a rule relaxed; a label that passes to another concept; a term deprecated; a shape that reports what a rule already forbade; a new warning |
-| `PATCH` | correction: nothing changes in what the data say, nor in what a query or a shape finds | a spelling, a note, a source, a clearer wording |
+| `PATCH` | correction: nothing changes in what the data say, nor in what a query or a shape finds | a spelling, a note, a source, a clearer wording, a status other than `archaic` |
 
 A definition is narrowed when something it covered is no longer covered. The rule admits no exception: it holds below `1.0.0`, and for the
 experimental module. An address given up is never used again.
@@ -537,5 +537,25 @@ published has a number without it, `0.1.0` included, and never changes: it has a
 one (`dcterms:isReplacedBy`). It is withdrawn at the earliest when `MAJOR` is next raised: it then leaves its schemes and its facets, and
 its address still says what replaces it, for its entry keeps its type and its labels. It is never used again for another thing.
 
+**The status of a term.** Every class, property, concept, scheme and collection carries one status (`vs:term_status`), one of the four strings below. It says how far
+the meaning is settled. It does not speak of the labels, of a source that is missing, nor of what WAO lacks. Every term may be used, but the `archaic` ones.
+
+| Status | Meaning |
+|---|---|
+| `unstable` | The meaning is expected to change. Either the term belongs to the experimental module, or a question is recorded whose answer would merge the term with another, split it, or widen or narrow what it covers; its `skos:editorialNote` then gives the question, in both languages, after 'Open question:' |
+| `testing` | Checked against the sources it cites, when it cites some. No such question is recorded, and no specialist has reviewed the term |
+| `stable` | Reviewed by a watchmaker and, for a class or a property, by an ontology specialist too, who found the meaning right and left no question open. We do not intend to change it |
+| `archaic` | Deprecated (`owl:deprecated`), whatever its status was: not to be used in new data |
+
+No term is `stable` yet: no term has been reviewed by a watchmaker. The terms of the experimental module are those that `vocab-individual.ttl` declares and those that `modules.tsv`
+gives to `individual`. 'Individual watch' and 'fitted component', which the core uses without it, are not among them.
+
+A question counts for each term whose own meaning the answer would change: both terms of a possible merger, but not the terms narrower than they are. The status of a scheme is that of
+what its note admits, the status of a collection that of the grouping it makes: neither speaks of the concepts they hold, and a value added to a scheme does not change it.
+Once the question is settled, it leaves the note and the term is `testing` again. A `stable` term whose meaning changes is `testing` again, and one on which a question opens is `unstable`.
+
+Elsewhere 'unstable' often warns of a change without notice. Here it loosens no rule on the number: a meaning narrowed raises `MAJOR`, and a meaning widened `MINOR`, whatever the status. A
+change of status raises `PATCH`, except a deprecation, which raises `MINOR`. The heads of the files, the shapes and the reference queries have no status: the number speaks for them.
+
 **Release notes** come with each version. They name the terms created, deprecated and withdrawn, the values added to a facet or taken out of it, the broader values
-changed, the labels that pass to another concept and the reading rules changed.
+changed, the labels that pass to another concept, the statuses changed and the reading rules changed.
